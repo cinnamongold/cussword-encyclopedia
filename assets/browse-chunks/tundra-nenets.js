@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["tundra-nenets"]=[["to stink of rotten meat (usually of bear meat).","Wiktionary labels this word taboo."],["to start to stink of rotten meat (usually of bear meat).","Wiktionary labels this word taboo."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["ido"]=[["nigger.","Wiktionary labels this word vulgar, offensive, a slur and ethnic."],["Fundamento de Esperanto or any early work in Esperanto.","Wiktionary labels this word derogatory and dated."]];

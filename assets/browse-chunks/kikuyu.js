@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["kikuyu"]=[["the deaf.","Wiktionary labels this word derogatory."],["blind person.","Wiktionary labels this word derogatory."],["disabled person, cripple.","Wiktionary labels this word derogatory."]];

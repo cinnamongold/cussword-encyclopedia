@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["walloon"]=[["to fuck.","Wiktionary labels this word vulgar and slang."],["a good-for-nothing.","Wiktionary labels this word derogatory."],["Goddamn!","Wiktionary labels this word vulgar."]];

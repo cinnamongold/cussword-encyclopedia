@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["bambara"]=[["good-for-nothing.","Wiktionary labels this word vulgar."],["little Fula.","Wiktionary labels this word derogatory."]];

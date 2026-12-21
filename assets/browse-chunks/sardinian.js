@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["sardinian"]=[["childbirth; childbirth; family, lineage, descent.","Wiktionary labels this word derogatory and humorous."],["to give birth (of women).","Wiktionary labels this word derogatory and humorous."],["kind, type, ilk.","Wiktionary labels this word derogatory."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["polabian"]=[["alternative form of sau̯ko (“whore”).","Wiktionary labels this word vulgar and derogatory."],["prostitute, whore.","Wiktionary labels this word vulgar and derogatory."]];

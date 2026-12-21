@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["mingrelian"]=[["evil, cruel, merciless, perfidious, treacherous.","Wiktionary labels this word derogatory and obsolete."],["evil, cruel, merciless, perfidious, treacherous.","Wiktionary labels this word derogatory and obsolete."]];

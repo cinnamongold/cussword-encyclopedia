@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["west-frisian"]=[["despicable person.","Wiktionary labels this word derogatory."],["idiot.","Wiktionary labels this word derogatory."]];

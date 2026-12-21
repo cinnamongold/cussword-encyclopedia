@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["bourguignon"]=[["old or rotten meat.","Wiktionary labels this word derogatory."],["to do, to fuck around with, to dick around, to fritter, to tinker.","Wiktionary labels this word vulgar and slang."]];

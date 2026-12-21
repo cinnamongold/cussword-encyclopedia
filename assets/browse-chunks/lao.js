@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["lao"]=[["I/me.","Wiktionary labels this word vulgar and informal."],["Vietnamese.","Wiktionary labels this word derogatory, a slur and ethnic."],["you.","Wiktionary labels this word vulgar and informal."]];

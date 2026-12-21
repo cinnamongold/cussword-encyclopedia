@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["romagnol"]=[["anus.","Wiktionary labels this word vulgar."],["woman priest, clergywoman.","Wiktionary labels this word derogatory."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["old-swedish"]=[["shameful dishonorable coward; by extension: general insult.","Wiktionary labels this word vulgar, offensive and derogatory."]];

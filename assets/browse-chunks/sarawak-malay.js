@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["sarawak-malay"]=[["senile (experiencing a decline in mental faculty due to old age); forgetful.","Wiktionary labels this word vulgar and humorous."],["stupid, dumb, idiot, fool.","Wiktionary labels this word vulgar."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["okinawan"]=[["Used to indicate the provenance of a person.","Wiktionary labels this word derogatory."],["a Miyako islander, person from Miyako Islands.","Wiktionary labels this word derogatory."]];

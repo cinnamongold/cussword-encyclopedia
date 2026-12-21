@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["malagasy"]=[["old woman.","Wiktionary labels this word derogatory."],["old man.","Wiktionary labels this word derogatory."]];

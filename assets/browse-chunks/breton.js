@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["breton"]=[["whore, bitch.","Wiktionary labels this word vulgar and derogatory."],["penis.","Wiktionary labels this word vulgar."]];

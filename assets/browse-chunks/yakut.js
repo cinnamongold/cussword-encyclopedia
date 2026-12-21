@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["yakut"]=[["to fuck.","Wiktionary labels this word vulgar."],["damn, dammit (see the below, and compare the old-fashioned English expression \"the devil take (him/her/it)\").","Wiktionary labels this word vulgar."]];

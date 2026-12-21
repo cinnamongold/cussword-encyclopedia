@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["cornish"]=[["pleb, prole.","Wiktionary labels this word derogatory."],["bitch.","Wiktionary labels this word vulgar and derogatory."],["tourists.","Wiktionary labels this word derogatory."]];

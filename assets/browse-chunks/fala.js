@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["fala"]=[["The variety of Fala spoken in Valverde del Fresno.","Wiktionary labels this word derogatory and dated."],["The variety of Fala spoken in Valverde del Fresno.","Wiktionary labels this word derogatory."]];

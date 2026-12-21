@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["northern-sami"]=[["shit, crap, excrement.","Wiktionary labels this word vulgar."],["cock.","Wiktionary labels this word vulgar."],["cunt.","Wiktionary labels this word vulgar."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["betawi"]=[["bullshit.","Wiktionary labels this word derogatory."],["a foreigner of Caucasian origin, especially the Dutch.","Wiktionary labels this word derogatory."],["cunt, fanny, pussy, twat (the vagina).","Wiktionary labels this word vulgar."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["kabuverdianu"]=[["vagabond, layabout (lazy person).","Wiktionary labels this word derogatory."],["butt, buttocks; bottom, bum; ass.","Wiktionary labels this word vulgar."]];

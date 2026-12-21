@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["tokelauan"]=[["dog, savage.","Wiktionary labels this word derogatory and slang."],["pig.","Wiktionary labels this word derogatory and slang."],["anus.","Wiktionary labels this word vulgar."]];

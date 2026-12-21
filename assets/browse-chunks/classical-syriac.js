@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["classical-syriac"]=[["dog, sod, bastard, asshole, etc.","Wiktionary labels this word offensive."],["mess, company, crowd, band; excess, extravagance.","Wiktionary labels this word derogatory."]];

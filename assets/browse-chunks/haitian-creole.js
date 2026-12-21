@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["haitian-creole"]=[["to fuck.","Wiktionary labels this word vulgar."],["lesbian.","Wiktionary labels this word derogatory."]];

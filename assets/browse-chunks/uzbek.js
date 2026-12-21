@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["uzbek"]=[["feces, excrement, bowel; shit.","Wiktionary labels this word vulgar."],["to fuck.","Wiktionary labels this word vulgar."]];

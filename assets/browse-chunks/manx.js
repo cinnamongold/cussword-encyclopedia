@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["manx"]=[["toad.","Wiktionary labels this word derogatory."],["shit, crap; Shit!, Fuck!, Crap!; to shit, crap.","Wiktionary labels this word vulgar."]];

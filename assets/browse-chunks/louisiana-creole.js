@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["louisiana-creole"]=[["(a) Black person, (a) Negro; (a) buddy, (a) pal, (a) friend, (a) fellow; the Louisiana Creole language.","Wiktionary labels this word offensive, derogatory, informal and dated."]];

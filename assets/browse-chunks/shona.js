@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["shona"]=[["anus, asshole; bad-mannered person, asshole.","Wiktionary labels this word vulgar and slang."],["to open the vagina.","Wiktionary labels this word vulgar."]];

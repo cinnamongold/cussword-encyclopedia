@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["papiamentu"]=[["homosexual man.","Wiktionary labels this word vulgar, offensive and slang."],["whore, slut, prostitute; bitch.","Wiktionary labels this word vulgar and slang."],["the buttocks.","Wiktionary labels this word vulgar."]];

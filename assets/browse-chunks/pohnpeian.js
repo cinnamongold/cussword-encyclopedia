@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["pohnpeian"]=[["Exclamation indicating that the recipient has very bad breath.","Wiktionary labels this word offensive and slang."],["glutton.","Wiktionary labels this word derogatory."]];

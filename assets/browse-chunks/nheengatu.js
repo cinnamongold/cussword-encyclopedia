@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["nheengatu"]=[["liar (person who frequently lies); a cocky person.","Wiktionary labels this word derogatory."],["pussy; vagina.","Wiktionary labels this word vulgar."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["swazi"]=[["girl who has several boyfriends.","Wiktionary labels this word derogatory."],["Indian person.","Wiktionary labels this word derogatory."]];

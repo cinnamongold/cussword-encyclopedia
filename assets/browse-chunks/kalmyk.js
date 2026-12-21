@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["kalmyk"]=[["to fuck, to have sex.","Wiktionary labels this word vulgar."],["flower.","Wiktionary labels this word taboo."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["saterland-frisian"]=[["vagina; arsehole; unclean woman.","Wiktionary labels this word vulgar and derogatory."],["breast, tit.","Wiktionary labels this word vulgar."]];

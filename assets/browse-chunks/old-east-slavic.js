@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["old-east-slavic"]=[["to copulate, to fuck.","Wiktionary labels this word vulgar."],["vulva.","Wiktionary labels this word vulgar."],["bitch.","Wiktionary labels this word vulgar and offensive."]];

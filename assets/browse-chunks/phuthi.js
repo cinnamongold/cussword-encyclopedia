@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["phuthi"]=[["Indian person.","Wiktionary labels this word derogatory."],["young man.","Wiktionary labels this word derogatory."]];

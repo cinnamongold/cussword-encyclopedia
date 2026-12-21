@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["turkmen"]=[["Turkmens from tribes or regions culturally influenced by Uzbeks or Persians, or Turkmens speaking a dialect with foreign features and no vowel length distinction.","Wiktionary labels this word derogatory."]];

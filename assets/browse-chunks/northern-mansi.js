@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["northern-mansi"]=[["vagina.","Wiktionary labels this word vulgar."],["liquid excrement.","Wiktionary labels this word vulgar."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["old-armenian"]=[["human behind, butt.","Wiktionary labels this word derogatory."],["group of philosophers or pagan gods.","Wiktionary labels this word derogatory."]];

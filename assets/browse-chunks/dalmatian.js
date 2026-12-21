@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["dalmatian"]=[["arse, ass.","Wiktionary labels this word vulgar."],["vulva, cunt.","Wiktionary labels this word vulgar."],["shit, excrement.","Wiktionary labels this word vulgar."]];

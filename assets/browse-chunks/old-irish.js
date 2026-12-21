@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["old-irish"]=[["churl, boor.","Wiktionary labels this word derogatory."],["evil, ill, sinister.","Wiktionary labels this word derogatory."]];
