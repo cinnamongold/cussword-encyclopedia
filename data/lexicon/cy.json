@@ -19,12 +19,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Middle Welsh anyueyl, from Proto-Brythonic *anɨβ̃ėl, borrowed from Latin animal, animālis (compare Breton aneval, Middle Cornish enevalles pl).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -33,7 +33,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -45,7 +45,60 @@
    {
     "title": "Wiktionary: anifail (Welsh)",
     "url": "https://en.wiktionary.org/wiki/anifail#Welsh",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "asyn-cy",
+  "headword": "asyn",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Welsh",
+  "family": "Indo-European",
+  "branch": "Celtic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "ass, jackass, dumbass.",
+  "types": [
+   "Insult",
+   "Sexual",
+   "Anatomical",
+   "Vulgar",
+   "Derogatory"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Middle Welsh essyn (with the initial vowel re-formed to match feminine asen), from Proto-Brythonic *ėsɨn, borrowed from Latin asinus.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: asyn (Welsh)",
+    "url": "https://en.wiktionary.org/wiki/asyn#Welsh",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -68,7 +121,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -82,19 +135,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Ma' rhan o fi'n meddwl ma' Cymraeg pur yn grêt ond mae bratiaith yn iawn.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Debased language, patois, jargon.",
   "sources": [
    {
     "title": "Wiktionary: bratiaith (Welsh)",
     "url": "https://en.wiktionary.org/wiki/bratiaith#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -117,7 +170,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this gesture name vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the gesture scale.",
   "strength_system": "gesture",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -131,7 +184,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -143,7 +196,7 @@
    {
     "title": "Wiktionary: bys y din (Welsh)",
     "url": "https://en.wiktionary.org/wiki/bys_y_din#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -166,12 +219,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Brythonic *kax, from Proto-Celtic *kakkos, *kakkā, from a very widespread child-language word for feces.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -180,7 +233,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -192,7 +245,7 @@
    {
     "title": "Wiktionary: cach (Welsh)",
     "url": "https://en.wiktionary.org/wiki/cach#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -215,12 +268,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from cach (“shit”) and llwyth (“load”), a calque of English shitload; compare tanllwyth (“great fire”) and trymlwyth.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -229,19 +282,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "1978: Mary Wiliam, Dawn Ymadrodd, page 13 (Gwasg Gomer) A hynny a roddodd fod i Bachlwyth cachlwyth. Nid yw bellach yn cael ei gyfyngu i’r cae gwair; mae’n cael ei ddefnyddio i ddisgrifio unrhyw lwyth neu bentwr blêr, neu sy’n ormod o goflaid[.]",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "shitload.",
   "sources": [
    {
     "title": "Wiktionary: cachlwyth (Welsh)",
     "url": "https://en.wiktionary.org/wiki/cachlwyth#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -264,13 +317,13 @@
    "Vulgar",
    "Offensive"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from English cock.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -279,7 +332,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -291,7 +344,7 @@
    {
     "title": "Wiktionary: coc (Welsh)",
     "url": "https://en.wiktionary.org/wiki/coc#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -314,13 +367,13 @@
    "Vulgar",
    "Offensive"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Middle English conte, cunte, ultimately from Proto-Germanic *kuntǭ.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -329,7 +382,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -341,7 +394,7 @@
    {
     "title": "Wiktionary: cont (Welsh)",
     "url": "https://en.wiktionary.org/wiki/cont#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -364,7 +417,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -378,7 +431,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -390,7 +443,7 @@
    {
     "title": "Wiktionary: cont goch (Welsh)",
     "url": "https://en.wiktionary.org/wiki/cont_goch#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -413,7 +466,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -427,7 +480,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -439,7 +492,7 @@
    {
     "title": "Wiktionary: cont y môr (Welsh)",
     "url": "https://en.wiktionary.org/wiki/cont_y_m%C3%B4r#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -455,20 +508,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2017 (quoted example)",
   "literal": "someone who works in the media, especially Welsh language media, typically middle-class.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from cyfryngau (“media”).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2017.",
   "pos": [
    "Noun"
   ],
@@ -476,19 +529,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Cyfryngi yn cystadlu ar y corff lunio",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "someone who works in the media, especially Welsh language media, typically middle-class.",
   "sources": [
    {
     "title": "Wiktionary: cyfryngi (Welsh)",
     "url": "https://en.wiktionary.org/wiki/cyfryngi#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -511,12 +564,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Middle Welsh kythreul, alternative form of kythrawl (whence modern cythrol), from Proto-Brythonic *kuθrọl, modification after the suffix *-ọl of Latin contrārius.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -525,7 +578,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -537,7 +590,7 @@
    {
     "title": "Wiktionary: cythraul (Welsh)",
     "url": "https://en.wiktionary.org/wiki/cythraul#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -560,12 +613,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from dihir (“bad, knavish”) and -en.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -574,7 +627,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -586,7 +639,7 @@
    {
     "title": "Wiktionary: dihiren (Welsh)",
     "url": "https://en.wiktionary.org/wiki/dihiren#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -609,12 +662,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from dihir (“bad, knavish”) and -yn.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -623,7 +676,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -635,7 +688,7 @@
    {
     "title": "Wiktionary: dihiryn (Welsh)",
     "url": "https://en.wiktionary.org/wiki/dihiryn#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -651,20 +704,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2018 (quoted example)",
   "literal": "A large city viewed from its negative aspects, usually Cardiff, the capital city of Wales.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
   "pos": [
    "Noun"
   ],
@@ -672,19 +725,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Ac os ydach chi’n mentro i’r Eisteddfod yn y ddinas fawr ddrwg wythnos nesa, wel mae cyfleoedd i ddal Alffa’n perfformio’n fyw gyda slot ar Lwyfan y Maes ar ddydd Mercher 8 Awst, ac yng Nghaffi Maes B ar ddydd Iau 9 Awst.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "A large city viewed from its negative aspects, usually Cardiff, the capital city of Wales.",
   "sources": [
    {
     "title": "Wiktionary: dinas fawr ddrwg (Welsh)",
     "url": "https://en.wiktionary.org/wiki/dinas_fawr_ddrwg#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -707,7 +760,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -721,7 +774,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -733,7 +786,7 @@
    {
     "title": "Wiktionary: drewgi (Welsh)",
     "url": "https://en.wiktionary.org/wiki/drewgi#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -759,7 +812,7 @@
    "Derogatory"
   ],
   "strength": 5,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\", \"offensive\" and \"slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, vulgar, offensive and a slur.",
@@ -773,7 +826,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
   "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: fag, a gay man. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
@@ -785,7 +838,7 @@
    {
     "title": "Wiktionary: ffag (Welsh)",
     "url": "https://en.wiktionary.org/wiki/ffag#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -810,12 +863,12 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from English faggot.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -824,7 +877,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -836,7 +889,7 @@
    {
     "title": "Wiktionary: ffagod (Welsh)",
     "url": "https://en.wiktionary.org/wiki/ffagod#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -859,13 +912,13 @@
    "Vulgar",
    "Offensive"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar and offensive.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from English fuck and -io.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -874,7 +927,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -886,7 +939,7 @@
    {
     "title": "Wiktionary: ffwcio (Welsh)",
     "url": "https://en.wiktionary.org/wiki/ffwcio#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -910,7 +963,7 @@
    "Offensive"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar and offensive.",
@@ -924,19 +977,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Ond o's ffycin ots?",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "fucking.",
   "sources": [
    {
     "title": "Wiktionary: ffycin (Welsh)",
     "url": "https://en.wiktionary.org/wiki/ffycin#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -961,7 +1014,7 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"offensive\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
@@ -975,19 +1028,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Coordinate term: ci",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "bitch, female dog.",
   "sources": [
    {
     "title": "Wiktionary: gast (Welsh)",
     "url": "https://en.wiktionary.org/wiki/gast#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1010,12 +1063,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Middle Welsh godro, from Proto-Brythonic *gwodro (compare Old Breton guotroit, Middle Breton gozro, Breton goero, goro, godro), from *gwo- and *tro (the source of tro (“a bend, a twist”)).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -1024,7 +1077,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1036,7 +1089,7 @@
    {
     "title": "Wiktionary: godro (Welsh)",
     "url": "https://en.wiktionary.org/wiki/godro#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1059,12 +1112,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"dated\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from gwrywgydio (“to engage in a homosexual act or relationship”) and -iad.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1073,7 +1126,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1085,7 +1138,7 @@
    {
     "title": "Wiktionary: gwrywgydiad (Welsh)",
     "url": "https://en.wiktionary.org/wiki/gwrywgydiad#Welsh",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1108,12 +1161,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"dated\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from gwrywgydio (“to engage in a homosexual act or relationship”) and -ol.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1122,7 +1175,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1134,7 +1187,7 @@
    {
     "title": "Wiktionary: gwrywgydiaeth (Welsh)",
     "url": "https://en.wiktionary.org/wiki/gwrywgydiaeth#Welsh",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1157,12 +1210,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from gwryw (“manly, male”) and cydio (“to seize”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -1171,7 +1224,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1183,7 +1236,7 @@
    {
     "title": "Wiktionary: gwrywgydio (Welsh)",
     "url": "https://en.wiktionary.org/wiki/gwrywgydio#Welsh",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1206,12 +1259,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"dated\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as an adjective.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from gwrywgydio (“to engage in a homosexual act or relationship”) and -ol.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
@@ -1220,7 +1273,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1232,7 +1285,7 @@
    {
     "title": "Wiktionary: gwrywgydiol (Welsh)",
     "url": "https://en.wiktionary.org/wiki/gwrywgydiol#Welsh",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1255,12 +1308,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"dated\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from gwrywgydio (“to engage in a homosexual act or relationship”) and -wr.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1269,7 +1322,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1281,7 +1334,7 @@
    {
     "title": "Wiktionary: gwrywgydiwr (Welsh)",
     "url": "https://en.wiktionary.org/wiki/gwrywgydiwr#Welsh",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1304,12 +1357,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from English haul.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -1318,7 +1371,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1330,7 +1383,7 @@
    {
     "title": "Wiktionary: halio (Welsh)",
     "url": "https://en.wiktionary.org/wiki/halio#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1353,7 +1406,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1367,7 +1420,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1379,7 +1432,7 @@
    {
     "title": "Wiktionary: halio bant (Welsh)",
     "url": "https://en.wiktionary.org/wiki/halio_bant#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1395,20 +1448,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2018 (quoted example)",
   "literal": "language police, grammar Nazis (especially in the context of the Welsh language).",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from heddlu (“police”) and iaith (“language”), \"language police\".",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
   "pos": [
    "Noun"
   ],
@@ -1416,19 +1469,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Herio'r Heddlu Iaith",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "language police, grammar Nazis (especially in the context of the Welsh language).",
   "sources": [
    {
     "title": "Wiktionary: heddlu iaith (Welsh)",
     "url": "https://en.wiktionary.org/wiki/heddlu_iaith#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1451,7 +1504,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1465,7 +1518,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1477,7 +1530,7 @@
    {
     "title": "Wiktionary: hen ferch (Welsh)",
     "url": "https://en.wiktionary.org/wiki/hen_ferch#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1500,12 +1553,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Middle English hoore.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1514,7 +1567,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1526,7 +1579,7 @@
    {
     "title": "Wiktionary: hŵr (Welsh)",
     "url": "https://en.wiktionary.org/wiki/h%C5%B5r#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1549,12 +1602,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from English jade and -en.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1563,7 +1616,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1575,7 +1628,7 @@
    {
     "title": "Wiktionary: jaden (Welsh)",
     "url": "https://en.wiktionary.org/wiki/jaden#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1598,7 +1651,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1612,7 +1665,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1624,7 +1677,7 @@
    {
     "title": "Wiktionary: llyfu tin (Welsh)",
     "url": "https://en.wiktionary.org/wiki/llyfu_tin#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1647,7 +1700,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1661,7 +1714,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1673,7 +1726,7 @@
    {
     "title": "Wiktionary: llyfwr tin (Welsh)",
     "url": "https://en.wiktionary.org/wiki/llyfwr_tin#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1697,7 +1750,7 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
@@ -1711,7 +1764,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1723,7 +1776,7 @@
    {
     "title": "Wiktionary: malwr cachu (Welsh)",
     "url": "https://en.wiktionary.org/wiki/malwr_cachu#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1749,12 +1802,12 @@
    "Derogatory"
   ],
   "strength": 5,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\", \"offensive\" and \"slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, vulgar, offensive and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from English nigger.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1763,9 +1816,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: nigger (slur for a black person). The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a black person). Its first definition is: nigger (slur for a black person). The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -1775,7 +1828,7 @@
    {
     "title": "Wiktionary: nigar (Welsh)",
     "url": "https://en.wiktionary.org/wiki/nigar#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1798,12 +1851,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from pab (“pope”) and -ydd.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1812,7 +1865,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1824,7 +1877,7 @@
    {
     "title": "Wiktionary: pabydd (Welsh)",
     "url": "https://en.wiktionary.org/wiki/pabydd#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1847,12 +1900,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from pabydd (“Catholic, papist”) and -iaeth.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1861,7 +1914,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1873,7 +1926,7 @@
    {
     "title": "Wiktionary: pabyddiaeth (Welsh)",
     "url": "https://en.wiktionary.org/wiki/pabyddiaeth#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1889,20 +1942,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2025 (quoted example)",
   "literal": "Roman Catholic, papist.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as an adjective.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from pabydd (“Catholic, papist”) and -ol.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
   "pos": [
    "Adjective"
   ],
@@ -1910,19 +1963,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "A dyna ddechrau ar fy siwrne - mynd i'r Eglwys Babyddol yng Nghaergybi a dod o dan ddylanwad y chwaer Miranda Richards a ddaeth yn fam fedydd i fi.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Roman Catholic, papist.",
   "sources": [
    {
     "title": "Wiktionary: pabyddol (Welsh)",
     "url": "https://en.wiktionary.org/wiki/pabyddol#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1945,7 +1998,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1959,7 +2012,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1971,7 +2024,7 @@
    {
     "title": "Wiktionary: pibo (Welsh)",
     "url": "https://en.wiktionary.org/wiki/pibo#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1994,12 +2047,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun and a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Old French pissier.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -2009,7 +2062,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2021,7 +2074,7 @@
    {
     "title": "Wiktionary: piso (Welsh)",
     "url": "https://en.wiktionary.org/wiki/piso#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2037,20 +2090,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2011 (quoted example)",
   "literal": "Scymraeg (badly written or ungrammatical Welsh, often written with machine translation).",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"informal\" and \"derogatory\" for this proper noun, and records one sense, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a proper noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word is a blend of scym (“scum”) and Cymraeg.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2011.",
   "pos": [
    "Proper noun"
   ],
@@ -2058,19 +2111,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Mae gwreiddiau y syniad Scymraeg yn debyg: ‘diwylliant y we’ a chyfryngau cymdeithasol.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Scymraeg (badly written or ungrammatical Welsh, often written with machine translation).",
   "sources": [
    {
     "title": "Wiktionary: Scymraeg (Welsh)",
     "url": "https://en.wiktionary.org/wiki/Scymraeg#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2093,12 +2146,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from English sect.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2107,7 +2160,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2119,7 +2172,7 @@
    {
     "title": "Wiktionary: sect (Welsh)",
     "url": "https://en.wiktionary.org/wiki/sect#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2142,7 +2195,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2156,7 +2209,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2168,7 +2221,7 @@
    {
     "title": "Wiktionary: sielffo (Welsh)",
     "url": "https://en.wiktionary.org/wiki/sielffo#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2191,7 +2244,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -2205,7 +2258,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2217,7 +2270,7 @@
    {
     "title": "Wiktionary: slefren (Welsh)",
     "url": "https://en.wiktionary.org/wiki/slefren#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2240,12 +2293,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from English sledge (“sledgehammer”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2254,7 +2307,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2266,7 +2319,7 @@
    {
     "title": "Wiktionary: slej (Welsh)",
     "url": "https://en.wiktionary.org/wiki/slej#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2289,12 +2342,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from English sordes.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2303,7 +2356,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2315,7 +2368,7 @@
    {
     "title": "Wiktionary: sorod (Welsh)",
     "url": "https://en.wiktionary.org/wiki/sorod#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2338,12 +2391,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from tan- (“under-, nether-”) and cwd (“sac, pouch”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2352,7 +2405,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2364,7 +2417,7 @@
    {
     "title": "Wiktionary: tancwd (Welsh)",
     "url": "https://en.wiktionary.org/wiki/tancwd#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2386,13 +2439,13 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 6 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from tacl (“tackle, gear”) and -yn.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2401,7 +2454,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2413,7 +2466,7 @@
    {
     "title": "Wiktionary: teclyn (Welsh)",
     "url": "https://en.wiktionary.org/wiki/teclyn#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2436,13 +2489,13 @@
    "Vulgar",
    "Offensive"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Celtic *tuknā, from Proto-Indo-European *tewk-.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2451,7 +2504,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2463,7 +2516,7 @@
    {
     "title": "Wiktionary: tin (Welsh)",
     "url": "https://en.wiktionary.org/wiki/tin#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2486,12 +2539,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an adjective.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from tin (“arse, buttocks”) and poeth (“hot, spicy”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
@@ -2500,7 +2553,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2512,7 +2565,7 @@
    {
     "title": "Wiktionary: tinboeth (Welsh)",
     "url": "https://en.wiktionary.org/wiki/tinboeth#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2535,12 +2588,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from English dong and -io.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -2549,7 +2602,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2561,7 +2614,7 @@
    {
     "title": "Wiktionary: toncio (Welsh)",
     "url": "https://en.wiktionary.org/wiki/toncio#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2584,12 +2637,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Brythonic *torθ, ultimately from Latin turta (perhaps borrowed via early Gallo-Romance).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2598,7 +2651,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2610,7 +2663,7 @@
    {
     "title": "Wiktionary: torth (Welsh)",
     "url": "https://en.wiktionary.org/wiki/torth#Welsh",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2633,7 +2686,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2647,7 +2700,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2659,7 +2712,7 @@
    {
     "title": "Wiktionary: troethi (Welsh)",
     "url": "https://en.wiktionary.org/wiki/troethi#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2682,7 +2735,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2696,19 +2749,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Oedd na yffach o ddim ar y teledu neithiwr.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "helluva (intensifier).",
   "sources": [
    {
     "title": "Wiktionary: uffern o (Welsh)",
     "url": "https://en.wiktionary.org/wiki/uffern_o#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2731,12 +2784,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from English wank.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -2745,7 +2798,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2757,7 +2810,7 @@
    {
     "title": "Wiktionary: wancio (Welsh)",
     "url": "https://en.wiktionary.org/wiki/wancio#Welsh",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  }

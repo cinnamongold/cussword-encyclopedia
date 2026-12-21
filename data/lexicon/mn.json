@@ -1,5 +1,108 @@
 [
  {
+  "id": "mn-afebf17ea8",
+  "headword": "банзал",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Mongolian",
+  "family": "Mongolic",
+  "branch": "Central Mongolic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "slut, manslut (a promiscuous person).",
+  "types": [
+   "Insult",
+   "Sexual",
+   "Vulgar",
+   "Derogatory"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from Sanskrit पाञ्चाली (pāñcālī).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: банзал (Mongolian)",
+    "url": "https://en.wiktionary.org/wiki/%D0%B1%D0%B0%D0%BD%D0%B7%D0%B0%D0%BB#Mongolian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "mn-786306b380",
+  "headword": "боов",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Mongolian",
+  "family": "Mongolic",
+  "branch": "Central Mongolic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "penis.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: боов (Mongolian)",
+    "url": "https://en.wiktionary.org/wiki/%D0%B1%D0%BE%D0%BE%D0%B2#Mongolian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "mn-63fc80584e",
   "headword": "жунгаа",
   "romanization": "Some information unavailable",
@@ -19,13 +122,13 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 5,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Chinese 中國 /中国 (zhōngguó).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -34,9 +137,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Chinese. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Chinese. Its first definition is: Chinese. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -46,7 +149,7 @@
    {
     "title": "Wiktionary: жунгаа (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D0%B6%D1%83%D0%BD%D0%B3%D0%B0%D0%B0#Mongolian",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -70,12 +173,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Лалар (Lalar); a one-eyed giant in Buddhist mythology.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -85,7 +188,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -97,7 +200,7 @@
    {
     "title": "Wiktionary: лалар (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D0%BB%D0%B0%D0%BB%D0%B0%D1%80#Mongolian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -121,7 +224,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -136,7 +239,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -148,7 +251,7 @@
    {
     "title": "Wiktionary: новш (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D0%BD%D0%BE%D0%B2%D1%88#Mongolian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -170,13 +273,13 @@
   "types": [
    "Taboo"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word taboo, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"taboo\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word taboo.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Classical Mongolian ᠨᠣᠬᠠᠢ (noqai), from Middle Mongol ᠨ᠋ᠣᠬᠠᠢ (noqai), from Proto-Mongolic *nokaï, probably related to Xianbei 若干 (*ñaqañ) with further Para-Mongolic cognates.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -185,7 +288,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -197,7 +300,7 @@
    {
     "title": "Wiktionary: нохой (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D0%BD%D0%BE%D1%85%D0%BE%D0%B9#Mongolian",
-    "note": "Wiktionary entry. Tagged \"taboo\"."
+    "note": "Wiktionary entry. Tagged \"taboo\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -221,12 +324,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Russian пизда́ (pizdá, “cunt”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Interjection"
@@ -235,7 +338,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -247,7 +350,7 @@
    {
     "title": "Wiktionary: пизда (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D0%BF%D0%B8%D0%B7%D0%B4%D0%B0#Mongolian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -270,12 +373,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Mongolic *sabar, compare Mongghul sawar, Buryat һабар (habar).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -284,7 +387,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -296,7 +399,7 @@
    {
     "title": "Wiktionary: савар (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D1%81%D0%B0%D0%B2%D0%B0%D1%80#Mongolian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -318,13 +421,13 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 8 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Mongolic *tarïkï.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -333,7 +436,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -345,7 +448,7 @@
    {
     "title": "Wiktionary: тархи (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D1%82%D0%B0%D1%80%D1%85%D0%B8#Mongolian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -369,13 +472,13 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 5,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Chinese 華僑 /华侨 (Huáqiáo), literally meaning \"Chinese emigrant\".",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -384,9 +487,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Chink, Chinese. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Chinks. Its first definition is: Chink, Chinese. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -396,7 +499,7 @@
    {
     "title": "Wiktionary: хужаа (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D1%85%D1%83%D0%B6%D0%B0%D0%B0#Mongolian",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -419,12 +522,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Mongolic *kuca-, compare Dongxiang khuzha.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -433,7 +536,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -445,7 +548,58 @@
    {
     "title": "Wiktionary: хуцах (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D1%85%D1%83%D1%86%D0%B0%D1%85#Mongolian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "mn-07e611dac6",
+  "headword": "шодой",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Mongolian",
+  "family": "Mongolic",
+  "branch": "Central Mongolic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "penis.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from the root *шод (*šod, “short”) and -ой (-oi).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: шодой (Mongolian)",
+    "url": "https://en.wiktionary.org/wiki/%D1%88%D0%BE%D0%B4%D0%BE%D0%B9#Mongolian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  }

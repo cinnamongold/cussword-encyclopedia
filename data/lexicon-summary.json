@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:48:49.211Z",
+  "generatedAt": "2026-12-21T20:50:28.946Z",
   "source": "Kaikki.org dictionary (extract of English Wiktionary)",
   "tags": [
     "vulgar",
@@ -14,10 +14,10 @@
       "code": "en",
       "kaikki": "English",
       "family": "Indo-European",
-      "entries": 7761,
+      "entries": 7752,
       "rawSenses": 11782,
-      "slurs": 783,
-      "missingInfo": 7761,
+      "slurs": 782,
+      "missingInfo": 7084,
       "tagSenses": {
         "vulgar": 4942,
         "offensive": 2168,
@@ -43,7 +43,7 @@
       "entries": 1109,
       "rawSenses": 1423,
       "slurs": 28,
-      "missingInfo": 1109,
+      "missingInfo": 1096,
       "tagSenses": {
         "vulgar": 519,
         "offensive": 89,
@@ -69,7 +69,7 @@
       "entries": 1311,
       "rawSenses": 1955,
       "slurs": 14,
-      "missingInfo": 1311,
+      "missingInfo": 1248,
       "tagSenses": {
         "vulgar": 1010,
         "offensive": 119,
@@ -95,7 +95,7 @@
       "entries": 1348,
       "rawSenses": 1694,
       "slurs": 33,
-      "missingInfo": 1348,
+      "missingInfo": 1331,
       "tagSenses": {
         "vulgar": 383,
         "offensive": 150,
@@ -196,10 +196,10 @@
       "code": "pt",
       "kaikki": "Portuguese",
       "family": "Indo-European",
-      "entries": 1051,
+      "entries": 1050,
       "rawSenses": 1576,
       "slurs": 21,
-      "missingInfo": 1051,
+      "missingInfo": 986,
       "tagSenses": {
         "vulgar": 502,
         "offensive": 118,
@@ -222,10 +222,10 @@
       "code": "zh",
       "kaikki": "Chinese",
       "family": "Sino-Tibetan",
-      "entries": 1996,
+      "entries": 1994,
       "rawSenses": 2551,
       "slurs": 98,
-      "missingInfo": 1996,
+      "missingInfo": 1994,
       "tagSenses": {
         "vulgar": 638,
         "offensive": 206,
@@ -302,10 +302,10 @@
       "code": "tr",
       "kaikki": "Turkish",
       "family": "Turkic",
-      "entries": 266,
+      "entries": 305,
       "rawSenses": 377,
       "slurs": 11,
-      "missingInfo": 266,
+      "missingInfo": 305,
       "tagSenses": {
         "vulgar": 166,
         "offensive": 46,
@@ -328,10 +328,10 @@
       "code": "hi",
       "kaikki": "Hindi",
       "family": "Indo-European",
-      "entries": 124,
+      "entries": 145,
       "rawSenses": 206,
       "slurs": 5,
-      "missingInfo": 124,
+      "missingInfo": 145,
       "tagSenses": {
         "vulgar": 73,
         "offensive": 16,
@@ -357,7 +357,7 @@
       "entries": 853,
       "rawSenses": 1089,
       "slurs": 21,
-      "missingInfo": 853,
+      "missingInfo": 839,
       "tagSenses": {
         "vulgar": 280,
         "offensive": 107,
@@ -383,7 +383,7 @@
       "entries": 2444,
       "rawSenses": 3447,
       "slurs": 68,
-      "missingInfo": 2444,
+      "missingInfo": 2441,
       "tagSenses": {
         "vulgar": 1048,
         "offensive": 140,
@@ -514,10 +514,10 @@
       "code": "id",
       "kaikki": "Indonesian",
       "family": "Austronesian",
-      "entries": 176,
+      "entries": 228,
       "rawSenses": 309,
       "slurs": 18,
-      "missingInfo": 176,
+      "missingInfo": 228,
       "tagSenses": {
         "vulgar": 122,
         "offensive": 61,
@@ -540,10 +540,10 @@
       "code": "he",
       "kaikki": "Hebrew",
       "family": "Afro-Asiatic",
-      "entries": 71,
+      "entries": 89,
       "rawSenses": 93,
       "slurs": 6,
-      "missingInfo": 71,
+      "missingInfo": 89,
       "tagSenses": {
         "vulgar": 38,
         "offensive": 4,
@@ -644,10 +644,10 @@
       "code": "fa",
       "kaikki": "Persian",
       "family": "Indo-European",
-      "entries": 120,
+      "entries": 130,
       "rawSenses": 196,
       "slurs": 13,
-      "missingInfo": 120,
+      "missingInfo": 130,
       "tagSenses": {
         "vulgar": 80,
         "offensive": 35,
@@ -670,10 +670,10 @@
       "code": "sw",
       "kaikki": "Swahili",
       "family": "Niger-Congo",
-      "entries": 27,
+      "entries": 34,
       "rawSenses": 34,
       "slurs": 0,
-      "missingInfo": 27,
+      "missingInfo": 34,
       "tagSenses": {
         "vulgar": 13,
         "offensive": 5,
@@ -696,10 +696,10 @@
       "code": "tl",
       "kaikki": "Tagalog",
       "family": "Austronesian",
-      "entries": 251,
+      "entries": 370,
       "rawSenses": 503,
       "slurs": 7,
-      "missingInfo": 251,
+      "missingInfo": 370,
       "tagSenses": {
         "vulgar": 192,
         "offensive": 96,
@@ -722,10 +722,10 @@
       "code": "bn",
       "kaikki": "Bengali",
       "family": "Indo-European",
-      "entries": 75,
+      "entries": 84,
       "rawSenses": 114,
       "slurs": 4,
-      "missingInfo": 75,
+      "missingInfo": 84,
       "tagSenses": {
         "vulgar": 42,
         "offensive": 7,
@@ -748,10 +748,10 @@
       "code": "ur",
       "kaikki": "Urdu",
       "family": "Indo-European",
-      "entries": 55,
+      "entries": 60,
       "rawSenses": 101,
       "slurs": 5,
-      "missingInfo": 55,
+      "missingInfo": 60,
       "tagSenses": {
         "vulgar": 41,
         "offensive": 13,
@@ -774,10 +774,10 @@
       "code": "ta",
       "kaikki": "Tamil",
       "family": "Dravidian",
-      "entries": 58,
+      "entries": 70,
       "rawSenses": 70,
       "slurs": 0,
-      "missingInfo": 58,
+      "missingInfo": 70,
       "tagSenses": {
         "vulgar": 28,
         "offensive": 8,
@@ -852,10 +852,10 @@
       "code": "bg",
       "kaikki": "Bulgarian",
       "family": "Indo-European",
-      "entries": 217,
+      "entries": 241,
       "rawSenses": 255,
       "slurs": 4,
-      "missingInfo": 217,
+      "missingInfo": 241,
       "tagSenses": {
         "vulgar": 56,
         "offensive": 13,
@@ -878,10 +878,10 @@
       "code": "sk",
       "kaikki": "Slovak",
       "family": "Indo-European",
-      "entries": 84,
+      "entries": 87,
       "rawSenses": 108,
       "slurs": 0,
-      "missingInfo": 84,
+      "missingInfo": 87,
       "tagSenses": {
         "vulgar": 56,
         "offensive": 4,
@@ -904,10 +904,10 @@
       "code": "lt",
       "kaikki": "Lithuanian",
       "family": "Indo-European",
-      "entries": 86,
+      "entries": 88,
       "rawSenses": 150,
       "slurs": 1,
-      "missingInfo": 86,
+      "missingInfo": 88,
       "tagSenses": {
         "vulgar": 73,
         "offensive": 12,
@@ -930,10 +930,10 @@
       "code": "lv",
       "kaikki": "Latvian",
       "family": "Indo-European",
-      "entries": 20,
+      "entries": 28,
       "rawSenses": 29,
       "slurs": 0,
-      "missingInfo": 20,
+      "missingInfo": 28,
       "tagSenses": {
         "vulgar": 19,
         "offensive": 3,
@@ -956,10 +956,10 @@
       "code": "et",
       "kaikki": "Estonian",
       "family": "Uralic",
-      "entries": 59,
+      "entries": 84,
       "rawSenses": 77,
       "slurs": 7,
-      "missingInfo": 59,
+      "missingInfo": 84,
       "tagSenses": {
         "vulgar": 37,
         "offensive": 5,
@@ -982,10 +982,10 @@
       "code": "is",
       "kaikki": "Icelandic",
       "family": "Indo-European",
-      "entries": 114,
+      "entries": 132,
       "rawSenses": 155,
       "slurs": 3,
-      "missingInfo": 114,
+      "missingInfo": 132,
       "tagSenses": {
         "vulgar": 55,
         "offensive": 14,
@@ -1008,10 +1008,10 @@
       "code": "da",
       "kaikki": "Danish",
       "family": "Indo-European",
-      "entries": 262,
+      "entries": 309,
       "rawSenses": 307,
       "slurs": 6,
-      "missingInfo": 262,
+      "missingInfo": 309,
       "tagSenses": {
         "vulgar": 89,
         "offensive": 22,
@@ -1034,10 +1034,10 @@
       "code": "ca",
       "kaikki": "Catalan",
       "family": "Indo-European",
-      "entries": 130,
+      "entries": 147,
       "rawSenses": 185,
       "slurs": 0,
-      "missingInfo": 130,
+      "missingInfo": 147,
       "tagSenses": {
         "vulgar": 105,
         "offensive": 2,
@@ -1060,10 +1060,10 @@
       "code": "gl",
       "kaikki": "Galician",
       "family": "Indo-European",
-      "entries": 156,
+      "entries": 168,
       "rawSenses": 234,
       "slurs": 2,
-      "missingInfo": 156,
+      "missingInfo": 168,
       "tagSenses": {
         "vulgar": 104,
         "offensive": 6,
@@ -1086,10 +1086,10 @@
       "code": "eu",
       "kaikki": "Basque",
       "family": "Language isolate",
-      "entries": 24,
+      "entries": 28,
       "rawSenses": 29,
       "slurs": 0,
-      "missingInfo": 24,
+      "missingInfo": 28,
       "tagSenses": {
         "vulgar": 8,
         "offensive": 2,
@@ -1112,10 +1112,10 @@
       "code": "cy",
       "kaikki": "Welsh",
       "family": "Indo-European",
-      "entries": 56,
+      "entries": 57,
       "rawSenses": 86,
       "slurs": 2,
-      "missingInfo": 56,
+      "missingInfo": 57,
       "tagSenses": {
         "vulgar": 33,
         "offensive": 22,
@@ -1164,10 +1164,10 @@
       "code": "af",
       "kaikki": "Afrikaans",
       "family": "Indo-European",
-      "entries": 52,
+      "entries": 60,
       "rawSenses": 78,
       "slurs": 3,
-      "missingInfo": 52,
+      "missingInfo": 59,
       "tagSenses": {
         "vulgar": 33,
         "offensive": 17,
@@ -1190,10 +1190,10 @@
       "code": "yi",
       "kaikki": "Yiddish",
       "family": "Indo-European",
-      "entries": 174,
+      "entries": 175,
       "rawSenses": 214,
       "slurs": 3,
-      "missingInfo": 174,
+      "missingInfo": 175,
       "tagSenses": {
         "vulgar": 41,
         "offensive": 14,
@@ -1216,10 +1216,10 @@
       "code": "mt",
       "kaikki": "Maltese",
       "family": "Afro-Asiatic",
-      "entries": 32,
+      "entries": 35,
       "rawSenses": 51,
       "slurs": 0,
-      "missingInfo": 32,
+      "missingInfo": 35,
       "tagSenses": {
         "vulgar": 43,
         "offensive": 2,
@@ -1242,10 +1242,10 @@
       "code": "sq",
       "kaikki": "Albanian",
       "family": "Indo-European",
-      "entries": 154,
+      "entries": 168,
       "rawSenses": 206,
       "slurs": 0,
-      "missingInfo": 154,
+      "missingInfo": 168,
       "tagSenses": {
         "vulgar": 37,
         "offensive": 2,
@@ -1268,10 +1268,10 @@
       "code": "hy",
       "kaikki": "Armenian",
       "family": "Indo-European",
-      "entries": 135,
+      "entries": 163,
       "rawSenses": 196,
       "slurs": 8,
-      "missingInfo": 135,
+      "missingInfo": 163,
       "tagSenses": {
         "vulgar": 71,
         "offensive": 38,
@@ -1294,10 +1294,10 @@
       "code": "ka",
       "kaikki": "Georgian",
       "family": "Kartvelian",
-      "entries": 63,
+      "entries": 73,
       "rawSenses": 82,
       "slurs": 1,
-      "missingInfo": 63,
+      "missingInfo": 73,
       "tagSenses": {
         "vulgar": 36,
         "offensive": 8,
@@ -1320,10 +1320,10 @@
       "code": "az",
       "kaikki": "Azerbaijani",
       "family": "Turkic",
-      "entries": 143,
+      "entries": 162,
       "rawSenses": 202,
       "slurs": 3,
-      "missingInfo": 143,
+      "missingInfo": 162,
       "tagSenses": {
         "vulgar": 115,
         "offensive": 22,
@@ -1346,10 +1346,10 @@
       "code": "kk",
       "kaikki": "Kazakh",
       "family": "Turkic",
-      "entries": 24,
+      "entries": 30,
       "rawSenses": 29,
       "slurs": 1,
-      "missingInfo": 24,
+      "missingInfo": 30,
       "tagSenses": {
         "vulgar": 21,
         "offensive": 0,
@@ -1372,10 +1372,10 @@
       "code": "mn",
       "kaikki": "Mongolian",
       "family": "Mongolic",
-      "entries": 9,
+      "entries": 12,
       "rawSenses": 18,
       "slurs": 2,
-      "missingInfo": 9,
+      "missingInfo": 12,
       "tagSenses": {
         "vulgar": 8,
         "offensive": 2,
@@ -1398,10 +1398,10 @@
       "code": "ms",
       "kaikki": "Malay",
       "family": "Austronesian",
-      "entries": 113,
+      "entries": 133,
       "rawSenses": 186,
       "slurs": 10,
-      "missingInfo": 113,
+      "missingInfo": 133,
       "tagSenses": {
         "vulgar": 66,
         "offensive": 30,
@@ -1424,10 +1424,10 @@
       "code": "ceb",
       "kaikki": "Cebuano",
       "family": "Austronesian",
-      "entries": 245,
+      "entries": 287,
       "rawSenses": 394,
       "slurs": 16,
-      "missingInfo": 245,
+      "missingInfo": 287,
       "tagSenses": {
         "vulgar": 120,
         "offensive": 87,
@@ -1450,10 +1450,10 @@
       "code": "pa",
       "kaikki": "Punjabi",
       "family": "Indo-European",
-      "entries": 55,
+      "entries": 63,
       "rawSenses": 109,
       "slurs": 1,
-      "missingInfo": 55,
+      "missingInfo": 63,
       "tagSenses": {
         "vulgar": 30,
         "offensive": 15,
@@ -1476,10 +1476,10 @@
       "code": "gu",
       "kaikki": "Gujarati",
       "family": "Indo-European",
-      "entries": 37,
+      "entries": 40,
       "rawSenses": 50,
       "slurs": 8,
-      "missingInfo": 37,
+      "missingInfo": 40,
       "tagSenses": {
         "vulgar": 7,
         "offensive": 7,
@@ -1502,10 +1502,10 @@
       "code": "te",
       "kaikki": "Telugu",
       "family": "Dravidian",
-      "entries": 40,
+      "entries": 42,
       "rawSenses": 50,
       "slurs": 0,
-      "missingInfo": 40,
+      "missingInfo": 42,
       "tagSenses": {
         "vulgar": 29,
         "offensive": 5,
@@ -1528,10 +1528,10 @@
       "code": "ml",
       "kaikki": "Malayalam",
       "family": "Dravidian",
-      "entries": 37,
+      "entries": 48,
       "rawSenses": 47,
       "slurs": 2,
-      "missingInfo": 37,
+      "missingInfo": 48,
       "tagSenses": {
         "vulgar": 22,
         "offensive": 15,
@@ -1554,10 +1554,10 @@
       "code": "eo",
       "kaikki": "Esperanto",
       "family": "Constructed",
-      "entries": 57,
+      "entries": 63,
       "rawSenses": 75,
       "slurs": 1,
-      "missingInfo": 57,
+      "missingInfo": 63,
       "tagSenses": {
         "vulgar": 29,
         "offensive": 8,
@@ -1580,10 +1580,10 @@
       "code": "la",
       "kaikki": "Latin",
       "family": "Indo-European",
-      "entries": 131,
+      "entries": 136,
       "rawSenses": 166,
       "slurs": 0,
-      "missingInfo": 131,
+      "missingInfo": 136,
       "tagSenses": {
         "vulgar": 89,
         "offensive": 0,
@@ -1606,10 +1606,10 @@
       "code": "ast",
       "kaikki": "Asturian",
       "family": "Indo-European",
-      "entries": 29,
+      "entries": 39,
       "rawSenses": 38,
       "slurs": 0,
-      "missingInfo": 29,
+      "missingInfo": 39,
       "tagSenses": {
         "vulgar": 11,
         "offensive": 1,
@@ -1658,10 +1658,10 @@
       "code": "sco",
       "kaikki": "Scots",
       "family": "Indo-European",
-      "entries": 36,
+      "entries": 40,
       "rawSenses": 51,
       "slurs": 0,
-      "missingInfo": 36,
+      "missingInfo": 40,
       "tagSenses": {
         "vulgar": 18,
         "offensive": 0,
@@ -1710,10 +1710,10 @@
       "code": "be",
       "kaikki": "Belarusian",
       "family": "Indo-European",
-      "entries": 65,
+      "entries": 77,
       "rawSenses": 80,
       "slurs": 2,
-      "missingInfo": 65,
+      "missingInfo": 77,
       "tagSenses": {
         "vulgar": 28,
         "offensive": 5,
@@ -1736,10 +1736,10 @@
       "code": "mk",
       "kaikki": "Macedonian",
       "family": "Indo-European",
-      "entries": 261,
+      "entries": 293,
       "rawSenses": 322,
       "slurs": 2,
-      "missingInfo": 261,
+      "missingInfo": 293,
       "tagSenses": {
         "vulgar": 151,
         "offensive": 14,
@@ -1788,10 +1788,10 @@
       "code": "sl",
       "kaikki": "Slovene",
       "family": "Indo-European",
-      "entries": 26,
+      "entries": 27,
       "rawSenses": 34,
       "slurs": 0,
-      "missingInfo": 26,
+      "missingInfo": 27,
       "tagSenses": {
         "vulgar": 23,
         "offensive": 2,
@@ -1860,12 +1860,2612 @@
       },
       "skippedNoPos": 0,
       "unknownPos": {}
+    },
+    {
+      "name": "East Central German",
+      "code": "ecg",
+      "kaikki": "East Central German",
+      "family": "Indo-European",
+      "entries": 76,
+      "rawSenses": 84,
+      "slurs": 0,
+      "missingInfo": 76,
+      "tagSenses": {
+        "vulgar": 28,
+        "offensive": 3,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 53
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/East%20Central%20German/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/East%20Central%20German/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/East%20Central%20German/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Sicilian",
+      "code": "scn",
+      "kaikki": "Sicilian",
+      "family": "Indo-European",
+      "entries": 58,
+      "rawSenses": 94,
+      "slurs": 0,
+      "missingInfo": 58,
+      "tagSenses": {
+        "vulgar": 61,
+        "offensive": 8,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 25
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Sicilian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Sicilian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Sicilian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Central Bikol",
+      "code": "bcl",
+      "kaikki": "Central Bikol",
+      "family": "Austronesian",
+      "entries": 62,
+      "rawSenses": 78,
+      "slurs": 0,
+      "missingInfo": 62,
+      "tagSenses": {
+        "vulgar": 50,
+        "offensive": 6,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 22
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Central%20Bikol/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Central%20Bikol/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Central%20Bikol/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Yoruba",
+      "code": "yo",
+      "kaikki": "Yoruba",
+      "family": "Niger-Congo",
+      "entries": 55,
+      "rawSenses": 75,
+      "slurs": 3,
+      "missingInfo": 55,
+      "tagSenses": {
+        "vulgar": 8,
+        "offensive": 28,
+        "slur": 3,
+        "taboo": 0,
+        "derogatory": 36
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Yoruba/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Yoruba/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Yoruba/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Yoruba/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "West Circassian",
+      "code": "ady",
+      "kaikki": "West Circassian",
+      "family": "Northwest Caucasian",
+      "entries": 42,
+      "rawSenses": 55,
+      "slurs": 10,
+      "missingInfo": 42,
+      "tagSenses": {
+        "vulgar": 31,
+        "offensive": 0,
+        "slur": 10,
+        "taboo": 0,
+        "derogatory": 14
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/West%20Circassian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": "https://kaikki.org/dictionary/West%20Circassian/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/West%20Circassian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Burmese",
+      "code": "my",
+      "kaikki": "Burmese",
+      "family": "Sino-Tibetan",
+      "entries": 46,
+      "rawSenses": 52,
+      "slurs": 1,
+      "missingInfo": 46,
+      "tagSenses": {
+        "vulgar": 27,
+        "offensive": 6,
+        "slur": 1,
+        "taboo": 4,
+        "derogatory": 14
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Burmese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Burmese/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Burmese/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Burmese/tags/62/taboo/index.html",
+        "derogatory": "https://kaikki.org/dictionary/Burmese/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Makasar",
+      "code": "mak",
+      "kaikki": "Makasar",
+      "family": "Austronesian",
+      "entries": 40,
+      "rawSenses": 45,
+      "slurs": 0,
+      "missingInfo": 40,
+      "tagSenses": {
+        "vulgar": 30,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 13
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Makasar/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Makasar/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Makasar/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Luxembourgish",
+      "code": "lb",
+      "kaikki": "Luxembourgish",
+      "family": "Indo-European",
+      "entries": 48,
+      "rawSenses": 36,
+      "slurs": 0,
+      "missingInfo": 48,
+      "tagSenses": {
+        "vulgar": 20,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 16
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Luxembourgish/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Luxembourgish/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Moroccan Arabic",
+      "code": "ary",
+      "kaikki": "Moroccan Arabic",
+      "family": "Afro-Asiatic",
+      "entries": 32,
+      "rawSenses": 42,
+      "slurs": 2,
+      "missingInfo": 32,
+      "tagSenses": {
+        "vulgar": 27,
+        "offensive": 2,
+        "slur": 2,
+        "taboo": 0,
+        "derogatory": 11
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Moroccan%20Arabic/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Moroccan%20Arabic/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Moroccan%20Arabic/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Moroccan%20Arabic/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Khmer",
+      "code": "km",
+      "kaikki": "Khmer",
+      "family": "Austroasiatic",
+      "entries": 31,
+      "rawSenses": 40,
+      "slurs": 3,
+      "missingInfo": 31,
+      "tagSenses": {
+        "vulgar": 16,
+        "offensive": 3,
+        "slur": 3,
+        "taboo": 0,
+        "derogatory": 18
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Khmer/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Khmer/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Khmer/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Khmer/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Nepali",
+      "code": "ne",
+      "kaikki": "Nepali",
+      "family": "Indo-European",
+      "entries": 35,
+      "rawSenses": 58,
+      "slurs": 4,
+      "missingInfo": 35,
+      "tagSenses": {
+        "vulgar": 21,
+        "offensive": 16,
+        "slur": 7,
+        "taboo": 0,
+        "derogatory": 14
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Nepali/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Nepali/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Nepali/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Nepali/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Silesian",
+      "code": "szl",
+      "kaikki": "Silesian",
+      "family": "Indo-European",
+      "entries": 27,
+      "rawSenses": 43,
+      "slurs": 0,
+      "missingInfo": 27,
+      "tagSenses": {
+        "vulgar": 16,
+        "offensive": 5,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 22
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Silesian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Silesian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Silesian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Ingrian",
+      "code": "izh",
+      "kaikki": "Ingrian",
+      "family": "Uralic",
+      "entries": 25,
+      "rawSenses": 26,
+      "slurs": 0,
+      "missingInfo": 25,
+      "tagSenses": {
+        "vulgar": 17,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 8
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Ingrian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Ingrian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Ingrian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Egyptian Arabic",
+      "code": "arz",
+      "kaikki": "Egyptian Arabic",
+      "family": "Afro-Asiatic",
+      "entries": 26,
+      "rawSenses": 32,
+      "slurs": 0,
+      "missingInfo": 26,
+      "tagSenses": {
+        "vulgar": 20,
+        "offensive": 4,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 8
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Egyptian%20Arabic/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Egyptian%20Arabic/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Egyptian%20Arabic/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tarifit",
+      "code": "rif",
+      "kaikki": "Tarifit",
+      "family": "Afro-Asiatic",
+      "entries": 24,
+      "rawSenses": 28,
+      "slurs": 0,
+      "missingInfo": 24,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 21
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tarifit/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Tarifit/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Tarifit/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kashubian",
+      "code": "csb",
+      "kaikki": "Kashubian",
+      "family": "Indo-European",
+      "entries": 24,
+      "rawSenses": 26,
+      "slurs": 0,
+      "missingInfo": 24,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 21
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kashubian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Kashubian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Marathi",
+      "code": "mr",
+      "kaikki": "Marathi",
+      "family": "Indo-European",
+      "entries": 17,
+      "rawSenses": 18,
+      "slurs": 0,
+      "missingInfo": 17,
+      "tagSenses": {
+        "vulgar": 7,
+        "offensive": 3,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 8
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Marathi/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Marathi/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Marathi/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Sinhalese",
+      "code": "si",
+      "kaikki": "Sinhalese",
+      "family": "Indo-European",
+      "entries": 19,
+      "rawSenses": 41,
+      "slurs": 6,
+      "missingInfo": 19,
+      "tagSenses": {
+        "vulgar": 6,
+        "offensive": 10,
+        "slur": 8,
+        "taboo": 0,
+        "derogatory": 17
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Sinhalese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Sinhalese/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Sinhalese/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Sinhalese/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Jamaican Creole",
+      "code": "jam",
+      "kaikki": "Jamaican Creole",
+      "family": "Creole",
+      "entries": 17,
+      "rawSenses": 25,
+      "slurs": 0,
+      "missingInfo": 17,
+      "tagSenses": {
+        "vulgar": 21,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Jamaican%20Creole/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Jamaican%20Creole/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Manipuri",
+      "code": "mni",
+      "kaikki": "Manipuri",
+      "family": "Sino-Tibetan",
+      "entries": 15,
+      "rawSenses": 48,
+      "slurs": 0,
+      "missingInfo": 15,
+      "tagSenses": {
+        "vulgar": 16,
+        "offensive": 16,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 16
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Manipuri/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Manipuri/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Manipuri/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kyrgyz",
+      "code": "ky",
+      "kaikki": "Kyrgyz",
+      "family": "Turkic",
+      "entries": 15,
+      "rawSenses": 34,
+      "slurs": 4,
+      "missingInfo": 15,
+      "tagSenses": {
+        "vulgar": 12,
+        "offensive": 9,
+        "slur": 6,
+        "taboo": 0,
+        "derogatory": 7
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kyrgyz/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Kyrgyz/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Kyrgyz/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Kyrgyz/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Middle French",
+      "code": "frm",
+      "kaikki": "Middle French",
+      "family": "Indo-European",
+      "entries": 15,
+      "rawSenses": 18,
+      "slurs": 1,
+      "missingInfo": 15,
+      "tagSenses": {
+        "vulgar": 12,
+        "offensive": 0,
+        "slur": 2,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Middle%20French/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": "https://kaikki.org/dictionary/Middle%20French/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Middle%20French/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tok Pisin",
+      "code": "tpi",
+      "kaikki": "Tok Pisin",
+      "family": "Creole",
+      "entries": 14,
+      "rawSenses": 17,
+      "slurs": 0,
+      "missingInfo": 14,
+      "tagSenses": {
+        "vulgar": 10,
+        "offensive": 3,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tok%20Pisin/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Tok%20Pisin/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Tok%20Pisin/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Old French",
+      "code": "fro",
+      "kaikki": "Old French",
+      "family": "Indo-European",
+      "entries": 14,
+      "rawSenses": 15,
+      "slurs": 0,
+      "missingInfo": 14,
+      "tagSenses": {
+        "vulgar": 9,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 6
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Old%20French/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Old%20French/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tunisian Arabic",
+      "code": "aeb",
+      "kaikki": "Tunisian Arabic",
+      "family": "Afro-Asiatic",
+      "entries": 13,
+      "rawSenses": 16,
+      "slurs": 0,
+      "missingInfo": 13,
+      "tagSenses": {
+        "vulgar": 10,
+        "offensive": 6,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tunisian%20Arabic/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Tunisian%20Arabic/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Sundanese",
+      "code": "su",
+      "kaikki": "Sundanese",
+      "family": "Austronesian",
+      "entries": 13,
+      "rawSenses": 18,
+      "slurs": 0,
+      "missingInfo": 13,
+      "tagSenses": {
+        "vulgar": 14,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Sundanese/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Sundanese/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Hijazi Arabic",
+      "code": "acw",
+      "kaikki": "Hijazi Arabic",
+      "family": "Afro-Asiatic",
+      "entries": 13,
+      "rawSenses": 17,
+      "slurs": 1,
+      "missingInfo": 13,
+      "tagSenses": {
+        "vulgar": 9,
+        "offensive": 2,
+        "slur": 2,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Hijazi%20Arabic/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Hijazi%20Arabic/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Hijazi%20Arabic/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Hijazi%20Arabic/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Neapolitan",
+      "code": "nap",
+      "kaikki": "Neapolitan",
+      "family": "Indo-European",
+      "entries": 11,
+      "rawSenses": 16,
+      "slurs": 0,
+      "missingInfo": 11,
+      "tagSenses": {
+        "vulgar": 12,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Neapolitan/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Neapolitan/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Neapolitan/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Akan",
+      "code": "ak",
+      "kaikki": "Akan",
+      "family": "Niger-Congo",
+      "entries": 11,
+      "rawSenses": 13,
+      "slurs": 0,
+      "missingInfo": 11,
+      "tagSenses": {
+        "vulgar": 12,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Akan/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Akan/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Old Galician-Portuguese",
+      "code": "ogp",
+      "kaikki": "Old Galician-Portuguese",
+      "family": "Indo-European",
+      "entries": 11,
+      "rawSenses": 12,
+      "slurs": 0,
+      "missingInfo": 11,
+      "tagSenses": {
+        "vulgar": 10,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Old%20Galician-Portuguese/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Old%20Galician-Portuguese/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Sranan Tongo",
+      "code": "srn",
+      "kaikki": "Sranan Tongo",
+      "family": "Creole",
+      "entries": 14,
+      "rawSenses": 16,
+      "slurs": 0,
+      "missingInfo": 14,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 5,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 6
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Sranan%20Tongo/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Sranan%20Tongo/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Sranan%20Tongo/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Macanese",
+      "code": "mzs",
+      "kaikki": "Macanese",
+      "family": "Creole",
+      "entries": 11,
+      "rawSenses": 16,
+      "slurs": 0,
+      "missingInfo": 11,
+      "tagSenses": {
+        "vulgar": 1,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 15
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Macanese/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Macanese/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Javanese",
+      "code": "jv",
+      "kaikki": "Javanese",
+      "family": "Austronesian",
+      "entries": 17,
+      "rawSenses": 12,
+      "slurs": 0,
+      "missingInfo": 17,
+      "tagSenses": {
+        "vulgar": 8,
+        "offensive": 3,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Javanese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Javanese/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Javanese/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Jeju",
+      "code": "jje",
+      "kaikki": "Jeju",
+      "family": "Koreanic",
+      "entries": 10,
+      "rawSenses": 11,
+      "slurs": 0,
+      "missingInfo": 10,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 6
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Jeju/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Jeju/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Jeju/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Central Franconian",
+      "code": "ksh",
+      "kaikki": "Central Franconian",
+      "family": "Indo-European",
+      "entries": 12,
+      "rawSenses": 11,
+      "slurs": 0,
+      "missingInfo": 12,
+      "tagSenses": {
+        "vulgar": 6,
+        "offensive": 3,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Central%20Franconian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Central%20Franconian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Central%20Franconian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kapampangan",
+      "code": "pam",
+      "kaikki": "Kapampangan",
+      "family": "Austronesian",
+      "entries": 9,
+      "rawSenses": 21,
+      "slurs": 0,
+      "missingInfo": 9,
+      "tagSenses": {
+        "vulgar": 15,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 5
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kapampangan/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Kapampangan/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Kapampangan/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Ilocano",
+      "code": "ilo",
+      "kaikki": "Ilocano",
+      "family": "Austronesian",
+      "entries": 10,
+      "rawSenses": 15,
+      "slurs": 0,
+      "missingInfo": 10,
+      "tagSenses": {
+        "vulgar": 11,
+        "offensive": 4,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Ilocano/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Ilocano/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Laz",
+      "code": "lzz",
+      "kaikki": "Laz",
+      "family": "Kartvelian",
+      "entries": 9,
+      "rawSenses": 11,
+      "slurs": 0,
+      "missingInfo": 9,
+      "tagSenses": {
+        "vulgar": 1,
+        "offensive": 3,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 7
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Laz/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Laz/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Laz/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Ladino",
+      "code": "lad",
+      "kaikki": "Ladino",
+      "family": "Indo-European",
+      "entries": 9,
+      "rawSenses": 11,
+      "slurs": 0,
+      "missingInfo": 9,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 6
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Ladino/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Ladino/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Karelian",
+      "code": "krl",
+      "kaikki": "Karelian",
+      "family": "Uralic",
+      "entries": 9,
+      "rawSenses": 11,
+      "slurs": 1,
+      "missingInfo": 9,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 1,
+        "taboo": 0,
+        "derogatory": 6
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Karelian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": "https://kaikki.org/dictionary/Karelian/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Karelian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Konkani",
+      "code": "kok",
+      "kaikki": "Konkani",
+      "family": "Indo-European",
+      "entries": 8,
+      "rawSenses": 15,
+      "slurs": 2,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 3,
+        "slur": 3,
+        "taboo": 0,
+        "derogatory": 6
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Konkani/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Konkani/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Konkani/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Konkani/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "South Levantine Arabic",
+      "code": "ajp",
+      "kaikki": "South Levantine Arabic",
+      "family": "Afro-Asiatic",
+      "entries": 8,
+      "rawSenses": 13,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 11,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/South%20Levantine%20Arabic/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/South%20Levantine%20Arabic/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tausug",
+      "code": "tsg",
+      "kaikki": "Tausug",
+      "family": "Austronesian",
+      "entries": 8,
+      "rawSenses": 13,
+      "slurs": 1,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 2,
+        "offensive": 3,
+        "slur": 1,
+        "taboo": 0,
+        "derogatory": 7
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tausug/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Tausug/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Tausug/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Tausug/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Fijian",
+      "code": "fj",
+      "kaikki": "Fijian",
+      "family": "Austronesian",
+      "entries": 8,
+      "rawSenses": 10,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 2,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 8
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Fijian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Fijian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kankanaey",
+      "code": "kne",
+      "kaikki": "Kankanaey",
+      "family": "Austronesian",
+      "entries": 8,
+      "rawSenses": 10,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 8,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kankanaey/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Kankanaey/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Kankanaey/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Interlingua",
+      "code": "ia",
+      "kaikki": "Interlingua",
+      "family": "Constructed",
+      "entries": 8,
+      "rawSenses": 8,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 8,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Interlingua/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Abkhaz",
+      "code": "ab",
+      "kaikki": "Abkhaz",
+      "family": "Northwest Caucasian",
+      "entries": 7,
+      "rawSenses": 11,
+      "slurs": 4,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 1,
+        "offensive": 4,
+        "slur": 4,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Abkhaz/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Abkhaz/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Abkhaz/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Abkhaz/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Zazaki",
+      "code": "diq",
+      "kaikki": "Zazaki",
+      "family": "Indo-European",
+      "entries": 7,
+      "rawSenses": 9,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Zazaki/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Zazaki/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Zazaki/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Aromanian",
+      "code": "rup",
+      "kaikki": "Aromanian",
+      "family": "Indo-European",
+      "entries": 7,
+      "rawSenses": 8,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 7,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Aromanian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Aromanian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Emilian",
+      "code": "egl",
+      "kaikki": "Emilian",
+      "family": "Indo-European",
+      "entries": 7,
+      "rawSenses": 8,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 6,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Emilian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Emilian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Gulf Arabic",
+      "code": "afb",
+      "kaikki": "Gulf Arabic",
+      "family": "Afro-Asiatic",
+      "entries": 7,
+      "rawSenses": 8,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 0,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 8
+      },
+      "sourcePages": {
+        "vulgar": false,
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Gulf%20Arabic/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Old Polish",
+      "code": "opl",
+      "kaikki": "Old Polish",
+      "family": "Indo-European",
+      "entries": 7,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 0,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 6
+      },
+      "sourcePages": {
+        "vulgar": false,
+        "offensive": "https://kaikki.org/dictionary/Old%20Polish/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Old%20Polish/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Hunsrik",
+      "code": "hrx",
+      "kaikki": "Hunsrik",
+      "family": "Indo-European",
+      "entries": 9,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 9,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 3
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Hunsrik/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Hunsrik/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Eastern Mari",
+      "code": "mhr",
+      "kaikki": "Eastern Mari",
+      "family": "Uralic",
+      "entries": 7,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 0,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 7
+      },
+      "sourcePages": {
+        "vulgar": false,
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Eastern%20Mari/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Old Ruthenian",
+      "code": "orv",
+      "kaikki": "Old Ruthenian",
+      "family": "Indo-European",
+      "entries": 7,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 7,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Old%20Ruthenian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kashmiri",
+      "code": "ks",
+      "kaikki": "Kashmiri",
+      "family": "Indo-European",
+      "entries": 6,
+      "rawSenses": 15,
+      "slurs": 0,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 7,
+        "offensive": 4,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kashmiri/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Kashmiri/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Kashmiri/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Northern Kurdish",
+      "code": "kmr",
+      "kaikki": "Northern Kurdish",
+      "family": "Indo-European",
+      "entries": 6,
+      "rawSenses": 11,
+      "slurs": 0,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 11,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Northern%20Kurdish/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tajik",
+      "code": "tg",
+      "kaikki": "Tajik",
+      "family": "Indo-European",
+      "entries": 7,
+      "rawSenses": 10,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 5
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tajik/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Tajik/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Ainu",
+      "code": "ain",
+      "kaikki": "Ainu",
+      "family": "Language isolate",
+      "entries": 7,
+      "rawSenses": 8,
+      "slurs": 2,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 2,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Ainu/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": "https://kaikki.org/dictionary/Ainu/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Ainu/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Occitan",
+      "code": "oc",
+      "kaikki": "Occitan",
+      "family": "Indo-European",
+      "entries": 7,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Occitan/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Occitan/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Ligurian",
+      "code": "lij",
+      "kaikki": "Ligurian",
+      "family": "Indo-European",
+      "entries": 6,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 7,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Ligurian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Old Czech",
+      "code": "czo",
+      "kaikki": "Old Czech",
+      "family": "Indo-European",
+      "entries": 6,
+      "rawSenses": 6,
+      "slurs": 0,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 1,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Old%20Czech/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Old%20Czech/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Old%20Czech/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Corsican",
+      "code": "co",
+      "kaikki": "Corsican",
+      "family": "Indo-European",
+      "entries": 6,
+      "rawSenses": 6,
+      "slurs": 0,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Corsican/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Corsican/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Magahi",
+      "code": "mag",
+      "kaikki": "Magahi",
+      "family": "Indo-European",
+      "entries": 8,
+      "rawSenses": 6,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Magahi/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Magahi/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Magahi/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Māori",
+      "code": "mi",
+      "kaikki": "Māori",
+      "family": "Austronesian",
+      "entries": 5,
+      "rawSenses": 14,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 8,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/M%C4%81ori/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/M%C4%81ori/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/M%C4%81ori/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Chuvash",
+      "code": "cv",
+      "kaikki": "Chuvash",
+      "family": "Turkic",
+      "entries": 7,
+      "rawSenses": 10,
+      "slurs": 1,
+      "missingInfo": 7,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 1,
+        "taboo": 0,
+        "derogatory": 5
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Chuvash/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": "https://kaikki.org/dictionary/Chuvash/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Chuvash/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kildin Sami",
+      "code": "sjd",
+      "kaikki": "Kildin Sami",
+      "family": "Uralic",
+      "entries": 5,
+      "rawSenses": 10,
+      "slurs": 1,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 3,
+        "slur": 1,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kildin%20Sami/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Kildin%20Sami/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Kildin%20Sami/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Kildin%20Sami/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Ubykh",
+      "code": "uby",
+      "kaikki": "Ubykh",
+      "family": "Northwest Caucasian",
+      "entries": 5,
+      "rawSenses": 10,
+      "slurs": 5,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 0,
+        "offensive": 5,
+        "slur": 5,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": false,
+        "offensive": "https://kaikki.org/dictionary/Ubykh/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Ubykh/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Livvi",
+      "code": "olo",
+      "kaikki": "Livvi",
+      "family": "Uralic",
+      "entries": 5,
+      "rawSenses": 10,
+      "slurs": 2,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 2,
+        "offensive": 0,
+        "slur": 2,
+        "taboo": 0,
+        "derogatory": 6
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Livvi/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": "https://kaikki.org/dictionary/Livvi/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Livvi/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tashelhit",
+      "code": "shi",
+      "kaikki": "Tashelhit",
+      "family": "Afro-Asiatic",
+      "entries": 5,
+      "rawSenses": 8,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 2,
+        "offensive": 4,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tashelhit/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Tashelhit/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Tashelhit/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Marshallese",
+      "code": "mh",
+      "kaikki": "Marshallese",
+      "family": "Austronesian",
+      "entries": 5,
+      "rawSenses": 8,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 6,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Marshallese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Marshallese/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Marshallese/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Chavacano",
+      "code": "cbk",
+      "kaikki": "Chavacano",
+      "family": "Creole",
+      "entries": 5,
+      "rawSenses": 8,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 8,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Chavacano/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kannada",
+      "code": "kn",
+      "kaikki": "Kannada",
+      "family": "Dravidian",
+      "entries": 5,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kannada/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Kannada/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Lombard",
+      "code": "lmo",
+      "kaikki": "Lombard",
+      "family": "Indo-European",
+      "entries": 5,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Lombard/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Lombard/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Venetan",
+      "code": "vec",
+      "kaikki": "Venetan",
+      "family": "Indo-European",
+      "entries": 6,
+      "rawSenses": 5,
+      "slurs": 0,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Venetan/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Lower Sorbian",
+      "code": "dsb",
+      "kaikki": "Lower Sorbian",
+      "family": "Indo-European",
+      "entries": 5,
+      "rawSenses": 5,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 1,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Lower%20Sorbian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Lower%20Sorbian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Friulian",
+      "code": "fur",
+      "kaikki": "Friulian",
+      "family": "Indo-European",
+      "entries": 5,
+      "rawSenses": 5,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Friulian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Mauritian Creole",
+      "code": "mfe",
+      "kaikki": "Mauritian Creole",
+      "family": "Creole",
+      "entries": 6,
+      "rawSenses": 5,
+      "slurs": 0,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Mauritian%20Creole/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Mauritian%20Creole/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "North Levantine Arabic",
+      "code": "apc",
+      "kaikki": "North Levantine Arabic",
+      "family": "Afro-Asiatic",
+      "entries": 5,
+      "rawSenses": 5,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 5,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/North%20Levantine%20Arabic/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Hawaiian",
+      "code": "haw",
+      "kaikki": "Hawaiian",
+      "family": "Austronesian",
+      "entries": 4,
+      "rawSenses": 10,
+      "slurs": 2,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 4,
+        "slur": 2,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Hawaiian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Hawaiian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Hawaiian/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Amharic",
+      "code": "am",
+      "kaikki": "Amharic",
+      "family": "Afro-Asiatic",
+      "entries": 4,
+      "rawSenses": 8,
+      "slurs": 1,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 1,
+        "offensive": 3,
+        "slur": 1,
+        "taboo": 0,
+        "derogatory": 3
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Amharic/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Amharic/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Amharic/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Amharic/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Aragonese",
+      "code": "an",
+      "kaikki": "Aragonese",
+      "family": "Indo-European",
+      "entries": 4,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 6,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Aragonese/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Aragonese/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Assamese",
+      "code": "as",
+      "kaikki": "Assamese",
+      "family": "Indo-European",
+      "entries": 8,
+      "rawSenses": 6,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 6,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Assamese/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Hiligaynon",
+      "code": "hil",
+      "kaikki": "Hiligaynon",
+      "family": "Austronesian",
+      "entries": 4,
+      "rawSenses": 5,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Hiligaynon/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Hiligaynon/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Norman",
+      "code": "nrf",
+      "kaikki": "Norman",
+      "family": "Indo-European",
+      "entries": 4,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 0,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": false,
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Norman/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Proto-Slavic",
+      "code": "pslav",
+      "kaikki": "Proto-Slavic",
+      "family": "Indo-European",
+      "entries": 4,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Proto-Slavic/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Proto-Slavic/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Uyghur",
+      "code": "ug",
+      "kaikki": "Uyghur",
+      "family": "Turkic",
+      "entries": 5,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 1,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 3
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Uyghur/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Uyghur/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Hausa",
+      "code": "ha",
+      "kaikki": "Hausa",
+      "family": "Afro-Asiatic",
+      "entries": 5,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 1,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 3
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Hausa/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Hausa/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Talysh",
+      "code": "tly",
+      "kaikki": "Talysh",
+      "family": "Indo-European",
+      "entries": 4,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Talysh/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tatar",
+      "code": "tt",
+      "kaikki": "Tatar",
+      "family": "Turkic",
+      "entries": 4,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tatar/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Tatar/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kumyk",
+      "code": "kum",
+      "kaikki": "Kumyk",
+      "family": "Turkic",
+      "entries": 4,
+      "rawSenses": 4,
+      "slurs": 1,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 3,
+        "offensive": 0,
+        "slur": 1,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kumyk/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": "https://kaikki.org/dictionary/Kumyk/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "East Circassian",
+      "code": "kbd",
+      "kaikki": "East Circassian",
+      "family": "Northwest Caucasian",
+      "entries": 5,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 5,
+      "tagSenses": {
+        "vulgar": 2,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/East%20Circassian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/East%20Circassian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Norwegian",
+      "code": "no",
+      "kaikki": "Norwegian",
+      "family": "Indo-European",
+      "entries": 6,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 2,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Norwegian/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Norwegian/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Istriot",
+      "code": "ist",
+      "kaikki": "Istriot",
+      "family": "Indo-European",
+      "entries": 4,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Istriot/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Somali",
+      "code": "so",
+      "kaikki": "Somali",
+      "family": "Afro-Asiatic",
+      "entries": 4,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 2,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Somali/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Somali/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Somali/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Sylheti",
+      "code": "syl",
+      "kaikki": "Sylheti",
+      "family": "Indo-European",
+      "entries": 4,
+      "rawSenses": 4,
+      "slurs": 0,
+      "missingInfo": 4,
+      "tagSenses": {
+        "vulgar": 0,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": false,
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Sylheti/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Baluchi",
+      "code": "bal",
+      "kaikki": "Baluchi",
+      "family": "Indo-European",
+      "entries": 3,
+      "rawSenses": 9,
+      "slurs": 1,
+      "missingInfo": 3,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 2,
+        "slur": 1,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Baluchi/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Baluchi/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Baluchi/tags/Pw/slur/index.html",
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Baluchi/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Proto-Germanic",
+      "code": "pgmc",
+      "kaikki": "Proto-Germanic",
+      "family": "Indo-European",
+      "entries": 3,
+      "rawSenses": 8,
+      "slurs": 0,
+      "missingInfo": 3,
+      "tagSenses": {
+        "vulgar": 0,
+        "offensive": 4,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 4
+      },
+      "sourcePages": {
+        "vulgar": false,
+        "offensive": "https://kaikki.org/dictionary/Proto-Germanic/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Proto-Germanic/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Old Tupi",
+      "code": "tpw",
+      "kaikki": "Old Tupi",
+      "family": "Tupian",
+      "entries": 3,
+      "rawSenses": 7,
+      "slurs": 0,
+      "missingInfo": 3,
+      "tagSenses": {
+        "vulgar": 0,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 7
+      },
+      "sourcePages": {
+        "vulgar": false,
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Old%20Tupi/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Pashto",
+      "code": "ps",
+      "kaikki": "Pashto",
+      "family": "Indo-European",
+      "entries": 3,
+      "rawSenses": 6,
+      "slurs": 0,
+      "missingInfo": 3,
+      "tagSenses": {
+        "vulgar": 4,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0,
+        "derogatory": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Pashto/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false,
+        "derogatory": "https://kaikki.org/dictionary/Pashto/tags/Fy/derogatory/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
     }
   ],
   "totals": {
-    "entries": 29848,
-    "languages": 71,
-    "slurs": 1580,
-    "missingInfo": 29848
+    "entries": 31836,
+    "languages": 171,
+    "slurs": 1638,
+    "missingInfo": 30993
   }
 }

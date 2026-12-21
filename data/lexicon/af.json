@@ -18,12 +18,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch bek, from Middle Dutch bec, from Old French bec, from Vulgar Latin beccus.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -32,7 +32,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -44,7 +44,58 @@
    {
     "title": "Wiktionary: bek (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/bek#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "bliksem-af",
+  "headword": "bliksem",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Afrikaans",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bastard, arsehole, sod.",
+  "types": [
+   "Insult",
+   "Vulgar",
+   "Derogatory"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"dated\" and \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Dutch bliksem, from Middle Dutch blexeme, from Old Dutch blikisni (“lightning bolts”), ultimately from a Proto-Germanic derivation of Proto-Indo-European *bʰleyǵ-.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bliksem (Afrikaans)",
+    "url": "https://en.wiktionary.org/wiki/bliksem#Afrikaans",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -67,7 +118,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -81,7 +132,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -93,7 +144,7 @@
    {
     "title": "Wiktionary: boesmangras (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/boesmangras#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -117,12 +168,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from English bugger.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -132,7 +183,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -144,7 +195,7 @@
    {
     "title": "Wiktionary: bokker (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/bokker#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -167,12 +218,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from English bugger all.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -181,7 +232,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -193,7 +244,7 @@
    {
     "title": "Wiktionary: bokkerol (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/bokkerol#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -216,12 +267,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch dikkerd.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -230,7 +281,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -242,7 +293,7 @@
    {
     "title": "Wiktionary: dikkerd (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/dikkerd#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -265,13 +316,13 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"derogatory\" and \"slang\" for this noun, and records 3 senses. One sense is stronger, and Wiktionary labels it \"vulgar\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch doos (“box, vagina, stupid female”), from Middle Dutch dose.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -280,7 +331,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -292,7 +343,7 @@
    {
     "title": "Wiktionary: doos (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/doos#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -315,12 +366,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from draad (“wire”) and trek (“pull”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -329,7 +380,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -341,7 +392,7 @@
    {
     "title": "Wiktionary: draadtrek (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/draadtrek#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -354,24 +405,24 @@
   "family": "Indo-European",
   "branch": "Germanic",
   "regions": [
-   "Not recorded"
+   "Sub-Saharan Africa"
   ],
-  "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "area": "Wiktionary labels this use as South Africa.",
+  "era": "Contemporary (2000–present)",
+  "period": "2008 (quoted example)",
   "literal": "A South African of British (especially English) descent, and/or whose first language is English (as opposed to Afrikaans-speaking Afrikaner South Africans).",
   "types": [
    "Slur",
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"dated\" for this noun, and records 2 senses, an example of use, South Africa usage and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Dutch Engelsman.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2008.",
   "pos": [
    "Noun"
   ],
@@ -379,19 +430,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: A South African of British (especially English) descent, and/or whose first language is English (as opposed to Afrikaans-speaking Afrikaner South Africans). The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a South African of British descent. Its first definition is: A South African of British (especially English) descent, and/or whose first language is English (as opposed to Afrikaans-speaking Afrikaner South Africans). The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Bo jou kop, Engelsman!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "A South African of British (especially English) descent, and/or whose first language is English (as opposed to Afrikaans-speaking Afrikaner South Africans).",
   "sources": [
    {
     "title": "Wiktionary: Engelsman (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/Engelsman#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -414,12 +465,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch feeks.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -428,7 +479,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -440,7 +491,7 @@
    {
     "title": "Wiktionary: feeks (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/feeks#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -464,12 +515,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"rare\" and \"derogatory\" for this noun and verb, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun and a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch fokken, from Middle Dutch focken, vocken, from Old Dutch *fokken, possibly of Scandinavian/North Germanic origin (compare Norwegian fukka, Swedish fokka), ultimately from Proto-Germanic *fukkōną.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -479,19 +530,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Moenie so met my fok nie.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "to fuck with someone (to bother someone).",
   "sources": [
    {
     "title": "Wiktionary: fok (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/fok#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -514,7 +565,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, adverb, pronoun and determiner, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -531,19 +582,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Fokkol regkry (nie)",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "fuck all; absolutely nothing.",
   "sources": [
    {
     "title": "Wiktionary: fokkol (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/fokkol#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -566,7 +617,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, adverb, pronoun and determiner, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -583,7 +634,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -595,7 +646,7 @@
    {
     "title": "Wiktionary: fokol (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/fokol#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -618,12 +669,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 8 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch gat (“hole, gap; arse”), from Middle Dutch gat, from Old Dutch *gat, from Proto-Germanic *gatą.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -632,19 +683,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Sit op jou gat!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "rump; buttocks; bum; ass; backside of a human.",
   "sources": [
    {
     "title": "Wiktionary: gat (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/gat#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -667,12 +718,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch gevreet.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -681,7 +732,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -693,7 +744,7 @@
    {
     "title": "Wiktionary: gevreet (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/gevreet#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -716,12 +767,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch heks, from Middle High German hecse, from Old High German hagazussa.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -730,7 +781,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -742,7 +793,7 @@
    {
     "title": "Wiktionary: heks (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/heks#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -765,12 +816,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Middle Dutch hoere, hoer, from Old Dutch *huora, from Proto-Germanic *hōrǭ, from Proto-Indo-European *kéh₂ros (“dear, loved”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -779,7 +830,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -791,7 +842,7 @@
    {
     "title": "Wiktionary: hoer (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/hoer#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -814,7 +865,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -828,7 +879,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -840,7 +891,7 @@
    {
     "title": "Wiktionary: jags (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/jags#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -863,7 +914,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -877,7 +928,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -889,7 +940,7 @@
    {
     "title": "Wiktionary: japie (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/japie#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -911,8 +962,8 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, adjective and proper noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -928,7 +979,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -940,7 +991,7 @@
    {
     "title": "Wiktionary: Japsnees (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/Japsnees#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -965,7 +1016,7 @@
    "Offensive"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar and offensive.",
@@ -979,7 +1030,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -991,7 +1042,7 @@
    {
     "title": "Wiktionary: jou ma se poes (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/jou_ma_se_poes#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1007,21 +1058,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "19th century (1800–1900)",
+  "period": "1877 (quoted example)",
   "literal": "A black person, especially a Bantu.",
   "types": [
    "Slur",
    "Offensive"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"ethnic slur\" for this noun, and records 2 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Dutch kaffer, from Portuguese cafre, from Arabic كَافِر (kāfir, “infidel”).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1877.",
   "pos": [
    "Noun"
   ],
@@ -1029,19 +1080,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: A black person, especially a Bantu. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a black person. Its first definition is: A black person, especially a Bantu. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Die Kaffers is meer menselik a’s die Boesmans. Hulle is wel swarter van kleur, maar hulle is groter van lijf en beter geskape. Hulle lewensaart is oek nie so beestelik a’s die Boesmans syn nie.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "A Bantu person (as distinct from a Bushman).",
   "sources": [
    {
     "title": "Wiktionary: kaffer (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kaffer#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1064,7 +1115,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -1078,7 +1129,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1090,7 +1141,7 @@
    {
     "title": "Wiktionary: kafferboom (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kafferboom#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1113,7 +1164,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -1127,7 +1178,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1139,7 +1190,7 @@
    {
     "title": "Wiktionary: kafferboontjie (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kafferboontjie#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1162,7 +1213,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -1176,7 +1227,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1188,7 +1239,7 @@
    {
     "title": "Wiktionary: kafferkoring (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kafferkoring#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1211,7 +1262,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -1225,7 +1276,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1237,7 +1288,7 @@
    {
     "title": "Wiktionary: kafferkraai (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kafferkraai#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1260,7 +1311,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -1274,7 +1325,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1286,7 +1337,7 @@
    {
     "title": "Wiktionary: Kafferland (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/Kafferland#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1309,7 +1360,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -1323,7 +1374,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1335,7 +1386,7 @@
    {
     "title": "Wiktionary: kafferpak (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kafferpak#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1359,7 +1410,7 @@
    "Offensive"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"ethnic slur\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive and a slur.",
@@ -1373,9 +1424,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: A black person, notably a (Southern African) Bantu. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Southern African. Its first definition is: A black person, notably a (Southern African) Bantu. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -1385,7 +1436,7 @@
    {
     "title": "Wiktionary: kaffertjie (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kaffertjie#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1408,7 +1459,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -1422,7 +1473,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1434,7 +1485,7 @@
    {
     "title": "Wiktionary: kaffertulp (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kaffertulp#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1457,12 +1508,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun and a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch kakken (verb), from Middle Dutch cacken, and kak (noun), from Middle Dutch cac.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -1472,7 +1523,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1484,7 +1535,7 @@
    {
     "title": "Wiktionary: kak (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kak#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1507,8 +1558,8 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
-  "strength_system": "standard",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
@@ -1521,7 +1572,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1533,7 +1584,7 @@
    {
     "title": "Wiktionary: klonkie (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/klonkie#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1556,7 +1607,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -1570,7 +1621,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1582,7 +1633,7 @@
    {
     "title": "Wiktionary: koelie (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/koelie#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1605,12 +1656,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch kont (“butt, bum”), from Middle Dutch conte (“vagina”, also generally “sex organ”), from Old Dutch *kunta (“vagina”), from Proto-Germanic *kuntǭ.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1619,7 +1670,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1631,7 +1682,60 @@
    {
     "title": "Wiktionary: kont (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/kont#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "lat-af",
+  "headword": "lat",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Afrikaans",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a penis, a dick.",
+  "types": [
+   "Insult",
+   "Sexual",
+   "Anatomical",
+   "Vulgar",
+   "Derogatory"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Dutch lat, from Middle Dutch latte, from Old Dutch *latta, from Proto-West Germanic *lattu.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: lat (Afrikaans)",
+    "url": "https://en.wiktionary.org/wiki/lat#Afrikaans",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1654,12 +1758,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from English maid (“female domestic servant”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1668,7 +1772,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1680,7 +1784,7 @@
    {
     "title": "Wiktionary: meid (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/meid#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1703,12 +1807,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from meid (“young Black woman”) (now offensive) and bossie (“small bush”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1717,7 +1821,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1729,7 +1833,7 @@
    {
     "title": "Wiktionary: meidebossie (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/meidebossie#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1752,12 +1856,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from mofskaap, a merino sheep.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1766,7 +1870,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1778,7 +1882,7 @@
    {
     "title": "Wiktionary: moffie (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/moffie#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1801,12 +1905,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch naaien (“to sew, to stitch; to fuck”), from Middle Dutch nâyen, from Old Dutch *nāien, from Proto-Germanic *nēaną.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -1815,7 +1919,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1827,7 +1931,7 @@
    {
     "title": "Wiktionary: naai (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/naai#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1850,12 +1954,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from naai and -er.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1864,7 +1968,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1876,7 +1980,57 @@
    {
     "title": "Wiktionary: naaier (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/naaier#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "onnosel-af",
+  "headword": "onnosel",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Afrikaans",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "idiot, dumbass.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: onnosel (Afrikaans)",
+    "url": "https://en.wiktionary.org/wiki/onnosel#Afrikaans",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1899,7 +2053,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1913,7 +2067,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1925,7 +2079,60 @@
    {
     "title": "Wiktionary: parra (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/parra#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "piel-af",
+  "headword": "piel",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Afrikaans",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "penis, dick, cock.",
+  "types": [
+   "Insult",
+   "Sexual",
+   "Anatomical",
+   "Vulgar",
+   "Derogatory"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Dutch piemel.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: piel (Afrikaans)",
+    "url": "https://en.wiktionary.org/wiki/piel#Afrikaans",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1948,12 +2155,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
-  "strength_system": "standard",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is a compound of plaas (“farm”) and japie (“bumpkin, hick, boy”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1962,7 +2169,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1974,7 +2181,7 @@
    {
     "title": "Wiktionary: plaasjapie (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/plaasjapie#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1998,12 +2205,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"derogatory\" and \"slang\" for this noun and verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun and a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch poes (“female cat, vagina”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -2013,19 +2220,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Julle dom poese!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "cunt; douche; contemptible person.",
   "sources": [
    {
     "title": "Wiktionary: poes (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/poes#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2049,12 +2256,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Portuguese porra, a common expletive.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2063,7 +2270,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2075,7 +2282,7 @@
    {
     "title": "Wiktionary: Porra (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/Porra#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2097,8 +2304,8 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, adjective and proper noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -2114,7 +2321,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2126,7 +2333,57 @@
    {
     "title": "Wiktionary: Portugans (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/Portugans#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "prossie-af",
+  "headword": "prossie",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Afrikaans",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a prostitute, a prossie.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: prossie (Afrikaans)",
+    "url": "https://en.wiktionary.org/wiki/prossie#Afrikaans",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2149,12 +2406,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch snavel.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2163,7 +2420,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2175,7 +2432,7 @@
    {
     "title": "Wiktionary: snawel (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/snawel#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2198,12 +2455,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch snol, from snollen.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2212,7 +2469,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2224,7 +2481,7 @@
    {
     "title": "Wiktionary: snol (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/snol#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2247,7 +2504,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2261,7 +2518,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2273,7 +2530,7 @@
    {
     "title": "Wiktionary: soutpiel (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/soutpiel#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2296,12 +2553,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Dutch Spanjool, from French Espagnol, from Spanish español or from Middle French espaignol.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2310,7 +2567,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2322,7 +2579,7 @@
    {
     "title": "Wiktionary: Spanjool (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/Spanjool#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2345,12 +2602,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch stront, from Middle Dutch stront (“shit, manure”), from Old Dutch *strunt.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2359,7 +2616,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2371,7 +2628,58 @@
    {
     "title": "Wiktionary: stront (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/stront#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "stukkie-af",
+  "headword": "stukkie",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Afrikaans",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a girl, especially when one's girlfriend or considered as a sex object; a piece of ass.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from stuk and -ie.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: stukkie (Afrikaans)",
+    "url": "https://en.wiktionary.org/wiki/stukkie#Afrikaans",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2394,12 +2702,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Dutch tiet.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2408,7 +2716,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2420,7 +2728,7 @@
    {
     "title": "Wiktionary: tiet (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/tiet#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2443,7 +2751,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2457,7 +2765,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2469,7 +2777,58 @@
    {
     "title": "Wiktionary: tjorts (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/tjorts#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "voel-af",
+  "headword": "voël",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Afrikaans",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a penis.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Dutch vogel, from Middle Dutch vōgel, from Old Dutch fogal, vogal, from Proto-Germanic *fuglaz.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: voël (Afrikaans)",
+    "url": "https://en.wiktionary.org/wiki/vo%C3%ABl#Afrikaans",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2485,20 +2844,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "18th century (1700–1800)",
+  "period": "1752",
   "literal": "to die, buy it, bite the dust.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Dutch verrekken, itself (semantically) from German verrecken.",
+  "first_attested": "Wiktionary dates the first recorded use to 1752.",
   "pos": [
    "Verb"
   ],
@@ -2506,7 +2865,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2518,7 +2877,57 @@
    {
     "title": "Wiktionary: vrek (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/vrek#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "water-af",
+  "headword": "water",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Afrikaans",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "urine.",
+  "types": [
+   "Scatological",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Dutch water, from Middle Dutch wāter, from Old Dutch watar, from Proto-West Germanic *watar, from Proto-Germanic *watōr, from Proto-Indo-European *wódr̥.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: water (Afrikaans)",
+    "url": "https://en.wiktionary.org/wiki/water#Afrikaans",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2541,7 +2950,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -2555,7 +2964,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2567,7 +2976,7 @@
    {
     "title": "Wiktionary: witvel (Afrikaans)",
     "url": "https://en.wiktionary.org/wiki/witvel#Afrikaans",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  }

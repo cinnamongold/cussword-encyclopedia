@@ -1,7 +1,7 @@
 [
  {
-  "id": "ur-fc961ebedc",
-  "headword": "اخروٹ",
+  "id": "ur-9fe13064c9",
+  "headword": "آلو",
   "romanization": "Some information unavailable",
   "script": "Arabic",
   "language": "Urdu",
@@ -13,18 +13,18 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "a Pashtun person.",
+  "literal": "having a fat body, plump, clumsy.",
   "types": [
-   "Slur",
+   "Insult",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary lists this word under the slang label.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Sauraseni Prakrit 𑀆𑀮𑀼𑀕 (āluga), from Sanskrit आलुक (āluka, “elephant foot yam”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -33,9 +33,59 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: آلو (Urdu)",
+    "url": "https://en.wiktionary.org/wiki/%D8%A2%D9%84%D9%88#Urdu",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ur-fc961ebedc",
+  "headword": "اخروٹ",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Urdu",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "South Asia"
+  ],
+  "area": "Wiktionary labels this use as Pakistan.",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a Pashtun person.",
+  "types": [
+   "Slur",
+   "Derogatory"
+  ],
+  "strength": 4,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records 2 senses, Pakistan usage and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Sauraseni Prakrit 𑀅𑀓𑁆𑀔𑁄𑀝 (akkhoṭa), from Sanskrit अक्षोट (akṣoṭa).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Pashtun person. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a Pashtun person. Its first definition is: a Pashtun person. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -45,7 +95,7 @@
    {
     "title": "Wiktionary: اخروٹ (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%AE%D8%B1%D9%88%D9%B9#Urdu",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -68,12 +118,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Arabic أَفْلَاطُون (ʔaflāṭūn), from Ancient Greek Πλάτων (Plátōn).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -82,7 +132,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -94,7 +144,7 @@
    {
     "title": "Wiktionary: افلاطون (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%81%D9%84%D8%A7%D8%B7%D9%88%D9%86#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -117,12 +167,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Prakrit 𑀉𑀮𑀽𑀅 (ulūa), from Sanskrit उलूक (úlūka).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -131,7 +181,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -143,7 +193,7 @@
    {
     "title": "Wiktionary: الو (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%88#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -166,12 +216,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as an adjective.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Sauraseni Prakrit 𑀅𑀁𑀥 (aṃdha), from Sanskrit अन्ध (andha).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
@@ -180,7 +230,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -192,7 +242,58 @@
    {
     "title": "Wiktionary: اندھا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AF%DA%BE%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ur-18841774d1",
+  "headword": "بھاڑ میں جاؤ",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Urdu",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "go to hell!; go away!; burn in hell!",
+  "types": [
+   "Oath",
+   "Interjection",
+   "Offensive"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as an interjection.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Interjection"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: بھاڑ میں جاؤ (Urdu)",
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BE%D8%A7%DA%91_%D9%85%DB%8C%DA%BA_%D8%AC%D8%A7%D8%A4#Urdu",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -215,7 +316,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -229,7 +330,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -241,7 +342,7 @@
    {
     "title": "Wiktionary: بھوسڑی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BE%D9%88%D8%B3%DA%91%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -265,7 +366,7 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
@@ -279,7 +380,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -291,7 +392,7 @@
    {
     "title": "Wiktionary: بھوسڑی کے (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BE%D9%88%D8%B3%DA%91%DB%8C_%DA%A9%DB%92#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -314,7 +415,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -328,7 +429,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -340,7 +441,7 @@
    {
     "title": "Wiktionary: بھینس (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%BE%DB%8C%D9%86%D8%B3#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -365,12 +466,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\", \"slang\" and \"humorous\" for this noun and interjection, and records 2 senses, an example of use and phrase or compound status. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun and an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from بہن (bahan, “sister”) and چود (cod, “fucker”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -380,7 +481,57 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "کیا حال ہے، بہن چود؟",
+  "example_romanization": "",
+  "example_translation": "sisterfucker (a term of address among close friends).",
+  "sources": [
+   {
+    "title": "Wiktionary: بہن چود (Urdu)",
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%81%D9%86_%DA%86%D9%88%D8%AF#Urdu",
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ur-740063a311",
+  "headword": "بیستی",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Urdu",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "alternative form of بے عزتی (be ’izzatī, “insult”).",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -390,9 +541,9 @@
   "example_translation": "Some information unavailable",
   "sources": [
    {
-    "title": "Wiktionary: بہن چود (Urdu)",
-    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%81%D9%86_%DA%86%D9%88%D8%AF#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "title": "Wiktionary: بیستی (Urdu)",
+    "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%B3%D8%AA%DB%8C#Urdu",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -405,9 +556,9 @@
   "family": "Indo-European",
   "branch": "Indo-Aryan",
   "regions": [
-   "Not recorded"
+   "South Asia"
   ],
-  "area": "Some information unavailable",
+  "area": "Wiktionary labels this use as Pakistan.",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "cunt, pussy, vagina.",
@@ -415,12 +566,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and Pakistan usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Punjabi پھدی (phuddī).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -429,7 +580,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -441,7 +592,7 @@
    {
     "title": "Wiktionary: پھدی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%BE%DA%BE%D8%AF%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -464,12 +615,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian پیشه (pēša).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -478,7 +629,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -490,7 +641,7 @@
    {
     "title": "Wiktionary: پیشہ (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%D8%B4%DB%81#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -513,12 +664,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"possibly vulgar\" and \"informal\" for this pronoun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a pronoun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Sauraseni Apabhramsa तुज्झु (tujjhu), from Sauraseni Prakrit 𑀢𑀼𑀚𑁆𑀛𑀁 (tujjhaṃ), from Sanskrit तुभ्यम् (tubhyam).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Pronoun"
@@ -527,7 +678,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -539,7 +690,7 @@
    {
     "title": "Wiktionary: تجھ (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%AC%DA%BE#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -562,12 +713,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"possibly vulgar\" and \"informal\" for this pronoun and determiner, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a pronoun and a determiner.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Sauraseni Prakrit 𑀢𑀏 (tae) and را (rā, genitive affix), the first element of which is from Sanskrit ते (te), variant dative of त्वम् (tvam).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Pronoun",
@@ -577,7 +728,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -589,7 +740,7 @@
    {
     "title": "Wiktionary: تیرا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%AA%DB%8C%D8%B1%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -612,7 +763,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -626,7 +777,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -638,7 +789,7 @@
    {
     "title": "Wiktionary: ٹٹی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%B9%D9%B9%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -662,13 +813,13 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\", \"obsolete\" and \"derogatory\" for this noun, and records 8 senses and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Sanskrit *चर्पट्ट (*carpaṭṭa), चर्पट (carpaṭa, “palm; lying flat”) and Middle Indo-Aryan -𑀇𑀓𑀸- (-ikā-).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -677,10 +828,10 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
-  "archaic": false,
+  "archaic": true,
   "related": [],
   "example": "Some information unavailable",
   "example_romanization": "",
@@ -689,7 +840,7 @@
    {
     "title": "Wiktionary: چپٹی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%86%D9%BE%D9%B9%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -712,12 +863,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Sauraseni Prakrit *𑀘𑀼𑀟 (*cuḍa) and Middle Indo-Aryan -𑀇𑀮𑁆𑀮- (-illa-).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -726,7 +877,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -738,7 +889,7 @@
    {
     "title": "Wiktionary: چڑیل (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%86%DA%91%DB%8C%D9%84#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -761,12 +912,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"slang\" for this adjective, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as an adjective.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Prakrit 𑀘𑀺𑀓𑁆𑀓𑀡 (cikkaṇa) and Middle Indo-Aryan -𑀓- (-ka-), from Sanskrit चिक्कण (cikkaṇa).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
@@ -775,19 +926,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "تمہارا منہ بہت چکنا ہے۔",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "sticky, greasy.",
   "sources": [
    {
     "title": "Wiktionary: چکنا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%86%DA%A9%D9%86%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -810,12 +961,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Ashokan Prakrit *𑀘𑀼𑀢𑁆𑀢 (*cutta).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -824,7 +975,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -836,7 +987,7 @@
    {
     "title": "Wiktionary: چوت (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%86%D9%88%D8%AA#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -859,12 +1010,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is a back-formation from چودنا (codnā).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -873,7 +1024,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -885,7 +1036,7 @@
    {
     "title": "Wiktionary: چود (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%86%D9%88%D8%AF#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -908,12 +1059,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Ashokan Prakrit *𑀘𑁄𑀤𑁆𑀤𑀢𑀺 (*coddati, “to copulate”), from Sanskrit चोदति (codati, “to incite”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -922,7 +1073,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -934,7 +1085,7 @@
    {
     "title": "Wiktionary: چودنا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%86%D9%88%D8%AF%D9%86%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -958,12 +1109,12 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" and \"ethnic slur\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian حبشی (habašī, “Abyssinian; Negro; black slave”), from Arabic حَبَشِيّ (ḥabašiyy).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -972,7 +1123,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
   "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: dark-skinned African, Negro, black man. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
@@ -984,7 +1135,7 @@
    {
     "title": "Wiktionary: حبشی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%A8%D8%B4%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1008,12 +1159,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian حرامزاده (harāmzāda).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1022,7 +1173,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1034,7 +1185,7 @@
    {
     "title": "Wiktionary: حرام زادہ (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%B1%D8%A7%D9%85_%D8%B2%D8%A7%D8%AF%DB%81#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1057,12 +1208,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian خصم (xasm, “adversary; master, husband”), from Arabic خَصْم (ḵaṣm).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1071,7 +1222,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1083,7 +1234,7 @@
    {
     "title": "Wiktionary: خصم (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%B5%D9%85#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1106,12 +1257,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian خلیفه (xalifa), from Arabic خَلِيفَة (ḵalīfa).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1120,7 +1271,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1132,7 +1283,7 @@
    {
     "title": "Wiktionary: خلیفہ (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%84%DB%8C%D9%81%DB%81#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1156,12 +1307,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian خنزیر (xinzīr), from Arabic خِنْزِير (ḵinzīr, “pig, swine”), an old borrowing from Aramaic חֲזִירָא (ḥăzīrā, “pig, swine”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1170,7 +1321,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1182,7 +1333,7 @@
    {
     "title": "Wiktionary: خنزیر (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%AE%D9%86%D8%B2%DB%8C%D8%B1#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1206,12 +1357,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"dated\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian دَیُّوث (dayyūs), from Arabic دَيُّوث (dayyūṯ).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1220,7 +1371,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1232,7 +1383,7 @@
    {
     "title": "Wiktionary: دیوث (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%AF%DB%8C%D9%88%D8%AB#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1255,12 +1406,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Middle Hindi ڐاين (ḍayn /⁠ḍāyan⁠/) (c.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1269,7 +1420,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1281,7 +1432,57 @@
    {
     "title": "Wiktionary: ڈائن (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%88%D8%A7%D8%A6%D9%86#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ur-ed82f2741e",
+  "headword": "ڈھکن",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Urdu",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "idiot.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Prakrit 𑀠𑀓𑁆𑀓𑀺𑀦𑀻 f (ḍhakkinī).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ڈھکن (Urdu)",
+    "url": "https://en.wiktionary.org/wiki/%DA%88%DA%BE%DA%A9%D9%86#Urdu",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1303,13 +1504,13 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 9 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Sauraseni Prakrit 𑀭𑀡𑁆𑀡𑀻 (raṇṇī), from Sanskrit राज्ञी (rā́jñī, “queen”), from Proto-Indo-European *h₃rḗǵnih₂ (“queen”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1318,7 +1519,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1330,7 +1531,7 @@
    {
     "title": "Wiktionary: رانی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D9%86%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1354,12 +1555,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Prakrit 𑀭𑀡𑁆𑀟 (raṇḍa) and Middle Indo-Aryan -𑀇𑀓- (-ika-) without cluster simplification, from Sanskrit रण्ड (raṇḍa).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1368,7 +1569,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1380,7 +1581,7 @@
    {
     "title": "Wiktionary: رنڈی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%86%DA%88%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1403,7 +1604,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1417,7 +1618,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1429,7 +1630,7 @@
    {
     "title": "Wiktionary: رنڈی رونا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%86%DA%88%DB%8C_%D8%B1%D9%88%D9%86%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1452,12 +1653,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from سرمایہ (sarmāya, “capital; money; wealth”) and پرستی (parastī, “worship; adoration”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1466,7 +1667,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1478,7 +1679,7 @@
    {
     "title": "Wiktionary: سرمایہ پرستی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%DB%81_%D9%BE%D8%B1%D8%B3%D8%AA%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1502,7 +1703,7 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\", \"mildly derogatory\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
@@ -1516,19 +1717,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "کاٹو، سَسُری",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "bitch, bastardess (a term of abuse).",
   "sources": [
    {
     "title": "Wiktionary: سسری (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B3%D8%B1%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1551,13 +1752,13 @@
    "Vulgar",
    "Offensive"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian سگ (sag, “dog”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1566,7 +1767,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1578,7 +1779,7 @@
    {
     "title": "Wiktionary: سگ (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%DA%AF#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1600,8 +1801,8 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1615,7 +1816,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1627,7 +1828,7 @@
    {
     "title": "Wiktionary: سہلانا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%DB%81%D9%84%D8%A7%D9%86%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1643,20 +1844,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2025 (quoted example)",
   "literal": "a shapatar; a stereotypical Karachiite working-class youth, often perceived as rowdy and uncultured (cf. chav); (especially) a motorcycle daredevil.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The source says the origin is unknown.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
   "pos": [
    "Noun"
   ],
@@ -1664,19 +1865,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "کراچی کی سڑکوں پر انہیں ایک ہی نام سے جانا جاتا ہے، شپاٹر۔",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "a shapatar; a stereotypical Karachiite working-class youth, often perceived as rowdy and uncultured (cf. chav); (especially) a motorcycle daredevil.",
   "sources": [
    {
     "title": "Wiktionary: شپاٹر (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%BE%D8%A7%D9%B9%D8%B1#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1700,12 +1901,12 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slur\" for this noun, and records 3 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Arabic صَلِيبِيّ (ṣalībiyy, “crusader”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1714,7 +1915,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
   "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Western imperialist, Euro-American invader. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
@@ -1726,7 +1927,7 @@
    {
     "title": "Wiktionary: صلیبی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B5%D9%84%DB%8C%D8%A8%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1749,12 +1950,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian طَوَائِف (tawā'if), ultimately borrowed from Arabic طَوائِف (ṭawāʔif).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1763,7 +1964,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1775,7 +1976,7 @@
    {
     "title": "Wiktionary: طوائف (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D8%B7%D9%88%D8%A7%D8%A6%D9%81#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1798,12 +1999,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian کُس (kus, “pussy, cunt”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1812,7 +2013,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1824,7 +2025,7 @@
    {
     "title": "Wiktionary: کس (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1847,12 +2048,12 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is a (diminutive) of کالا (kālā).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1861,7 +2062,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1873,7 +2074,7 @@
    {
     "title": "Wiktionary: کلو (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D9%88#Urdu",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1895,13 +2096,13 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" and \"informal\" for this noun and adjective, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian کمبخت (kam-baxt).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -1911,19 +2112,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "لوڈ نَہِیں ہو رَہا کَمْبَخْت۔",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "a wretched person or object.",
   "sources": [
    {
     "title": "Wiktionary: کمبخت (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%85%D8%A8%D8%AE%D8%AA#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1936,9 +2137,9 @@
   "family": "Indo-European",
   "branch": "Indo-Aryan",
   "regions": [
-   "Not recorded"
+   "South Asia"
   ],
-  "area": "Some information unavailable",
+  "area": "Wiktionary labels this use as India.",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "a Twelver Shia Muslim.",
@@ -1947,12 +2148,12 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slur\" and \"slang\" for this noun, and records 2 senses, an example of use, India usage and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from کھٹ (“bed, cot”) and مل (“filth”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1961,19 +2162,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Twelver Shia Muslim. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a Twelver Shia Muslim. Its first definition is: a Twelver Shia Muslim. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Coordinate term: مَچَّھر (macchar)",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "a Twelver Shia Muslim.",
   "sources": [
    {
     "title": "Wiktionary: کھٹمل (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%BE%D9%B9%D9%85%D9%84#Urdu",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1997,13 +2198,13 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\", \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records 3 senses. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Punjabi ਖੁਸਰਾ /کھُسْرا (khusrā).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2012,7 +2213,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2024,7 +2225,7 @@
    {
     "title": "Wiktionary: کھسرا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%BE%D8%B3%D8%B1%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2040,20 +2241,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Early 20th century (1900–1945)",
+  "period": "1917 (quoted example)",
   "literal": "a house.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word is inherited from Middle Hindi کهنڐر (khnḍr /⁠khanḍar⁠/) / کهنڐهر (khnḍhr /⁠khanḍhar⁠/), from Sanskrit *खण्डघर (*khaṇḍaghara).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1917.",
   "pos": [
    "Noun"
   ],
@@ -2061,19 +2262,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "اور خود جس کے آگے چار چار نوکر تھے، وہ ایک کھنڈر میں زندگی بسر کر رہی ہیں۔",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "a house.",
   "sources": [
    {
     "title": "Wiktionary: کھنڈر (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%BE%D9%86%DA%88%D8%B1#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2086,9 +2287,9 @@
   "family": "Indo-European",
   "branch": "Indo-Aryan",
   "regions": [
-   "Not recorded"
+   "South Asia"
   ],
-  "area": "Some information unavailable",
+  "area": "Wiktionary labels this use as Pakistan.",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "ass, idiot.",
@@ -2096,12 +2297,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses, an example of use and Pakistan usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Punjabi کھوتا (khotā).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2110,19 +2311,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "کھوتے کی نِہاری",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "donkey.",
   "sources": [
    {
     "title": "Wiktionary: کھوتا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%DA%BE%D9%88%D8%AA%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2145,12 +2346,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian کُون (kūn).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2159,7 +2360,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2171,7 +2372,7 @@
    {
     "title": "Wiktionary: کون (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%86#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2194,12 +2395,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Sanskrit गण्ड (gaṇḍá).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2208,7 +2409,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2220,7 +2421,7 @@
    {
     "title": "Wiktionary: گانڈ (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D8%A7%D9%86%DA%88#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2244,12 +2445,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from گانْڈ (gānḍ) and ـُو (-ū).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2258,7 +2459,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2270,7 +2471,7 @@
    {
     "title": "Wiktionary: گانڈو (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D8%A7%D9%86%DA%88%D9%88#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2293,8 +2494,8 @@
    "Vulgar",
    "Offensive"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar and offensive.",
@@ -2308,7 +2509,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2320,7 +2521,7 @@
    {
     "title": "Wiktionary: گشتی (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D8%B4%D8%AA%DB%8C#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2343,12 +2544,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Ashokan Prakrit *𑀮𑀡𑁆𑀟 (*laṇḍa, “penis”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2357,19 +2558,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "میرا لَنْڈ کھَڑا ہو گَیا۔",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "penis, cock, dick.",
   "sources": [
    {
     "title": "Wiktionary: لنڈ (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%84%D9%86%DA%88#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2392,12 +2593,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Ashokan Prakrit *𑀮𑁄𑀝𑁆𑀝 (*loṭṭa) and Middle Indo-Aryan -𑀓- (-ka-).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2406,19 +2607,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "ایک لوٹَا پَانِی",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "lota, pot (used to hold water, especially for istinja).",
   "sources": [
    {
     "title": "Wiktionary: لوٹا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D9%B9%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2442,8 +2643,8 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\", \"derogatory\" and \"offensive\" for this noun, and records 2 senses and phrase or compound status. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
@@ -2457,7 +2658,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2469,7 +2670,57 @@
    {
     "title": "Wiktionary: لونڈے باز (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D9%86%DA%88%DB%92_%D8%A8%D8%A7%D8%B2#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ur-78e883f4c6",
+  "headword": "ماموں",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Urdu",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "idiot, fool.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from مامُو (māmū), an endearing diminutive of ماما (māmā), from Sanskrit माम (māma), itself Proto-Dravidian *māma.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ماموں (Urdu)",
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%85%D9%88%DA%BA#Urdu",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2482,9 +2733,9 @@
   "family": "Indo-European",
   "branch": "Indo-Aryan",
   "regions": [
-   "Not recorded"
+   "South Asia"
   ],
-  "area": "Some information unavailable",
+  "area": "Wiktionary labels this use as India.",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "a Sunni Muslim.",
@@ -2493,12 +2744,12 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slur\" and \"slang\" for this noun, and records 2 senses, an example of use, India usage and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Sauraseni Prakrit 𑀫𑀘𑁆𑀙𑀭 (macchara), from Sanskrit मत्सर (matsara).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2507,19 +2758,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Sunni Muslim. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a Sunni Muslim. Its first definition is: a Sunni Muslim. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Coordinate term: کَھٹْمَل (khaṭmal)",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "a Sunni Muslim.",
   "sources": [
    {
     "title": "Wiktionary: مچھر (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%DA%86%DA%BE%D8%B1#Urdu",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2532,22 +2783,22 @@
   "family": "Indo-European",
   "branch": "Indo-Aryan",
   "regions": [
-   "Not recorded"
+   "South Asia"
   ],
-  "area": "Some information unavailable",
+  "area": "Wiktionary labels this use as Pakistan.",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "damned, bloody.",
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this adjective, and records 5 senses and Pakistan usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as an adjective.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian مَنْحُوس (manhūs), from Arabic مَنْحُوس (manḥūs).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
@@ -2556,7 +2807,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2568,7 +2819,7 @@
    {
     "title": "Wiktionary: منحوس (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D8%AD%D9%88%D8%B3#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2591,12 +2842,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Classical Persian نَالَایِق (nālāyiq).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2605,7 +2856,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2617,7 +2868,7 @@
    {
     "title": "Wiktionary: نا لائق (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7_%D9%84%D8%A7%D8%A6%D9%82#Urdu",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2640,7 +2891,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2654,7 +2905,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2666,7 +2917,7 @@
    {
     "title": "Wiktionary: ہگنا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DB%81%DA%AF%D9%86%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2691,7 +2942,7 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\", \"offensive\" and \"slang\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
@@ -2705,19 +2956,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "بازار میں ہیجڑے بھیکھ مانگ رہے تھے۔",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "hijra, eunuch.",
   "sources": [
    {
     "title": "Wiktionary: ہیجڑا (Urdu)",
     "url": "https://en.wiktionary.org/wiki/%DB%81%DB%8C%D8%AC%DA%91%D8%A7#Urdu",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  }

@@ -18,12 +18,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from New Latin amoeba, from Ancient Greek ἀμοιβή (amoibḗ, “change”), from ἀμείβω (ameíbō, “I change”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -32,7 +32,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -44,7 +44,7 @@
    {
     "title": "Wiktionary: amööb (Estonian)",
     "url": "https://en.wiktionary.org/wiki/am%C3%B6%C3%B6b#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -67,12 +67,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Russian дебил (debil).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -81,7 +81,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -93,7 +93,7 @@
    {
     "title": "Wiktionary: debiil (Estonian)",
     "url": "https://en.wiktionary.org/wiki/debiil#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -116,7 +116,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -130,7 +130,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -142,7 +142,158 @@
    {
     "title": "Wiktionary: debiilik (Estonian)",
     "url": "https://en.wiktionary.org/wiki/debiilik#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "delfiin-et",
+  "headword": "delfiin",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "butterfly, butterfly stroke (breaststroke, where the arms are paired strokes and the legs also move in pairs, competitive areas of swimming).",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from German Delphin, ultimately from Ancient Greek δελφίν (delphín).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: delfiin (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/delfiin#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ess-et",
+  "headword": "ess",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "crap, shit, faeces.",
+  "types": [
+   "Scatological",
+   "Vulgar"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word ultimately comes from Latin es.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ess (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/ess#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "geiabielu-et",
+  "headword": "geiabielu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "gay marriage, same-sex marriage.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: geiabielu (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/geiabielu#Estonian",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -165,7 +316,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -179,7 +330,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -191,7 +342,7 @@
    {
     "title": "Wiktionary: hoorama (Estonian)",
     "url": "https://en.wiktionary.org/wiki/hoorama#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -215,12 +366,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Russian хуй (xuj).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -230,7 +381,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -242,7 +393,107 @@
    {
     "title": "Wiktionary: hui (Estonian)",
     "url": "https://en.wiktionary.org/wiki/hui#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "huiama-et",
+  "headword": "huiama",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to con, to swindle, to trick, to fuck around.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from Finnish huijata.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: huiama (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/huiama#Estonian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "huvitama-et",
+  "headword": "huvitama",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to care, to give a damn.",
+  "types": [
+   "Oath",
+   "Offensive"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from huvi and -tama.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Teda sügavalt huvitas sõjaajalugu.",
+  "example_romanization": "",
+  "example_translation": "to interest.",
+  "sources": [
+   {
+    "title": "Wiktionary: huvitama (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/huvitama#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -265,12 +516,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Finnish jopi, ultimately from English job.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -279,7 +530,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -291,7 +542,159 @@
    {
     "title": "Wiktionary: jobi (Estonian)",
     "url": "https://en.wiktionary.org/wiki/jobi#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "kann-et",
+  "headword": "kann",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "ass, buttocks.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Swedish kanna.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Sul on kõige kaunim kann.",
+  "example_romanization": "",
+  "example_translation": "ass, buttocks.",
+  "sources": [
+   {
+    "title": "Wiktionary: kann (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/kann#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "kargama-et",
+  "headword": "kargama",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to fuck.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from Proto-Finnic *kargait'ak.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Near-synonym: hüppama",
+  "example_romanization": "",
+  "example_translation": "to jump, to hop.",
+  "sources": [
+   {
+    "title": "Wiktionary: kargama (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/kargama#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "kell-et",
+  "headword": "kell",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "balls, testicles.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Proto-Finnic *kellä, borrowed from Proto-Germanic *skellǭ (“bell”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kell (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/kell#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -314,7 +717,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -328,7 +731,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -340,7 +743,7 @@
    {
     "title": "Wiktionary: keppija (Estonian)",
     "url": "https://en.wiktionary.org/wiki/keppija#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -363,12 +766,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is formed from kepp (“stick”) and -ma.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -377,7 +780,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -389,7 +792,7 @@
    {
     "title": "Wiktionary: keppima (Estonian)",
     "url": "https://en.wiktionary.org/wiki/keppima#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -412,12 +815,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *koinidak.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -426,7 +829,58 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Kassid koinivad katusel.",
+  "example_romanization": "",
+  "example_translation": "to fuck; (of animals) to mate.",
+  "sources": [
+   {
+    "title": "Wiktionary: koinima (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/koinima#Estonian",
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "kott-et",
+  "headword": "kott",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "balls, testicles.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Proto-Finnic *kotti, borrowed from Proto-Germanic *kuddô.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -436,9 +890,9 @@
   "example_translation": "Some information unavailable",
   "sources": [
    {
-    "title": "Wiktionary: koinima (Estonian)",
-    "url": "https://en.wiktionary.org/wiki/koinima#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "title": "Wiktionary: kott (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/kott#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -454,21 +908,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "19th century (1800–1900)",
+  "period": "1894 (quoted example)",
   "literal": "hard, solid, rigid (dense in composition, resistant to pressure; in a non-liquid, non-gaseous state); erect (penis); with poor hearing or memory.",
   "types": [
    "Vulgar",
    "Derogatory"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"sometimes derogatory\" for this adjective, and records 25 senses and an example of use. One sense is stronger, and Wiktionary labels it \"vulgar\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as an adjective.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *kova.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1894.",
   "pos": [
    "Adjective"
   ],
@@ -476,7 +930,107 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Poisil on kõva pea.",
+  "example_romanization": "",
+  "example_translation": "with poor hearing or memory.",
+  "sources": [
+   {
+    "title": "Wiktionary: kõva (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/k%C3%B5va#Estonian",
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "krops-et",
+  "headword": "krõps",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "sex.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\" and \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "krõpsu tegema",
+  "example_romanization": "",
+  "example_translation": "sex.",
+  "sources": [
+   {
+    "title": "Wiktionary: krõps (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/kr%C3%B5ps#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "kusi-et",
+  "headword": "kusi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "urine, piss.",
+  "types": [
+   "Scatological",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Proto-Finnic *kusi, from Proto-Uralic *kuńśe.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -486,9 +1040,9 @@
   "example_translation": "Some information unavailable",
   "sources": [
    {
-    "title": "Wiktionary: kõva (Estonian)",
-    "url": "https://en.wiktionary.org/wiki/k%C3%B5va#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "title": "Wiktionary: kusi (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/kusi#Estonian",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -510,13 +1064,13 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *lakkudak, of sound-symbolic origin.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -525,7 +1079,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -537,7 +1091,57 @@
    {
     "title": "Wiktionary: lakkuma (Estonian)",
     "url": "https://en.wiktionary.org/wiki/lakkuma#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "laskma-et",
+  "headword": "laskma",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Early 20th century (1900–1945)",
+  "period": "1926 (quoted example)",
+  "literal": "to make flow; to urinate, to piss, to pee.",
+  "types": [
+   "Scatological",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from Proto-Finnic *laskëdak, from Proto-Uralic *laćke-/*laśke-.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1926.",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Kära ei lase magada.",
+  "example_romanization": "",
+  "example_translation": "to let, to allow, to permit.",
+  "sources": [
+   {
+    "title": "Wiktionary: laskma (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/laskma#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -559,13 +1163,13 @@
   "types": [
    "Offensive"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\", \"dated\" and \"humorous\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from leht and neeger, literally \"sheet-negro\".",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -574,7 +1178,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -586,7 +1190,7 @@
    {
     "title": "Wiktionary: leheneeger (Estonian)",
     "url": "https://en.wiktionary.org/wiki/leheneeger#Estonian",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -609,12 +1213,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *lehmä.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -623,7 +1227,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -635,7 +1239,57 @@
    {
     "title": "Wiktionary: lehm (Estonian)",
     "url": "https://en.wiktionary.org/wiki/lehm#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "lesbar-et",
+  "headword": "lesbar",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "lesbian.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from lesbi and -ar.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: lesbar (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/lesbar#Estonian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -658,12 +1312,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from German lila.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -672,7 +1326,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -684,7 +1338,7 @@
    {
     "title": "Wiktionary: lilla (Estonian)",
     "url": "https://en.wiktionary.org/wiki/lilla#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -707,12 +1361,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is derived from looma.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -721,7 +1375,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -733,7 +1387,107 @@
    {
     "title": "Wiktionary: lojus (Estonian)",
     "url": "https://en.wiktionary.org/wiki/lojus#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "loust-et",
+  "headword": "lõust",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "face, mug, a person with an ugly face.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: lõust (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/l%C3%B5ust#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "moga-et",
+  "headword": "möga",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "nonsense, stupidity.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Proto-Finnic *mökä.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: möga (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/m%C3%B6ga#Estonian",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -756,7 +1510,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -770,7 +1524,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -782,7 +1536,7 @@
    {
     "title": "Wiktionary: moor (Estonian)",
     "url": "https://en.wiktionary.org/wiki/moor#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -806,12 +1560,12 @@
    "Offensive"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"ethnic slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from muda (“mud”) and koon (“snout”), modelled after, or borrowed directly from Finnish mutakuono.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -820,7 +1574,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
   "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: darkie, dark-skinned person, black person, negro. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
@@ -832,7 +1586,7 @@
    {
     "title": "Wiktionary: mudakoon (Estonian)",
     "url": "https://en.wiktionary.org/wiki/mudakoon#Estonian",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -855,12 +1609,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *muna, from Proto-Uralic *muna.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -869,7 +1623,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -881,7 +1635,60 @@
    {
     "title": "Wiktionary: muna (Estonian)",
     "url": "https://en.wiktionary.org/wiki/muna#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "munn-et",
+  "headword": "munn",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "dick, prick (meaning a penis or a highly contemptible male person).",
+  "types": [
+   "Insult",
+   "Sexual",
+   "Anatomical",
+   "Vulgar",
+   "Derogatory"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from muna (“egg”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: munn (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/munn#Estonian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -905,7 +1712,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -919,7 +1726,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -931,7 +1738,7 @@
    {
     "title": "Wiktionary: mv (Estonian)",
     "url": "https://en.wiktionary.org/wiki/mv#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -955,12 +1762,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Russian нахуй (naxuj).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Interjection"
@@ -969,19 +1776,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Nahhui sa segad mind?",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "why the fuck.",
   "sources": [
    {
     "title": "Wiktionary: nahhui (Estonian)",
     "url": "https://en.wiktionary.org/wiki/nahhui#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1004,7 +1811,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1018,7 +1825,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1030,7 +1837,7 @@
    {
     "title": "Wiktionary: nikk (Estonian)",
     "url": "https://en.wiktionary.org/wiki/nikk#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1053,12 +1860,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from nikk and -ja.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1067,7 +1874,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1079,7 +1886,7 @@
    {
     "title": "Wiktionary: nikkuja (Estonian)",
     "url": "https://en.wiktionary.org/wiki/nikkuja#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1102,12 +1909,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from nikk and -ma.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -1116,7 +1923,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1128,7 +1935,7 @@
    {
     "title": "Wiktionary: nikkuma (Estonian)",
     "url": "https://en.wiktionary.org/wiki/nikkuma#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1151,7 +1958,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1165,7 +1972,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1177,7 +1984,58 @@
    {
     "title": "Wiktionary: nikkur (Estonian)",
     "url": "https://en.wiktionary.org/wiki/nikkur#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "noku-et",
+  "headword": "noku",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "penis.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: noku (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/noku#Estonian",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1200,12 +2058,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is a clipped form of nussima.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1214,7 +2072,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1226,7 +2084,7 @@
    {
     "title": "Wiktionary: nuss (Estonian)",
     "url": "https://en.wiktionary.org/wiki/nuss#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1249,7 +2107,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1263,7 +2121,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1275,7 +2133,7 @@
    {
     "title": "Wiktionary: nussija (Estonian)",
     "url": "https://en.wiktionary.org/wiki/nussija#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1298,12 +2156,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *nussidak.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -1312,7 +2170,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1324,7 +2182,7 @@
    {
     "title": "Wiktionary: nussima (Estonian)",
     "url": "https://en.wiktionary.org/wiki/nussima#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1347,12 +2205,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from a sound-symbolic stem and -ima.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -1361,7 +2219,107 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Auto õgib bensiini.",
+  "example_romanization": "",
+  "example_translation": "to swallow up, to devour, to eat away.",
+  "sources": [
+   {
+    "title": "Wiktionary: õgima (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/%C3%B5gima#Estonian",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "paks-et",
+  "headword": "paks",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fatty (a fat person).",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Proto-Finnic *paksu.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "kohvipaks",
+  "example_romanization": "",
+  "example_translation": "grounds (sediment at the bottom of a liquid).",
+  "sources": [
+   {
+    "title": "Wiktionary: paks (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/paks#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "pandav-et",
+  "headword": "pandav",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fuckable, screwable, hot, sexually attractive.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1371,9 +2329,9 @@
   "example_translation": "Some information unavailable",
   "sources": [
    {
-    "title": "Wiktionary: õgima (Estonian)",
-    "url": "https://en.wiktionary.org/wiki/%C3%B5gima#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "title": "Wiktionary: pandav (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/pandav#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1396,12 +2354,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *pandak.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -1410,7 +2368,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1422,7 +2380,7 @@
    {
     "title": "Wiktionary: panema (Estonian)",
     "url": "https://en.wiktionary.org/wiki/panema#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1445,12 +2403,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"usually derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Middle Low German panne.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1459,7 +2417,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1471,7 +2429,7 @@
    {
     "title": "Wiktionary: pann (Estonian)",
     "url": "https://en.wiktionary.org/wiki/pann#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1494,7 +2452,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1508,7 +2466,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1520,7 +2478,7 @@
    {
     "title": "Wiktionary: parasiit (Estonian)",
     "url": "https://en.wiktionary.org/wiki/parasiit#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1543,7 +2501,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1557,19 +2515,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "See karvane pärdik oli mu sõbranna mees.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "monkey (Cercopithecus).",
   "sources": [
    {
     "title": "Wiktionary: pärdik (Estonian)",
     "url": "https://en.wiktionary.org/wiki/p%C3%A4rdik#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1592,12 +2550,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *paska.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1606,7 +2564,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1618,7 +2576,7 @@
    {
     "title": "Wiktionary: pask (Estonian)",
     "url": "https://en.wiktionary.org/wiki/pask#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1641,12 +2599,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is a reduction of pederast.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1655,7 +2613,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1667,7 +2625,57 @@
    {
     "title": "Wiktionary: pede (Estonian)",
     "url": "https://en.wiktionary.org/wiki/pede#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "pekk-et",
+  "headword": "pekk",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fat.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Middle Low German speck or German Speck.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pekk (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/pekk#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1690,12 +2698,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *persek.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1704,7 +2712,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1716,7 +2724,7 @@
    {
     "title": "Wiktionary: perse (Estonian)",
     "url": "https://en.wiktionary.org/wiki/perse#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1740,13 +2748,13 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 5,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records 3 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Middle Low German pik, from Latin pix.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1755,7 +2763,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
   "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: negro. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
@@ -1767,7 +2775,57 @@
    {
     "title": "Wiktionary: pigi (Estonian)",
     "url": "https://en.wiktionary.org/wiki/pigi#Estonian",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "piss-et",
+  "headword": "piss",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "urine.",
+  "types": [
+   "Scatological",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from German Pisse.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: piss (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/piss#Estonian",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1790,12 +2848,12 @@
    "Slur"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" and \"colloquial\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *pëtra (“deer; reindeer”), probably from Proto-Baltic.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1804,9 +2862,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Finn. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a Finn. Its first definition is: a Finn. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -1816,7 +2874,7 @@
    {
     "title": "Wiktionary: põder (Estonian)",
     "url": "https://en.wiktionary.org/wiki/p%C3%B5der#Estonian",
-    "note": "Wiktionary entry. Tagged \"slur\"."
+    "note": "Wiktionary entry. Tagged \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1839,12 +2897,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adverb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an adverb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Russian по́хуй (póxuj).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Adverb"
@@ -1853,19 +2911,119 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Kõigil on pohhui.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "don't give a fuck, don't give a shit, don't care.",
   "sources": [
    {
     "title": "Wiktionary: pohhui (Estonian)",
     "url": "https://en.wiktionary.org/wiki/pohhui#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "pokkama-et",
+  "headword": "põkkama",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to fuck with somebody, to mess with somebody.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word is derived from Võro põkk (“foot”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Kosmoselaev põkatakse orbitaaljaamaga.",
+  "example_romanization": "",
+  "example_translation": "to connect the ends of something, to dock.",
+  "sources": [
+   {
+    "title": "Wiktionary: põkkama (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/p%C3%B5kkama#Estonian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "porno-et",
+  "headword": "porno",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "something stupid, annoying, tedious.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is a clipped form of pornograafia.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Öösel aga võib palju pornot vaadata.",
+  "example_romanization": "",
+  "example_translation": "porn.",
+  "sources": [
+   {
+    "title": "Wiktionary: porno (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/porno#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1888,12 +3046,12 @@
    "Slur"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" and \"colloquial\" for this noun, and records 2 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Finnish poro by Estonian writer, folklorist, and translator August Annist in 1926.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1902,19 +3060,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Finn. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a Finn. Its first definition is: a Finn. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Coordinate term: karibu",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Eurasian reindeer (Rangifer tarandus).",
   "sources": [
    {
     "title": "Wiktionary: poro (Estonian)",
     "url": "https://en.wiktionary.org/wiki/poro#Estonian",
-    "note": "Wiktionary entry. Tagged \"slur\"."
+    "note": "Wiktionary entry. Tagged \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1937,7 +3095,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1951,7 +3109,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1963,7 +3121,7 @@
    {
     "title": "Wiktionary: põrsas (Estonian)",
     "url": "https://en.wiktionary.org/wiki/p%C3%B5rsas#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1986,12 +3144,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word possibly comes from either Middle Low German putse, pütte (“wet hole, spring, cave”), pute (“sexual organ”), or German Pfütze (“puddle”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2000,7 +3158,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2012,7 +3170,7 @@
    {
     "title": "Wiktionary: puts (Estonian)",
     "url": "https://en.wiktionary.org/wiki/puts#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2035,7 +3193,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2049,7 +3207,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2061,7 +3219,7 @@
    {
     "title": "Wiktionary: raibe (Estonian)",
     "url": "https://en.wiktionary.org/wiki/raibe#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2084,7 +3242,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -2098,7 +3256,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2110,7 +3268,7 @@
    {
     "title": "Wiktionary: rämps (Estonian)",
     "url": "https://en.wiktionary.org/wiki/r%C3%A4mps#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2126,20 +3284,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Early modern (1500–1700)",
+  "period": "1637",
   "literal": "a Russian, Russki.",
   "types": [
    "Slur"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" for this noun, and records 5 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Middle Low German sipolle, ultimately from Late Latin cēpulla.",
+  "first_attested": "Wiktionary dates the first recorded use to 1637.",
   "pos": [
    "Noun"
   ],
@@ -2147,19 +3305,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Russian, Russki. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a Russian, Russki. Its first definition is: a Russian, Russki. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Sibulat süüa on väga tervislik.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "onion (the edible bulb of this plant).",
   "sources": [
    {
     "title": "Wiktionary: sibul (Estonian)",
     "url": "https://en.wiktionary.org/wiki/sibul#Estonian",
-    "note": "Wiktionary entry. Tagged \"slur\"."
+    "note": "Wiktionary entry. Tagged \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2182,12 +3340,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an adjective.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from sitt (“shit”) and -ne.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
@@ -2196,19 +3354,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Mu särk on sitane.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "dirty, covered in shit.",
   "sources": [
    {
     "title": "Wiktionary: sitane (Estonian)",
     "url": "https://en.wiktionary.org/wiki/sitane#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2231,12 +3389,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *sittudak.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -2245,7 +3403,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2257,7 +3415,7 @@
    {
     "title": "Wiktionary: sittuma (Estonian)",
     "url": "https://en.wiktionary.org/wiki/sittuma#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2279,13 +3437,13 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Low German tegel and -is.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2294,7 +3452,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2306,7 +3464,7 @@
    {
     "title": "Wiktionary: tellis (Estonian)",
     "url": "https://en.wiktionary.org/wiki/tellis#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2329,12 +3487,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from tellis and kivi.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2343,7 +3501,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2355,7 +3513,7 @@
    {
     "title": "Wiktionary: telliskivi (Estonian)",
     "url": "https://en.wiktionary.org/wiki/telliskivi#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2380,7 +3538,7 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"ethnic slur\" and \"rare\" for this noun, and records 2 senses and a slur tag. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
@@ -2394,9 +3552,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Russian, Russki. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Russians. Its first definition is: Russian, Russki. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -2406,7 +3564,58 @@
    {
     "title": "Wiktionary: tibla (Estonian)",
     "url": "https://en.wiktionary.org/wiki/tibla#Estonian",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "till-et",
+  "headword": "till",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Early modern (1500–1700)",
+  "period": "1660",
+  "literal": "penis.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Middle Low German dille.",
+  "first_attested": "Wiktionary dates the first recorded use to 1660.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: till (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/till#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2430,12 +3639,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Russian дохуя (doxuja).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Interjection"
@@ -2444,19 +3653,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Sõber ütles mulle, et netis on tohhujaa selliseid programme.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "a lot, many.",
   "sources": [
    {
     "title": "Wiktionary: tohhujaa (Estonian)",
     "url": "https://en.wiktionary.org/wiki/tohhujaa#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2480,7 +3689,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2494,7 +3703,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2506,7 +3715,57 @@
    {
     "title": "Wiktionary: tra (Estonian)",
     "url": "https://en.wiktionary.org/wiki/tra#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "tuhm-et",
+  "headword": "tühm",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "dumb, dim, stupid.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: tühm (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/t%C3%BChm#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2530,12 +3789,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *türä.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun",
@@ -2545,7 +3804,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2557,7 +3816,7 @@
    {
     "title": "Wiktionary: türa (Estonian)",
     "url": "https://en.wiktionary.org/wiki/t%C3%BCra#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2580,12 +3839,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *tussu.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2594,7 +3853,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2606,7 +3865,7 @@
    {
     "title": "Wiktionary: tuss (Estonian)",
     "url": "https://en.wiktionary.org/wiki/tuss#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2630,13 +3889,13 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 5,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Russian урод (urod, “ugly, disgusting man”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2645,9 +3904,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Russian person. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a Russian person. Its first definition is: a Russian person. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -2657,7 +3916,7 @@
    {
     "title": "Wiktionary: urood (Estonian)",
     "url": "https://en.wiktionary.org/wiki/urood#Estonian",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2673,20 +3932,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2022 (quoted example)",
   "literal": "vatnik (an uneducated pro-Kremlin Russian or other national who believes Russian propaganda and advocates aggressive imperialism).",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Russian ва́тник (vátnik).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2022.",
   "pos": [
    "Noun"
   ],
@@ -2694,7 +3953,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2706,7 +3965,7 @@
    {
     "title": "Wiktionary: vatnik (Estonian)",
     "url": "https://en.wiktionary.org/wiki/vatnik#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2729,12 +3988,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from North Germanic.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2743,7 +4002,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2755,7 +4014,7 @@
    {
     "title": "Wiktionary: vitt (Estonian)",
     "url": "https://en.wiktionary.org/wiki/vitt#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2779,7 +4038,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2793,19 +4052,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Mida vittu sa teed?",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "A swear word that is equivalent to fuck.",
   "sources": [
    {
     "title": "Wiktionary: vittu (Estonian)",
     "url": "https://en.wiktionary.org/wiki/vittu#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2821,20 +4080,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Early modern (1500–1700)",
+  "period": "1557",
   "literal": "a person with some negative attribute.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Middle Low German worst.",
+  "first_attested": "Wiktionary dates the first recorded use to 1557.",
   "pos": [
    "Noun"
   ],
@@ -2842,19 +4101,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Haigele arsti, tervele vorsti.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "sausage.",
   "sources": [
    {
     "title": "Wiktionary: vorst (Estonian)",
     "url": "https://en.wiktionary.org/wiki/vorst#Estonian",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2877,12 +4136,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 22 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Finnic *vottadak, possibly from Proto-Uralic *watta-.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -2891,19 +4150,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Tüdruk ütles, et poiss võttis teda vägisi.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "to take, receive or obtain (to transfer to one's own use, ownership or possession).",
   "sources": [
    {
     "title": "Wiktionary: võtma (Estonian)",
     "url": "https://en.wiktionary.org/wiki/v%C3%B5tma#Estonian",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  }

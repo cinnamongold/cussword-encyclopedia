@@ -10,14 +10,14 @@ The `main` branch holds the source.
 ## Current corpus
 
 <!-- stats:start -->
-- **30100 entries** in **98 languages** and **28 language families**
-- **224 filter values** across **13 filter fields**
-- **30371 sources**
-- **202 documented**, **29898 limited**, **0 folklore**
-- **1593 slur entries**, each with a target and harm note
-- **21 archaic entries**
-- **29909 entries** with at least one "Some information unavailable" field
-- **30100 entries rated**: **29898 estimated** and **202 from cited sources**
+- **32100 entries** in **194 languages** and **30 language families**
+- **331 filter values** across **13 filter fields**
+- **32371 sources**
+- **202 documented**, **31898 limited**, **0 folklore**
+- **1652 slur entries**, each with a target and harm note
+- **545 archaic entries**
+- **31023 entries** with at least one "Some information unavailable" field
+- **32100 entries rated**: **31898 estimated** and **202 from cited sources**
 <!-- stats:end -->
 
 Counts come from the data. Run `npm run check` to print them without building.
@@ -43,7 +43,7 @@ Six smaller scales cover entries that don't work like an ordinary word:
 - **Gesture scale** for gesture names.
 - **Japanese scale**, tied to Japanese speech and broadcast standards.
 
-The scale name sits beside the rating on each word page. Of the 30,100 entries, 202 ratings come from cited sources and 29,898 are marked **Estimated**. Bulk estimates come from Wiktionary's tags, and each entry says so in its strength note.
+The scale name sits beside the rating on each word page. Of the 32,100 entries, 202 ratings come from cited sources and 31,898 are marked **Estimated**. Bulk estimates come from every signal the cited Wiktionary entry gives, including sense labels and wording, regions, part of speech, sense count and examples. Each entry names the signals in its strength note.
 
 ### Evidence labels
 
@@ -85,7 +85,7 @@ Reviewed entries live in `data/entries.json`. Bulk entries live in `data/lexicon
 3. Fill every field. Cite at least one working source URL. Use `Some information unavailable` when a fact is missing and never invent a word, meaning, date, etymology or count.
 4. Run `npm run check`, then `npm run build`.
 
-For bulk additions, edit `data/languages.json` (language list or tags) and run `npm run expand`. The script reads cached Kaikki pages from `.cache/kaikki/` unless you pass `--refresh`, then writes the lexicon files. Reviewed entries win: the expand script skips a bulk headword when the same language and headword exist in `data/entries.json`.
+For bulk additions, edit `data/languages.json` (language list or tags) and run `npm run expand`. The script reads cached Kaikki pages from `.cache/kaikki/` unless you pass `--refresh`, then writes the lexicon files. Reviewed entries win: the expand script skips a bulk headword when the same language and headword exist in `data/entries.json`. Next, `node scripts/fetch-kaikki.js` caches the cited Kaikki JSONL pages and `node scripts/enrich.js` rebuilds estimates, dates, regions, examples, etymologies and slur target notes from those pages.
 
 ```bash
 node scripts/expand.js --only=en,fr

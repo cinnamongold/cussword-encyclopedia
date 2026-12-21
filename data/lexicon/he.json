@@ -1,5 +1,56 @@
 [
  {
+  "id": "he-c1055d01f4",
+  "headword": "אבר",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "penis.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"literary\" and \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "מָה אֵבֶר מִן הַחַי אָסוּר, אַף דָּם מִן הַחַי אָסוּר.",
+  "example_romanization": "",
+  "example_translation": "limb, organ.",
+  "sources": [
+   {
+    "title": "Wiktionary: אבר (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%90%D7%91%D7%A8#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "he-4a9928ade2",
   "headword": "אג׳נדה",
   "romanization": "Some information unavailable",
@@ -18,12 +69,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from English agenda.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -32,19 +83,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "ברור שיש לו אג׳נדה.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "An agenda: a purpose or goal that a person or group is pushing for.",
   "sources": [
    {
     "title": "Wiktionary: אג׳נדה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%90%D7%92%D7%B3%D7%A0%D7%93%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -60,20 +111,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "High medieval (1100–1400)",
+  "period": "1140 (quoted example)",
   "literal": "the Roman Empire.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a proper noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from אָדֹם (“red”), see Genesis 25:30.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1140.",
   "pos": [
    "Proper noun"
   ],
@@ -81,19 +132,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "אַחַר כָּךְ אָמַר הַכּוּזָרִי בְלִבּוֹ, אֶשְׁאַל אֱדוֹם וְיִשְׁמָעִאל, כִּי אֶחָד מִשְּׁנֵי הַמַּעֲשִׂים הוּא הַנִּרְצֶה מֵאֵין סָפֵק.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Christendom, the Christians.",
   "sources": [
    {
     "title": "Wiktionary: אדום (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%90%D7%93%D7%95%D7%9D#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -116,12 +167,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"colloquial\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from South Levantine Arabic أهبل (ʔahbal, “fool, idiot”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -130,19 +181,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "יא אהבל!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "fool, idiot, moron.",
   "sources": [
    {
     "title": "Wiktionary: אהבל (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%90%D7%94%D7%91%D7%9C#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -158,20 +209,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2024 (quoted example)",
   "literal": "A follower of an ideology or movement that glorifies death, violence and self-sacrifice, chiefly used of adherents of Religious Zionism.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2024.",
   "pos": [
    "Noun"
   ],
@@ -179,19 +230,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "כך משה רדמן, מועמד במפלגת הדמוקרטים, שצייץ שהאם היא ”חלאה“, ”אוכלת מוות במלוא מובן המילה“,",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "A follower of an ideology or movement that glorifies death, violence and self-sacrifice, chiefly used of adherents of Religious Zionism.",
   "sources": [
    {
     "title": "Wiktionary: אוכל מוות (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%90%D7%95%D7%9B%D7%9C_%D7%9E%D7%95%D7%95%D7%AA#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -214,12 +265,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this adverb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an adverb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Arabic أَخُو شَرْمُوطَة (ʔaḵū šarmūṭa, literally “brother of a whore”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Adverb"
@@ -228,7 +279,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -240,7 +291,57 @@
    {
     "title": "Wiktionary: אחושרמוטה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%90%D7%97%D7%95%D7%A9%D7%A8%D7%9E%D7%95%D7%98%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-70b0fba098",
+  "headword": "אימא׳לה",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2025 (quoted example)",
+  "literal": "used as an intensifier: extremely, like hell.",
+  "types": [
+   "Oath",
+   "Offensive"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as an adverb.",
+  "etymology": "The word comes from אימא / אִמָּא (íma, “mom”) and ־לֶה (-le, a suffix from Yiddish forming diminutive or affectionate forms of nouns or names), with the ׳ (geresh) usually added to indicate a foreign suffix.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
+  "pos": [
+   "Adverb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "כבר השקעתם כל כך הרבה בפרסומת, למה לא אמרתם שזה מגיע גם מתחת לגיל 50, שזה מתפרץ גם בפנים ושזה כואב אמאלה“.",
+  "example_romanization": "",
+  "example_translation": "Used as an intensifier: extremely, like hell.",
+  "sources": [
+   {
+    "title": "Wiktionary: אימא׳לה (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%90%D7%99%D7%9E%D7%90%D7%B3%D7%9C%D7%94#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -263,12 +364,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from אָכַל (akhál, “to eat”) and חָרָא (khará or khára, “shit”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
@@ -277,7 +378,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -289,7 +390,108 @@
    {
     "title": "Wiktionary: אכל חרא (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%90%D7%9B%D7%9C_%D7%97%D7%A8%D7%90#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-f1141ac6c6",
+  "headword": "בולבול",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "penis.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: בולבול (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%91%D7%95%D7%9C%D7%91%D7%95%D7%9C#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-7b2fdefa53",
+  "headword": "בוקר טוב אליהו",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "no kidding, you don't say, no shit sherlock.",
+  "types": [
+   "Scatological",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a phrase.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Phrase"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: בוקר טוב אליהו (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%91%D7%95%D7%A7%D7%A8_%D7%98%D7%95%D7%91_%D7%90%D7%9C%D7%99%D7%94%D7%95#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -312,7 +514,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -326,19 +528,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "יש לו ביצים גדולות שהוא אוהב להראות לכולם.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "testicles (either referring to anatomy or bravery); having balls, courage, cojones.",
   "sources": [
    {
     "title": "Wiktionary: ביצים (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%91%D7%99%D7%A6%D7%99%D7%9D#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -361,7 +563,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -375,7 +577,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -387,7 +589,7 @@
    {
     "title": "Wiktionary: בלסטין (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%91%D7%9C%D7%A1%D7%98%D7%99%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -411,7 +613,7 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records 3 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
@@ -425,7 +627,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -437,7 +639,7 @@
    {
     "title": "Wiktionary: בן זונה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%91%D7%9F_%D7%96%D7%95%D7%A0%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -459,13 +661,13 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 1,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is a play on Ashkenazic expression of the word דתי.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -474,7 +676,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -486,7 +688,7 @@
    {
     "title": "Wiktionary: דוס (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%93%D7%95%D7%A1#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -509,7 +711,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -523,7 +725,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -535,7 +737,7 @@
    {
     "title": "Wiktionary: דוסי (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%93%D7%95%D7%A1%D7%99#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -558,7 +760,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -572,7 +774,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -584,7 +786,7 @@
    {
     "title": "Wiktionary: דפק (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%93%D7%A4%D7%A7#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -607,12 +809,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from German Defekt.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -621,7 +823,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -633,7 +835,57 @@
    {
     "title": "Wiktionary: דפקט (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%93%D7%A4%D7%A7%D7%98#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-e469d7e344",
+  "headword": "הומואיות",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "gayness, homosexuality.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from הוֹמוֹ (hómo) and ־ִיּוּת (-iyút).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: הומואיות (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%94%D7%95%D7%9E%D7%95%D7%90%D7%99%D7%95%D7%AA#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -656,7 +908,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -670,7 +922,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -682,7 +934,7 @@
    {
     "title": "Wiktionary: הזדיין (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%94%D7%96%D7%93%D7%99%D7%99%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -698,20 +950,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2025 (quoted example)",
   "literal": "to mansplain (to explain (something) condescendingly (to a female listener), especially to explain something the listener already knows, presuming that she has an inferior understanding of it merely because she is female).",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
-  "strength_system": "standard",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"informal\" for this verb, and records one sense, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word is a blend of הִסְבִּיר (hisbír, “to explain”) and גֶּבֶר (géver, “man”), calque of English mansplain.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
   "pos": [
    "Verb"
   ],
@@ -719,19 +971,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "אֲנִי בָּאוֹטוֹבּוּס וְיֵשׁ פֹּה זוּג וְהוּא מַסְגְּבִיר לָהּ עַל זֶה שֶׁלְּהַשְׁקִיעַ זֶה מַדְפֶּסֶת כֶּסֶף אֵינְסוֹפִית וַאֲנִי עוֹד שְׁנִיָּה מַתְחִיל לִצְחֹק פֹּה בַּפַּרְצוּף שֶׁלּוֹ",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "to mansplain (to explain (something) condescendingly (to a female listener), especially to explain something the listener already knows, presuming that she has an inferior understanding of it merely because she is....",
   "sources": [
    {
     "title": "Wiktionary: הסגביר (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%94%D7%A1%D7%92%D7%91%D7%99%D7%A8#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -754,12 +1006,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"dated\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Yiddish וואָס, וואָס? (vos, vos?, “what, what?”), which is pronounced as vus, vus in the Poylish dialect of Yiddish that many Israeli ultraorthodox speak.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -768,7 +1020,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -780,7 +1032,7 @@
    {
     "title": "Wiktionary: ווסווסים (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%95%D7%95%D7%A1%D7%95%D7%95%D7%A1%D7%99%D7%9D#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -803,12 +1055,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Yiddish זשאַרגאָן (zhargon), from Russian жаргон (žargon), from French jargon.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -817,7 +1069,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -829,7 +1081,7 @@
    {
     "title": "Wiktionary: ז׳רגון (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%96%D7%B3%D7%A8%D7%92%D7%95%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -853,12 +1105,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Arabic زُبِّي (zubbī, “no way”, literally “my cock”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Interjection"
@@ -867,7 +1119,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -879,7 +1131,7 @@
    {
     "title": "Wiktionary: זובי (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%96%D7%95%D7%91%D7%99#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -903,12 +1155,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Arabic زِبِّي (zibbī), a dialectal variant of Arabic زُبِّي (zubbī, “no way”, literally “my cock”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Interjection"
@@ -917,19 +1169,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "זִבִּי אֲנִי אֶתֵּן לוֹ אֶת הָרֶכֶב שֶׁלִּי!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "no way, no chance, my ass, like hell.",
   "sources": [
    {
     "title": "Wiktionary: זיבי (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%96%D7%99%D7%91%D7%99#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -952,7 +1204,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -966,7 +1218,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -978,7 +1230,7 @@
    {
     "title": "Wiktionary: זיון (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%96%D7%99%D7%95%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1001,7 +1253,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1015,7 +1267,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1027,7 +1279,7 @@
    {
     "title": "Wiktionary: זיין (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%96%D7%99%D7%99%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1051,7 +1303,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1066,7 +1318,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1078,7 +1330,7 @@
    {
     "title": "Wiktionary: זין (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%96%D7%99%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1102,12 +1354,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is a calque of Arabic زُبِّي (zubbī, “no way”, literally “my cock”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Interjection"
@@ -1116,19 +1368,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "זַיִן שֶׁלִּי אֲנִי נוֹתֵן לְזֶה לִקְרוֹת!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "no way, no chance, my ass, like hell.",
   "sources": [
    {
     "title": "Wiktionary: זין שלי (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%96%D7%99%D7%9F_%D7%A9%D7%9C%D7%99#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1151,7 +1403,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1165,19 +1417,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "הוא רוצה למצוץ לי את הזרג.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "dick, cock.",
   "sources": [
    {
     "title": "Wiktionary: זרג (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%96%D7%A8%D7%92#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1200,7 +1452,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1214,7 +1466,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1226,7 +1478,7 @@
    {
     "title": "Wiktionary: חור תחת (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%97%D7%95%D7%A8_%D7%AA%D7%97%D7%AA#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1242,20 +1494,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2004",
   "literal": "The Hamas administration of Gaza.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "first_attested": "Wiktionary dates the first recorded use to 2004.",
   "pos": [
    "Proper noun"
   ],
@@ -1263,7 +1515,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1275,7 +1527,7 @@
    {
     "title": "Wiktionary: חמאסטן (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%97%D7%9E%D7%90%D7%A1%D7%98%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1291,20 +1543,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2023 (quoted example)",
   "literal": "Hamasnik (a Hamas member or supporter).",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from חַמַאס (khamás) and ־נִיק (-nik).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2023.",
   "pos": [
    "Noun"
   ],
@@ -1312,19 +1564,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "עינת כמובן לא עונה להם, ואפילו דיווחה על כך למשטרה אבל ההודעות לא מפסיקות: ״יש לי מיליון שיחות שלא נענו ממספרים של חמאסניקים״.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Hamasnik (a Hamas member or supporter).",
   "sources": [
    {
     "title": "Wiktionary: חמאסניק (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%97%D7%9E%D7%90%D7%A1%D7%A0%D7%99%D7%A7#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1347,12 +1599,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from South Levantine Arabic حمار (ḥmār, “donkey, idiot, dumbass, jackass”), which is from Arabic حِمَار (ḥimār, “donkey”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1361,19 +1613,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "וַואי, אָחִי, יָצָאתָ חְמָאר!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "idiot, dumbass, jackass, fool.",
   "sources": [
    {
     "title": "Wiktionary: חמאר (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%97%D7%9E%D7%90%D7%A8#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1396,7 +1648,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1410,19 +1662,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "מוזרות לי שפות אירופיות ואיני בבחינת \"חמור נושא ספרים\", כמו שאומר בעל \"חובת הלבבות\"? לא, לא אצדק. מסביב לנקודה on The Ben Yehuda project",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "One with access to great knowledge, or who has such knowledge, but does not make use of it.",
   "sources": [
    {
     "title": "Wiktionary: חמור נושא ספרים (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%97%D7%9E%D7%95%D7%A8_%D7%A0%D7%95%D7%A9%D7%90_%D7%A1%D7%A4%D7%A8%D7%99%D7%9D#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1445,12 +1697,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-West Semitic *ḫarʔ- of same denotation.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1459,19 +1711,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "וַיֹּאמֶר אֲלֵיהֶם רַבשָׁקֵה הַעַל אֲדֹנֶיךָ וְאֵלֶיךָ שְׁלָחַנִי אֲדֹנִי לְדַבֵּר אֶת הַדְּבָרִים הָאֵלֶּה הֲלֹא עַל הָאֲנָשִׁים הַיֹּשְׁבִים עַל הַחֹמָה לֶאֱכֹל אֶת חריהם וְלִשְׁתּוֹת אֶת שיניהם עִמָּכֶם",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "crap, shit.",
   "sources": [
    {
     "title": "Wiktionary: חרא (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%97%D7%A8%D7%90#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1487,20 +1739,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Post-war 20th century (1945–2000)",
+  "period": "1986 (quoted example)",
   "literal": "to shit, to defecate; to not give a shit.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word is a back-formation from חֶרְבּוֹן (kherbón, “failure, disaster”), which is a phono-semantic matching of Arabic خَرْبَان (ḵarbān, “broken, damaged, spoiled”), and a doublet of חֻרְבָּן /חורבן (khurbán.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1986.",
   "pos": [
    "Verb"
   ],
@@ -1508,19 +1760,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "הוּא מְחַרְבֵּן עָלָיו.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "to not give a shit.",
   "sources": [
    {
     "title": "Wiktionary: חרבן (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%97%D7%A8%D7%91%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1543,7 +1795,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -1558,7 +1810,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1570,7 +1822,158 @@
    {
     "title": "Wiktionary: חרמן (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%97%D7%A8%D7%9E%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-82162f305d",
+  "headword": "חתיכת",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hell of a.",
+  "types": [
+   "Oath",
+   "Offensive"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: חתיכת (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%97%D7%AA%D7%99%D7%9B%D7%AA#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-3f6a4a79a2",
+  "headword": "טוסיק",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2007 (quoted example)",
+  "literal": "booty, butt, buttocks (chiefly in speech by or with children).",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from Yiddish טוסיק (tusik), from תּחת (tokhes, “butt”) and ־יק (-ik, diminutive suffix), the first part from Hebrew תַּחַת (tákhat, “bottom, underside”).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2007.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "הַיּוֹם אֲנִי מַרְאָה אֶת־הַטּוּסִיק בַּבְּרֵיכָה",
+  "example_romanization": "",
+  "example_translation": "booty, butt, buttocks (chiefly in speech by or with children).",
+  "sources": [
+   {
+    "title": "Wiktionary: טוסיק (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%98%D7%95%D7%A1%D7%99%D7%A7#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-c44006af2b",
+  "headword": "טחן",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to have sex.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from Proto-Semitic *ṭaḥan-.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "תִּטְחַן לְאַחֵר אִשְׁתִּי; וְעָלֶיהָ יִכְרְעוּן אֲחֵרִין.",
+  "example_romanization": "",
+  "example_translation": "to have sex.",
+  "sources": [
+   {
+    "title": "Wiktionary: טחן (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%98%D7%97%D7%9F#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1593,7 +1996,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1607,7 +2010,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1619,7 +2022,7 @@
    {
     "title": "Wiktionary: טיטוס הרשע (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%98%D7%99%D7%98%D7%95%D7%A1_%D7%94%D7%A8%D7%A9%D7%A2#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1642,10 +2045,60 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Romanian tembel (“lazy, stupid”), derived from Ottoman Turkish تنبل (tembel, “lazy, sluggish”), from Classical Persian تَنْبَل (tanbal).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "כמה טמבלים יש לכם?",
+  "example_romanization": "",
+  "example_translation": "Someone with low intelligence; an idiot.",
+  "sources": [
+   {
+    "title": "Wiktionary: טמבל (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%98%D7%9E%D7%91%D7%9C#Hebrew",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-db39443ca5",
+  "headword": "טמטום",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "stupidity.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1656,7 +2109,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1666,9 +2119,9 @@
   "example_translation": "Some information unavailable",
   "sources": [
    {
-    "title": "Wiktionary: טמבל (Hebrew)",
-    "url": "https://en.wiktionary.org/wiki/%D7%98%D7%9E%D7%91%D7%9C#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "title": "Wiktionary: טמטום (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%98%D7%9E%D7%98%D7%95%D7%9D#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1691,12 +2144,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from יָדִיד (yadíd, “friend”), except spelled with the letter זַיִן (zayin, “dick, cock”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1705,7 +2158,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1717,7 +2170,7 @@
    {
     "title": "Wiktionary: יזיז (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%99%D7%96%D7%99%D7%96#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1740,12 +2193,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Proto-Semitic *walad-.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1754,19 +2207,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "כמה ילדים יש לכם?",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "a son (a person's (male) offspring or occasionally, kin [see usage note regarding the plural]).",
   "sources": [
    {
     "title": "Wiktionary: ילד (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%99%D7%9C%D7%93#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1782,21 +2235,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2009 (quoted example)",
   "literal": "To give fellatio or cunnilingus with ל־ (l') ‘on’; To emigrate from Israel, or (humorous) from another country.",
   "types": [
    "Vulgar",
    "Derogatory"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"colloquial\" for this verb, and records 6 senses and an example of use. One sense is stronger, and Wiktionary labels it \"vulgar\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a verb.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Proto-Semitic *warad-.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
   "pos": [
    "Verb"
   ],
@@ -1804,19 +2257,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "יורד גשם.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "To go down, descend.",
   "sources": [
    {
     "title": "Wiktionary: ירד (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%99%D7%A8%D7%93#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1839,7 +2292,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1853,7 +2306,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1865,7 +2318,7 @@
    {
     "title": "Wiktionary: ירידה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%99%D7%A8%D7%99%D7%93%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1888,7 +2341,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -1902,7 +2355,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1914,7 +2367,7 @@
    {
     "title": "Wiktionary: יש״ו (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%99%D7%A9%D7%B4%D7%95#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1937,12 +2390,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Arabic كُسّ (kuss), from Classical Persian کُس (kus, “cunt”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -1951,7 +2404,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1963,7 +2416,7 @@
    {
     "title": "Wiktionary: כוס (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9B%D7%95%D7%A1#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1987,12 +2440,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as an interjection.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from South Levantine Arabic كس إمك (kuss immak, literally “your mother's pussy”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Interjection"
@@ -2001,7 +2454,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2013,7 +2466,7 @@
    {
     "title": "Wiktionary: כוס אמכ (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9B%D7%95%D7%A1_%D7%90%D7%9E%D7%9B#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2036,12 +2489,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from כּוּס (kus, “pussy, vagina”) and ־ית (-it).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2050,19 +2503,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "הֲרָמַת כּוֹסִית",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "A shot glass, a cup, a glass especially small.",
   "sources": [
    {
     "title": "Wiktionary: כוסית (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9B%D7%95%D7%A1%D7%99%D7%AA#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2078,20 +2531,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2009 (quoted example)",
   "literal": "negro, Black: of or roughly resembling black people; negro, a (male) black person.",
   "types": [
    "Slur"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" and \"dated\" for this noun and adjective, and records 4 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word a slur.",
   "grammar": "Works as a noun and an adjective.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from כּוּשׁ (Kush) and ־ִי (-í).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
   "pos": [
    "Noun",
    "Adjective"
@@ -2100,19 +2553,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
   "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: negro, Black: of or roughly resembling black people. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "שָׁם רָאִיתִי כּוּשִׁי קָטָן \\ וְהוּא לוֹבֵשׁ כּוֹבַע לָבָן \\ וְהוּא יִהְיֶה לְרוּתִי חָתָן!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "negro, a (male) black person.",
   "sources": [
    {
     "title": "Wiktionary: כושי (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9B%D7%95%D7%A9%D7%99#Hebrew",
-    "note": "Wiktionary entry. Tagged \"slur\"."
+    "note": "Wiktionary entry. Tagged \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2136,13 +2589,13 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 5,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records 2 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from כּוּת (kut, kūṯ) and ־ִי (-ī).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2151,19 +2604,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Samaritan. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Samaritans. Its first definition is: Samaritan. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "וְאֵין עוֹנִין אָמֵן אַחַר הַכּוּתִי הַמְבָרֵךְ, עַד שֶׁיִּשְׁמַע כָּל הַבְּרָכָה",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Samaritan.",
   "sources": [
    {
     "title": "Wiktionary: כותי (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9B%D7%95%D7%AA%D7%99#Hebrew",
-    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2186,12 +2639,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is inherited from Proto-Semitic *kalb-.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2200,19 +2653,70 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "כִּי סְבָבוּנִי כְּלָבִים",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "dog (the species Canis familiaris (sometimes designated Canis lupus familiaris), domesticated for thousands of years and of highly variable appearance because of human breeding).",
   "sources": [
    {
     "title": "Wiktionary: כלב (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9B%D7%9C%D7%91#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-1d955e4746",
+  "headword": "כסת״ח",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2012 (quoted example)",
+  "literal": "syllabic abbreviation of כיסוי תחת \\ כִּסּוּי תַּחַת (kisúi tákhat, literally “butt covering”), a preparation of excuses, usually for legal reasons, covering of one's ass.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2012.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "כולם מדברים לפרוטוקולים, שולחים אחד לשני מכתבי כסת״ח, מטפחים את תרבות הראש הקטן.",
+  "example_romanization": "",
+  "example_translation": "syllabic abbreviation of כיסוי תחת \\ כִּסּוּי תַּחַת (kisúi tákhat, literally “butt covering”), a preparation of excuses, usually for legal reasons, covering of one's ass.",
+  "sources": [
+   {
+    "title": "Wiktionary: כסת״ח (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%9B%D7%A1%D7%AA%D7%B4%D7%97#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2228,21 +2732,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "19th century (1800–1900)",
+  "period": "1858",
   "literal": "go to hell, get lost.",
   "types": [
    "Interjection",
    "Derogatory"
   ],
-  "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "first_attested": "Wiktionary dates the first recorded use to 1858.",
   "pos": [
    "Interjection"
   ],
@@ -2250,7 +2754,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2262,7 +2766,7 @@
    {
     "title": "Wiktionary: לך לעזאזל (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9C%D7%9A_%D7%9C%D7%A2%D7%96%D7%90%D7%96%D7%9C#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2285,7 +2789,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2299,7 +2803,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2311,7 +2815,7 @@
    {
     "title": "Wiktionary: לך תזדיין (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9C%D7%9A_%D7%AA%D7%96%D7%93%D7%99%D7%99%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2327,17 +2831,67 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Early 20th century (1900–1945)",
+  "period": "1907 (quoted example)",
   "literal": "consummate, inveterate, or out-and-out (with nouns denoting a disreputable role or negative trait).",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word comes from דִּיפְּלוֹמָה (diplóma, “a diploma”), as the participle of the uncommon denominal verb דופלם / דֻּפְלַם (duflám, “to be awarded a diploma”, verb).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1907.",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "צריך לראות בעיניים מה קורה ולא להאמין לפרס, שהוא שקרן מדופלם.",
+  "example_romanization": "",
+  "example_translation": "consummate, inveterate, or out-and-out (with nouns denoting a disreputable role or negative trait).",
+  "sources": [
+   {
+    "title": "Wiktionary: מדופלם (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%9E%D7%93%D7%95%D7%A4%D7%9C%D7%9D#Hebrew",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-328c5cec56",
+  "headword": "מטמטם",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "dumb, stupid, foolish, idiotic.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2348,7 +2902,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2358,9 +2912,9 @@
   "example_translation": "Some information unavailable",
   "sources": [
    {
-    "title": "Wiktionary: מדופלם (Hebrew)",
-    "url": "https://en.wiktionary.org/wiki/%D7%9E%D7%93%D7%95%D7%A4%D7%9C%D7%9D#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "title": "Wiktionary: מטמטם (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%9E%D7%98%D7%9E%D7%98%D7%9D#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2383,7 +2937,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2397,7 +2951,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2409,7 +2963,7 @@
    {
     "title": "Wiktionary: מציצה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%9E%D7%A6%D7%99%D7%A6%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2425,20 +2979,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2018 (quoted example)",
   "literal": "bastard (despised person).",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
   "pos": [
    "Noun"
   ],
@@ -2446,19 +3000,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "שרידן אומנם חזר לכתוב את ״סיקאריו: הנקמה״, אבל את וילנוב החליף הבמאי האיטלקי סטפאנו סולימה, שהתפרסם בעיקר בזכות עבודתו ל״גומורה״ הטלוויזיונית, וסרט משובח שביים במולדתו בשנת 2012, ״כל השוטרים הם נבלות״.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "bastard (despised person).",
   "sources": [
    {
     "title": "Wiktionary: נבלה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A0%D7%91%D7%9C%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2481,12 +3035,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word probably comes from Aramaic [Term?], saphel of מרט with partial reduplication.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2495,7 +3049,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2507,7 +3061,7 @@
    {
     "title": "Wiktionary: סמרטוט (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A1%D7%9E%D7%A8%D7%98%D7%95%D7%98#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2530,12 +3084,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" and \"literary\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Ancient Greek στρατιώτης (stratiṓtēs).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2544,7 +3098,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2556,7 +3110,57 @@
    {
     "title": "Wiktionary: סרדיוט (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A1%D7%A8%D7%93%D7%99%D7%95%D7%98#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-f070d7bd2f",
+  "headword": "סתום",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Early 20th century (1900–1945)",
+  "period": "1925 (quoted example)",
+  "literal": "stupid, dumb.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the colloquial label.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1925.",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "פְּגִישָׁה, חֲצִי פְּגִישָׁה, מַבָּט אֶחָד מָהִיר, \\ קִטְעֵי נִיבִים סְתוּמִים – זֶה דַי... A meeting, half a meeting, one quick glance, / parts of unclear phrases – and that's enough...",
+  "example_romanization": "",
+  "example_translation": "vague, unclear, ambiguous.",
+  "sources": [
+   {
+    "title": "Wiktionary: סתום (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A1%D7%AA%D7%95%D7%9D#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2579,7 +3183,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -2593,7 +3197,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2605,7 +3209,7 @@
    {
     "title": "Wiktionary: סתם (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A1%D7%AA%D7%9D#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2628,7 +3232,7 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression offensive, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -2642,7 +3246,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2654,7 +3258,7 @@
    {
     "title": "Wiktionary: עבודה שחורה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%A9%D7%97%D7%95%D7%A8%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2678,7 +3282,7 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slur\" for this noun, and records one sense, an example of use, a slur tag and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
@@ -2692,19 +3296,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
   "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: The gospel, Christian scripture. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "שְׁפִילִית לְסֵיפֵיהּ דַּעֲווֹן גִּלְיוֹן, וּכְתִיב בֵּיהּ: אֲנָא לָא לְמִיפְחַת מִן אוֹרָיְיתָא דְּמֹשֶׁה אֲתֵיתִי וְלָא לְאוֹסֹפֵי עַל אוֹרָיְיתָא דְמֹשֶׁה אֲתֵיתִי",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "The gospel, Christian scripture.",
   "sources": [
    {
     "title": "Wiktionary: עוון גיליון (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A2%D7%95%D7%95%D7%9F_%D7%92%D7%99%D7%9C%D7%99%D7%95%D7%9F#Hebrew",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2727,7 +3331,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -2741,19 +3345,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "לַעֲלוּקָה שְׁתֵּי בָנוֹת הַב הַב",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "leech.",
   "sources": [
    {
     "title": "Wiktionary: עלוקה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A2%D7%9C%D7%95%D7%A7%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2776,12 +3380,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from עֵרֶב (érev, “crowd, rabble”) and רַב (rav, “many”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2790,7 +3394,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2802,7 +3406,7 @@
    {
     "title": "Wiktionary: ערב רב (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A2%D7%A8%D7%91_%D7%A8%D7%91#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2826,12 +3430,12 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Arabic عَرْص (ʕarṣ, “pimp”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -2840,9 +3444,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a loud, low-class, uncultured young man, particularly if Sephardic. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a loud, low-class, uncultured young man. Its first definition is: a loud, low-class, uncultured young man, particularly if Sephardic; chav, douchebag. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -2852,7 +3456,57 @@
    {
     "title": "Wiktionary: ערס (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A2%D7%A8%D7%A1#Hebrew",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-be463e029c",
+  "headword": "עשה",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to do (to have sex with).",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "קָטֹנְתִּי מִכֹּל הַחֲסָדִים וּמִכָּל־הָאֱמֶת אֲשֶׁר עָשִׂיתָ אֶת־עַבְדֶּךָ",
+  "example_romanization": "",
+  "example_translation": "To do (to perform an action, to accomplish a thing).",
+  "sources": [
+   {
+    "title": "Wiktionary: עשה (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A2%D7%A9%D7%94#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2868,20 +3522,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2006 (quoted example)",
   "literal": "Mistake, flaw, defect, a fuckup.",
   "types": [
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2006.",
   "pos": [
    "Noun"
   ],
@@ -2889,19 +3543,69 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "מאיפה המחדל הזה שלא נתנו תגובה הולמת לעתירה ובג״צ החליט לקיים דיון ולעסוק באוכל של האסירים הביטחוניים? זה הפאק בכל הסיפור הזה.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Mistake, flaw, defect, a fuckup.",
   "sources": [
    {
     "title": "Wiktionary: פאק (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A4%D7%90%D7%A7#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-0e5e4738ff",
+  "headword": "פראייר",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2003 (quoted example)",
+  "literal": "a sucker, patsy, or pushover; an unsavvy one who accedes to all requests, plays fair, and is easily taken advantage of.",
+  "types": [
+   "Insult",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Odessa Yiddish פֿרײַער (frayer, “dupe, someone who is easily swindled”), itself from German Freier (“john, someone who buys sex”).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2003.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "(ונעשה מילואים) נשלם המיסים (ונעמוד בפקקים) אותנו לא דופקים (אנחנו בטח, בטח, בטח לא) אנחנו בטח לא פראיירים",
+  "example_romanization": "",
+  "example_translation": "A sucker, patsy, or pushover; an unsavvy one who accedes to all requests, plays fair, and is easily taken advantage of.",
+  "sources": [
+   {
+    "title": "Wiktionary: פראייר (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A4%D7%A8%D7%90%D7%99%D7%99%D7%A8#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2925,7 +3629,7 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
@@ -2939,9 +3643,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: An extroverted and unintelligent woman who is flamboyant in dress and behaviour, usually Sephardic. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets an extroverted and unintelligent woman who is flamboyant in dress and behaviour. Its first definition is: An extroverted and unintelligent woman who is flamboyant in dress and behaviour, usually Sephardic; bimbo, hoochie. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -2951,7 +3655,7 @@
    {
     "title": "Wiktionary: פרחה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A4%D7%A8%D7%97%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2974,7 +3678,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -2988,7 +3692,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3000,7 +3704,7 @@
    {
     "title": "Wiktionary: פרחח (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A4%D7%A8%D7%97%D7%97#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3016,21 +3720,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2025 (quoted example)",
   "literal": "bimbo, hoochie, chick (a woman with a striking appearance, predominantly of Mizrahi origin, who lacks intelligence, uses a limited vocabulary, or acts in a flamboyant or mean way).",
   "types": [
    "Slur",
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records one sense, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and a slur.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
-  "first_attested": "Some information unavailable",
+  "etymology": "The word comes from Judeo-Iraqi Arabic צ׳חלה (čāḥla), which is a pet form of the given name רָחֵל (rakhél).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
   "pos": [
    "Noun"
   ],
@@ -3038,19 +3742,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
   "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: bimbo, hoochie, chick (a woman with a striking appearance, predominantly of Mizrahi origin, who lacks intelligence, uses a limited vocabulary, or acts in a flamboyant or mean way). The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "מִתְגַּעְגֵּעַ לַתְּקוּפָה שֶׁהַדָּבָר הֲכִי מַסְעִיר בַּמְּדִינָה הָיָה שֶׁאֵיזוֹ צַ׳חְלָה עָלְתָה עַל בָּמָה עִם שִׂמְלַת כַּלָּה חוֹשְׂפָנִית וְצָעֲקָה אֵיזוֹ שָׁוָה אֲנִי.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "bimbo, hoochie, chick (a woman with a striking appearance, predominantly of Mizrahi origin, who lacks intelligence, uses a limited vocabulary, or acts in a flamboyant or mean way).",
   "sources": [
    {
     "title": "Wiktionary: צ׳חלה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A6%D7%B3%D7%97%D7%9C%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3073,12 +3777,12 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Yiddish ציצע (tsitse) or German Zitze, from Proto-Germanic *titt- (“teat; nipple; breast”).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -3087,7 +3791,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3099,7 +3803,7 @@
    {
     "title": "Wiktionary: ציצי (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A6%D7%99%D7%A6%D7%99#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3122,12 +3826,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from French coccinelle (“ladybug”), the stage name of a famous French singer and transgender woman Jacqueline Charlotte Dufresnoy, who visited Israel circa the 1960s.",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -3136,7 +3840,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3148,7 +3852,57 @@
    {
     "title": "Wiktionary: קוקסינל (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A7%D7%95%D7%A7%D7%A1%D7%99%D7%A0%D7%9C#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-551c4dd2d6",
+  "headword": "קקי",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "poo, poop, feces, number two.",
+  "types": [
+   "Scatological",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: קקי (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A7%D7%A7%D7%99#Hebrew",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3161,17 +3915,17 @@
   "family": "Afro-Asiatic",
   "branch": "Semitic",
   "regions": [
-   "Not recorded"
+   "Middle East & North Africa"
   ],
-  "area": "Some information unavailable",
+  "area": "Wiktionary labels this use as Israel.",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "of or pertaining to any of the former U.S.S.R. countries; a (male) Jew with a background in any of the former U.S.S.R. countries.",
   "types": [
    "Offensive"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"possibly offensive\" and \"dated\" for this noun and adjective, and records 4 senses and Israel usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word offensive.",
@@ -3186,7 +3940,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3198,7 +3952,7 @@
    {
     "title": "Wiktionary: רוסי (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A8%D7%95%D7%A1%D7%99#Hebrew",
-    "note": "Wiktionary entry. Tagged \"offensive\"."
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3221,7 +3975,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -3235,19 +3989,19 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "אִשָּׁה תְאָרֵשׂ וְאִישׁ אַחֵר יִשְׁגָּלֶנָּה [יִשְׁכָּבֶנָּה] בַּיִת תִּבְנֶה וְלֹא־תֵשֵׁב בּוֹ כֶּרֶם תִּטַּע וְלֹא תְחַלְּלֶנּוּ׃",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "to violate, lie with (literally, “ejaculate in, inseminate”).",
   "sources": [
    {
     "title": "Wiktionary: שגל (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A9%D7%92%D7%9C#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3270,12 +4024,12 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word comes from Yiddish שטינקער (shtinker).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -3284,7 +4038,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3296,7 +4050,156 @@
    {
     "title": "Wiktionary: שטינקר (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A9%D7%98%D7%99%D7%A0%D7%A7%D7%A8#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-c544d74e49",
+  "headword": "שכונה",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "vulgar or unprofessional behavior.",
+  "types": [
+   "Offensive"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "2002, אלון אולארצ׳יק (Alon Oleartchik), בא לשכונה בחור חדש קולי נאלם ליבי נרגש, בא לשכונה בחור חדש",
+  "example_romanization": "",
+  "example_translation": "A neighborhood: a residential area, a group of homes in geographic proximity.",
+  "sources": [
+   {
+    "title": "Wiktionary: שכונה (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A9%D7%9B%D7%95%D7%A0%D7%94#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-07c09f8dc7",
+  "headword": "שם פס",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to ignore, not care; to not give a fuck.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the informal label.",
+  "grammar": "Works as a phrase.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Phrase"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "היא שמה פס על כולם.",
+  "example_romanization": "",
+  "example_translation": "to ignore, not care; to not give a fuck.",
+  "sources": [
+   {
+    "title": "Wiktionary: שם פס (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A9%D7%9D_%D7%A4%D7%A1#Hebrew",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-ce6b31491f",
+  "headword": "שפשף",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to masturbate.",
+  "types": [
+   "Sexual",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary lists this word under the slang label.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: שפשף (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A9%D7%A4%D7%A9%D7%A3#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3320,12 +4223,12 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory and vulgar.",
   "grammar": "Works as a noun.",
-  "etymology": "Some information unavailable",
+  "etymology": "The word is borrowed from Arabic شَرْمُوطَة (šarmūṭa).",
   "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
@@ -3334,7 +4237,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3346,7 +4249,7 @@
    {
     "title": "Wiktionary: שרמוטה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A9%D7%A8%D7%9E%D7%95%D7%98%D7%94#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3369,7 +4272,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -3383,7 +4286,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3395,7 +4298,7 @@
    {
     "title": "Wiktionary: תחת (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%AA%D7%97%D7%AA#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3418,7 +4321,7 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 9 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word vulgar.",
@@ -3432,7 +4335,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3444,7 +4347,7 @@
    {
     "title": "Wiktionary: תקע (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%AA%D7%A7%D7%A2#Hebrew",
-    "note": "Wiktionary entry. Tagged \"vulgar\"."
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3467,7 +4370,7 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
   "usage": "Wiktionary tags this word derogatory.",
@@ -3481,7 +4384,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3493,7 +4396,7 @@
    {
     "title": "Wiktionary: תרח (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%AA%D7%A8%D7%97#Hebrew",
-    "note": "Wiktionary entry. Tagged \"derogatory\"."
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  }

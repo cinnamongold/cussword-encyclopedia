@@ -79,7 +79,7 @@ Mark a rating `"strength_estimated": true` when no source gives a numeric rating
 
 ## Controlled lists
 
-**Families:** Indo-European, Afro-Asiatic, Sino-Tibetan, Niger-Congo, Austronesian, Austroasiatic, Kra-Dai, Japonic, Koreanic, Turkic, Uralic, Dravidian, Mongolic, Kartvelian, Quechuan, Uto-Aztecan, Na-Dene, Mayan, Tupian, Aymaran, Siouan, Algonquian, Iroquoian, Eskimo-Aleut, Nilo-Saharan, Pama-Nyungan, Constructed, Language isolate
+**Families:** Indo-European, Afro-Asiatic, Sino-Tibetan, Niger-Congo, Austronesian, Austroasiatic, Kra-Dai, Japonic, Koreanic, Turkic, Uralic, Dravidian, Mongolic, Kartvelian, Quechuan, Uto-Aztecan, Na-Dene, Mayan, Tupian, Aymaran, Siouan, Algonquian, Iroquoian, Eskimo-Aleut, Nilo-Saharan, Pama-Nyungan, Creole, Northwest Caucasian, Constructed, Language isolate
 
 **Regions:** Global, Europe, Middle East & North Africa, South Asia, East Asia, Southeast Asia, Central Asia, Sub-Saharan Africa, North America, South America, Caribbean, Oceania, Not recorded
 
@@ -102,7 +102,7 @@ Mark a rating `"strength_estimated": true` when no source gives a numeric rating
 
 **Origin types:** Inherited, Borrowed, Derived, Compound, Minced oath, Calque, Unknown / disputed
 
-**Scripts:** Latin, Cyrillic, Greek, Arabic, Hebrew, Devanagari, Bengali, Gurmukhi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Sinhala, Hangul, Han characters, Han characters (Simplified), Han characters (Traditional), Japanese (Kanji and Kana), Thai, Lao, Khmer, Burmese, Tibetan, Mongolian, Ethiopic, Georgian, Armenian, Cherokee, Syriac, Cuneiform, Egyptian hieroglyphs
+**Scripts:** Latin, Cyrillic, Greek, Arabic, Hebrew, Devanagari, Bengali, Sylheti Nagri, Gurmukhi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Sinhala, Hangul, Han characters, Han characters (Simplified), Han characters (Traditional), Japanese (Kanji and Kana), Katakana, Thai, Lao, Khmer, Burmese, Tibetan, Mongolian, Meitei Mayek, Kaithi, Ethiopic, Georgian, Armenian, Cherokee, Syriac, Cuneiform, Egyptian hieroglyphs
 
 Headword length counts letters and digits only: Short has 1 to 4, Medium has 5 to 8, Long has 9 or more.
 
@@ -118,4 +118,4 @@ Headword length counts letters and digits only: Short has 1 to 4, Medium has 5 t
 8. One entry per word or phrase. Don't reuse an `id`.
 9. Mark a word `archaic` if it's out of ordinary modern use or belongs to a historical stage of its language. Say what replaced it or where it survives in `usage`.
 10. Counts in copy come from the data. Don't hardcode them in templates.
-11. For bulk additions, edit `data/languages.json`, run `npm run expand`, then run `npm run check` and `npm run build`.
+11. For bulk additions, edit `data/languages.json`, run `npm run expand`. Cache the cited pages with `node scripts/fetch-kaikki.js`, then run `node scripts/enrich.js` to refresh ratings and cited facts. Finish with `npm run check` and `npm run build`.

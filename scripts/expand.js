@@ -206,7 +206,7 @@ function htmlLinks(html) {
   const links = [];
   for (const m of String(html).matchAll(/href="([^"]+\.html)"/g)) {
     const href = m[1];
-    if (href === 'index.html' || /^(https?:|\.\.|\/)/.test(href)) continue;
+    if (href === 'index.html' || /\/index\.html$/.test(href) || /^(https?:|\.\.|\/)/.test(href)) continue;
     if (!links.includes(href)) links.push(href);
   }
   return links;
@@ -220,7 +220,7 @@ async function findTags(kaikki) {
   const base = `https://kaikki.org/dictionary/${encodeURIComponent(kaikki)}/tags/`;
   const index = await fetchText(base + 'index.html');
   const chunks = htmlLinks(index);
-  const pages = await mapLimit(chunks, 6, c => fetchText(base + c).catch(() => ''));
+  const pages = [index, ...(await mapLimit(chunks, 6, c => fetchText(base + c).catch(() => '')))];
   const tags = {};
   for (const page of pages) {
     for (const m of page.matchAll(/href="([^"]+?)\/index\.html"[^>]*>([^<]*)</g)) {
@@ -368,6 +368,7 @@ async function main() {
   let grandSlurs = 0;
   let grandArchaic = 0;
   const allIds = new Set(core.map(e => e.id));
+  const newSummaries = [];
 
   // Build entries language by language, sorted and with stable ids.
   for (const { cfg, merged, stats } of results) {
@@ -460,7 +461,7 @@ async function main() {
     fs.writeFileSync(outFile, JSON.stringify(entries, null, 1) + '\n', 'utf8');
     const tagCounts = {};
     for (const tag of tagsWanted) tagCounts[tag] = stats.tagRows[tag] || 0;
-    summary.languages.push({
+    newSummaries.push({
       name: cfg.name,
       code: cfg.code,
       kaikki: cfg.kaikki,
@@ -474,11 +475,27 @@ async function main() {
       skippedNoPos: skippedNoPos.length,
       unknownPos: unknownPosCounts
     });
-    grandTotal += entries.length;
-    grandMissing += missingInfo;
-    grandSlurs += slurs;
     const tagText = tagsWanted.map(t => `${t}=${tagCounts[t] || 0}`).join(' ');
     console.log(`${cfg.code.padEnd(4)} ${cfg.name.padEnd(20)} ${String(entries.length).padStart(5)} entries  (${tagText})  slurs=${slurs}${skippedNoPos.length ? `  skipped(no pos)=${skippedNoPos.length}` : ''}`);
+  }
+
+  // A partial rebuild (--only=...) must keep the other language summaries.
+  let merged = newSummaries;
+  if (ONLY && fs.existsSync(SUMMARY_PATH)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(SUMMARY_PATH, 'utf8'));
+      const selectedCodes = new Set(newSummaries.map(x => x.code));
+      merged = (prev.languages || []).filter(x => !selectedCodes.has(x.code)).concat(newSummaries);
+    } catch (err) { /* start fresh if the old summary cannot be read */ }
+  }
+  // Keep the config order stable and include languages that only have reviewed entries.
+  const order = new Map((config.languages || []).map((l, i) => [l.code, i]));
+  merged.sort((a, b) => (order.has(a.code) ? order.get(a.code) : 9999) - (order.has(b.code) ? order.get(b.code) : 9999));
+  summary.languages = merged;
+  for (const l of merged) {
+    grandTotal += l.entries || 0;
+    grandMissing += l.missingInfo || 0;
+    grandSlurs += l.slurs || 0;
   }
 
   summary.totals = {

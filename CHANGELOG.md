@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21: Signal-based bulk ratings, sourced facts and 2,000 new entries
+
+- Replaced the coarse tag mapping for 29,836 bulk entries with estimates built from every signal the cited Wiktionary entry gives: sense labels and wording, regions, part of speech, sense count, slur flag, compound or phrase status and examples. A strong sense sets a floor and gets a note when it is much stronger than general use. All 202 cited-source ratings stay unchanged.
+- Filled bulk entries from the same cited Wiktionary pages through the cached Kaikki JSONL extract: 7,412 gained a date, 4,672 a region, 10,186 an example, 15,996 a short etymology and 1,066 of 1,579 slur entries a stated target. Entries whose source is silent keep the exact "Some information unavailable" notice.
+- Added 2,000 cited entries: 1,204 core-tag entries across 100 added languages, plus 796 slang, informal or colloquial entries whose cited definition carries the profanity or insult signal. The corpus is now 32,100 entries in 194 languages and 30 language families, with 31,898 estimated ratings and 202 from cited sources.
+- Built site size is now 424.9 MiB (445,574,243 bytes), below the 700 MiB stop point.
+
 ## 2026-12-21: Ratings for every entry, Browse filter links and plainer copy
 
 - Every one of the 30,100 entries now has a strength rating from 1 to 5. Of those, 202 come from cited sources and 29,898 are marked Estimated. Bulk entries take their number from Wiktionary tags, and each strength note says so.
