@@ -15,13 +15,14 @@
   "period": "Some information unavailable",
   "literal": "amoeba (unintelligent or spineless person).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from New Latin amoeba, from Ancient Greek ἀμοιβή (amoibḗ, “change”), from ἀμείβω (ameíbō, “I change”).",
   "first_attested": "Some information unavailable",
@@ -64,13 +65,14 @@
   "period": "Some information unavailable",
   "literal": "idiot, retard.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Russian дебил (debil).",
   "first_attested": "Some information unavailable",
@@ -119,7 +121,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -164,13 +166,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from German Delphin, ultimately from Ancient Greek δελφίν (delphín).",
   "first_attested": "Some information unavailable",
@@ -214,13 +216,13 @@
   "literal": "crap, shit, faeces.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial and euphemistic.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Latin es.",
   "first_attested": "Some information unavailable",
@@ -264,13 +266,13 @@
   "literal": "gay marriage, same-sex marriage.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -319,7 +321,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -358,21 +360,22 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Not dated",
-  "period": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2025 (quoted example)",
   "literal": "Expresses surprise, astonishment, or disbelief at the statement; cock, dick, penis.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and interjection, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word comes from Russian хуй (xuj).",
-  "first_attested": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
   "pos": [
    "Noun",
    "Interjection"
@@ -386,9 +389,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Hui sa tead teda.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "The hell you know him.",
   "sources": [
    {
     "title": "Wiktionary: hui (Estonian)",
@@ -414,13 +417,13 @@
   "literal": "to con, to swindle, to trick, to fuck around.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Finnish huijata.",
   "first_attested": "Some information unavailable",
@@ -464,13 +467,13 @@
   "literal": "to care, to give a damn.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from huvi and -tama.",
   "first_attested": "Some information unavailable",
@@ -486,9 +489,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Teda sügavalt huvitas sõjaajalugu.",
+  "example": "Absoluutselt ei huvita.",
   "example_romanization": "",
-  "example_translation": "to interest.",
+  "example_translation": "I literally don't care.",
   "sources": [
    {
     "title": "Wiktionary: huvitama (Estonian)",
@@ -513,13 +516,14 @@
   "period": "Some information unavailable",
   "literal": "sperm, cum, jizz; jerk, douchebag, asshole.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Finnish jopi, ultimately from English job.",
   "first_attested": "Some information unavailable",
@@ -547,6 +551,56 @@
   ]
  },
  {
+  "id": "jobu-et",
+  "headword": "jobu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "jerk, fool, loser.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from joba and -u, ultimately onomatopoetic.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: jobu (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/jobu#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "kann-et",
   "headword": "kann",
   "romanization": "",
@@ -564,13 +618,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Swedish kanna.",
   "first_attested": "Some information unavailable",
@@ -588,7 +642,7 @@
   "related": [],
   "example": "Sul on kõige kaunim kann.",
   "example_romanization": "",
-  "example_translation": "ass, buttocks.",
+  "example_translation": "You've got the sweetest ass.",
   "sources": [
    {
     "title": "Wiktionary: kann (Estonian)",
@@ -614,13 +668,13 @@
   "literal": "to fuck.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Finnic *kargait'ak.",
   "first_attested": "Some information unavailable",
@@ -636,9 +690,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Near-synonym: hüppama",
+  "example": "Talle kargas vallatu mõte pähe.",
   "example_romanization": "",
-  "example_translation": "to jump, to hop.",
+  "example_translation": "A mischievous thought popped into his/her mind.",
   "sources": [
    {
     "title": "Wiktionary: kargama (Estonian)",
@@ -665,13 +719,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *kellä, borrowed from Proto-Germanic *skellǭ (“bell”).",
   "first_attested": "Some information unavailable",
@@ -720,7 +774,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -769,7 +823,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is formed from kepp (“stick”) and -ma.",
   "first_attested": "Some information unavailable",
@@ -818,7 +872,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Finnic *koinidak.",
   "first_attested": "Some information unavailable",
@@ -836,12 +890,61 @@
   "related": [],
   "example": "Kassid koinivad katusel.",
   "example_romanization": "",
-  "example_translation": "to fuck; (of animals) to mate.",
+  "example_translation": "There are cats mating on the roof.",
   "sources": [
    {
     "title": "Wiktionary: koinima (Estonian)",
     "url": "https://en.wiktionary.org/wiki/koinima#Estonian",
     "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "koni-et",
+  "headword": "koni",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fag, cigarette, smoke.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Russian кончик (končik, “tip, point”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: koni (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/koni#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -863,13 +966,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *kotti, borrowed from Proto-Germanic *kuddô.",
   "first_attested": "Some information unavailable",
@@ -908,8 +1011,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "19th century (1800–1900)",
-  "period": "1894 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "hard, solid, rigid (dense in composition, resistant to pressure; in a non-liquid, non-gaseous state); erect (penis); with poor hearing or memory.",
   "types": [
    "Vulgar",
@@ -919,10 +1022,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"sometimes derogatory\" for this adjective, and records 25 senses and an example of use. One sense is stronger, and Wiktionary labels it \"vulgar\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Proto-Finnic *kova.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1894.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
   ],
@@ -937,7 +1040,7 @@
   "related": [],
   "example": "Poisil on kõva pea.",
   "example_romanization": "",
-  "example_translation": "with poor hearing or memory.",
+  "example_translation": "The boy is a bit dense.",
   "sources": [
    {
     "title": "Wiktionary: kõva (Estonian)",
@@ -963,13 +1066,13 @@
   "literal": "sex.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\" and \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -987,7 +1090,7 @@
   "related": [],
   "example": "krõpsu tegema",
   "example_romanization": "",
-  "example_translation": "sex.",
+  "example_translation": "to have sex",
   "sources": [
    {
     "title": "Wiktionary: krõps (Estonian)",
@@ -1013,13 +1116,13 @@
   "literal": "urine, piss.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *kusi, from Proto-Uralic *kuńśe.",
   "first_attested": "Some information unavailable",
@@ -1062,13 +1165,14 @@
   "period": "Some information unavailable",
   "literal": "to drink (alcohol) in large amounts.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Finnic *lakkudak, of sound-symbolic origin.",
   "first_attested": "Some information unavailable",
@@ -1107,21 +1211,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early 20th century (1900–1945)",
-  "period": "1926 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to make flow; to urinate, to piss, to pee.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Finnic *laskëdak, from Proto-Uralic *laćke-/*laśke-.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1926.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -1134,9 +1238,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Kära ei lase magada.",
+  "example": "Pidin suurest naerust peaaegu püksi laskma.",
   "example_romanization": "",
-  "example_translation": "to let, to allow, to permit.",
+  "example_translation": "I almost had to piss my pants laughing.",
   "sources": [
    {
     "title": "Wiktionary: laskma (Estonian)",
@@ -1167,7 +1271,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\", \"dated\" and \"humorous\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive, dated and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from leht and neeger, literally \"sheet-negro\".",
   "first_attested": "Some information unavailable",
@@ -1216,7 +1320,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *lehmä.",
   "first_attested": "Some information unavailable",
@@ -1260,13 +1364,13 @@
   "literal": "lesbian.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from lesbi and -ar.",
   "first_attested": "Some information unavailable",
@@ -1309,13 +1413,14 @@
   "period": "Some information unavailable",
   "literal": "male homosexual.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from German lila.",
   "first_attested": "Some information unavailable",
@@ -1364,7 +1469,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is derived from looma.",
   "first_attested": "Some information unavailable",
@@ -1408,13 +1513,13 @@
   "literal": "face, mug, a person with an ugly face.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1458,13 +1563,13 @@
   "literal": "nonsense, stupidity.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *mökä.",
   "first_attested": "Some information unavailable",
@@ -1513,7 +1618,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1563,7 +1668,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"ethnic slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from muda (“mud”) and koon (“snout”), modelled after, or borrowed directly from Finnish mutakuono.",
   "first_attested": "Some information unavailable",
@@ -1612,7 +1717,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *muna, from Proto-Uralic *muna.",
   "first_attested": "Some information unavailable",
@@ -1658,14 +1763,13 @@
    "Insult",
    "Sexual",
    "Anatomical",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from muna (“egg”).",
   "first_attested": "Some information unavailable",
@@ -1715,7 +1819,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1759,13 +1863,14 @@
   "literal": "why the fuck.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from Russian нахуй (naxuj).",
   "first_attested": "Some information unavailable",
@@ -1783,7 +1888,7 @@
   "related": [],
   "example": "Nahhui sa segad mind?",
   "example_romanization": "",
-  "example_translation": "why the fuck.",
+  "example_translation": "Why the fuck are you bothering me?",
   "sources": [
    {
     "title": "Wiktionary: nahhui (Estonian)",
@@ -1814,7 +1919,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1863,7 +1968,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from nikk and -ja.",
   "first_attested": "Some information unavailable",
@@ -1912,7 +2017,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from nikk and -ma.",
   "first_attested": "Some information unavailable",
@@ -1961,7 +2066,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2006,13 +2111,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2055,13 +2160,14 @@
   "period": "Some information unavailable",
   "literal": "an act of sexual intercourse; a pain in the ass; something that causes anger and frustration.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a clipped form of nussima.",
   "first_attested": "Some information unavailable",
@@ -2110,7 +2216,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2159,7 +2265,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Finnic *nussidak.",
   "first_attested": "Some information unavailable",
@@ -2208,7 +2314,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from a sound-symbolic stem and -ima.",
   "first_attested": "Some information unavailable",
@@ -2226,7 +2332,7 @@
   "related": [],
   "example": "Auto õgib bensiini.",
   "example_romanization": "",
-  "example_translation": "to swallow up, to devour, to eat away.",
+  "example_translation": "The car guzzles petrol.",
   "sources": [
    {
     "title": "Wiktionary: õgima (Estonian)",
@@ -2252,13 +2358,13 @@
   "literal": "fatty (a fat person).",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *paksu.",
   "first_attested": "Some information unavailable",
@@ -2276,7 +2382,7 @@
   "related": [],
   "example": "kohvipaks",
   "example_romanization": "",
-  "example_translation": "grounds (sediment at the bottom of a liquid).",
+  "example_translation": "coffee grounds",
   "sources": [
    {
     "title": "Wiktionary: paks (Estonian)",
@@ -2302,13 +2408,13 @@
   "literal": "fuckable, screwable, hot, sexually attractive.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2351,13 +2457,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck, to have sex.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Finnic *pandak.",
   "first_attested": "Some information unavailable",
@@ -2400,13 +2507,14 @@
   "period": "Some information unavailable",
   "literal": "car.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"usually derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle Low German panne.",
   "first_attested": "Some information unavailable",
@@ -2455,7 +2563,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2504,7 +2612,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2522,7 +2630,7 @@
   "related": [],
   "example": "See karvane pärdik oli mu sõbranna mees.",
   "example_romanization": "",
-  "example_translation": "monkey (Cercopithecus).",
+  "example_translation": "This hairy monkey was my friend's husband.",
   "sources": [
    {
     "title": "Wiktionary: pärdik (Estonian)",
@@ -2553,7 +2661,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *paska.",
   "first_attested": "Some information unavailable",
@@ -2581,6 +2689,56 @@
   ]
  },
  {
+  "id": "patsaan-et",
+  "headword": "patsaan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "thug.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from Russian пацан (pacan).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: patsaan (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/patsaan#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "pede-et",
   "headword": "pede",
   "romanization": "",
@@ -2602,7 +2760,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a reduction of pederast.",
   "first_attested": "Some information unavailable",
@@ -2646,13 +2804,13 @@
   "literal": "fat.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle Low German speck or German Speck.",
   "first_attested": "Some information unavailable",
@@ -2701,7 +2859,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *persek.",
   "first_attested": "Some information unavailable",
@@ -2752,7 +2910,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records 3 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle Low German pik, from Latin pix.",
   "first_attested": "Some information unavailable",
@@ -2780,6 +2938,155 @@
   ]
  },
  {
+  "id": "pihku-peksma-et",
+  "headword": "pihku peksma",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to jerk off, to wank.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from pihku (“into the palm”) and peksma (“to beat”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pihku peksma (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/pihku_peksma#Estonian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "pihku-taguma-et",
+  "headword": "pihku taguma",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to jerk off, to wank.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from pihku (“into the palm”) and taguma (“to pound”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pihku taguma (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/pihku_taguma#Estonian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "pilusilm-et",
+  "headword": "pilusilm",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "chink, gook, person of Asian origin.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from pilu and silm.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pilusilm (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/pilusilm#Estonian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "piss-et",
   "headword": "piss",
   "romanization": "",
@@ -2796,13 +3103,13 @@
   "literal": "urine.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from German Pisse.",
   "first_attested": "Some information unavailable",
@@ -2845,13 +3152,14 @@
   "period": "Some information unavailable",
   "literal": "a Finn.",
   "types": [
-   "Slur"
+   "Slur",
+   "Slang"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" and \"colloquial\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur.",
+  "usage": "Wiktionary labels this word a slur, colloquial and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *pëtra (“deer; reindeer”), probably from Proto-Baltic.",
   "first_attested": "Some information unavailable",
@@ -2900,7 +3208,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adverb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adverb.",
   "etymology": "The word is borrowed from Russian по́хуй (póxuj).",
   "first_attested": "Some information unavailable",
@@ -2918,7 +3226,7 @@
   "related": [],
   "example": "Kõigil on pohhui.",
   "example_romanization": "",
-  "example_translation": "don't give a fuck, don't give a shit, don't care.",
+  "example_translation": "Nobody gives a shit.",
   "sources": [
    {
     "title": "Wiktionary: pohhui (Estonian)",
@@ -2944,13 +3252,13 @@
   "literal": "to fuck with somebody, to mess with somebody.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word is derived from Võro põkk (“foot”).",
   "first_attested": "Some information unavailable",
@@ -2966,9 +3274,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Kosmoselaev põkatakse orbitaaljaamaga.",
+  "example": "Tuled põkkama vä?",
   "example_romanization": "",
-  "example_translation": "to connect the ends of something, to dock.",
+  "example_translation": "You wanna fuck with me?",
   "sources": [
    {
     "title": "Wiktionary: põkkama (Estonian)",
@@ -2994,13 +3302,13 @@
   "literal": "something stupid, annoying, tedious.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a clipped form of pornograafia.",
   "first_attested": "Some information unavailable",
@@ -3016,9 +3324,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Öösel aga võib palju pornot vaadata.",
+  "example": "Poliitiline porno.",
   "example_romanization": "",
-  "example_translation": "porn.",
+  "example_translation": "Political anarchy.",
   "sources": [
    {
     "title": "Wiktionary: porno (Estonian)",
@@ -3043,13 +3351,14 @@
   "period": "Some information unavailable",
   "literal": "a Finn.",
   "types": [
-   "Slur"
+   "Slur",
+   "Slang"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" and \"colloquial\" for this noun, and records 2 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur.",
+  "usage": "Wiktionary labels this word a slur, colloquial and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Finnish poro by Estonian writer, folklorist, and translator August Annist in 1926.",
   "first_attested": "Some information unavailable",
@@ -3067,12 +3376,62 @@
   "related": [],
   "example": "Coordinate term: karibu",
   "example_romanization": "",
-  "example_translation": "Eurasian reindeer (Rangifer tarandus).",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: poro (Estonian)",
     "url": "https://en.wiktionary.org/wiki/poro#Estonian",
     "note": "Wiktionary entry. Tagged \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "porr-et",
+  "headword": "porr",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "porn, pornography.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: porr (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/porr#Estonian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3098,7 +3457,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3147,7 +3506,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word possibly comes from either Middle Low German putse, pütte (“wet hole, spring, cave”), pute (“sexual organ”), or German Pfütze (“puddle”).",
   "first_attested": "Some information unavailable",
@@ -3196,7 +3555,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3239,13 +3598,14 @@
   "period": "Some information unavailable",
   "literal": "trash, junk (something of poor quality or of no value); unwanted (bad) people.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3294,7 +3654,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" for this noun, and records 5 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur.",
+  "usage": "Wiktionary labels this word a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle Low German sipolle, ultimately from Late Latin cēpulla.",
   "first_attested": "Wiktionary dates the first recorded use to 1637.",
@@ -3307,12 +3667,12 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets a Russian, Russki. Its first definition is: a Russian, Russki. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Russki. Its first definition is: a Russian, Russki. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Sibulat süüa on väga tervislik.",
   "example_romanization": "",
-  "example_translation": "onion (the edible bulb of this plant).",
+  "example_translation": "Eating onions is very healthy.",
   "sources": [
    {
     "title": "Wiktionary: sibul (Estonian)",
@@ -3337,13 +3697,14 @@
   "period": "Some information unavailable",
   "literal": "dirty, covered in shit.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from sitt (“shit”) and -ne.",
   "first_attested": "Some information unavailable",
@@ -3361,7 +3722,7 @@
   "related": [],
   "example": "Mu särk on sitane.",
   "example_romanization": "",
-  "example_translation": "dirty, covered in shit.",
+  "example_translation": "My shirt is dirty.",
   "sources": [
    {
     "title": "Wiktionary: sitane (Estonian)",
@@ -3392,7 +3753,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Finnic *sittudak.",
   "first_attested": "Some information unavailable",
@@ -3435,13 +3796,14 @@
   "period": "Some information unavailable",
   "literal": "no entry traffic sign (regulatory sign, typically a red circle with a white horizontal bar, that strictly prohibits vehicles from entering a specific road, lane, or area from that direction); brick (thick and uninteresting book); brick (electronic device such as a mobile phone, especially a heavy box-shaped one, that has become non-functional or obsolete).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Low German tegel and -is.",
   "first_attested": "Some information unavailable",
@@ -3484,13 +3846,14 @@
   "period": "Some information unavailable",
   "literal": "no entry traffic sign (regulatory sign, typically a red circle with a white horizontal bar, that strictly prohibits vehicles from entering a specific road, lane, or area from that direction); brick (thick and uninteresting book).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from tellis and kivi.",
   "first_attested": "Some information unavailable",
@@ -3541,7 +3904,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"ethnic slur\" and \"rare\" for this noun, and records 2 senses and a slur tag. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur, rare and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3554,7 +3917,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets Russians. Its first definition is: Russian, Russki. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Russki. Its first definition is: Russian, Russki. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -3580,22 +3943,22 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early modern (1500–1700)",
-  "period": "1660",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "penis.",
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle Low German dille.",
-  "first_attested": "Wiktionary dates the first recorded use to 1660.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -3620,6 +3983,57 @@
   ]
  },
  {
+  "id": "tiss-et",
+  "headword": "tiss",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Estonian",
+  "family": "Uralic",
+  "branch": "Finnic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2003 (quoted example)",
+  "literal": "boob, tit.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Middle Low German tis or Swedish tiss.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2003.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Enne kui seal rahva ees suu lahti tegin, kuulsin kõrvus kajamas \"tissid\" ja sain aru, mis ma tegelikult olin kaunile õele öelnud.",
+  "example_romanization": "",
+  "example_translation": "Before I opened my mouth in front of the crowd, I heard “tits” ringing in my ears and realised what I had actually said to my beautiful sister.",
+  "sources": [
+   {
+    "title": "Wiktionary: tiss (Estonian)",
+    "url": "https://en.wiktionary.org/wiki/tiss#Estonian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "tohhujaa-et",
   "headword": "tohhujaa",
   "romanization": "",
@@ -3636,13 +4050,14 @@
   "literal": "a lot, many.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from Russian дохуя (doxuja).",
   "first_attested": "Some information unavailable",
@@ -3660,7 +4075,7 @@
   "related": [],
   "example": "Sõber ütles mulle, et netis on tohhujaa selliseid programme.",
   "example_romanization": "",
-  "example_translation": "a lot, many.",
+  "example_translation": "A friend told me that there are a lot of programs like that on the web.",
   "sources": [
    {
     "title": "Wiktionary: tohhujaa (Estonian)",
@@ -3692,7 +4107,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3736,13 +4151,13 @@
   "literal": "dumb, dim, stupid.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3789,10 +4204,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word comes from Proto-Finnic *türä.",
   "first_attested": "Some information unavailable",
@@ -3842,7 +4257,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Finnic *tussu.",
   "first_attested": "Some information unavailable",
@@ -3893,7 +4308,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Russian урод (urod, “ugly, disgusting man”).",
   "first_attested": "Some information unavailable",
@@ -3942,7 +4357,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Russian ва́тник (vátnik).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2022.",
@@ -3991,7 +4406,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from North Germanic.",
   "first_attested": "Some information unavailable",
@@ -4038,10 +4453,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4059,7 +4474,7 @@
   "related": [],
   "example": "Mida vittu sa teed?",
   "example_romanization": "",
-  "example_translation": "A swear word that is equivalent to fuck.",
+  "example_translation": "What the fuck are you doing?",
   "sources": [
    {
     "title": "Wiktionary: vittu (Estonian)",
@@ -4090,7 +4505,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle Low German worst.",
   "first_attested": "Wiktionary dates the first recorded use to 1557.",
@@ -4108,7 +4523,7 @@
   "related": [],
   "example": "Haigele arsti, tervele vorsti.",
   "example_romanization": "",
-  "example_translation": "sausage.",
+  "example_translation": "A doctor for the sick, a sausage for the healthy.",
   "sources": [
    {
     "title": "Wiktionary: vorst (Estonian)",
@@ -4139,7 +4554,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 22 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Finnic *vottadak, possibly from Proto-Uralic *watta-.",
   "first_attested": "Some information unavailable",
@@ -4157,7 +4572,7 @@
   "related": [],
   "example": "Tüdruk ütles, et poiss võttis teda vägisi.",
   "example_romanization": "",
-  "example_translation": "to take, receive or obtain (to transfer to one's own use, ownership or possession).",
+  "example_translation": "The girl said that the boy took her by force.",
   "sources": [
    {
     "title": "Wiktionary: võtma (Estonian)",

@@ -16,13 +16,13 @@
   "literal": "sex.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -65,13 +65,14 @@
   "period": "Some information unavailable",
   "literal": "bootlicker, brown-noser.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -120,7 +121,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -165,13 +166,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -214,13 +215,14 @@
   "period": "Some information unavailable",
   "literal": "fool, oaf.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -264,13 +266,13 @@
   "literal": "to shag, to fuck.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -298,6 +300,56 @@
   ]
  },
  {
+  "id": "blani-lb",
+  "headword": "Blani",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fool, nitwit.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Blani (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/Blani#Luxembourgish",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "blodian-lb",
   "headword": "Blödian",
   "romanization": "",
@@ -314,13 +366,13 @@
   "literal": "idiot, moron.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -369,7 +421,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Middle High German blāsen, from Old High German blāsan, from Proto-West Germanic *blāsan.",
   "first_attested": "Some information unavailable",
@@ -413,13 +465,13 @@
   "literal": "spare tyre, roll of fat.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from French bourrelet.",
   "first_attested": "Some information unavailable",
@@ -468,7 +520,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -512,13 +564,13 @@
   "literal": "spare tyre, roll of fat.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -567,7 +619,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -595,6 +647,56 @@
   ]
  },
  {
+  "id": "draibiz-lb",
+  "headword": "Dräibiz",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fool, blockhead.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Dräibiz (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/Dr%C3%A4ibiz#Luxembourgish",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "ech-hunn-een-op-der-pan-lb",
   "headword": "ech hunn een op der Pan",
   "romanization": "",
@@ -616,7 +718,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -665,7 +767,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -708,13 +810,14 @@
   "period": "Some information unavailable",
   "literal": "fool, blockhead.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -763,7 +866,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Middle High German ficken, probably ultimately onomatopoeic.",
   "first_attested": "Some information unavailable",
@@ -812,7 +915,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -861,7 +964,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Middle High German vrëȥȥen, from Old High German frëȥȥan, from Proto-Germanic *fraetaną.",
   "first_attested": "Some information unavailable",
@@ -910,7 +1013,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -938,6 +1041,55 @@
   ]
  },
  {
+  "id": "gebimmels-lb",
+  "headword": "Gebimmels",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "shagging.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Gebimmels (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/Gebimmels#Luxembourgish",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "geck-lb",
   "headword": "Geck",
   "romanization": "",
@@ -959,7 +1111,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1004,11 +1156,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records 6 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Middle High German geschihte.",
   "first_attested": "Some information unavailable",
@@ -1051,13 +1203,14 @@
   "period": "Some information unavailable",
   "literal": "fathead, fool.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1085,6 +1238,56 @@
   ]
  },
  {
+  "id": "hannes-lb",
+  "headword": "Hännes",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fool.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Hännes (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/H%C3%A4nnes#Luxembourgish",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "houer-lb",
   "headword": "Houer",
   "romanization": "",
@@ -1106,7 +1309,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle High German huore, from Old High German huora, from Proto-Germanic *hōrǭ.",
   "first_attested": "Some information unavailable",
@@ -1155,7 +1358,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1183,6 +1386,106 @@
   ]
  },
  {
+  "id": "katz-lb",
+  "headword": "Katz",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "vomit, puke.",
+  "types": [
+   "Scatological",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from early German Kotz.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Katz (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/Katz#Luxembourgish",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "katzen-lb",
+  "headword": "katzen",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to vomit, to puke.",
+  "types": [
+   "Scatological",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from early German kotzen, from earlier koppen, of onomatopoeic origin.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: katzen (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/katzen#Luxembourgish",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "klautjen-lb",
   "headword": "Klautjen",
   "romanization": "",
@@ -1198,13 +1501,14 @@
   "period": "Some information unavailable",
   "literal": "fool, twerp.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1254,7 +1558,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and derogatory.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1282,6 +1586,104 @@
   ]
  },
  {
+  "id": "klunni-lb",
+  "headword": "Klunni",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "numpty, blockhead.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Klunni (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/Klunni#Luxembourgish",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "lammes-lb",
+  "headword": "Lämmes",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "out of one's mind, bonkers.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Lämmes (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/L%C3%A4mmes#Luxembourgish",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "lomp-lb",
   "headword": "Lomp",
   "romanization": "",
@@ -1303,7 +1705,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle High German lumpe, probably ultimately related to Proto-Germanic *limpaną (“to go, glide, hang loosely”).",
   "first_attested": "Some information unavailable",
@@ -1346,13 +1748,14 @@
   "period": "Some information unavailable",
   "literal": "rogue, scoundrel.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1401,7 +1804,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle High German mūl, mūle (“snout, mouth”), from Old High German *mūl, mūla (“snout”), from Proto-Germanic *mūlą, *mūlō (“muzzle, snout”), from Proto-Indo-European *mū- (“lips, muzzle”).",
   "first_attested": "Some information unavailable",
@@ -1429,6 +1832,56 @@
   ]
  },
  {
+  "id": "nervesee-lb",
+  "headword": "Nervesee",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pain in the neck, pain in the ass.",
+  "types": [
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Nerv (“nerve”) and See (“saw”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "De Martin ass eng richteg Nervesee!",
+  "example_romanization": "",
+  "example_translation": "Martin is a real pain in the ass!",
+  "sources": [
+   {
+    "title": "Wiktionary: Nervesee (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/Nervesee#Luxembourgish",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "ochs-lb",
   "headword": "Ochs",
   "romanization": "",
@@ -1445,13 +1898,13 @@
   "literal": "idiot.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from German Ochse.",
   "first_attested": "Some information unavailable",
@@ -1469,7 +1922,7 @@
   "related": [],
   "example": "Kuck dach, wuer s de trëppels, du Ochs!",
   "example_romanization": "",
-  "example_translation": "idiot.",
+  "example_translation": "Look where you're walking, you idiot!",
   "sources": [
    {
     "title": "Wiktionary: Ochs (Luxembourgish)",
@@ -1500,7 +1953,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old High German phaffo.",
   "first_attested": "Some information unavailable",
@@ -1549,7 +2002,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from French paquet.",
   "first_attested": "Some information unavailable",
@@ -1598,7 +2051,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old French pance, from Latin pantex.",
   "first_attested": "Some information unavailable",
@@ -1626,6 +2079,57 @@
   ]
  },
  {
+  "id": "sak-lb",
+  "headword": "Sak",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "scrotum.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Old High German sac, from Proto-Germanic *sakkuz.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Sak (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/Sak#Luxembourgish",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "schaiss-lb",
   "headword": "Schäiss",
   "romanization": "",
@@ -1647,7 +2151,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old High German skizi, from Proto-Germanic *skitiz.",
   "first_attested": "Some information unavailable",
@@ -1696,7 +2200,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Middle High German schīȥen, from Old High German *skīȥan, from Proto-West Germanic *skītan.",
   "first_attested": "Some information unavailable",
@@ -1740,13 +2244,13 @@
   "literal": "silly, stupid.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Middle High German schel, from Old High German skelah.",
   "first_attested": "Some information unavailable",
@@ -1795,7 +2299,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1840,14 +2344,13 @@
   "types": [
    "Insult",
    "Scatological",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1892,13 +2395,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle High German swanz, from swanzen (“to swing”).",
   "first_attested": "Some information unavailable",
@@ -1947,7 +2450,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle High German seiche, from Old High German seih, from seichen (“to melt, liquify, strain, urinate”).",
   "first_attested": "Some information unavailable",
@@ -1996,7 +2499,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Middle High German seichen, from Old High German seihhan, equivalent to Seech and -en.",
   "first_attested": "Some information unavailable",
@@ -2045,7 +2548,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Middle High German sprützen; equivalent to Sprëtz and -en.",
   "first_attested": "Some information unavailable",
@@ -2088,13 +2591,14 @@
   "period": "Some information unavailable",
   "literal": "sissy, scaredy-cat.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2139,14 +2643,13 @@
   "types": [
    "Insult",
    "Scatological",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2189,13 +2692,14 @@
   "period": "Some information unavailable",
   "literal": "fool, blockhead.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2239,13 +2743,13 @@
   "literal": "to shag, to fuck.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2273,6 +2777,56 @@
   ]
  },
  {
+  "id": "vullematti-lb",
+  "headword": "Vullemätti",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Luxembourgish",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fool, blockhead.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Vullemätti (Luxembourgish)",
+    "url": "https://en.wiktionary.org/wiki/Vullem%C3%A4tti#Luxembourgish",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "wak-lb",
   "headword": "Wak",
   "romanization": "",
@@ -2290,13 +2844,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old High German waggo.",
   "first_attested": "Some information unavailable",
@@ -2339,13 +2893,14 @@
   "period": "Some information unavailable",
   "literal": "bitch, slut, hussy.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"informal\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",

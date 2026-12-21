@@ -17,13 +17,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"literary\" and \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"literary\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -39,9 +39,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "מָה אֵבֶר מִן הַחַי אָסוּר, אַף דָּם מִן הַחַי אָסוּר.",
-  "example_romanization": "",
-  "example_translation": "limb, organ.",
+  "example": "אֵבָר קָטָן יֵשׁ בָּאָדָם מַשְׂבִּיעוֹ רָעָב וּמַרְעִיבוֹ שָׂבַע",
+  "example_romanization": "Éver qatán yesh ba-adám masbi'-o ra'áv u-mar'iv-o savá'.",
+  "example_translation": "A little organ there is in a man, where when he feeds it, it starves, but when he starves it, it is fed.",
   "sources": [
    {
     "title": "Wiktionary: אבר (Hebrew)",
@@ -72,7 +72,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English agenda.",
   "first_attested": "Some information unavailable",
@@ -89,8 +89,8 @@
   "archaic": false,
   "related": [],
   "example": "ברור שיש לו אג׳נדה.",
-  "example_romanization": "",
-  "example_translation": "An agenda: a purpose or goal that a person or group is pushing for.",
+  "example_romanization": "barúr sheyésh ló ajénda.",
+  "example_translation": "It's clear that he has an agenda.",
   "sources": [
    {
     "title": "Wiktionary: אג׳נדה (Hebrew)",
@@ -111,20 +111,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "High medieval (1100–1400)",
-  "period": "1140 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "the Roman Empire.",
   "types": [
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "The word comes from אָדֹם (“red”), see Genesis 25:30.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1140.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Proper noun"
   ],
@@ -139,7 +139,7 @@
   "related": [],
   "example": "אַחַר כָּךְ אָמַר הַכּוּזָרִי בְלִבּוֹ, אֶשְׁאַל אֱדוֹם וְיִשְׁמָעִאל, כִּי אֶחָד מִשְּׁנֵי הַמַּעֲשִׂים הוּא הַנִּרְצֶה מֵאֵין סָפֵק.",
   "example_romanization": "",
-  "example_translation": "Christendom, the Christians.",
+  "example_translation": "After this the Khazar said to himself, I will ask the Christians and the Muslims, for one of these two is undoubtedly God's will.",
   "sources": [
    {
     "title": "Wiktionary: אדום (Hebrew)",
@@ -164,13 +164,14 @@
   "period": "Some information unavailable",
   "literal": "fool, idiot, moron.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"colloquial\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from South Levantine Arabic أهبل (ʔahbal, “fool, idiot”).",
   "first_attested": "Some information unavailable",
@@ -187,8 +188,8 @@
   "archaic": false,
   "related": [],
   "example": "יא אהבל!",
-  "example_romanization": "",
-  "example_translation": "fool, idiot, moron.",
+  "example_romanization": "ya áhbal!",
+  "example_translation": "You idiot!",
   "sources": [
    {
     "title": "Wiktionary: אהבל (Hebrew)",
@@ -219,7 +220,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2024.",
@@ -237,7 +238,7 @@
   "related": [],
   "example": "כך משה רדמן, מועמד במפלגת הדמוקרטים, שצייץ שהאם היא ”חלאה“, ”אוכלת מוות במלוא מובן המילה“,",
   "example_romanization": "",
-  "example_translation": "A follower of an ideology or movement that glorifies death, violence and self-sacrifice, chiefly used of adherents of Religious Zionism.",
+  "example_translation": "Moshe Radman, a candidate for the Democrats Party, tweeted that [Orit Strook] is \"a scum\", and \"A Death Eater in the full sense of the word\".",
   "sources": [
    {
     "title": "Wiktionary: אוכל מוות (Hebrew)",
@@ -262,13 +263,14 @@
   "period": "Some information unavailable",
   "literal": "fucking (as an intensifier).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this adverb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an adverb.",
   "etymology": "The word is borrowed from Arabic أَخُو شَرْمُوطَة (ʔaḵū šarmūṭa, literally “brother of a whore”).",
   "first_attested": "Some information unavailable",
@@ -312,13 +314,13 @@
   "literal": "used as an intensifier: extremely, like hell.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adverb.",
   "etymology": "The word comes from אימא / אִמָּא (íma, “mom”) and ־לֶה (-le, a suffix from Yiddish forming diminutive or affectionate forms of nouns or names), with the ׳ (geresh) usually added to indicate a foreign suffix.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
@@ -336,7 +338,7 @@
   "related": [],
   "example": "כבר השקעתם כל כך הרבה בפרסומת, למה לא אמרתם שזה מגיע גם מתחת לגיל 50, שזה מתפרץ גם בפנים ושזה כואב אמאלה“.",
   "example_romanization": "",
-  "example_translation": "Used as an intensifier: extremely, like hell.",
+  "example_translation": "You’ve already invested so much in advertising it; why didn’t you say that it also affects people under 50, that it can also break out on the face, and that it hurts like hell?",
   "sources": [
    {
     "title": "Wiktionary: אימא׳לה (Hebrew)",
@@ -361,13 +363,14 @@
   "period": "Some information unavailable",
   "literal": "eat shit.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from אָכַל (akhál, “to eat”) and חָרָא (khará or khára, “shit”).",
   "first_attested": "Some information unavailable",
@@ -412,13 +415,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -462,13 +465,13 @@
   "literal": "no kidding, you don't say, no shit sherlock.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -511,13 +514,14 @@
   "period": "Some information unavailable",
   "literal": "testicles (either referring to anatomy or bravery); having balls, courage, cojones.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -535,7 +539,7 @@
   "related": [],
   "example": "יש לו ביצים גדולות שהוא אוהב להראות לכולם.",
   "example_romanization": "",
-  "example_translation": "testicles (either referring to anatomy or bravery); having balls, courage, cojones.",
+  "example_translation": "He has big testicles that he loves to show to everyone.",
   "sources": [
    {
     "title": "Wiktionary: ביצים (Hebrew)",
@@ -560,13 +564,14 @@
   "period": "Some information unavailable",
   "literal": "alternative form of פָלַסְטִין (falastín).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -609,6 +614,7 @@
   "period": "Some information unavailable",
   "literal": "the son of a prostitute; son of a whore, mother fucker, son of a bitch, bastard: an offensive insult used for a man; badass: used to describe something impressive.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -616,7 +622,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records 3 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -644,6 +650,157 @@
   ]
  },
  {
+  "id": "he-547664b4fa",
+  "headword": "ג׳וק",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "cockroach.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Russian жук (žuk).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ג׳וק (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%92%D7%B3%D7%95%D7%A7#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-ef57c63362",
+  "headword": "גולם",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a fool, a clod, an oaf, an awkward person.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: גולם (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%92%D7%95%D7%9C%D7%9D#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-15f5cb0313",
+  "headword": "גמר",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to cum, ejaculate, have an orgasm.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "גִּמְרִי אֵת הָאֹכֶל בְּצַּלַּחְתֵּךְ!",
+  "example_romanization": "gimrí et ha'ókhel betsalakhtékh!",
+  "example_translation": "Finish the food from your plate!",
+  "sources": [
+   {
+    "title": "Wiktionary: גמר (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%92%D7%9E%D7%A8#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "he-9fb991962f",
   "headword": "דוס",
   "romanization": "Some information unavailable",
@@ -659,13 +816,14 @@
   "period": "Some information unavailable",
   "literal": "A religious, orthodox Jew.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a play on Ashkenazic expression of the word דתי.",
   "first_attested": "Some information unavailable",
@@ -714,7 +872,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -757,13 +915,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck; to fuck up, to ruin, to destroy; to fuck someone over.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -812,7 +971,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from German Defekt.",
   "first_attested": "Some information unavailable",
@@ -856,13 +1015,13 @@
   "literal": "gayness, homosexuality.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from הוֹמוֹ (hómo) and ־ִיּוּת (-iyút).",
   "first_attested": "Some information unavailable",
@@ -911,7 +1070,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -954,13 +1113,14 @@
   "period": "2025 (quoted example)",
   "literal": "to mansplain (to explain (something) condescendingly (to a female listener), especially to explain something the listener already knows, presuming that she has an inferior understanding of it merely because she is female).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"informal\" for this verb, and records one sense, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a verb.",
   "etymology": "The word is a blend of הִסְבִּיר (hisbír, “to explain”) and גֶּבֶר (géver, “man”), calque of English mansplain.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
@@ -978,7 +1138,7 @@
   "related": [],
   "example": "אֲנִי בָּאוֹטוֹבּוּס וְיֵשׁ פֹּה זוּג וְהוּא מַסְגְּבִיר לָהּ עַל זֶה שֶׁלְּהַשְׁקִיעַ זֶה מַדְפֶּסֶת כֶּסֶף אֵינְסוֹפִית וַאֲנִי עוֹד שְׁנִיָּה מַתְחִיל לִצְחֹק פֹּה בַּפַּרְצוּף שֶׁלּוֹ",
   "example_romanization": "",
-  "example_translation": "to mansplain (to explain (something) condescendingly (to a female listener), especially to explain something the listener already knows, presuming that she has an inferior understanding of it merely because she is....",
+  "example_translation": "I'm on the bus and there's a couple here and he's mansplaining to her that investing is an infinite money-printing machine and I'm about to start laughing right in his face any second now",
   "sources": [
    {
     "title": "Wiktionary: הסגביר (Hebrew)",
@@ -1003,13 +1163,14 @@
   "period": "Some information unavailable",
   "literal": "Yiddish-speaking Ashkenazim, especially the ultraorthodox.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"dated\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Yiddish וואָס, וואָס? (vos, vos?, “what, what?”), which is pronounced as vus, vus in the Poylish dialect of Yiddish that many Israeli ultraorthodox speak.",
   "first_attested": "Some information unavailable",
@@ -1058,7 +1219,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Yiddish זשאַרגאָן (zhargon), from Russian жаргон (žargon), from French jargon.",
   "first_attested": "Some information unavailable",
@@ -1102,13 +1263,14 @@
   "literal": "alternative form of זיבי.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from Arabic زُبِّي (zubbī, “no way”, literally “my cock”).",
   "first_attested": "Some information unavailable",
@@ -1152,13 +1314,14 @@
   "literal": "no way, no chance, my ass, like hell.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from Arabic زِبِّي (zibbī), a dialectal variant of Arabic زُبِّي (zubbī, “no way”, literally “my cock”).",
   "first_attested": "Some information unavailable",
@@ -1175,8 +1338,8 @@
   "archaic": false,
   "related": [],
   "example": "זִבִּי אֲנִי אֶתֵּן לוֹ אֶת הָרֶכֶב שֶׁלִּי!",
-  "example_romanization": "",
-  "example_translation": "no way, no chance, my ass, like hell.",
+  "example_romanization": "zíbi aní etén ló et harékhev shelí!",
+  "example_translation": "No way I will give him my car!",
   "sources": [
    {
     "title": "Wiktionary: זיבי (Hebrew)",
@@ -1207,7 +1370,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1256,7 +1419,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1300,13 +1463,14 @@
   "literal": "dick, cock; fuck!",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and interjection, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1351,13 +1515,14 @@
   "literal": "no way, no chance, my ass, like hell.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is a calque of Arabic زُبِّي (zubbī, “no way”, literally “my cock”).",
   "first_attested": "Some information unavailable",
@@ -1374,8 +1539,8 @@
   "archaic": false,
   "related": [],
   "example": "זַיִן שֶׁלִּי אֲנִי נוֹתֵן לְזֶה לִקְרוֹת!",
-  "example_romanization": "",
-  "example_translation": "no way, no chance, my ass, like hell.",
+  "example_romanization": "záyin shelí aní notén l'zé likrót!",
+  "example_translation": "No way i will let that happen!",
   "sources": [
    {
     "title": "Wiktionary: זין שלי (Hebrew)",
@@ -1400,13 +1565,14 @@
   "period": "Some information unavailable",
   "literal": "dick, cock.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1423,8 +1589,8 @@
   "archaic": false,
   "related": [],
   "example": "הוא רוצה למצוץ לי את הזרג.",
-  "example_romanization": "",
-  "example_translation": "dick, cock.",
+  "example_romanization": "Hu rotsé limtzótz li et hazéreg.",
+  "example_translation": "He wants to suck my dick.",
   "sources": [
    {
     "title": "Wiktionary: זרג (Hebrew)",
@@ -1455,7 +1621,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1483,6 +1649,56 @@
   ]
  },
  {
+  "id": "he-57ec25ab14",
+  "headword": "חכמולוג",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "wise-ass, wise guy, smart alec.",
+  "types": [
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from חָכָם (khakhám, “smart, wise”) and ־לוֹג (log, “-(o)logist”), thus literally a smartologist.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: חכמולוג (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%97%D7%9B%D7%9E%D7%95%D7%9C%D7%95%D7%92#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "he-1a077a6fa8",
   "headword": "חמאסטן",
   "romanization": "Some information unavailable",
@@ -1498,13 +1714,14 @@
   "period": "2004",
   "literal": "The Hamas administration of Gaza.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 2004.",
@@ -1547,13 +1764,14 @@
   "period": "2023 (quoted example)",
   "literal": "Hamasnik (a Hamas member or supporter).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from חַמַאס (khamás) and ־נִיק (-nik).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2023.",
@@ -1571,7 +1789,7 @@
   "related": [],
   "example": "עינת כמובן לא עונה להם, ואפילו דיווחה על כך למשטרה אבל ההודעות לא מפסיקות: ״יש לי מיליון שיחות שלא נענו ממספרים של חמאסניקים״.",
   "example_romanization": "",
-  "example_translation": "Hamasnik (a Hamas member or supporter).",
+  "example_translation": "Einat, of course, does not respond to them, and even reported it to the police, but the messages don't stop: \"I have a million unanswered calls from Hamasnik numbers\".",
   "sources": [
    {
     "title": "Wiktionary: חמאסניק (Hebrew)",
@@ -1602,7 +1820,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from South Levantine Arabic حمار (ḥmār, “donkey, idiot, dumbass, jackass”), which is from Arabic حِمَار (ḥimār, “donkey”).",
   "first_attested": "Some information unavailable",
@@ -1619,8 +1837,8 @@
   "archaic": false,
   "related": [],
   "example": "וַואי, אָחִי, יָצָאתָ חְמָאר!",
-  "example_romanization": "",
-  "example_translation": "idiot, dumbass, jackass, fool.",
+  "example_romanization": "wáy, akhí, yatsáta khmár!",
+  "example_translation": "Wow, man, you've been made a fool of!",
   "sources": [
    {
     "title": "Wiktionary: חמאר (Hebrew)",
@@ -1651,7 +1869,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1669,7 +1887,7 @@
   "related": [],
   "example": "מוזרות לי שפות אירופיות ואיני בבחינת \"חמור נושא ספרים\", כמו שאומר בעל \"חובת הלבבות\"? לא, לא אצדק. מסביב לנקודה on The Ben Yehuda project",
   "example_romanization": "",
-  "example_translation": "One with access to great knowledge, or who has such knowledge, but does not make use of it.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: חמור נושא ספרים (Hebrew)",
@@ -1700,7 +1918,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-West Semitic *ḫarʔ- of same denotation.",
   "first_attested": "Some information unavailable",
@@ -1717,8 +1935,8 @@
   "archaic": false,
   "related": [],
   "example": "וַיֹּאמֶר אֲלֵיהֶם רַבשָׁקֵה הַעַל אֲדֹנֶיךָ וְאֵלֶיךָ שְׁלָחַנִי אֲדֹנִי לְדַבֵּר אֶת הַדְּבָרִים הָאֵלֶּה הֲלֹא עַל הָאֲנָשִׁים הַיֹּשְׁבִים עַל הַחֹמָה לֶאֱכֹל אֶת חריהם וְלִשְׁתּוֹת אֶת שיניהם עִמָּכֶם",
-  "example_romanization": "",
-  "example_translation": "crap, shit.",
+  "example_romanization": "vayómer aléhem ravshaqé ha'ál adonécha vealécha shlakháni adoní ledabér et hadvarím haéle haló al ha'anashím hayoshvím al hakhomá le'echól et kharehém velishtót et shenehém imachém",
+  "example_translation": "But Rabshakeh said unto them, Hath my master sent me to thy master, and to thee, to speak these words? hath he not sent me to the men which sit on the wall, that they may eat their own dung, and drink their own piss with you?",
   "sources": [
    {
     "title": "Wiktionary: חרא (Hebrew)",
@@ -1743,13 +1961,14 @@
   "period": "1986 (quoted example)",
   "literal": "to shit, to defecate; to not give a shit.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word is a back-formation from חֶרְבּוֹן (kherbón, “failure, disaster”), which is a phono-semantic matching of Arabic خَرْبَان (ḵarbān, “broken, damaged, spoiled”), and a doublet of חֻרְבָּן /חורבן (khurbán.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1986.",
@@ -1766,8 +1985,8 @@
   "archaic": false,
   "related": [],
   "example": "הוּא מְחַרְבֵּן עָלָיו.",
-  "example_romanization": "",
-  "example_translation": "to not give a shit.",
+  "example_romanization": "hú m'kharbén aláv.",
+  "example_translation": "He doesn't give a shit about him.",
   "sources": [
    {
     "title": "Wiktionary: חרבן (Hebrew)",
@@ -1792,13 +2011,14 @@
   "period": "Some information unavailable",
   "literal": "horndog, a lascivious or lustful man; horny (sexually aroused).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1843,13 +2063,13 @@
   "literal": "hell of a.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1894,13 +2114,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Yiddish טוסיק (tusik), from תּחת (tokhes, “butt”) and ־יק (-ik, diminutive suffix), the first part from Hebrew תַּחַת (tákhat, “bottom, underside”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2007.",
@@ -1917,8 +2137,8 @@
   "archaic": false,
   "related": [],
   "example": "הַיּוֹם אֲנִי מַרְאָה אֶת־הַטּוּסִיק בַּבְּרֵיכָה",
-  "example_romanization": "",
-  "example_translation": "booty, butt, buttocks (chiefly in speech by or with children).",
+  "example_romanization": "Hakayits Ba",
+  "example_translation": "Today I'm showing off my butt at the pool",
   "sources": [
    {
     "title": "Wiktionary: טוסיק (Hebrew)",
@@ -1944,13 +2164,13 @@
   "literal": "to have sex.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Semitic *ṭaḥan-.",
   "first_attested": "Some information unavailable",
@@ -1967,8 +2187,8 @@
   "archaic": false,
   "related": [],
   "example": "תִּטְחַן לְאַחֵר אִשְׁתִּי; וְעָלֶיהָ יִכְרְעוּן אֲחֵרִין.",
-  "example_romanization": "",
-  "example_translation": "to have sex.",
+  "example_romanization": "titḥán ləaḥér iští; və'aléha yichrə'ún aḥerín.",
+  "example_translation": "May my wife grind for another; And let others kneel down over her.",
   "sources": [
    {
     "title": "Wiktionary: טחן (Hebrew)",
@@ -1999,7 +2219,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2048,7 +2268,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Romanian tembel (“lazy, stupid”), derived from Ottoman Turkish تنبل (tembel, “lazy, sluggish”), from Classical Persian تَنْبَل (tanbal).",
   "first_attested": "Some information unavailable",
@@ -2065,8 +2285,8 @@
   "archaic": false,
   "related": [],
   "example": "כמה טמבלים יש לכם?",
-  "example_romanization": "",
-  "example_translation": "Someone with low intelligence; an idiot.",
+  "example_romanization": "káma tembelim yesh lakhém?",
+  "example_translation": "How many idiots do you have? (inclusive m. & f.)",
   "sources": [
    {
     "title": "Wiktionary: טמבל (Hebrew)",
@@ -2092,13 +2312,13 @@
   "literal": "stupidity.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2126,6 +2346,55 @@
   ]
  },
  {
+  "id": "he-18fb9ce4bf",
+  "headword": "יא",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Vocative particle preceding a noun, especially a slur or pejorative.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a particle.",
+  "etymology": "The word is borrowed from Arabic يَا (yā).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Particle"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "יָא בֶּן כֶּלֶב!",
+  "example_romanization": "yá ben kélev",
+  "example_translation": "You son of a bitch [literally of a dog]!",
+  "sources": [
+   {
+    "title": "Wiktionary: יא (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%99%D7%90#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "he-3f63385af0",
   "headword": "יזיז",
   "romanization": "Some information unavailable",
@@ -2141,13 +2410,14 @@
   "period": "Some information unavailable",
   "literal": "A friend with benefits, a fuckbuddy.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from יָדִיד (yadíd, “friend”), except spelled with the letter זַיִן (zayin, “dick, cock”).",
   "first_attested": "Some information unavailable",
@@ -2196,7 +2466,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Semitic *walad-.",
   "first_attested": "Some information unavailable",
@@ -2213,8 +2483,8 @@
   "archaic": false,
   "related": [],
   "example": "כמה ילדים יש לכם?",
-  "example_romanization": "",
-  "example_translation": "a son (a person's (male) offspring or occasionally, kin [see usage note regarding the plural]).",
+  "example_romanization": "káma y'ladím yesh lakhém?",
+  "example_translation": "How many children do you have? (inclusive m. & f.)",
   "sources": [
    {
     "title": "Wiktionary: ילד (Hebrew)",
@@ -2235,10 +2505,11 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2009 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "To give fellatio or cunnilingus with ל־ (l') ‘on’; To emigrate from Israel, or (humorous) from another country.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -2246,10 +2517,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"colloquial\" for this verb, and records 6 senses and an example of use. One sense is stronger, and Wiktionary labels it \"vulgar\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Semitic *warad-.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -2263,8 +2534,8 @@
   "archaic": false,
   "related": [],
   "example": "יורד גשם.",
-  "example_romanization": "",
-  "example_translation": "To go down, descend.",
+  "example_romanization": "yoréd géshem.",
+  "example_translation": "That is raining. [literally, Rain is descending.]",
   "sources": [
    {
     "title": "Wiktionary: ירד (Hebrew)",
@@ -2295,7 +2566,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2344,7 +2615,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2387,13 +2658,14 @@
   "period": "Some information unavailable",
   "literal": "pussy, vagina.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic كُسّ (kuss), from Classical Persian کُس (kus, “cunt”).",
   "first_attested": "Some information unavailable",
@@ -2437,13 +2709,14 @@
   "literal": "fucking hell, god dammit, damn you.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from South Levantine Arabic كس إمك (kuss immak, literally “your mother's pussy”).",
   "first_attested": "Some information unavailable",
@@ -2492,7 +2765,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from כּוּס (kus, “pussy, vagina”) and ־ית (-it).",
   "first_attested": "Some information unavailable",
@@ -2509,8 +2782,8 @@
   "archaic": false,
   "related": [],
   "example": "הֲרָמַת כּוֹסִית",
-  "example_romanization": "",
-  "example_translation": "A shot glass, a cup, a glass especially small.",
+  "example_romanization": "haramát kosít",
+  "example_translation": "a toast",
   "sources": [
    {
     "title": "Wiktionary: כוסית (Hebrew)",
@@ -2541,7 +2814,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" and \"dated\" for this noun and adjective, and records 4 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur.",
+  "usage": "Wiktionary labels this word a slur, dated and ethnic.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from כּוּשׁ (Kush) and ־ִי (-í).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
@@ -2555,12 +2828,12 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: negro, Black: of or roughly resembling black people. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets negro. Its first definition is: negro, Black: of or roughly resembling black people. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "שָׁם רָאִיתִי כּוּשִׁי קָטָן \\ וְהוּא לוֹבֵשׁ כּוֹבַע לָבָן \\ וְהוּא יִהְיֶה לְרוּתִי חָתָן!",
   "example_romanization": "",
-  "example_translation": "negro, a (male) black person.",
+  "example_translation": "There I saw a little black boy / And he is wearing a white hat / And he will be Ruthie's groom!",
   "sources": [
    {
     "title": "Wiktionary: כושי (Hebrew)",
@@ -2593,7 +2866,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records 2 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from כּוּת (kut, kūṯ) and ־ִי (-ī).",
   "first_attested": "Some information unavailable",
@@ -2606,12 +2879,12 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets Samaritans. Its first definition is: Samaritan. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Samaritan. Its first definition is: Samaritan. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "וְאֵין עוֹנִין אָמֵן אַחַר הַכּוּתִי הַמְבָרֵךְ, עַד שֶׁיִּשְׁמַע כָּל הַבְּרָכָה",
   "example_romanization": "",
-  "example_translation": "Samaritan.",
+  "example_translation": "And there is no response of amen after a Samaritan blesses until one has heard the whole blessing.",
   "sources": [
    {
     "title": "Wiktionary: כותי (Hebrew)",
@@ -2642,7 +2915,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Semitic *kalb-.",
   "first_attested": "Some information unavailable",
@@ -2659,8 +2932,8 @@
   "archaic": false,
   "related": [],
   "example": "כִּי סְבָבוּנִי כְּלָבִים",
-  "example_romanization": "",
-  "example_translation": "dog (the species Canis familiaris (sometimes designated Canis lupus familiaris), domesticated for thousands of years and of highly variable appearance because of human breeding).",
+  "example_romanization": "kí svavúni klavím",
+  "example_translation": "For dogs have compassed me",
   "sources": [
    {
     "title": "Wiktionary: כלב (Hebrew)",
@@ -2687,13 +2960,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2012.",
@@ -2711,7 +2984,7 @@
   "related": [],
   "example": "כולם מדברים לפרוטוקולים, שולחים אחד לשני מכתבי כסת״ח, מטפחים את תרבות הראש הקטן.",
   "example_romanization": "",
-  "example_translation": "syllabic abbreviation of כיסוי תחת \\ כִּסּוּי תַּחַת (kisúi tákhat, literally “butt covering”), a preparation of excuses, usually for legal reasons, covering of one's ass.",
+  "example_translation": "Everyone is talking protocols, sending to each other butt covering letters, fostering a culture small-mindedness.",
   "sources": [
    {
     "title": "Wiktionary: כסת״ח (Hebrew)",
@@ -2743,7 +3016,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 1858.",
@@ -2792,7 +3065,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2820,6 +3093,55 @@
   ]
  },
  {
+  "id": "he-cbab54ac97",
+  "headword": "מג׳נון",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Post-war 20th century (1945–2000)",
+  "period": "1964 (quoted example)",
+  "literal": "crazy, psycho.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word is borrowed from Arabic مَجْنُون (majnūn).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1964.",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "רבקה ג׳ון \\ את עושה אותי מג׳נון",
+  "example_romanization": "rívka jun / at osá otí majnún",
+  "example_translation": "Rivka Jun / You're making me crazy",
+  "sources": [
+   {
+    "title": "Wiktionary: מג׳נון (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%9E%D7%92%D7%B3%D7%A0%D7%95%D7%9F#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "he-3c705c2ac8",
   "headword": "מדופלם",
   "romanization": "Some information unavailable",
@@ -2831,8 +3153,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early 20th century (1900–1945)",
-  "period": "1907 (quoted example)",
+  "era": "Post-war 20th century (1945–2000)",
+  "period": "1964 (quoted example)",
   "literal": "consummate, inveterate, or out-and-out (with nouns denoting a disreputable role or negative trait).",
   "types": [
    "Derogatory"
@@ -2841,10 +3163,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from דִּיפְּלוֹמָה (diplóma, “a diploma”), as the participle of the uncommon denominal verb דופלם / דֻּפְלַם (duflám, “to be awarded a diploma”, verb).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1907.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1964.",
   "pos": [
    "Adjective"
   ],
@@ -2859,7 +3181,7 @@
   "related": [],
   "example": "צריך לראות בעיניים מה קורה ולא להאמין לפרס, שהוא שקרן מדופלם.",
   "example_romanization": "",
-  "example_translation": "consummate, inveterate, or out-and-out (with nouns denoting a disreputable role or negative trait).",
+  "example_translation": "One must see what is happening with one's own eyes and not believe Peres, who is a consummate liar.",
   "sources": [
    {
     "title": "Wiktionary: מדופלם (Hebrew)",
@@ -2885,13 +3207,13 @@
   "literal": "dumb, stupid, foolish, idiotic.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2919,6 +3241,105 @@
   ]
  },
  {
+  "id": "he-9cd148d320",
+  "headword": "מסטול",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "drugged, high, wasted, drunk (under the psychological effects of a mood-affecting drug).",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word is borrowed from Arabic مَسْطُول (masṭūl, “intoxicated, drugged”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: מסטול (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%9E%D7%A1%D7%98%D7%95%D7%9C#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-1d94fe04df",
+  "headword": "מפסידן",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "loser.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from הִפְסִיד (hifsíd, “to lose”) and ־ָן (-án), perhaps after English loser.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: מפסידן (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%9E%D7%A4%D7%A1%D7%99%D7%93%D7%9F#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "he-0c6a145067",
   "headword": "מציצה",
   "romanization": "Some information unavailable",
@@ -2940,7 +3361,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2989,7 +3410,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
@@ -3007,12 +3428,161 @@
   "related": [],
   "example": "שרידן אומנם חזר לכתוב את ״סיקאריו: הנקמה״, אבל את וילנוב החליף הבמאי האיטלקי סטפאנו סולימה, שהתפרסם בעיקר בזכות עבודתו ל״גומורה״ הטלוויזיונית, וסרט משובח שביים במולדתו בשנת 2012, ״כל השוטרים הם נבלות״.",
   "example_romanization": "",
-  "example_translation": "bastard (despised person).",
+  "example_translation": "Although Sheridan returned to writing \"Sicario: The Revenge,\" Villanov replaced Italian director Stefano Sulima, who was mainly published for his work on the TV \"Gumura\" and an excellent film directed in his native country in 2012, \"All cops are bastards.\"",
   "sources": [
    {
     "title": "Wiktionary: נבלה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A0%D7%91%D7%9C%D7%94#Hebrew",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-1d99ae54c0",
+  "headword": "נחס",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "unlucky, cursed, jinxed.",
+  "types": [
+   "Oath",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word is borrowed from Arabic نَحْس (naḥs, “bad luck, ill omen”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: נחס (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A0%D7%97%D7%A1#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-1ed5cd4437",
+  "headword": "נפוח",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pompous, bombastic.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: נפוח (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A0%D7%A4%D7%95%D7%97#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-0f88559e10",
+  "headword": "סחתיין",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2009 (quoted example)",
+  "literal": "bon appétit, bravo, good for you, bless you, gesundheit.",
+  "types": [
+   "Interjection",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as an interjection.",
+  "etymology": "The word is borrowed from South Levantine Arabic صحتين (ṣaḥtēn, “health, bless you, cheers”), from Arabic صِحَّة (ṣiḥḥa).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
+  "pos": [
+   "Interjection"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "סחתיין על רשת שנותנת צ׳אנס לקומיקאים לא מוכרים […]",
+  "example_romanization": "",
+  "example_translation": "Kudos to Reshet for giving unknown comedians a chance […]",
+  "sources": [
+   {
+    "title": "Wiktionary: סחתיין (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A1%D7%97%D7%AA%D7%99%D7%99%D7%9F#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3032,13 +3602,14 @@
   "period": "Some information unavailable",
   "literal": "a person lacking character and courage; a wimp.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word probably comes from Aramaic [Term?], saphel of מרט with partial reduplication.",
   "first_attested": "Some information unavailable",
@@ -3087,7 +3658,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" and \"literary\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Ancient Greek στρατιώτης (stratiṓtēs).",
   "first_attested": "Some information unavailable",
@@ -3115,6 +3686,56 @@
   ]
  },
  {
+  "id": "he-4378961a5e",
+  "headword": "סרט כחול",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "blue film (a pornographic film).",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: סרט כחול (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A1%D7%A8%D7%98_%D7%9B%D7%97%D7%95%D7%9C#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "he-f070d7bd2f",
   "headword": "סתום",
   "romanization": "Some information unavailable",
@@ -3126,21 +3747,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early 20th century (1900–1945)",
-  "period": "1925 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "stupid, dumb.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1925.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
   ],
@@ -3155,7 +3776,7 @@
   "related": [],
   "example": "פְּגִישָׁה, חֲצִי פְּגִישָׁה, מַבָּט אֶחָד מָהִיר, \\ קִטְעֵי נִיבִים סְתוּמִים – זֶה דַי... A meeting, half a meeting, one quick glance, / parts of unclear phrases – and that's enough...",
   "example_romanization": "",
-  "example_translation": "vague, unclear, ambiguous.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: סתום (Hebrew)",
@@ -3186,7 +3807,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3235,7 +3856,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3285,7 +3906,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slur\" for this noun, and records one sense, an example of use, a slur tag and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory and a slur.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3298,12 +3919,12 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: The gospel, Christian scripture. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Christian scripture. Its first definition is: The gospel, Christian scripture. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "שְׁפִילִית לְסֵיפֵיהּ דַּעֲווֹן גִּלְיוֹן, וּכְתִיב בֵּיהּ: אֲנָא לָא לְמִיפְחַת מִן אוֹרָיְיתָא דְּמֹשֶׁה אֲתֵיתִי וְלָא לְאוֹסֹפֵי עַל אוֹרָיְיתָא דְמֹשֶׁה אֲתֵיתִי",
-  "example_romanization": "",
-  "example_translation": "The gospel, Christian scripture.",
+  "example_romanization": "shfilít l-seyféyh da-'avon gilyon u-khtiv beih: aná la l-mifḥát min oráyta d-moshé atéti v-la l-osoféi 'al oráyta d-moshé atéti",
+  "example_translation": "I proceeded to the end of the gospel of sin, and in it is written, \"I did not come to subtract from the Torah of Moses, nor did I come to add to the Torah of Moses.\"",
   "sources": [
    {
     "title": "Wiktionary: עוון גיליון (Hebrew)",
@@ -3328,13 +3949,14 @@
   "period": "Some information unavailable",
   "literal": "A needy and bothersome person.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3351,8 +3973,8 @@
   "archaic": false,
   "related": [],
   "example": "לַעֲלוּקָה שְׁתֵּי בָנוֹת הַב הַב",
-  "example_romanization": "",
-  "example_translation": "leech.",
+  "example_romanization": "laʿălūqâ štê ḇānôt háḇ háḇ",
+  "example_translation": "The leech has two daughters: Give and Give.",
   "sources": [
    {
     "title": "Wiktionary: עלוקה (Hebrew)",
@@ -3383,7 +4005,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from עֵרֶב (érev, “crowd, rabble”) and רַב (rav, “many”).",
   "first_attested": "Some information unavailable",
@@ -3427,13 +4049,14 @@
   "literal": "a loud, low-class, uncultured young man, particularly if Sephardic; chav, douchebag; brute, thug.",
   "types": [
    "Slur",
+   "Slang",
    "Derogatory"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic عَرْص (ʕarṣ, “pimp”).",
   "first_attested": "Some information unavailable",
@@ -3477,13 +4100,13 @@
   "literal": "to do (to have sex with).",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3499,9 +4122,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "קָטֹנְתִּי מִכֹּל הַחֲסָדִים וּמִכָּל־הָאֱמֶת אֲשֶׁר עָשִׂיתָ אֶת־עַבְדֶּךָ",
+  "example": "עוֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל יִשְׂרָאֵל",
   "example_romanization": "",
-  "example_translation": "To do (to perform an action, to accomplish a thing).",
+  "example_translation": "He who makes peace in his high places, may he make peace upon us and upon all Israel.",
   "sources": [
    {
     "title": "Wiktionary: עשה (Hebrew)",
@@ -3526,13 +4149,14 @@
   "period": "2006 (quoted example)",
   "literal": "Mistake, flaw, defect, a fuckup.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2006.",
@@ -3550,12 +4174,62 @@
   "related": [],
   "example": "מאיפה המחדל הזה שלא נתנו תגובה הולמת לעתירה ובג״צ החליט לקיים דיון ולעסוק באוכל של האסירים הביטחוניים? זה הפאק בכל הסיפור הזה.",
   "example_romanization": "",
-  "example_translation": "Mistake, flaw, defect, a fuckup.",
+  "example_translation": "How does such an oversight happen, that no one gave an appropriate response to the petition, and the Supreme Court decided to hold a deliberation and to deal with the security prisoners' food? That is the flaw in this whole story.",
   "sources": [
    {
     "title": "Wiktionary: פאק (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A4%D7%90%D7%A7#Hebrew",
     "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-431f29f479",
+  "headword": "פורנו",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "porn, porno.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is a clipped form of פורנוגרפיה, probably after English porno.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: פורנו (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A4%D7%95%D7%A8%D7%A0%D7%95#Hebrew",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3576,13 +4250,13 @@
   "literal": "a sucker, patsy, or pushover; an unsavvy one who accedes to all requests, plays fair, and is easily taken advantage of.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Odessa Yiddish פֿרײַער (frayer, “dupe, someone who is easily swindled”), itself from German Freier (“john, someone who buys sex”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2003.",
@@ -3600,7 +4274,7 @@
   "related": [],
   "example": "(ונעשה מילואים) נשלם המיסים (ונעמוד בפקקים) אותנו לא דופקים (אנחנו בטח, בטח, בטח לא) אנחנו בטח לא פראיירים",
   "example_romanization": "",
-  "example_translation": "A sucker, patsy, or pushover; an unsavvy one who accedes to all requests, plays fair, and is easily taken advantage of.",
+  "example_translation": "(we'll be reservists) Pay our taxes (get stuck in traffic) We're not screwed over (we are fershur, fershur, fershur) We for sure ain't frayerim.",
   "sources": [
    {
     "title": "Wiktionary: פראייר (Hebrew)",
@@ -3626,13 +4300,14 @@
   "literal": "An extroverted and unintelligent woman who is flamboyant in dress and behaviour, usually Sephardic; bimbo, hoochie.",
   "types": [
    "Slur",
+   "Slang",
    "Derogatory"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3645,7 +4320,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets an extroverted and unintelligent woman who is flamboyant in dress and behaviour. Its first definition is: An extroverted and unintelligent woman who is flamboyant in dress and behaviour, usually Sephardic; bimbo, hoochie. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets an extroverted and unintelligent woman. Its first definition is: An extroverted and unintelligent woman who is flamboyant in dress and behaviour, usually Sephardic; bimbo, hoochie. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -3681,7 +4356,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3725,13 +4400,14 @@
   "literal": "bimbo, hoochie, chick (a woman with a striking appearance, predominantly of Mizrahi origin, who lacks intelligence, uses a limited vocabulary, or acts in a flamboyant or mean way).",
   "types": [
    "Slur",
+   "Slang",
    "Derogatory"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records one sense, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Judeo-Iraqi Arabic צ׳חלה (čāḥla), which is a pet form of the given name רָחֵל (rakhél).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
@@ -3749,12 +4425,61 @@
   "related": [],
   "example": "מִתְגַּעְגֵּעַ לַתְּקוּפָה שֶׁהַדָּבָר הֲכִי מַסְעִיר בַּמְּדִינָה הָיָה שֶׁאֵיזוֹ צַ׳חְלָה עָלְתָה עַל בָּמָה עִם שִׂמְלַת כַּלָּה חוֹשְׂפָנִית וְצָעֲקָה אֵיזוֹ שָׁוָה אֲנִי.",
   "example_romanization": "",
-  "example_translation": "bimbo, hoochie, chick (a woman with a striking appearance, predominantly of Mizrahi origin, who lacks intelligence, uses a limited vocabulary, or acts in a flamboyant or mean way).",
+  "example_translation": "Missing the time when the most exciting thing in the country was some chick going up on stage in a revealing wedding dress and yelling how hot she is.",
   "sources": [
    {
     "title": "Wiktionary: צ׳חלה (Hebrew)",
     "url": "https://en.wiktionary.org/wiki/%D7%A6%D7%B3%D7%97%D7%9C%D7%94#Hebrew",
     "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "he-f9cc39af32",
+  "headword": "צולע",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "lame, weak.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "רָאִיתִי אֶתְמוֹל סֶרֶט מָה־זֶה צוֹלֵעַ",
+  "example_romanization": "ra'íti etmól séret má-ze tsoléa",
+  "example_translation": "I saw such a lame movie yesterday",
+  "sources": [
+   {
+    "title": "Wiktionary: צולע (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A6%D7%95%D7%9C%D7%A2#Hebrew",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3774,13 +4499,14 @@
   "period": "Some information unavailable",
   "literal": "boobs, tits.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Yiddish ציצע (tsitse) or German Zitze, from Proto-Germanic *titt- (“teat; nipple; breast”).",
   "first_attested": "Some information unavailable",
@@ -3829,7 +4555,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from French coccinelle (“ladybug”), the stage name of a famous French singer and transgender woman Jacqueline Charlotte Dufresnoy, who visited Israel circa the 1960s.",
   "first_attested": "Some information unavailable",
@@ -3873,13 +4599,13 @@
   "literal": "poo, poop, feces, number two.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3928,7 +4654,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"possibly offensive\" and \"dated\" for this noun and adjective, and records 4 senses and Israel usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and dated.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3957,6 +4683,56 @@
   ]
  },
  {
+  "id": "he-ffd65dd6c6",
+  "headword": "רקוב",
+  "romanization": "Some information unavailable",
+  "script": "Hebrew",
+  "language": "Hebrew",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "corrupt, immoral, crooked.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: רקוב (Hebrew)",
+    "url": "https://en.wiktionary.org/wiki/%D7%A8%D7%A7%D7%95%D7%91#Hebrew",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "he-e6c6ce8dd5",
   "headword": "שגל",
   "romanization": "Some information unavailable",
@@ -3978,7 +4754,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3996,7 +4772,7 @@
   "related": [],
   "example": "אִשָּׁה תְאָרֵשׂ וְאִישׁ אַחֵר יִשְׁגָּלֶנָּה [יִשְׁכָּבֶנָּה] בַּיִת תִּבְנֶה וְלֹא־תֵשֵׁב בּוֹ כֶּרֶם תִּטַּע וְלֹא תְחַלְּלֶנּוּ׃",
   "example_romanization": "",
-  "example_translation": "to violate, lie with (literally, “ejaculate in, inseminate”).",
+  "example_translation": "You will betroth a woman for yourself and another man will sleep with her [orgasm in her]; you will build a house but not dwell in it; you will plant a vineyard but not come to use it.",
   "sources": [
    {
     "title": "Wiktionary: שגל (Hebrew)",
@@ -4021,13 +4797,14 @@
   "period": "Some information unavailable",
   "literal": "A rat, informer, snitch.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Yiddish שטינקער (shtinker).",
   "first_attested": "Some information unavailable",
@@ -4070,13 +4847,13 @@
   "period": "Some information unavailable",
   "literal": "vulgar or unprofessional behavior.",
   "types": [
-   "Offensive"
+   "Slang"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4094,7 +4871,7 @@
   "related": [],
   "example": "2002, אלון אולארצ׳יק (Alon Oleartchik), בא לשכונה בחור חדש קולי נאלם ליבי נרגש, בא לשכונה בחור חדש",
   "example_romanization": "",
-  "example_translation": "A neighborhood: a residential area, a group of homes in geographic proximity.",
+  "example_translation": "(please add an English translation of this quotation)",
   "sources": [
    {
     "title": "Wiktionary: שכונה (Hebrew)",
@@ -4120,13 +4897,13 @@
   "literal": "to ignore, not care; to not give a fuck.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4144,7 +4921,7 @@
   "related": [],
   "example": "היא שמה פס על כולם.",
   "example_romanization": "",
-  "example_translation": "to ignore, not care; to not give a fuck.",
+  "example_translation": "She doesn't care about others [what they say or do].",
   "sources": [
    {
     "title": "Wiktionary: שם פס (Hebrew)",
@@ -4170,13 +4947,13 @@
   "literal": "to masturbate.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4226,7 +5003,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic شَرْمُوطَة (šarmūṭa).",
   "first_attested": "Some information unavailable",
@@ -4275,7 +5052,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4318,13 +5095,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 9 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4373,7 +5151,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",

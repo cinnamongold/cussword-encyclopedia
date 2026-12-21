@@ -1,0 +1,100 @@
+[
+ {
+  "id": "syc-a96c1c5633",
+  "headword": "ܟܠܒܐ",
+  "romanization": "Some information unavailable",
+  "script": "Syriac",
+  "language": "Classical Syriac",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "dog, sod, bastard, asshole, etc.",
+  "types": [
+   "Offensive"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 8 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word offensive.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Proto-Semitic *kalb-.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ܟܠܒܐ (Classical Syriac)",
+    "url": "https://en.wiktionary.org/wiki/%DC%9F%DC%A0%DC%92%DC%90#Classical_Syriac",
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "syc-c02edd9784",
+  "headword": "ܦܘܚܪܐ",
+  "romanization": "Some information unavailable",
+  "script": "Syriac",
+  "language": "Classical Syriac",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "mess, company, crowd, band; excess, extravagance.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word derogatory.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Akkadian 𒌺 (UNKIN /⁠puḫru⁠/).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ܦܘܚܪܐ (Classical Syriac)",
+    "url": "https://en.wiktionary.org/wiki/%DC%A6%DC%98%DC%9A%DC%AA%DC%90#Classical_Syriac",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

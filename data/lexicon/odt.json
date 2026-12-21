@@ -1,0 +1,51 @@
+[
+ {
+  "id": "afgot-odt",
+  "headword": "afgot",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Old Dutch",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "idol; false or pagan deity.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word derogatory.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from af (“away from”) and got (“god”), respectively from Proto-West Germanic *ab and *god.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Rhinelandic Rhyming Bible, early 12th century; Thice gescach inther zît, thaz begunde thie cristenheit von ther heithener thiet, thie noch thie afgot beget.",
+  "example_romanization": "",
+  "example_translation": "This happened in the time that Christianity arose from the pagan folk that still worships the false deities.",
+  "sources": [
+   {
+    "title": "Wiktionary: afgot (Old Dutch)",
+    "url": "https://en.wiktionary.org/wiki/afgot#Old_Dutch",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

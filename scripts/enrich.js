@@ -8,6 +8,7 @@
  *  - ratings built from every source signal (labels, wording, regions, POS,
  *    sense count, slur flag, compound or phrase status and examples),
  *  - regions, first recorded date or era, examples and short etymology,
+ *  - tags and usage labels that match the cited sense,
  *  - slur target notes where the source states the target group.
  *
  * Every changed value stays an estimate where it is a rating. Facts the source
@@ -20,12 +21,25 @@ const fs = require('fs');
 const path = require('path');
 const K = require('./lib/kaikki');
 const R = require('./lib/ratings');
-const { ROOT, MISSING, REGION_NOT_RECORDED, ERA_NOT_DATED } = require('./lib/common');
+const { ROOT, MISSING, REGION_NOT_RECORDED, ERA_NOT_DATED, TYPES } = require('./lib/common');
 
 const DRY = process.argv.includes('--dry-run');
 const LEXICON_DIR = path.join(ROOT, 'data', 'lexicon');
 const CORE_PATH = path.join(ROOT, 'data', 'entries.json');
 const BATCH = 2000;
+
+const DICT_TAG_TYPES = new Set(['Vulgar', 'Offensive', 'Derogatory', 'Taboo', 'Slur', 'Slang']);
+const SEVERITY_TO_TYPE = { vulgar: 'Vulgar', offensive: 'Offensive', derogatory: 'Derogatory', taboo: 'Taboo', slur: 'Slur' };
+const REGISTER_TAGS = ['slang', 'colloquial', 'informal'];
+const USAGE_LABEL_ORDER = [
+  ['vulgar', 'vulgar'], ['offensive', 'offensive'], ['derogatory', 'derogatory'],
+  ['slur', 'a slur'], ['taboo', 'taboo'], ['slang', 'slang'], ['colloquial', 'colloquial'],
+  ['informal', 'informal'], ['archaic', 'archaic'], ['obsolete', 'obsolete'],
+  ['dated', 'dated'], ['rare', 'rare'], ['euphemistic', 'euphemistic'],
+  ['humorous', 'humorous'], ['ethnic', 'ethnic'], ['religious', 'religious'],
+  ['racial', 'racial'], ['pejorative', 'pejorative'], ['impolite', 'impolite'],
+  ['coarse', 'coarse'], ['obscene', 'obscene'], ['proscribed', 'proscribed']
+];
 
 function sanitize(text) {
   let s = String(text == null ? '' : text);
@@ -74,7 +88,7 @@ function makeGlossStrengthNote(entry, system, signals) {
   let meaningPart;
   if (types.includes('Sexual') || types.includes('Anatomical') || types.includes('Scatological')) {
     meaningPart = 'The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength.';
-  } else if (types.includes('Derogatory') || types.includes('Insult')) {
+  } else if (types.includes('Insult') || types.includes('Derogatory')) {
     meaningPart = 'The definition on the same page is an insult, so that meaning sets the strength.';
   } else if (types.includes('Oath') || types.includes('Blasphemy') || types.includes('Offensive')) {
     meaningPart = 'The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength.';
@@ -92,6 +106,32 @@ function hasSourceSeverity(signals) {
     (signals.tlbPhrases || []).some(p => /\b(?:vulgar|offensive|derogatory|slur|taboo)\b/i.test(p));
 }
 
+function applySourceTypes(entry, signals) {
+  const sourceTags = new Set((signals.tagsRelevant || []).map(t => String(t).toLowerCase()));
+  const kept = (entry.types || []).filter(t => TYPES.includes(t) && !DICT_TAG_TYPES.has(t));
+  const next = new Set(kept);
+  for (const [tag, type] of Object.entries(SEVERITY_TO_TYPE)) {
+    if (sourceTags.has(tag)) next.add(type);
+  }
+  if (entry.slur || sourceTags.has('slur')) next.add('Slur');
+  if (REGISTER_TAGS.some(t => sourceTags.has(t))) next.add('Slang');
+  if (!next.size) {
+    const old = (entry.types || []).find(t => TYPES.includes(t));
+    next.add(old || 'Slang');
+  }
+  entry.types = TYPES.filter(t => next.has(t));
+}
+
+function applySourceUsage(entry, signals) {
+  const sourceTags = new Set((signals.tagsRelevant || []).map(t => String(t).toLowerCase()));
+  const labels = [];
+  for (const [tag, word] of USAGE_LABEL_ORDER) {
+    if (sourceTags.has(tag) && !labels.includes(word)) labels.push(word);
+  }
+  if (!labels.length) return;
+  entry.usage = `Wiktionary labels this word ${R.joinWords(labels.slice(0, 6))}.`;
+}
+
 function makeSlurTargetNote(signals, entry) {
   const info = signals.slurTarget;
   if (!info) return null;
@@ -101,13 +141,6 @@ function makeSlurTargetNote(signals, entry) {
   gloss = truncateText(gloss.replace(/[.!?]+$/, ''), 210);
   gloss = gloss ? gloss + '.' : '';
   return `Wiktionary says this slur targets ${target}. Its first definition is: ${gloss} The word attacks people for who they are, so it can cause real harm.`;
-}
-
-function makeExampleTranslation(signals, entry) {
-  let gloss = sanitize((signals.example && signals.example.gloss) || entry.literal || '');
-  gloss = truncateText(gloss.replace(/[.!?]+$/, ''), 220);
-  if (!gloss) gloss = 'The source gives this sentence as an example of the word in use';
-  return gloss + '.';
 }
 
 function enforceEntry(entry) {
@@ -155,13 +188,19 @@ function main() {
   const urlMap = K.buildEntryUrlMap(allBulk);
   const stats = {
     generatedAt: new Date().toISOString(),
-    totals: { bulk: allBulk.length, mapped: 0, updated: 0, corePreserved: core.length },
+    totals: { bulk: allBulk.length, mapped: 0, updated: 0, corePreserved: core.length, glossExtras: allBulk.filter(isGlossExtra).length },
     before: { all: beforeAll, byScale: beforeByScale },
     after: { all: {}, byScale: {} },
     gained: {
       dateAny: 0, dateExplicit: 0, dateQuotation: 0,
       regions: 0, examples: 0, etymology: 0, slurTargets: 0,
       archaicLabels: 0
+    },
+    changed: {
+      rating: 0, strengthNote: 0, types: 0, usage: 0,
+      region: 0, regionsRemoved: 0, date: 0, dateRemoved: 0,
+      exampleText: 0, exampleTranslation: 0, exampleRomanization: 0,
+      slurTarget: 0, archaic: 0
     },
     slurs: { total: 0, withTarget: 0 },
     systemsChanged: 0
@@ -182,42 +221,84 @@ function main() {
         const lines = K.loadLines(url);
         const signals = lines.length ? K.extractSignals(e, lines) : null;
         if (signals) {
+          const glossExtra = isGlossExtra(e);
           const oldSystem = e.strength_system;
+          const oldStrength = e.strength;
+          const oldNote = e.strength_note;
+          const oldTypes = JSON.stringify(e.types);
+          const oldUsage = e.usage;
+          const oldRegions = JSON.stringify(e.regions);
+          const oldArea = e.area;
+          const oldEra = e.era;
+          const oldPeriod = e.period;
+          const oldFirst = e.first_attested;
+          const oldExample = e.example;
+          const oldRoman = e.example_romanization;
+          const oldTranslation = e.example_translation;
+          const oldSlurTarget = e.slur_target;
+          const oldArchaic = Boolean(e.archaic);
+
+          applySourceTypes(e, signals);
+          applySourceUsage(e, signals);
+          if (JSON.stringify(e.types) !== oldTypes) stats.changed.types += 1;
+          if (e.usage !== oldUsage) stats.changed.usage += 1;
+
           const computed = R.computeRating(e, signals);
           e.strength = computed.rating;
           e.strength_system = computed.system;
-          e.strength_note = isGlossExtra(e) && !hasSourceSeverity(signals)
+          e.strength_note = glossExtra && !hasSourceSeverity(signals)
             ? makeGlossStrengthNote(e, computed.system, signals)
             : R.bulkStrengthNote(e, computed.system, signals, computed);
           e.strength_estimated = true;
           if (oldSystem !== computed.system) stats.systemsChanged += 1;
+          if (oldStrength !== e.strength) stats.changed.rating += 1;
+          if (oldNote !== e.strength_note) stats.changed.strengthNote += 1;
 
-          if (signals.archaic && e.archaic !== true) {
-            e.archaic = true;
-            stats.gained.archaicLabels += 1;
-          }
+          e.archaic = Boolean(signals.archaic);
+          if (e.archaic && oldArchaic !== true) stats.gained.archaicLabels += 1;
+          if (oldArchaic !== e.archaic) stats.changed.archaic += 1;
 
           if (signals.regions.buckets.length && signals.regions.area !== MISSING) {
-            if (e.regions.length === 1 && e.regions[0] === REGION_NOT_RECORDED) stats.gained.regions += 1;
+            if (oldRegions === JSON.stringify([REGION_NOT_RECORDED])) stats.gained.regions += 1;
             e.regions = signals.regions.buckets;
             e.area = sanitize(signals.regions.area);
+          } else {
+            if (oldRegions !== JSON.stringify([REGION_NOT_RECORDED])) stats.changed.regionsRemoved += 1;
+            e.regions = [REGION_NOT_RECORDED];
+            e.area = MISSING;
           }
+          if (JSON.stringify(e.regions) !== oldRegions || e.area !== oldArea) stats.changed.region += 1;
 
           if (signals.date) {
-            if (e.first_attested === MISSING) stats.gained.dateAny += 1;
-            if (signals.date.kind === 'attested') stats.gained.dateExplicit += 1;
-            else if (signals.date.kind === 'quotation') stats.gained.dateQuotation += 1;
+            if (oldFirst === MISSING) {
+              stats.gained.dateAny += 1;
+              if (signals.date.kind === 'attested') stats.gained.dateExplicit += 1;
+              else if (signals.date.kind === 'quotation') stats.gained.dateQuotation += 1;
+            }
             e.era = signals.date.era;
             e.period = sanitize(signals.date.period);
             e.first_attested = sanitize(signals.date.first_attested);
+          } else {
+            if (oldFirst !== MISSING) stats.changed.dateRemoved += 1;
+            e.era = ERA_NOT_DATED;
+            e.period = MISSING;
+            e.first_attested = MISSING;
           }
+          if (e.era !== oldEra || e.period !== oldPeriod || e.first_attested !== oldFirst) stats.changed.date += 1;
 
           if (signals.example) {
-            if (e.example === MISSING) stats.gained.examples += 1;
+            if (oldExample === MISSING) stats.gained.examples += 1;
             e.example = sanitize(signals.example.text);
-            if (e.example_romanization == null) e.example_romanization = '';
-            e.example_translation = makeExampleTranslation(signals, e);
+            e.example_romanization = signals.example.roman ? sanitize(signals.example.roman) : '';
+            e.example_translation = signals.example.translation ? sanitize(signals.example.translation) : MISSING;
+          } else {
+            e.example = MISSING;
+            e.example_romanization = '';
+            e.example_translation = MISSING;
           }
+          if (e.example !== oldExample) stats.changed.exampleText += 1;
+          if (e.example_romanization !== oldRoman) stats.changed.exampleRomanization += 1;
+          if (e.example_translation !== oldTranslation) stats.changed.exampleTranslation += 1;
 
           if (signals.etymology) {
             if (e.etymology === MISSING) stats.gained.etymology += 1;
@@ -227,14 +308,17 @@ function main() {
           if (e.slur) {
             const note = makeSlurTargetNote(signals, e);
             if (note) {
-              if (!e.slur_target || e.slur_target.startsWith(MISSING)) stats.gained.slurTargets += 1;
+              if (!oldSlurTarget || oldSlurTarget.startsWith(MISSING)) stats.gained.slurTargets += 1;
               e.slur_target = sanitize(note);
-            } else if (e.slur_target && !e.slur_target.startsWith(MISSING)) {
+            } else if (oldSlurTarget && !oldSlurTarget.startsWith(MISSING)) {
               // The source did not give a usable target group; restore the
               // missing-info notice instead of keeping a weak target guess.
               e.slur_target = `${MISSING}. Wiktionary tags this word as a slur, and its definition there is: ${sanitize(e.literal)} The word attacks people for who they are, so it can cause real harm.`;
             }
+          } else {
+            e.slur_target = '';
           }
+          if (e.slur_target !== oldSlurTarget) stats.changed.slurTarget += 1;
 
           // Update the source note without adding a new source.
           if (Array.isArray(e.sources) && e.sources[0] && typeof e.sources[0].note === 'string' &&
@@ -262,10 +346,6 @@ function main() {
   for (const e of allBulk) { addAll(stats.afterBulk.all, e); countRating(stats.afterBulk.byScale, e); }
   stats.slurs.withTarget = allBulk.filter(e => e.slur && e.slur_target && !e.slur_target.startsWith(MISSING)).length;
   stats.ratingBulkBefore = {};
-  for (const e of allBulk) {
-    // After rating was overwritten, recover the old bulk count from the full
-    // before distribution minus the unchanged core entries.
-  }
   stats.seconds = Math.round((Date.now() - started) / 1000);
   fs.writeFileSync('/tmp/enrich_stats.json', JSON.stringify(stats, null, 2) + '\n');
   console.log(JSON.stringify(stats, null, 2));

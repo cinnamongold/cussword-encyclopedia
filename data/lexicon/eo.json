@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from aĉa (“awful, terrible”) and -ulo (“individual”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1983.",
@@ -39,7 +39,7 @@
   "related": [],
   "example": "\"Mi konsentas,\" krias Gerda, kiam la maldika aĉulo malfermas la pordon.",
   "example_romanization": "",
-  "example_translation": "jerk, scoundrel.",
+  "example_translation": "\"I'll do it,\" cries Gerda when the skinny jerk opens the door.",
   "sources": [
    {
     "title": "Wiktionary: aĉulo (Esperanto)",
@@ -70,7 +70,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -113,13 +113,14 @@
   "period": "2009 (quoted example)",
   "literal": "old man.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" and \"colloquial\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is derived from Latin avus (“grandfather, ancestor, old man”), from Proto-Indo-European *h₂éwh₂os (“grandfather, uncle”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
@@ -137,7 +138,7 @@
   "related": [],
   "example": "Mi parolas pri merda lingvo Elpensita de stulta avo",
   "example_romanization": "",
-  "example_translation": "old man.",
+  "example_translation": "I'm talking about a shitty language Thought up by a stupid old man",
   "sources": [
    {
     "title": "Wiktionary: avo (Esperanto)",
@@ -168,7 +169,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from babili and -aĉ-.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1999.",
@@ -186,7 +187,7 @@
   "related": [],
   "example": "Jen vi nehaltigeble babilaĉis dum Fortunato simple staris kaj aŭskultadis.",
   "example_romanization": "",
-  "example_translation": "to blather, blither, babble.",
+  "example_translation": "There you were endlessly blathering while Fortunato just stood and listened.",
   "sources": [
    {
     "title": "Wiktionary: babilaĉi (Esperanto)",
@@ -211,13 +212,14 @@
   "period": "1999 (quoted example)",
   "literal": "someone whose Esperanto is limited to a few basic phrases like bonan tagon (“good day”).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from bonan tagon (“good day”) and -ulo (“person”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1999.",
@@ -235,7 +237,7 @@
   "related": [],
   "example": "Eble ekzistas 1 miliono da bonantaguloj, sed tiuj normale ne komprenas flue parolatan Esperanton, ĉu?",
   "example_romanization": "",
-  "example_translation": "someone whose Esperanto is limited to a few basic phrases like bonan tagon (“good day”).",
+  "example_translation": "Maybe there are 1 million Esperanto noobs, but those normally do not understand fluently spoken Esperanto, do they?",
   "sources": [
    {
     "title": "Wiktionary: bonantagulo (Esperanto)",
@@ -266,7 +268,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ĉies (“everyone’s”) and -ulo (“person”) and -ino (“female”).",
   "first_attested": "Some information unavailable",
@@ -309,13 +311,14 @@
   "period": "Some information unavailable",
   "literal": "to cum (to ejaculate semen).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is borrowed from Hungarian csurog (“to trickle, dribble”).",
   "first_attested": "Some information unavailable",
@@ -333,7 +336,7 @@
   "related": [],
   "example": "Ho fek, mi ĉuros!",
   "example_romanization": "",
-  "example_translation": "to cum (to ejaculate semen).",
+  "example_translation": "Oh fuck, I'm gonna cum!",
   "sources": [
    {
     "title": "Wiktionary: ĉuri (Esperanto)",
@@ -358,13 +361,14 @@
   "period": "Some information unavailable",
   "literal": "cum, jizz, spunk.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ĉuri (“to cum, ejaculate”), from Hungarian csurog (“to trickle, dribble”).",
   "first_attested": "Some information unavailable",
@@ -382,7 +386,7 @@
   "related": [],
   "example": "Li kovris mian tutan vizaĝon per ĉuro.",
   "example_romanization": "",
-  "example_translation": "cum, jizz, spunk.",
+  "example_translation": "He covered my entire face in cum.",
   "sources": [
    {
     "title": "Wiktionary: ĉuro (Esperanto)",
@@ -408,13 +412,13 @@
   "literal": "damn, damned.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -463,7 +467,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from damni (“to damn”) and -inda (“worthy of”).",
   "first_attested": "Some information unavailable",
@@ -512,7 +516,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from diablo (“devil”) and -ido (“offspring”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1903.",
@@ -530,7 +534,7 @@
   "related": [],
   "example": "Sed tiu diablido ne estas mia vera fratino.",
   "example_romanization": "",
-  "example_translation": "devil's child; demonspawn; hellspawn.",
+  "example_translation": "But that demonspawn isn't my real sister.",
   "sources": [
    {
     "title": "Wiktionary: diablido (Esperanto)",
@@ -562,7 +566,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"mildly offensive\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from dio (“god”) and damnita (“damned”, past adjectival passive participle of damni (“to damn”)).",
   "first_attested": "Some information unavailable",
@@ -611,7 +615,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -661,7 +665,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from feki (“to defecate”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1970.",
@@ -679,7 +683,7 @@
   "related": [],
   "example": "2008, La Pafklik, \"Fek al Esperanto\", cited in Figuroj Retorikaj en Beletro Esperanta by Till-Dietrich Dahlenburg, p. 152: Mallernu, forgesu, fikiĝu Fek al Esperanto Unlearn, forget, get fucked Fuck Esperanto",
   "example_romanization": "",
-  "example_translation": "screw (someone or something)!; fuck (someone or something)!; to hell with (someone or something).",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: fek (Esperanto)",
@@ -700,8 +704,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Post-war 20th century (1945–2000)",
-  "period": "1970 (quoted example)",
+  "era": "Contemporary (2000–present)",
+  "period": "2011 (quoted example)",
   "literal": "shit, crap, rubbish, worthless matter.",
   "types": [
    "Vulgar"
@@ -710,10 +714,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from feki (“to defecate, poop”) and -aĵo (“substance”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1970.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2011.",
   "pos": [
    "Noun"
   ],
@@ -728,7 +732,7 @@
   "related": [],
   "example": "Ni ĉiuj estas sufiĉe naivaj, se ne ja hipokritaj, kredigante al ni mem, ke tiu “fekaĵo” iel realigas konsiderindan diferencon.",
   "example_romanization": "",
-  "example_translation": "shit, crap, rubbish, worthless matter.",
+  "example_translation": "We're all pretty naive, if not even hypocritical, making ourselves believe that that crap somehow makes a considerable difference.",
   "sources": [
    {
     "title": "Wiktionary: fekaĵo (Esperanto)",
@@ -759,7 +763,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"rare\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Ido feko, borrowed from English fecal, French fécal, German fäkal, Italian fecale, Russian фека́льный (fekálʹnyj), and Spanish fecal, all ultimately from Latin faecalis, from faex.",
   "first_attested": "Some information unavailable",
@@ -809,7 +813,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from feko and -ulo.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2005.",
@@ -827,7 +831,7 @@
   "related": [],
   "example": "\"Kaj tiu ĉi do,\" ruktis ŝi, \"ĉu li ne ĉuras ĉiufoje kiam li povas kapti min en angulo! Ĉi fekulo! Ĉi palpisto... Ke li do kuraĝu diri la malon!\"",
   "example_romanization": "",
-  "example_translation": "shit, shithead, piece of shit.",
+  "example_translation": "\"And this one then,\" she belched, \"doesn't he cum every time he can catch me in a corner! This shit! This groper... So let him dare to say the opposite!\"",
   "sources": [
    {
     "title": "Wiktionary: fekulo (Esperanto)",
@@ -858,7 +862,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from fi- (“shameful, immoral”) and aĉulo (“jerk, scoundrel”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2005.",
@@ -876,7 +880,7 @@
   "related": [],
   "example": "Tiu kiun vi anstataŭos en ĉi faktorio, estas fiaĉulo, memoru...",
   "example_romanization": "",
-  "example_translation": "thoroughly detestable person.",
+  "example_translation": "The person you'll be replacing at this trading post is an evil scumbag, remember...",
   "sources": [
    {
     "title": "Wiktionary: fiaĉulo (Esperanto)",
@@ -908,7 +912,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from German ficken.",
   "first_attested": "Some information unavailable",
@@ -957,7 +961,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2000.",
@@ -975,7 +979,7 @@
   "related": [],
   "example": "Dek-kvin Dio-damnaj fikaj centimetroj da fika neĝo kaj fika neĝpluvo kaj fika glacio kaj neniu scias kia alia blanka fekaĵo falis lastanokte.",
   "example_romanization": "",
-  "example_translation": "fucking, fucken.",
+  "example_translation": "15 goddamn fucking centimeters of fucking snow and fucking sleet and fucking ice and nobody-knows-what kind of other white shit fell last night.",
   "sources": [
    {
     "title": "Wiktionary: fika (Esperanto)",
@@ -1007,7 +1011,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from fik (“fuck”) and fek (“shit”).",
   "first_attested": "Some information unavailable",
@@ -1056,7 +1060,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is borrowed from German ficken.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1999.",
@@ -1074,7 +1078,7 @@
   "related": [],
   "example": "Sed ili ne fikis unu la aliajn!",
   "example_romanization": "",
-  "example_translation": "to fuck (someone or something).",
+  "example_translation": "But they didn't fuck each other!",
   "sources": [
    {
     "title": "Wiktionary: fiki (Esperanto)",
@@ -1105,7 +1109,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from fiki (“to fuck”) and -inda.",
   "first_attested": "Some information unavailable",
@@ -1154,7 +1158,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from German Fick.",
   "first_attested": "Some information unavailable",
@@ -1203,7 +1207,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from fi- and -ulo.",
   "first_attested": "Some information unavailable",
@@ -1253,7 +1257,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from for (“away, gone”) and fiki (“to fuck”) and -iĝi (“to become, change in state”) and -u (“imperative verb suffix”).",
   "first_attested": "Some information unavailable",
@@ -1302,7 +1306,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from German pfuschen.",
   "first_attested": "Wiktionary dates the first recorded use to 1889.",
@@ -1351,7 +1355,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from fuŝi (“botch”) and -isto (“-ist”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1894.",
@@ -1369,7 +1373,7 @@
   "related": [],
   "example": "Mi timas ke via samprofesiano ne volos fari al vi honton kaj nomi vin fuŝisto.",
   "example_romanization": "",
-  "example_translation": "bumbler, bungler, screwup.",
+  "example_translation": "I'm afraid your colleague won't want to embarrass you and call you a bungler.",
   "sources": [
    {
     "title": "Wiktionary: fuŝisto (Esperanto)",
@@ -1400,7 +1404,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from fuŝi (“botch”) and -ulo (“person”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1950.",
@@ -1418,7 +1422,7 @@
   "related": [],
   "example": "2016, Dorothea & Hans-Georg Kaiser, translators, La mortula ŝipo by B. Traven: Sed kompare al tiu ĉi monstro li nur estas kompatinda fuŝulo. But compared to that monster he's just a pitiful screwup.",
   "example_romanization": "",
-  "example_translation": "bumbler, bungler, screwup.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: fuŝulo (Esperanto)",
@@ -1450,7 +1454,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from gejo (“gay, homosexual (noun)”) and -aĉ- (pejorative affix).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2007.",
@@ -1468,7 +1472,7 @@
   "related": [],
   "example": "Kelkajn semajnojn poste la nepino de la \"duce\" [duĉe], Alessandra Mussolini, en puplika^([sic]) babilrond kriaĉumis: “Pli bone faŝisto ol gejaĉo”.",
   "example_romanization": "",
-  "example_translation": "faggot.",
+  "example_translation": "Some months ago, the granddaughter of the \"duce\", Alessandra Mussolini, in a public circle, yelled out: \"Better a fascist than a faggot\".",
   "sources": [
    {
     "title": "Wiktionary: gejaĉo (Esperanto)",
@@ -1499,7 +1503,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Latin harpyia, ultimately from Ancient Greek ἅρπυιᾰ (hárpuiă, literally “snatcher”), from ἁρπάζω (harpázō, “to snatch; seize”).",
   "first_attested": "Some information unavailable",
@@ -1548,7 +1552,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ido (“child, offspring”) and -aĉ-.",
   "first_attested": "Some information unavailable",
@@ -1597,7 +1601,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from infano (“child”) and -aĉ- (pejorative).",
   "first_attested": "Some information unavailable",
@@ -1646,7 +1650,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a phrase.",
   "etymology": "The word is a calque of Russian пошёл на хуй (pošól na xuj) (literally \"go to a dick\").",
   "first_attested": "Some information unavailable",
@@ -1695,7 +1699,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1745,7 +1749,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from judo and -aĉ-.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1920.",
@@ -1763,7 +1767,7 @@
   "related": [],
   "example": "Judaĉo! Mi eltranĉos la uteron de via graveda edzino kaj enkudros katon en ŝian ventron.",
   "example_romanization": "",
-  "example_translation": "kike, heeb, dirty Jew.",
+  "example_translation": "Worthless Jew! I'll cut the uterus out of your pregnant wife and sew a cat into her belly.",
   "sources": [
    {
     "title": "Wiktionary: judaĉo (Esperanto)",
@@ -1792,10 +1796,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adverb and interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adverb and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adverb and an interjection.",
   "etymology": "The word comes from kaco and -e and -n.",
   "first_attested": "Some information unavailable",
@@ -1839,13 +1843,14 @@
   "period": "1970 (quoted example)",
   "literal": "cock, prick, dick.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Italian cazzo.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1970.",
@@ -1863,7 +1868,7 @@
   "related": [],
   "example": "Mia kaco estas vere fama... Jes, oni trovas ĝin en ĉies buŝoj.",
   "example_romanization": "",
-  "example_translation": "cock, prick, dick.",
+  "example_translation": "My cock is very famous... Yes, one finds it in everyone's mouth.",
   "sources": [
    {
     "title": "Wiktionary: kaco (Esperanto)",
@@ -1894,7 +1899,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kaco (“cock (male organ)”) and -ujo (“container for”).",
   "first_attested": "Some information unavailable",
@@ -1944,7 +1949,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kaco (“dick, cock”) and -ulo (“person”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1982.",
@@ -1962,7 +1967,7 @@
   "related": [],
   "example": "Iu kaculo jam ŝtelis mian biciklon. Some prick already stole my bike.",
   "example_romanization": "",
-  "example_translation": "dick, dickhead, prick (objectionable person).",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: kaculo (Esperanto)",
@@ -1988,13 +1993,13 @@
   "literal": "to defecate, poop.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Latin cacō, Ancient Greek κᾰκκᾰ́ω (kăkkắō), Italian cacare, German kacken, English cack, Polish kakać, Russian какать (kakatʹ), all ultimately from Proto-Indo-European *kakka-.",
   "first_attested": "Wiktionary dates the first recorded use to 1910.",
@@ -2043,7 +2048,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"rare\" and \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kamparano (“rural person”) and -aĉ- (“of low quality”).",
   "first_attested": "Some information unavailable",
@@ -2092,7 +2097,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2135,13 +2140,14 @@
   "period": "1950 (quoted example)",
   "literal": "balls, nuts.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Italian coglione and Spanish cojón, from Vulgar Latin *cōleōnem, from Latin cōleus (“sack, scrotum”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1950.",
@@ -2159,7 +2165,7 @@
   "related": [],
   "example": "Ba! Vi ne povus eĉ vendi kojonojn al eŭnuko.",
   "example_romanization": "",
-  "example_translation": "balls, nuts.",
+  "example_translation": "Bah! You couldn't even sell balls to a eunuch.",
   "sources": [
    {
     "title": "Wiktionary: kojono (Esperanto)",
@@ -2190,7 +2196,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and proscribed.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from merdo and -a.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
@@ -2208,7 +2214,7 @@
   "related": [],
   "example": "Mi parolas pri merda lingvo Elpensita de stulta avo",
   "example_romanization": "",
-  "example_translation": "shitty.",
+  "example_translation": "I'm talking about a shitty language Thought up by a stupid grandpa",
   "sources": [
    {
     "title": "Wiktionary: merda (Esperanto)",
@@ -2239,7 +2245,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and proscribed.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Italian merda and French merde, both from Latin merda (“dung, shit, excrement”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1963.",
@@ -2257,7 +2263,7 @@
   "related": [],
   "example": "2015, Eugene De Zilah, La Princo Ĉe La Hunoj, p. 293: « Kiel ci fartas nun? » « Kiel pistita merdo, » balbutis Ĉan duonsvene. \"How art thou now?\" \"Like pounded shit,\" stammered Chan, almost fainting.",
   "example_romanization": "",
-  "example_translation": "excrement, shit.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: merdo (Esperanto)",
@@ -2288,7 +2294,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"usually derogatory\" for this proper noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "The word comes from Moskvo and -io.",
   "first_attested": "Some information unavailable",
@@ -2337,7 +2343,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from nazmuko and -ulo.",
   "first_attested": "Some information unavailable",
@@ -2387,7 +2393,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"ethnic slur\" for this noun, and records one sense, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1897.",
@@ -2405,7 +2411,7 @@
   "related": [],
   "example": "“Ses centojn da negroj mi ĉe Senegal Akiris je prezo profita, Malmola viando, simila al ŝton’, La membroj, el ŝtalo forĝita.”",
   "example_romanization": "",
-  "example_translation": "a Negro.",
+  "example_translation": "“600 negros at Senegal I acquired at a profitable price, hard meat, like stone, the members, from steel forged.”",
   "sources": [
    {
     "title": "Wiktionary: negro (Esperanto)",
@@ -2437,7 +2443,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from French pédéraste.",
   "first_attested": "Some information unavailable",
@@ -2455,7 +2461,7 @@
   "related": [],
   "example": "2009, Nikolao Mihajlenko, soc.culture.esperanto: Ja mi ne estas pederasto. Kaj estas rekomendinde al chiu pederasto memori tion. I sure am no fag. And it would be best if every fag remembered that.",
   "example_romanization": "",
-  "example_translation": "fag.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: pederasto (Esperanto)",
@@ -2486,7 +2492,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from piĉo and -aro.",
   "first_attested": "Some information unavailable",
@@ -2535,7 +2541,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Polish piczka, ultimately from Proto-Slavic *pizda (“vulva”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1932.",
@@ -2553,7 +2559,7 @@
   "related": [],
   "example": "La piĉo (bele ŝmaca vorto) signas tute vulgare la virinan fendon, kaŝitan en la ombra musk' de haroj.",
   "example_romanization": "",
-  "example_translation": "pussy, cunt, twat.",
+  "example_translation": "The pussy (a beautifully kissy word) commonly denotes the whole female cleft, hidden in the shadowy moss of hair.",
   "sources": [
    {
     "title": "Wiktionary: piĉo (Esperanto)",
@@ -2579,13 +2585,13 @@
   "literal": "to piss.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2629,13 +2635,13 @@
   "literal": "piss.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1997.",
@@ -2653,7 +2659,7 @@
   "related": [],
   "example": "La piso estas kristala.",
   "example_romanization": "",
-  "example_translation": "piss.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: piso (Esperanto)",
@@ -2680,13 +2686,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Ancient Greek πῡγή (pūgḗ).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1970.",
@@ -2704,7 +2710,7 @@
   "related": [],
   "example": "Sinjoro paroĥestro, hodiaŭ matene defalis la lasta haro de mia pugo.",
   "example_romanization": "",
-  "example_translation": "buttocks, butt, bum, arse, ass.",
+  "example_translation": "Mister vicar, this morning, the last hair fell off my butt.",
   "sources": [
    {
     "title": "Wiktionary: pugo (Esperanto)",
@@ -2731,14 +2737,13 @@
   "types": [
    "Insult",
    "Scatological",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from pugo (“buttocks”) and truo (“hole”).",
   "first_attested": "Some information unavailable",
@@ -2756,7 +2761,7 @@
   "related": [],
   "example": "Li lekis mian pugtruon dum la tuta nokto.",
   "example_romanization": "",
-  "example_translation": "butthole, bumhole, poophole, asshole, arsehole.",
+  "example_translation": "He licked my butthole all night.",
   "sources": [
    {
     "title": "Wiktionary: pugtruo (Esperanto)",
@@ -2788,7 +2793,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from putino (“whore”) and -ido (“offspring”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1966.",
@@ -2806,7 +2811,7 @@
   "related": [],
   "example": "2005, Armela LeQuint and Ĵak Le Puil, translators, Vojaĝo ĝis noktofino by Louis-Ferdinand Celine: Ĉi putinido ne 'stas homo, nur abomenaĵo!... Vera fekaĵo! This son of a bitch isn't human, just an abomination! A true piece of shit!",
   "example_romanization": "",
-  "example_translation": "son of a bitch.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: putinido (Esperanto)",
@@ -2831,14 +2836,13 @@
   "period": "2000 (quoted example)",
   "literal": "whore; (Vladimir) Putin.",
   "types": [
-   "Vulgar",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun and proper noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2000.",
@@ -2857,7 +2861,7 @@
   "related": [],
   "example": "La malsxato de Dabjo por Evxropo estas tre avantagxa por Putino.",
   "example_romanization": "",
-  "example_translation": "(Vladimir) Putin.",
+  "example_translation": "Dubya's dislike of Europe is very advantageous for Putin.",
   "sources": [
    {
     "title": "Wiktionary: putino (Esperanto)",
@@ -2888,7 +2892,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is derived from Ukrainian рашизм (rašyzm) or Russian рашизм (rašizm).",
   "first_attested": "Some information unavailable",
@@ -2937,7 +2941,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ulo and -aĉ-.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1985.",
@@ -2955,7 +2959,7 @@
   "related": [],
   "example": "2015, Eugene De Zilah, La Princo Ĉe La Hunoj, p. 293: Se la patra moŝto mortas dum mia foresto kaj tiu intriganta ulaĉo [...] sin deklarigas tribestro, kion mi faros? If his paternal majesty dies during my absence and that insidious bastard declares himself chief, what will I do?",
   "example_romanization": "",
-  "example_translation": "git, bastard.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: ulaĉo (Esperanto)",
@@ -2986,7 +2990,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3029,6 +3033,7 @@
   "period": "Some information unavailable",
   "literal": "promiscuous woman; cumdumpster, slut, whore; objectionable woman; bitch, cunt, slut.",
   "types": [
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -3036,7 +3041,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from viro (“man”) and -ingo (“holder”), a pejorative pun on virino.",
   "first_attested": "Some information unavailable",
@@ -3085,7 +3090,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from vorto (“word”) and lakso (“diarrhea”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1996.",
@@ -3103,7 +3108,7 @@
   "related": [],
   "example": "Tuj sidiĝu kaj ĉesigu tiun vortlakson.",
   "example_romanization": "",
-  "example_translation": "blather; diarrhea of the mouth; logorrhea.",
+  "example_translation": "Sit down right now and stop your blathering.",
   "sources": [
    {
     "title": "Wiktionary: vortlakso (Esperanto)",

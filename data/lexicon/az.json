@@ -15,13 +15,14 @@
   "period": "Some information unavailable",
   "literal": "to deflower.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Old Anatolian Turkish آچمق (açmaq), from Proto-Turkic *ač- (“to open”) Cognate with Gagauz açmaa, Turkish açmak and Turkmen açmak.",
   "first_attested": "Some information unavailable",
@@ -39,7 +40,7 @@
   "related": [],
   "example": "kiməsə ürəyini açmaq",
   "example_romanization": "",
-  "example_translation": "disclose, reveal, open oneself, confide.",
+  "example_translation": "to open one's heart to somebody",
   "sources": [
    {
     "title": "Wiktionary: açmaq (Azerbaijani)",
@@ -70,7 +71,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Classical Persian آفتابه (āftāba).",
   "first_attested": "Some information unavailable",
@@ -120,7 +121,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ağıllı (“smart, intelligent”) and dıllaq (“cunt”).",
   "first_attested": "Some information unavailable",
@@ -164,13 +165,13 @@
   "literal": "top (of a male with preference for penetrating in same-sex intercourse).",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Russian акти́в (aktív).",
   "first_attested": "Some information unavailable",
@@ -219,7 +220,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -268,7 +269,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Oghuz اَمْ (am), from Proto-Turkic *am.",
   "first_attested": "Some information unavailable",
@@ -317,7 +318,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from am and -cıq.",
   "first_attested": "Some information unavailable",
@@ -367,7 +368,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -411,6 +412,7 @@
   "literal": "slanteye (an Asian person); slant-eyed (an Asian person).",
   "types": [
    "Slur",
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -418,7 +420,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"ethnic slur\" and \"slang\" for this noun and adjective, and records 2 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur, slang, rare and ethnic.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from amcıq (“cunt, pussy”) and göz (“eye”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
@@ -437,7 +439,7 @@
   "related": [],
   "example": "Baxın bu alkaşların öz qohumları ukrainalılar və belaruslar və xristian gürcülər belə sevmir, bir sizsiz bir də o orta asyadakı amcıqgöz qohum-əqrabalarınızdır rusun götünə sabunsuz girən.",
   "example_romanization": "",
-  "example_translation": "slant-eyed (an Asian person).",
+  "example_translation": "Look, even their relatives, the Ukrainians and Belarusians and the Christian Georgians don't like these alcoholics, the only ones to lick their asses are you and your slant-eyed family in Central Asia.",
   "sources": [
    {
     "title": "Wiktionary: amcıqgöz (Azerbaijani)",
@@ -462,13 +464,14 @@
   "period": "Some information unavailable",
   "literal": "A member of an Azerbaijani hillbilly subculture embracing meykhana music, exhibiting materialistic flamboyancy and A.U.E. culture appreciation, using a blend of Russian and Azerbaijani slang words, and wearing matching sport suits, sunglasses, haircuts and.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"humorous\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -517,7 +520,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a partial calque of Russian кида́ла (kidála), with the lexical root кида́ть (kidátʹ, “to throw, to ditch → to swindle”) being calqued and the suffix -щик (-ščik) copied.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2011.",
@@ -535,7 +538,7 @@
   "related": [],
   "example": "Heç kimə sirr deyil ki, Azərbaycanda yaşayan hər on nəfərdən 2-si mənalı atanşik, 5-i mənasız atanşik, 2-si isə potensial atanşikdir.Yerdə qalan 1-i isə özü-özünə atanları təmsil edir.",
   "example_romanization": "",
-  "example_translation": "scammer, grifter, conman, confidence trickster.",
+  "example_translation": "That is no secret that out of every ten people living in Azerbaijan, 2 are meaningful scammers, 5 are meaningless scammers, and 2 are potential scammers. The remaining one represents those who scam themselves.",
   "sources": [
    {
     "title": "Wiktionary: atanşik (Azerbaijani)",
@@ -556,20 +559,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2009 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to masturbate.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 11 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Turkic *at- (“to throw, shoot”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -584,7 +588,7 @@
   "related": [],
   "example": "Bütün günahları onun üstünə atmaq istəyirlər.",
   "example_romanization": "",
-  "example_translation": "to pass the buck, to give the blame to someone.",
+  "example_translation": "They want to give him the blame for everything.",
   "sources": [
    {
     "title": "Wiktionary: atmaq (Azerbaijani)",
@@ -616,7 +620,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"ethnic slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian а́зик (ázik).",
   "first_attested": "Some information unavailable",
@@ -629,7 +633,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Azerbaijani person. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Azerbaijani person. Its first definition is: Azerbaijani person. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -665,7 +669,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Classical Persian بَادِمْجَان (bādimjān), form of بَادِنْجَان (bādinjān).",
   "first_attested": "Some information unavailable",
@@ -714,7 +718,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -763,7 +767,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -791,6 +795,55 @@
   ]
  },
  {
+  "id": "bosalmaq-az",
+  "headword": "boşalmaq",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Azerbaijani",
+  "family": "Turkic",
+  "branch": "Oghuz",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to cum.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from boş and -al.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: boşalmaq (Azerbaijani)",
+    "url": "https://en.wiktionary.org/wiki/bo%C5%9Falmaq#Azerbaijani",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "calmaq-az",
   "headword": "çalmaq",
   "romanization": "",
@@ -806,13 +859,14 @@
   "period": "Some information unavailable",
   "literal": "to perform fellatio.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 10 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Turkic *čal-.",
   "first_attested": "Some information unavailable",
@@ -830,7 +884,7 @@
   "related": [],
   "example": "melodiya çalmaq",
   "example_romanization": "",
-  "example_translation": "to play (a musical instrument).",
+  "example_translation": "to play a tune",
   "sources": [
    {
     "title": "Wiktionary: çalmaq (Azerbaijani)",
@@ -861,7 +915,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -904,13 +958,14 @@
   "period": "2018 (quoted example)",
   "literal": "slattern, hussy, floozie, loose girl, an easy-to-get girl, chick.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word possibly comes from a form related to Romani ʒuvli (“woman, lady”) found in the regional Romani variety, i.e.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
@@ -928,7 +983,7 @@
   "related": [],
   "example": "Bu muskullu civilər bizdən nə istəyir?",
   "example_romanization": "",
-  "example_translation": "slattern, hussy, floozie, loose girl, an easy-to-get girl, chick.",
+  "example_translation": "What do these muscled chicks want from us?",
   "sources": [
    {
     "title": "Wiktionary: civi (Azerbaijani)",
@@ -953,13 +1008,14 @@
   "period": "Some information unavailable",
   "literal": "a skint, chronically poor person behaving as such, having cheap manners, needy; a petty person; an impudent / insolent fellow; a person displaying exceptionally low morals or lacking in ethics.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1010,7 +1066,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar, offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1059,7 +1115,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"possibly offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Classical Persian جهود (juhūd⁩).",
   "first_attested": "Some information unavailable",
@@ -1108,7 +1164,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from daşaq: the gemination of the intervocalic /ş/ is probably due to emphasis.",
   "first_attested": "Some information unavailable",
@@ -1151,13 +1207,14 @@
   "period": "Some information unavailable",
   "literal": "to do nothing or something pointless; to talk nonsense.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 2 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1175,7 +1232,7 @@
   "related": [],
   "example": "Mən iki saatdır dəvə götü yağlayıram burada?",
   "example_romanization": "",
-  "example_translation": "to talk nonsense.",
+  "example_translation": "have I been oiling a camel's ass for two hours here?",
   "sources": [
    {
     "title": "Wiktionary: dəvə götü yağlamaq (Azerbaijani)",
@@ -1200,13 +1257,14 @@
   "period": "Some information unavailable",
   "literal": "religious.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from dindar and -ş.",
   "first_attested": "Some information unavailable",
@@ -1255,7 +1313,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur.",
+  "usage": "Wiktionary labels this word a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Armenian տղա (tġa), ultimately from Classical Syriac ܛܠܝܐ (ṭalyāʼ, “boy”).",
   "first_attested": "Some information unavailable",
@@ -1304,7 +1362,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Turkic *til (“tongue”).",
   "first_attested": "Some information unavailable",
@@ -1353,7 +1411,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from dılaq: the gemination of the intervocalic /l/ is probably due to emphasis.",
   "first_attested": "Some information unavailable",
@@ -1396,13 +1454,14 @@
   "period": "Some information unavailable",
   "literal": "thin-lipped.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this adjective, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1451,7 +1510,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1500,7 +1559,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from dırıq and -la.",
   "first_attested": "Some information unavailable",
@@ -1543,13 +1602,14 @@
   "period": "Some information unavailable",
   "literal": "four-eyes.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from dörd (“four”) and göz (“eyes”).",
   "first_attested": "Some information unavailable",
@@ -1593,13 +1653,13 @@
   "literal": "to scold, to rail (at), to swear (at).",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Common Turkic *töše-.",
   "first_attested": "Some information unavailable",
@@ -1642,13 +1702,14 @@
   "period": "2018 (quoted example)",
   "literal": "to sleep around.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"slang\" for this verb, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from döy- and -dür.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
@@ -1666,7 +1727,7 @@
   "related": [],
   "example": "Bu göyərçin gedir harda döydürür gəlir bilmirəm amma ayda bir dəfə gəlib, balkonuma bu yumurtanı qoyur.",
   "example_romanization": "",
-  "example_translation": "to sleep around.",
+  "example_translation": "I don't know where this pigeon is sleeping around, but once a month she comes and lays this egg on my balcony.",
   "sources": [
    {
     "title": "Wiktionary: döydürmək (Azerbaijani)",
@@ -1697,7 +1758,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1736,8 +1797,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early 20th century (1900–1945)",
-  "period": "1937 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to become erect.",
   "types": [
    "Vulgar"
@@ -1746,10 +1807,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Old Anatolian Turkish طورمق (durmaq), from Proto-Turkic *tur- (“to stand”) Cognate with Turkish durmak, Turkmen durmak, Crimean Tatar turmaq, Uzbek turmoq, Uyghur تۇرماق (turmaq), Kazakh тұру.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1937.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -1764,7 +1825,7 @@
   "related": [],
   "example": "Səhər tezdən durmaq.",
   "example_romanization": "",
-  "example_translation": "to stand up, get up.",
+  "example_translation": "To get up early in the morning.",
   "sources": [
    {
     "title": "Wiktionary: durmaq (Azerbaijani)",
@@ -1791,13 +1852,13 @@
   "types": [
    "Oath",
    "Interjection",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1840,13 +1901,14 @@
   "period": "Some information unavailable",
   "literal": "feminist.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian фемка (femka).",
   "first_attested": "Some information unavailable",
@@ -1874,6 +1936,56 @@
   ]
  },
  {
+  "id": "f-rt-q-az",
+  "headword": "fırtıq",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Azerbaijani",
+  "family": "Turkic",
+  "branch": "Oghuz",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "snivel, snot (mucus).",
+  "types": [
+   "Scatological",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: fırtıq (Azerbaijani)",
+    "url": "https://en.wiktionary.org/wiki/f%C4%B1rt%C4%B1q#Azerbaijani",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "gec-qusu-az",
   "headword": "gecəquşu",
   "romanization": "",
@@ -1890,13 +2002,13 @@
   "literal": "prostitute.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1945,7 +2057,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from *kēbere-, from Proto-Turkic *kebe- (“to swell”).",
   "first_attested": "Some information unavailable",
@@ -1988,13 +2100,14 @@
   "period": "Some information unavailable",
   "literal": "macho.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Persian گدا (gadâ).",
   "first_attested": "Some information unavailable",
@@ -2012,7 +2125,7 @@
   "related": [],
   "example": "A, az o gədə mahnıları qoş. Baş-qulağımız getdi.",
   "example_romanization": "",
-  "example_translation": "macho.",
+  "example_translation": "Hey, stop blaring this macho music. We're tired already.",
   "sources": [
    {
     "title": "Wiktionary: gədə (Azerbaijani)",
@@ -2038,13 +2151,13 @@
   "literal": "to have sex with someone, to be with someone.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Turkic *keŕ- (“to walk, walk through”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2016.",
@@ -2060,9 +2173,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "parkda gəzmək",
+  "example": "dostlarla gəzmək",
   "example_romanization": "",
-  "example_translation": "to walk (go for a walk), to stroll.",
+  "example_translation": "to hang out with friends",
   "sources": [
    {
     "title": "Wiktionary: gəzmək (Azerbaijani)",
@@ -2094,7 +2207,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun and adjective, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from gic (“crazy, mad, stupid”) and dıllaq (“cunt”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2012.",
@@ -2113,7 +2226,7 @@
   "related": [],
   "example": "Adama diyərlər ki ay bədbəxt, gör sən nə gündəsən ki polis şöbəsinə düşürsən, hələ bundan utanmaz-utanmaz fəxr də eləyirsən, a bala sən gicdıllaqsan? O polis şöbəsindən səni çıxartmağa gələn atanın məyusluğu sənə fəxr mənbəyidirsə, bəli, sən gicdıllaqsan.",
   "example_romanization": "",
-  "example_translation": "dumbass, stupid fuck, dumb fuck.",
+  "example_translation": "One would say, hey you, pathetic one, look at your life, you end up in a police station, and you are even shamelessly proud of it, what kind of a dumb fuck are you? If the disappointment of your father who has to come down to the police station to get you out is a source of pride for you, then you really are a dumb fuck.",
   "sources": [
    {
     "title": "Wiktionary: gicdıllaq (Azerbaijani)",
@@ -2134,20 +2247,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2012 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to care.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Turkic *kīr- (“to enter”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2012.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -2162,7 +2276,7 @@
   "related": [],
   "example": "Yəni onun sözü mənə girmir, bilirsən?",
   "example_romanization": "",
-  "example_translation": "to care.",
+  "example_translation": "Cause I don't give a fuck about what he says, you know?",
   "sources": [
    {
     "title": "Wiktionary: girmək (Azerbaijani)",
@@ -2193,7 +2307,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2237,13 +2351,14 @@
   "literal": "used to refute or express doubt of the veracity of an anecdote; cool story bro/and then everyone on the bus clapped.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"colloquial\" and \"humorous\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, colloquial and humorous.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2292,7 +2407,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2341,7 +2456,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from gop and -çu.",
   "first_attested": "Some information unavailable",
@@ -2384,13 +2499,14 @@
   "period": "Some information unavailable",
   "literal": "bullshitting; made-up content.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from gop (“bullshit”) and -logiya (“-logy”).",
   "first_attested": "Some information unavailable",
@@ -2439,7 +2555,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Turkic *köt (“anus, buttocks”).",
   "first_attested": "Some information unavailable",
@@ -2457,7 +2573,7 @@
   "related": [],
   "example": "Götün çatmır danışmağa?",
   "example_romanization": "",
-  "example_translation": "courage.",
+  "example_translation": "Don't you dare to speak up?",
   "sources": [
    {
     "title": "Wiktionary: göt (Azerbaijani)",
@@ -2488,7 +2604,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2537,7 +2653,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2555,7 +2671,7 @@
   "related": [],
   "example": "Göt-göt suallar vermə də, sən mənim canım!",
   "example_romanization": "",
-  "example_translation": "bullshit, nonsensical, stupid.",
+  "example_translation": "Please, don't ask stupid questions!",
   "sources": [
    {
     "title": "Wiktionary: göt-göt (Azerbaijani)",
@@ -2580,13 +2696,14 @@
   "period": "Some information unavailable",
   "literal": "to suck up, kiss up, brown-nose.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2635,7 +2752,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2653,7 +2770,7 @@
   "related": [],
   "example": "Near-synonym: yaltaq",
   "example_romanization": "",
-  "example_translation": "ass-licker.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: götəgirən (Azerbaijani)",
@@ -2679,14 +2796,13 @@
   "literal": "asshole, jerk.",
   "types": [
    "Insult",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from göt and -əş.",
   "first_attested": "Some information unavailable",
@@ -2735,7 +2851,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from göt (“ass”) and -lü and baş (“head”) and -lı.",
   "first_attested": "Some information unavailable",
@@ -2753,7 +2869,7 @@
   "related": [],
   "example": "Heç sən özün də götlü-başlı adam deyilsən.",
   "example_romanization": "",
-  "example_translation": "normal, proper.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: götlü-başlı (Azerbaijani)",
@@ -2784,7 +2900,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this verb, and records 2 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2021.",
@@ -2802,7 +2918,7 @@
   "related": [],
   "example": "Bizdə bir çaydan var götü yerə dəymir.",
   "example_romanization": "",
-  "example_translation": "to see much use; to be used a lot.",
+  "example_translation": "We have a teapot that we use all the time.",
   "sources": [
    {
     "title": "Wiktionary: götü yerə dəyməmək (Azerbaijani)",
@@ -2834,7 +2950,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records 2 senses, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2005.",
@@ -2852,7 +2968,7 @@
   "related": [],
   "example": "Ayağı götvərən qəbrinə girmək -bir ağır günahda ittihamolunmaq, işin pis gəlməsi",
   "example_romanization": "",
-  "example_translation": "faggot, fag.",
+  "example_translation": "\"To get down into a faggot's grave with the one foot\" - to be accused for a severe misdeed, a bad turn of events.",
   "sources": [
    {
     "title": "Wiktionary: götvərən (Azerbaijani)",
@@ -2883,7 +2999,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from götvərən and -lik.",
   "first_attested": "Some information unavailable",
@@ -2932,7 +3048,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from hər şey (“everything”) and -şünas (“-logist”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2016.",
@@ -2950,7 +3066,7 @@
   "related": [],
   "example": "bir hərşeyşünas olaraq ilk öncə danışdığınız şey haqqında heç nə bilməməli, bilirsinizsə də, əmin olmamalısınız.",
   "example_romanization": "",
-  "example_translation": "know-it-all, ultracrepidarian (a person who offers an opinion on everything, whether they know anything about it or not).",
+  "example_translation": "As a know-it-all, first of all, you should know nothing about what you are talking about, and even if you do, you shouldn't be sure.",
   "sources": [
    {
     "title": "Wiktionary: hərşeyşünas (Azerbaijani)",
@@ -2981,7 +3097,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Arabic هُجُوم (hujūm).",
   "first_attested": "Some information unavailable",
@@ -3030,7 +3146,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3079,7 +3195,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2017.",
@@ -3097,7 +3213,7 @@
   "related": [],
   "example": "susmaq qızıldır deyiblər amma siz təmiz içinizə soxmusuz",
   "example_romanization": "",
-  "example_translation": "to shut the fuck up, to put a sock in it, to keep one's mouth shut.",
+  "example_translation": "silence is golden, they say, but you've really zipped your lip.",
   "sources": [
    {
     "title": "Wiktionary: içinə soxmaq (Azerbaijani)",
@@ -3122,13 +3238,14 @@
   "period": "Some information unavailable",
   "literal": "Iranophile.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3156,6 +3273,106 @@
   ]
  },
  {
+  "id": "isl-m-qusma-az",
+  "headword": "işləmə-qusma",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Azerbaijani",
+  "family": "Turkic",
+  "branch": "Oghuz",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "diarrhea and vomiting.",
+  "types": [
+   "Scatological",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "uşağa işləmə-qusma dəyib",
+  "example_romanization": "",
+  "example_translation": "the child has diarrhea and vomiting",
+  "sources": [
+   {
+    "title": "Wiktionary: işləmə-qusma (Azerbaijani)",
+    "url": "https://en.wiktionary.org/wiki/i%C5%9Fl%C9%99m%C9%99-qusma#Azerbaijani",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "julik-az",
+  "headword": "julik",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Azerbaijani",
+  "family": "Turkic",
+  "branch": "Oghuz",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "crook.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Russian жу́лик (žúlik).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: julik (Azerbaijani)",
+    "url": "https://en.wiktionary.org/wiki/julik#Azerbaijani",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "kaftar-az",
   "headword": "kaftar",
   "romanization": "",
@@ -3177,7 +3394,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Persian کفتار.",
   "first_attested": "Some information unavailable",
@@ -3226,7 +3443,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Persian کف (kaf).",
   "first_attested": "Some information unavailable",
@@ -3271,14 +3488,13 @@
   "types": [
    "Insult",
    "Sexual",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3323,14 +3539,13 @@
   "types": [
    "Insult",
    "Sexual",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
-  "strength": 4,
+  "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2014.",
@@ -3348,7 +3563,7 @@
   "related": [],
   "example": "Bağlarda günuzunu qızlarla mazaqlaşıb, gecələr yerimizin içində kəfləmə vururduq.",
   "example_romanization": "",
-  "example_translation": "to jerk off (to masturbate).",
+  "example_translation": "We were flirting with girls at the gardens all day long, and at night we were jerking off in our beds.",
   "sources": [
    {
     "title": "Wiktionary: kəfləmə vurmaq (Azerbaijani)",
@@ -3373,13 +3588,14 @@
   "period": "Some information unavailable",
   "literal": "hick, country bumpkin, hillbilly, yokel.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kənd and -çi.",
   "first_attested": "Some information unavailable",
@@ -3428,7 +3644,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3477,7 +3693,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Turkic *köpek.",
   "first_attested": "Some information unavailable",
@@ -3495,7 +3711,7 @@
   "related": [],
   "example": "köpək qızı",
   "example_romanization": "",
-  "example_translation": "male dog (mammal).",
+  "example_translation": "bitch; contemptible woman",
   "sources": [
    {
     "title": "Wiktionary: köpək (Azerbaijani)",
@@ -3516,8 +3732,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2012 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "a human corpse, especially of a very hated person.",
   "types": [
    "Derogatory"
@@ -3526,10 +3742,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Classical Persian لاش.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2012.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -3544,7 +3760,7 @@
   "related": [],
   "example": "- Otaqlar leş iyi verir.",
   "example_romanization": "",
-  "example_translation": "animal carcass, carrion.",
+  "example_translation": "The rooms smell like carrion.",
   "sources": [
    {
     "title": "Wiktionary: leş (Azerbaijani)",
@@ -3569,13 +3785,14 @@
   "period": "Some information unavailable",
   "literal": "(like an) idiot, stupidly still, lacking skill, behaving like a log.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Russian лом (lom).",
   "first_attested": "Some information unavailable",
@@ -3618,13 +3835,14 @@
   "period": "Some information unavailable",
   "literal": "(like an) idiot, stupidly still, lacking skill, behaving like a log.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from lom (“crowbar; stupidly still”) and paket (“packet”).",
   "first_attested": "Some information unavailable",
@@ -3667,13 +3885,14 @@
   "period": "Some information unavailable",
   "literal": "sucker, mark, someone who is easy to swindle or con.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Russian лох (lox).",
   "first_attested": "Some information unavailable",
@@ -3716,13 +3935,14 @@
   "period": "Some information unavailable",
   "literal": "to fool around, twiddle one's thumbs, stare at the wall, laze, goof off.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"slang\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3761,20 +3981,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2016 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "a well-fed, plump woman.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 9 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic مَال (māl, “property”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2016.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -3789,7 +4010,7 @@
   "related": [],
   "example": "Nə var, mal kimi durmusan orada?",
   "example_romanization": "",
-  "example_translation": "a dumb, dull person; an idiot.",
+  "example_translation": "Don't stand there like an idiot!",
   "sources": [
    {
     "title": "Wiktionary: mal (Azerbaijani)",
@@ -3814,13 +4035,14 @@
   "period": "Some information unavailable",
   "literal": "mama's boy.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"slang\" and \"derogatory\" for this noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3863,13 +4085,14 @@
   "period": "Some information unavailable",
   "literal": "a singer, especially one who performs at weddings; an unrefined, unsophisticated or uncultured person; a lowbrow.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"slang\" and \"derogatory\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word possibly comes from a form related to Romani manuś (“person”), found in the regional Romani variety as Domari manus.",
   "first_attested": "Some information unavailable",
@@ -3913,13 +4136,13 @@
   "literal": "to not give a shit.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3968,7 +4191,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from may (“May”) and dıllaq (“cunt”).",
   "first_attested": "Some information unavailable",
@@ -4018,7 +4241,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is a clipped form of sikimə ki (literally “to my schlong”).",
   "first_attested": "Some information unavailable",
@@ -4067,7 +4290,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Common Turkic *bīn-.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2014.",
@@ -4085,7 +4308,7 @@
   "related": [],
   "example": "Dədəmin vecinə də deyildi ki, evin uşağı yatıb, ya yatmayıb. Gecənin bir vədəsi durub minirdi anamı.",
   "example_romanization": "",
-  "example_translation": "to mount (have sexual intercourse with someone, potentially without asking for consent).",
+  "example_translation": "My father did not care whether the children in the house were asleep or not. At any time in the night, he would get up and mount my mother.",
   "sources": [
    {
     "title": "Wiktionary: minmək (Azerbaijani)",
@@ -4112,13 +4335,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Persian میخ (mix, “nail”).",
   "first_attested": "Some information unavailable",
@@ -4167,7 +4390,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from mıx and -la.",
   "first_attested": "Some information unavailable",
@@ -4210,13 +4433,14 @@
   "period": "1987 (quoted example)",
   "literal": "Someone who remains passively in place, unaware, stupidly, or awkwardly inactive in a situation.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from mıx (“nail”) and Məmməd.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1987.",
@@ -4234,7 +4458,7 @@
   "related": [],
   "example": "Mıxməmməd kimi nə dayanmısan orda?",
   "example_romanization": "",
-  "example_translation": "Someone who remains passively in place, unaware, stupidly, or awkwardly inactive in a situation.",
+  "example_translation": "Why are you standing there like an idiot?",
   "sources": [
    {
     "title": "Wiktionary: mıxməmməd (Azerbaijani)",
@@ -4265,7 +4489,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4314,7 +4538,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from müsəlman and -çılıq.",
   "first_attested": "Some information unavailable",
@@ -4363,7 +4587,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun and adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word is borrowed from Arabic مُخَنَّث (muḵannaṯ).",
   "first_attested": "Some information unavailable",
@@ -4382,7 +4606,7 @@
   "related": [],
   "example": "İgid ölər, adı qalar, müxənnəsin nəyi qalar?",
   "example_romanization": "",
-  "example_translation": "someone who is low, rascal, coward.",
+  "example_translation": "The brave dies, his name survives; what of a rascal would survive? (proverb)",
   "sources": [
    {
     "title": "Wiktionary: müxənnəs (Azerbaijani)",
@@ -4414,7 +4638,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"derogatory\" for this noun, and records 3 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from uğra- (“to encounter”) and -ş, exhibiting a sound change as in o > u.",
   "first_attested": "Some information unavailable",
@@ -4463,7 +4687,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from oğraş and -lıq.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2015.",
@@ -4481,7 +4705,7 @@
   "related": [],
   "example": "Sifətindən oğraşlıq yağır.",
   "example_romanization": "",
-  "example_translation": "scoundrelry, rascality; douchebaggery.",
+  "example_translation": "He really looks like a rascal.",
   "sources": [
    {
     "title": "Wiktionary: oğraşlıq (Azerbaijani)",
@@ -4512,7 +4736,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4561,7 +4785,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this proverb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a proverb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4610,7 +4834,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from osturaq and -çı.",
   "first_attested": "Some information unavailable",
@@ -4659,7 +4883,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4702,6 +4926,7 @@
   "period": "Some information unavailable",
   "literal": "loser, wimp, lazyass weakling, outcast, yammer.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -4709,7 +4934,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian босяк (bosjak).",
   "first_attested": "Some information unavailable",
@@ -4752,13 +4977,14 @@
   "period": "2017 (quoted example)",
   "literal": "to have sex with many men, to sleep around (said with condemnation).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from pay and -la.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2017.",
@@ -4776,7 +5002,7 @@
   "related": [],
   "example": "Səninkilərdir də, ərə gedir, boşanır ki sonra gedib rahat paylasınlar.",
   "example_romanization": "",
-  "example_translation": "to have sex with many men, to sleep around (said with condemnation).",
+  "example_translation": "That's what people like you are like: you get married and then divorced, so that you can go and sleep around in peace.",
   "sources": [
    {
     "title": "Wiktionary: paylamaq (Azerbaijani)",
@@ -4807,7 +5033,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian пету́х (petúx).",
   "first_attested": "Some information unavailable",
@@ -4857,7 +5083,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Persian پی سر (“back of the head”).",
   "first_attested": "Some information unavailable",
@@ -4906,7 +5132,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Anatolian Turkish پوخ (poḫ), from Proto-Turkic *bok (“dirt, dung”).",
   "first_attested": "Some information unavailable",
@@ -4924,7 +5150,7 @@
   "related": [],
   "example": "Sənin ağzına pox qoyaram!",
   "example_romanization": "",
-  "example_translation": "shit (solid excretory product evacuated from the bowel).",
+  "example_translation": "I'll shove shit down your throat!",
   "sources": [
    {
     "title": "Wiktionary: pox (Azerbaijani)",
@@ -4955,7 +5181,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5004,7 +5230,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5022,7 +5248,7 @@
   "related": [],
   "example": "Mən bir daha belə pox yemərəm!",
   "example_romanization": "",
-  "example_translation": "to crap up, to make a big mistake.",
+  "example_translation": "I wonˈt crap up like this again! or I wonˈt do such a big mistake again!",
   "sources": [
    {
     "title": "Wiktionary: pox yemək (Azerbaijani)",
@@ -5053,7 +5279,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from pox and -lu.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2014.",
@@ -5071,7 +5297,7 @@
   "related": [],
   "example": "Göbələk poxlu yerdə bitər.",
   "example_romanization": "",
-  "example_translation": "filled with faeces, full of shit; feculent, shitty; filthy.",
+  "example_translation": "Mushrooms grow in shitty places.",
   "sources": [
    {
     "title": "Wiktionary: poxlu (Azerbaijani)",
@@ -5102,7 +5328,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5120,7 +5346,7 @@
   "related": [],
   "example": "Az barmaqla onu, poxu çıxar!",
   "example_romanization": "",
-  "example_translation": "to go to hell (to go out the window; be ruined).",
+  "example_translation": "Don't finger it, it will be ruined!",
   "sources": [
    {
     "title": "Wiktionary: poxu çıxmaq (Azerbaijani)",
@@ -5145,13 +5371,14 @@
   "period": "Some information unavailable",
   "literal": "a sissy, effeminate, high-maintenance man or boy; sissy, high-maintenance, acts effeminate, unmasculine.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5202,7 +5429,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Common Turkic *kaŋčïk.",
   "first_attested": "Some information unavailable",
@@ -5245,13 +5472,14 @@
   "period": "Some information unavailable",
   "literal": "A member of an Azerbaijani hillbilly subculture embracing meykhana music, exhibiting materialistic flamboyancy and A.U.E. culture appreciation, using a blend of Russian and Azerbaijani slang words, and wearing matching sport suits, sunglasses, haircuts and.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"humorous\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5300,7 +5528,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes offensive\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from qara (“black”) and -çı.",
   "first_attested": "Some information unavailable",
@@ -5343,13 +5571,14 @@
   "period": "Some information unavailable",
   "literal": "moron, imbecile.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from qat- and -ıq.",
   "first_attested": "Some information unavailable",
@@ -5393,13 +5622,13 @@
   "literal": "to act like a moron.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from qatıq and -la.",
   "first_attested": "Some information unavailable",
@@ -5438,20 +5667,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "19th century (1800–1900)",
-  "period": "1899 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to fuck.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Common Turkic *kadïr- (“to bend, turn, twist”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1899.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -5466,7 +5696,7 @@
   "related": [],
   "example": "milçəkdən fil qayırmaq",
   "example_romanization": "",
-  "example_translation": "to make, to produce, to manufacture.",
+  "example_translation": "to make a mountain out of a molehill",
   "sources": [
    {
     "title": "Wiktionary: qayırmaq (Azerbaijani)",
@@ -5491,13 +5721,14 @@
   "period": "Some information unavailable",
   "literal": "sucker, mark, someone who is easy to swindle or con.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Turkic *kāŕ (“goose”).",
   "first_attested": "Some information unavailable",
@@ -5515,7 +5746,7 @@
   "related": [],
   "example": "qaz borusu",
   "example_romanization": "",
-  "example_translation": "gas.",
+  "example_translation": "gas pipe",
   "sources": [
    {
     "title": "Wiktionary: qaz (Azerbaijani)",
@@ -5547,7 +5778,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic قَحْبَة (qaḥba).",
   "first_attested": "Some information unavailable",
@@ -5596,7 +5827,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from qəhbə and -lik.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2013.",
@@ -5614,7 +5845,7 @@
   "related": [],
   "example": "Qəhbəliklə fahişəlik qarışdırılmamalıdır - birinci xarakterik əlamətdir, ikincisi isə peşə.",
   "example_romanization": "",
-  "example_translation": "whoredom.",
+  "example_translation": "Prostitution shouldn't be mixed up with whoredom, the first is a personality trait, whereas the second is an occupation.",
   "sources": [
    {
     "title": "Wiktionary: qəhbəlik (Azerbaijani)",
@@ -5645,7 +5876,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Classical Persian قَحْبِهخانِه (qahba-xāna).",
   "first_attested": "Some information unavailable",
@@ -5688,13 +5919,14 @@
   "period": "Some information unavailable",
   "literal": "a foolish mistake, stupidity; stupid, foolish, inane (of an action).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"colloquial\" for this noun and adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from Arabic غَلَط (ḡalaṭ).",
   "first_attested": "Some information unavailable",
@@ -5713,7 +5945,7 @@
   "related": [],
   "example": "Bağışlayın bizi, qələt bir iş görmüşük.",
   "example_romanization": "",
-  "example_translation": "stupid, foolish, inane (of an action).",
+  "example_translation": "Forgive us, we've made a bad and foolish mistake.",
   "sources": [
    {
     "title": "Wiktionary: qələt (Azerbaijani)",
@@ -5738,13 +5970,14 @@
   "period": "Some information unavailable",
   "literal": "masturbation.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5787,13 +6020,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 11 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Old Anatolian Turkish قویمق (qoymaq), from Proto-Turkic *kod-, a derivation from Proto-Turkic *ko-.",
   "first_attested": "Some information unavailable",
@@ -5811,7 +6045,7 @@
   "related": [],
   "example": "başına papaq qoymaq",
   "example_romanization": "",
-  "example_translation": "to put on (to don) (mostly with papaq).",
+  "example_translation": "to put on a wool hat",
   "sources": [
    {
     "title": "Wiktionary: qoymaq (Azerbaijani)",
@@ -5842,7 +6076,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Middle Persian 𐭢𐭥𐭦 (gʿz /⁠gōz⁠/).",
   "first_attested": "Some information unavailable",
@@ -5891,7 +6125,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5919,6 +6153,56 @@
   ]
  },
  {
+  "id": "qurtarmaq-az",
+  "headword": "qurtarmaq",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Azerbaijani",
+  "family": "Turkic",
+  "branch": "Oghuz",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to finish; to ejaculate, to cum.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from the same root as qurtulmaq (“to be saved”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "canını qurtarmaq",
+  "example_romanization": "",
+  "example_translation": "to escape with life and limb",
+  "sources": [
+   {
+    "title": "Wiktionary: qurtarmaq (Azerbaijani)",
+    "url": "https://en.wiktionary.org/wiki/qurtarmaq#Azerbaijani",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "qus-az",
   "headword": "quş",
   "romanization": "",
@@ -5936,14 +6220,13 @@
   "types": [
    "Insult",
    "Sexual",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\" and \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Anatolian Turkish قوش (quş).",
   "first_attested": "Some information unavailable",
@@ -5961,7 +6244,7 @@
   "related": [],
   "example": "Brat, o qız quşdur, özün bilərsən yenə də.",
   "example_romanization": "",
-  "example_translation": "whore, hoe, bitch.",
+  "example_translation": "Bro, that girl is a hoe, you do you tho.",
   "sources": [
    {
     "title": "Wiktionary: quş (Azerbaijani)",
@@ -5992,7 +6275,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Arabic شَيْء (šayʔ).",
   "first_attested": "Some information unavailable",
@@ -6010,7 +6293,7 @@
   "related": [],
   "example": "şeyi çəkmək",
   "example_romanization": "",
-  "example_translation": "weed, pot, shit.",
+  "example_translation": "to smoke weed/pot",
   "sources": [
    {
     "title": "Wiktionary: şey (Azerbaijani)",
@@ -6041,7 +6324,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Arabic صِفَة (ṣifa).",
   "first_attested": "Some information unavailable",
@@ -6090,7 +6373,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Turkic *sik- (“penis; to copulate”).",
   "first_attested": "Some information unavailable",
@@ -6108,7 +6391,7 @@
   "related": [],
   "example": "Mənim yekə sikim var.",
   "example_romanization": "",
-  "example_translation": "penis, dick, cock.",
+  "example_translation": "I have a big dick.",
   "sources": [
    {
     "title": "Wiktionary: sik (Azerbaijani)",
@@ -6137,10 +6420,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6158,7 +6441,7 @@
   "related": [],
   "example": "Sikdir get, nə istəyirsənsə elə!",
   "example_romanization": "",
-  "example_translation": "fuck off.",
+  "example_translation": "Fuck off, and do whatever you want!",
   "sources": [
    {
     "title": "Wiktionary: sikdir (Azerbaijani)",
@@ -6183,13 +6466,14 @@
   "period": "Some information unavailable",
   "literal": "to let someone fuck, to consent to sex; to fuck off; to break, to die, to stop functioning, to get fucked up.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6207,7 +6491,7 @@
   "related": [],
   "example": "Ayağım sikdirdi.",
   "example_romanization": "",
-  "example_translation": "to break, to die, to stop functioning, to get fucked up.",
+  "example_translation": "My feet got fucked up.",
   "sources": [
    {
     "title": "Wiktionary: sikdirmək (Azerbaijani)",
@@ -6232,13 +6516,14 @@
   "period": "Some information unavailable",
   "literal": "to ravage (devastate or destroy something); to be on fire (achieve good results quickly).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 2 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6288,7 +6573,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6331,13 +6616,14 @@
   "period": "Some information unavailable",
   "literal": "a fuck (an act of sexual intercourse); an instance of fucking someone over.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Early Old Oghuz سِكِشْ (sikiš).",
   "first_attested": "Some information unavailable",
@@ -6380,13 +6666,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck someone over.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6435,7 +6722,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is formed from sik- and -iş.",
   "first_attested": "Some information unavailable",
@@ -6484,7 +6771,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2003.",
@@ -6502,7 +6789,7 @@
   "related": [],
   "example": "Biqeyrət az qala qonaq gələn ailənin qızını belə sikmişdi.",
   "example_romanization": "",
-  "example_translation": "to fuck.",
+  "example_translation": "The honourless person even almost fucked the daughter of the visiting family.",
   "sources": [
    {
     "title": "Wiktionary: sikmək (Azerbaijani)",
@@ -6533,7 +6820,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"humorous\" for this adjective, and records one sense, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and humorous.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is a blend of sik (“dick”) and hikmətli (“wise”).",
   "first_attested": "Some information unavailable",
@@ -6551,7 +6838,7 @@
   "related": [],
   "example": "sikmətli söz",
   "example_romanization": "",
-  "example_translation": "pseudo-wise; attempting to sound profound, witty or clever, while being silly, crude, or empty.",
+  "example_translation": "mock-profound saying",
   "sources": [
    {
     "title": "Wiktionary: sikmətli (Azerbaijani)",
@@ -6580,10 +6867,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from first-person singular past simple of sıçmaq (“to shit”).",
   "first_attested": "Some information unavailable",
@@ -6632,7 +6919,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Turkic *sïč- (“to defecate”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
@@ -6650,7 +6937,7 @@
   "related": [],
   "example": "Oyun yaxşı gedirdi, amma qapıçı axırda içinə sıçdı.",
   "example_romanization": "",
-  "example_translation": "to ruin, mess up, spoil it all. (mostly used in içinə sıçmaq).",
+  "example_translation": "The game was going well, but the goalkeeper ruined it all at the end.",
   "sources": [
    {
     "title": "Wiktionary: sıçmaq (Azerbaijani)",
@@ -6681,7 +6968,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6724,13 +7011,14 @@
   "period": "Some information unavailable",
   "literal": "trickery, fuckover (especially in board or card games).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\", \"slang\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from reduplication of sox- (“to push in, insert forcefully”).",
   "first_attested": "Some information unavailable",
@@ -6780,7 +7068,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian су́ка (súka).",
   "first_attested": "Some information unavailable",
@@ -6829,7 +7117,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6847,7 +7135,7 @@
   "related": [],
   "example": "De görüm, gecə sümsük it kimi harada sülənirdin?",
   "example_romanization": "",
-  "example_translation": "to prowl, to scour for food.",
+  "example_translation": "Tell me, where were you wandering at night like a slobbering dog?",
   "sources": [
    {
     "title": "Wiktionary: sülənmək (Azerbaijani)",
@@ -6873,13 +7161,14 @@
   "literal": "frick off!",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6897,7 +7186,7 @@
   "related": [],
   "example": "Təpdir o yana!",
   "example_romanization": "",
-  "example_translation": "frick off.",
+  "example_translation": "Frick off!",
   "sources": [
    {
     "title": "Wiktionary: təpdir (Azerbaijani)",
@@ -6922,13 +7211,14 @@
   "period": "Some information unavailable",
   "literal": "to have sex.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"colloquial\" and \"somewhat vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from təpmək and -iş.",
   "first_attested": "Some information unavailable",
@@ -6977,7 +7267,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7021,13 +7311,13 @@
   "literal": "foolish, stupid.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from Russian тупо́й (tupój).",
   "first_attested": "Some information unavailable",
@@ -7076,7 +7366,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"humorous\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and humorous.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7125,7 +7415,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from urus (“Russian”) and baş (“head”) and -lı.",
   "first_attested": "Some information unavailable",
@@ -7169,13 +7459,14 @@
   "period": "Some information unavailable",
   "literal": "(like an) idiot, stupidly still, lacking skill, behaving like a log.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from uyumaq (“to sleep”) and paket (“packet”).",
   "first_attested": "Some information unavailable",
@@ -7224,7 +7515,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7274,7 +7565,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7292,7 +7583,7 @@
   "related": [],
   "example": "Var-yoxuvu sikim!",
   "example_romanization": "",
-  "example_translation": "one's entire family, including female relatives.",
+  "example_translation": "Fuck your entire family, including your female relatives!",
   "sources": [
    {
     "title": "Wiktionary: var-yox (Azerbaijani)",
@@ -7313,21 +7604,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2006 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to consent to sex, to put out.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Old Anatolian Turkish ویرمك (vẹrmek), from Proto-Turkic *bēr- (“to give”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2006.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -7340,9 +7631,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Bu kitabı verirəm sənə, otur oxu.",
+  "example": "Sən o qədər yaraşıqlı oğlansan ki, qız olsaydım sənə verərdim.",
   "example_romanization": "",
-  "example_translation": "to give.",
+  "example_translation": "You're such a handsome guy that if I were a girl, I would consent to sex with you.",
   "sources": [
    {
     "title": "Wiktionary: vermək (Azerbaijani)",
@@ -7373,7 +7664,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a blend of vətənpərvər (“patriot”) and şivən (“weeping”).",
   "first_attested": "Some information unavailable",
@@ -7422,7 +7713,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7440,7 +7731,7 @@
   "related": [],
   "example": "Demirəm sənə, \"vızqırt buradan\"?!",
   "example_romanization": "",
-  "example_translation": "to fuck off.",
+  "example_translation": "Just fuck off already!",
   "sources": [
    {
     "title": "Wiktionary: vızqırtmaq (Azerbaijani)",
@@ -7465,13 +7756,13 @@
   "period": "Some information unavailable",
   "literal": "shut up; (said to someone who interrupts a dispute with another person).",
   "types": [
-   "Offensive"
+   "Slang"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7514,13 +7805,14 @@
   "period": "Some information unavailable",
   "literal": "moron, imbecile.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Persian خیار (xiyâr, “cucumber”).",
   "first_attested": "Some information unavailable",
@@ -7559,20 +7851,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Post-war 20th century (1945–2000)",
-  "period": "1993 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "an Armenian (usually in plural form).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this proper noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a proper noun.",
   "etymology": "The word is borrowed from Armenian Խորեն (Xoren).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1993.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Proper noun"
   ],
@@ -7587,7 +7880,7 @@
   "related": [],
   "example": "Bu gecə yuxuda yenə Xoreni görmüşəm.",
   "example_romanization": "",
-  "example_translation": "a transliteration of the Armenian male given name Խորեն (Xoren).",
+  "example_translation": "Last night I saw Khoren again in a dream.",
   "sources": [
    {
     "title": "Wiktionary: Xoren (Azerbaijani)",
@@ -7613,13 +7906,13 @@
   "literal": "to swear at, to curse at (using obscene language).",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from yağ and -la.",
   "first_attested": "Some information unavailable",
@@ -7647,6 +7940,56 @@
   ]
  },
  {
+  "id": "yan-q-az",
+  "headword": "yanıq",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Azerbaijani",
+  "family": "Turkic",
+  "branch": "Oghuz",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "constantly horny, oversexed, lewd.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word comes from yan- (“to burn”) and -ıq.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "yanıq çörək",
+  "example_romanization": "",
+  "example_translation": "brunt bread",
+  "sources": [
+   {
+    "title": "Wiktionary: yanıq (Azerbaijani)",
+    "url": "https://en.wiktionary.org/wiki/yan%C4%B1q#Azerbaijani",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "yek-got-az",
   "headword": "yekəgöt",
   "romanization": "",
@@ -7668,7 +8011,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from yekə and göt.",
   "first_attested": "Some information unavailable",
@@ -7714,14 +8057,13 @@
    "Insult",
    "Sexual",
    "Anatomical",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Anatolian Turkish ظَالِم (zalım) (attested in a translation of \"Tezkiretü'l-Evliya\" in 1341), from Classical Persian ظَالِم (zālim), from Arabic ظَالِم (ẓālim).",
   "first_attested": "Wiktionary dates the first recorded use to 1341.",
@@ -7764,13 +8106,14 @@
   "period": "Some information unavailable",
   "literal": "cop, pig (policeman).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 6 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Arabic زِبْل (zibl).",
   "first_attested": "Some information unavailable",
@@ -7819,7 +8162,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a blend of zillət (“ordeal, oppression”) and millət vəkili (“deputy, assemblyman”).",
   "first_attested": "Some information unavailable",
@@ -7863,13 +8206,13 @@
   "literal": "fuck all, nothing.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adverb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7887,7 +8230,7 @@
   "related": [],
   "example": "O qıza hər istədiyi şeyi alsan, axırda zırt pul taparsan.",
   "example_romanization": "",
-  "example_translation": "fuck all, nothing.",
+  "example_translation": "If you buy that girl everything she wants, you'll be left with no money.",
   "sources": [
    {
     "title": "Wiktionary: zırt (Azerbaijani)",
@@ -7914,13 +8257,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Persian سرنا (sornâ).",
   "first_attested": "Some information unavailable",
@@ -7969,7 +8312,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a blend of zurna (“a wind instrument”) and jurnalist (“journalist”).",
   "first_attested": "Some information unavailable",

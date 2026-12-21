@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Magadhi Prakrit 𑀓𑀡𑀺𑀬𑀸 (kaṇiyā, “grain, drop”), from Sanskrit কণিকা (kaṇikā), feminine form of কণ (kaṇa, “grain; particle”), from Proto-Indo-Aryan *kánas, from Proto-Indo-Iranian *kánas.",
   "first_attested": "Some information unavailable",
@@ -65,13 +65,14 @@
   "literal": "fuck; fucking.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, adjective and interjection, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, adjective and interjection, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun, an adjective and an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -90,8 +91,8 @@
   "archaic": false,
   "related": [],
   "example": "তেনেকৈ ক’বলৈ তই কোন কেলা?",
-  "example_romanization": "",
-  "example_translation": "fuck.",
+  "example_romanization": "tenekoi köboloi toi kün kela?",
+  "example_translation": "Who the fuck are you to say that?",
   "sources": [
    {
     "title": "Wiktionary: কেলা (Assamese)",
@@ -122,7 +123,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a learned borrowing from Sanskrit ध्वज (dhvaja).",
   "first_attested": "Some information unavailable",
@@ -166,13 +167,13 @@
   "literal": "fat, potbellied.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from পেট (pet, “belly”).",
   "first_attested": "Some information unavailable",
@@ -217,13 +218,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -272,7 +273,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Sanskrit ৱাল (vāla).",
   "first_attested": "Some information unavailable",
@@ -316,13 +317,13 @@
   "literal": "urine.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Sanskrit মূত্র (mū́tra), from Proto-Indo-Iranian *múHtram, from Proto-Indo-European *múHtrom.",
   "first_attested": "Some information unavailable",
@@ -366,13 +367,13 @@
   "literal": "to pee, piss, urinate.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",

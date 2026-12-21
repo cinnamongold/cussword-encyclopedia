@@ -21,7 +21,7 @@ const STRENGTH_UNKNOWN = 'unknown';
 const FAMILIES = ['Indo-European', 'Afro-Asiatic', 'Sino-Tibetan', 'Niger-Congo', 'Austronesian', 'Austroasiatic', 'Kra-Dai', 'Japonic', 'Koreanic', 'Turkic', 'Uralic', 'Dravidian', 'Mongolic', 'Kartvelian', 'Quechuan', 'Uto-Aztecan', 'Na-Dene', 'Mayan', 'Tupian', 'Aymaran', 'Siouan', 'Algonquian', 'Iroquoian', 'Eskimo-Aleut', 'Nilo-Saharan', 'Pama-Nyungan', 'Creole', 'Northwest Caucasian', 'Constructed', 'Language isolate'];
 const REGIONS = ['Global', 'Europe', 'Middle East & North Africa', 'South Asia', 'East Asia', 'Southeast Asia', 'Central Asia', 'Sub-Saharan Africa', 'North America', 'South America', 'Caribbean', 'Oceania', 'Not recorded'];
 const ERAS = ['Ancient (to 500 CE)', 'Early medieval (500–1100)', 'High medieval (1100–1400)', 'Late medieval (1400–1500)', 'Early modern (1500–1700)', '18th century (1700–1800)', '19th century (1800–1900)', 'Early 20th century (1900–1945)', 'Post-war 20th century (1945–2000)', 'Contemporary (2000–present)', 'Not dated'];
-const TYPES = ['Insult', 'Sexual', 'Scatological', 'Blasphemy', 'Slur', 'Oath', 'Intensifier', 'Interjection', 'Anatomical', 'Vulgar', 'Offensive', 'Taboo', 'Derogatory'];
+const TYPES = ['Insult', 'Sexual', 'Scatological', 'Blasphemy', 'Slur', 'Oath', 'Intensifier', 'Interjection', 'Anatomical', 'Slang', 'Vulgar', 'Offensive', 'Taboo', 'Derogatory'];
 const POS = ['Noun', 'Verb', 'Adjective', 'Adverb', 'Interjection', 'Pronoun', 'Determiner', 'Particle', 'Phrase', 'Preposition', 'Postposition', 'Conjunction', 'Numeral', 'Article', 'Suffix', 'Prefix', 'Infix', 'Interfix', 'Circumfix', 'Contraction', 'Proverb', 'Proper noun', 'Prepositional phrase', 'Letter', 'Symbol', 'Character'];
 const ORIGINS = ['Inherited', 'Borrowed', 'Derived', 'Compound', 'Minced oath', 'Calque', 'Unknown / disputed'];
 const SCRIPTS = ['Latin', 'Cyrillic', 'Greek', 'Arabic', 'Hebrew', 'Devanagari', 'Bengali', 'Sylheti Nagri', 'Gurmukhi', 'Gujarati', 'Tamil', 'Telugu', 'Kannada', 'Malayalam', 'Sinhala', 'Hangul', 'Han characters', 'Han characters (Simplified)', 'Han characters (Traditional)', 'Japanese (Kanji and Kana)', 'Katakana', 'Thai', 'Lao', 'Khmer', 'Burmese', 'Tibetan', 'Mongolian', 'Meitei Mayek', 'Kaithi', 'Ethiopic', 'Georgian', 'Armenian', 'Cherokee', 'Syriac', 'Cuneiform', 'Egyptian hieroglyphs'];
@@ -51,6 +51,7 @@ const TYPE_DESCRIPTIONS = {
   Intensifier: 'A word that adds force to another word, as in "fucking tired".',
   Interjection: 'A stand-alone exclamation such as "Shit!" or "Fuck!".',
   Anatomical: 'A vulgar word for a body part, outside neutral or medical use.',
+  Slang: 'A dictionary label for very informal speech, including labels such as slang, colloquial or informal.',
   Vulgar: 'A dictionary tag for crude or taboo words.',
   Offensive: 'A dictionary tag for insulting words.',
   Taboo: 'A dictionary tag for words avoided in polite or public speech.',

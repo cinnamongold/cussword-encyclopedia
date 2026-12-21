@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Balto-Slavic *bā́ˀbāˀ.",
   "first_attested": "Some information unavailable",
@@ -64,13 +64,14 @@
   "period": "Some information unavailable",
   "literal": "shack, slum (small, uncomfortable, ugly and old dwelling).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -113,13 +114,14 @@
   "period": "Some information unavailable",
   "literal": "penis; dick, cock, prick.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -137,7 +139,7 @@
   "related": [],
   "example": "uz galda, divas tintnīcas, gūzma rakstāmo daiktu",
   "example_romanization": "",
-  "example_translation": "tool, instrument; also, thing.",
+  "example_translation": "on the table, two inkwells, a bunch of writing tools",
   "sources": [
    {
     "title": "Wiktionary: daikts (Latvian)",
@@ -162,13 +164,14 @@
   "period": "Some information unavailable",
   "literal": "moronic, stupid, foolish.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"colloquial\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -186,7 +189,7 @@
   "related": [],
   "example": "debils jautājums",
   "example_romanization": "",
-  "example_translation": "moronic, stupid, foolish.",
+  "example_translation": "stupid, moronic question",
   "sources": [
    {
     "title": "Wiktionary: debils (Latvian)",
@@ -217,7 +220,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -261,13 +264,13 @@
   "literal": "fool, stupid person.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian дура́к (durák).",
   "first_attested": "Some information unavailable",
@@ -285,12 +288,62 @@
   "related": [],
   "example": "tu nevari izrēķināt, tāpēc ka tu esi duraks, bet es varu",
   "example_romanization": "",
-  "example_translation": "fool, stupid person.",
+  "example_translation": "you can't do math, because you're stupid, but I can",
   "sources": [
    {
     "title": "Wiktionary: duraks (Latvian)",
     "url": "https://en.wiktionary.org/wiki/duraks#Latvian",
     "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "galerts-lv",
+  "headword": "galerts",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Latvian",
+  "family": "Indo-European",
+  "branch": "Baltic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "A coward.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: galerts (Latvian)",
+    "url": "https://en.wiktionary.org/wiki/galerts#Latvian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -317,7 +370,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from homo-, used to mean homosexuality.",
   "first_attested": "Some information unavailable",
@@ -361,13 +414,13 @@
   "literal": "(female) fool, stupid woman.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from idiots (“idiot”) and -e (“fem.”).",
   "first_attested": "Some information unavailable",
@@ -383,9 +436,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "idiote kopš bernības",
+  "example": "iemīlējusies idiote",
   "example_romanization": "",
-  "example_translation": "idiot (woman with extremely serious problems in her mental development).",
+  "example_translation": "a (female) fool in love",
   "sources": [
    {
     "title": "Wiktionary: idiote (Latvian)",
@@ -410,13 +463,14 @@
   "period": "Some information unavailable",
   "literal": "idiotic, stupid, foolish.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"colloquial\" for this adjective, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from idiots (“idiot”) and -isks.",
   "first_attested": "Some information unavailable",
@@ -434,7 +488,7 @@
   "related": [],
   "example": "idiotisks jautājums",
   "example_romanization": "",
-  "example_translation": "idiotic, stupid, foolish.",
+  "example_translation": "stupid question",
   "sources": [
    {
     "title": "Wiktionary: idiotisks (Latvian)",
@@ -460,13 +514,13 @@
   "literal": "(male) fool, stupid man.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -482,9 +536,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "idiots kopš bernības",
+  "example": "es, protams, biju idiots; man nevajadzēja šurp braukt!",
   "example_romanization": "",
-  "example_translation": "idiot (person with extremely serious problems in their mental development).",
+  "example_translation": "I, of course, was an idiot; I shouldn't have come here!",
   "sources": [
    {
     "title": "Wiktionary: idiots (Latvian)",
@@ -509,13 +563,14 @@
   "period": "Some information unavailable",
   "literal": "stupid, fool.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"colloquial\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -533,7 +588,7 @@
   "related": [],
   "example": "es arī esmu imbecils",
   "example_romanization": "",
-  "example_translation": "stupid, fool.",
+  "example_translation": "I am an imbecile, too",
   "sources": [
    {
     "title": "Wiktionary: imbecils (Latvian)",
@@ -562,10 +617,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -582,14 +637,63 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Cilvēks, kurva.",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Man, fuck.",
   "sources": [
    {
     "title": "Wiktionary: kurva (Latvian)",
     "url": "https://en.wiktionary.org/wiki/kurva#Latvian",
     "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "kustonis-lv",
+  "headword": "kustonis",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Latvian",
+  "family": "Indo-European",
+  "branch": "Baltic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "parasites.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is derived from kustēt (“to move”) (or perhaps the original *kust) and -onis.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "pie sienām izkārtas gleznas ar visādiem zvēriem, putniem un čūskām... kādu tik pasaulē nav to kustoņu!",
+  "example_romanization": "",
+  "example_translation": "on the wall, paintings with all kinds of animals, birds and snakes were hanging... how many of these animals there are in our world!",
+  "sources": [
+   {
+    "title": "Wiktionary: kustonis (Latvian)",
+    "url": "https://en.wiktionary.org/wiki/kustonis#Latvian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -611,13 +715,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kut(ēt) (“to tickle”) and -eklis.",
   "first_attested": "Some information unavailable",
@@ -633,9 +737,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "pūkainais kuteklis",
+  "example": "kaunums, kuteklis un jaunavības plēve",
   "example_romanization": "",
-  "example_translation": "tickler, object for tickling, caressing.",
+  "example_translation": "pubic region, clitoris and hymen",
   "sources": [
    {
     "title": "Wiktionary: kuteklis (Latvian)",
@@ -660,6 +764,7 @@
   "period": "Some information unavailable",
   "literal": "indecent, dissolute woman; prostitute, whore.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -667,7 +772,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"colloquial\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -685,7 +790,7 @@
   "related": [],
   "example": "pieķert vīrieti pie maukas",
   "example_romanization": "",
-  "example_translation": "indecent, dissolute woman; prostitute, whore.",
+  "example_translation": "to nab a man at a prostitute('s house)",
   "sources": [
    {
     "title": "Wiktionary: mauka (Latvian)",
@@ -711,13 +816,13 @@
   "literal": "fool, idiot, stupid person.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from muļķa (“fool[gen.]”) and desa (“sausage”).",
   "first_attested": "Some information unavailable",
@@ -735,7 +840,7 @@
   "related": [],
   "example": "meklējot neiespējami atrast labāku draugu, kā man ir šī muļķadesa!",
   "example_romanization": "",
-  "example_translation": "fool, idiot, stupid person.",
+  "example_translation": "finding it impossible to find a better friend, I have (only) this idiot!",
   "sources": [
    {
     "title": "Wiktionary: muļķadesa (Latvian)",
@@ -766,7 +871,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 11 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -816,7 +921,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -834,7 +939,7 @@
   "related": [],
   "example": "sūkā manu pipeli, pediņ",
   "example_romanization": "",
-  "example_translation": "faggot.",
+  "example_translation": "suck my dick, faggot",
   "sources": [
    {
     "title": "Wiktionary: pediņš (Latvian)",
@@ -859,13 +964,14 @@
   "period": "Some information unavailable",
   "literal": "little penis (diminutive of pipele).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from pipele (“penis”) and -īte (“dim.”).",
   "first_attested": "Some information unavailable",
@@ -893,6 +999,58 @@
   ]
  },
  {
+  "id": "pirdiens-lv",
+  "headword": "pirdiens",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Latvian",
+  "family": "Indo-European",
+  "branch": "Baltic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fart (emission of gases through one's anus).",
+  "types": [
+   "Sexual",
+   "Scatological",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial and informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pirdiens (Latvian)",
+    "url": "https://en.wiktionary.org/wiki/pirdiens#Latvian",
+    "note": "Wiktionary entry tagged \"colloquial\" and \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "pizda-lv",
   "headword": "pīzda",
   "romanization": "",
@@ -915,7 +1073,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Balto-Slavic *pīˀsdāˀ.",
   "first_attested": "Some information unavailable",
@@ -959,13 +1117,13 @@
   "literal": "sexy (suggestive; causing sexual desire; attractive, desirable (also non-sexually)).",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word ultimately comes from sekss (“sex”) and -āls.",
   "first_attested": "Some information unavailable",
@@ -981,9 +1139,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "seksuāls komplekss",
+  "example": "seksuāls vīrietis",
   "example_romanization": "",
-  "example_translation": "sexual (relating to sex, to one's sex life).",
+  "example_translation": "sexy man",
   "sources": [
    {
     "title": "Wiktionary: seksuāls (Latvian)",
@@ -1010,14 +1168,13 @@
   "types": [
    "Insult",
    "Sexual",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from skuķis (“girl, young woman”) and -e (“fem.”), a more recent derivation; the masculine form skuķis is older.",
   "first_attested": "Some information unavailable",
@@ -1033,9 +1190,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Gundagas skopajās atmiņās Dagmāra bija palikusi kā izstīdzējusi, neglīta, garstilbaina skuķe",
+  "example": "vienā rudens svētdienā atnāca atkal Andrejs uz pirtiņu ciemoties, bet viņam līdzi kāda pavisam sveša skuķe; vēlāk, projām ejot, viņa pat noliecās bučot Andreja mātei roku",
   "example_romanization": "",
-  "example_translation": "girl, young woman.",
+  "example_translation": "on an autumn Sunday Andrejs came back to the sauna to visit, and some totally unknown woman came to him; later, while walking away, she leaned over to kiss Andrejs' mother's hand",
   "sources": [
    {
     "title": "Wiktionary: skuķe (Latvian)",
@@ -1062,14 +1219,13 @@
   "types": [
    "Insult",
    "Sexual",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from skust (“to scratch, to scrape”), a dialectal variant of skūt (“to shave”): a derived form *skutis > *skuķis (compare with *katis > kaķis (“cat”)), probably generalized from Courland dialects.",
   "first_attested": "Some information unavailable",
@@ -1087,7 +1243,7 @@
   "related": [],
   "example": "Brekšiem bija trīs bērni: Jūle, prāvs skuķis, jau gana vecumā, Dāvis un Rūdis",
   "example_romanization": "",
-  "example_translation": "girl, young woman.",
+  "example_translation": "the Brekšs had three children: Jūle, a big girl, already quite old, Dāvis and Rūdis",
   "sources": [
    {
     "title": "Wiktionary: skuķis (Latvian)",
@@ -1116,10 +1272,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1137,7 +1293,7 @@
   "related": [],
   "example": "Ak, sūdi, šovakar man būs slikti sapņi.",
   "example_romanization": "",
-  "example_translation": "Shit.",
+  "example_translation": "Oh shit, I’m going to have bad dreams tonight.",
   "sources": [
    {
     "title": "Wiktionary: sūdi (Latvian)",
@@ -1168,7 +1324,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1217,7 +1373,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Russian су́ка (súka).",
   "first_attested": "Some information unavailable",
@@ -1235,7 +1391,7 @@
   "related": [],
   "example": "drēbju, apavu suka",
   "example_romanization": "",
-  "example_translation": "brush (instrument made with flexible bristles attached to a handle, used especially for grooming hair).",
+  "example_translation": "clothes, shoe brush",
   "sources": [
    {
     "title": "Wiktionary: suka (Latvian)",
@@ -1266,7 +1422,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from sūkā(t) (“to suck”) and -šana.",
   "first_attested": "Some information unavailable",
@@ -1315,7 +1471,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1343,6 +1499,55 @@
   ]
  },
  {
+  "id": "traks-lv",
+  "headword": "traks",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Latvian",
+  "family": "Indo-European",
+  "branch": "Baltic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "mad, crazy, insane (having mental, psychological problems; behaving as one who has lost his mind; expressing such condition).",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word comes from Proto-Baltic *trek-, *trak-, from Proto-Indo-European *terk-, *trek- (“to turn”), from the stem *ter- (“to turn; to rub, to grate (by turning); to drill, to pierce”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "strādā kā traks",
+  "example_romanization": "",
+  "example_translation": "(he) works like mad (= very intensively)",
+  "sources": [
+   {
+    "title": "Wiktionary: traks (Latvian)",
+    "url": "https://en.wiktionary.org/wiki/traks#Latvian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "zids-lv",
   "headword": "žīds",
   "romanization": "",
@@ -1358,13 +1563,14 @@
   "period": "Some information unavailable",
   "literal": "Yid, Yiddo.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian жид (žid).",
   "first_attested": "Some information unavailable",

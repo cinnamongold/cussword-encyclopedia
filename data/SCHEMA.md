@@ -96,7 +96,7 @@ Mark a rating `"strength_estimated": true` when no source gives a numeric rating
 10. Contemporary (2000–present)
 11. Not dated (shown as **Date not recorded**)
 
-**Types:** Insult, Sexual, Scatological, Blasphemy, Slur, Oath, Intensifier, Interjection, Anatomical, Vulgar, Offensive, Taboo, Derogatory
+**Types:** Insult, Sexual, Scatological, Blasphemy, Slur, Oath, Intensifier, Interjection, Anatomical, Slang, Vulgar, Offensive, Taboo, Derogatory
 
 **Parts of speech:** Noun, Verb, Adjective, Adverb, Interjection, Pronoun, Determiner, Particle, Phrase, Preposition, Postposition, Conjunction, Numeral, Article, Suffix, Prefix, Infix, Interfix, Circumfix, Contraction, Proverb, Proper noun, Prepositional phrase, Letter, Symbol, Character
 

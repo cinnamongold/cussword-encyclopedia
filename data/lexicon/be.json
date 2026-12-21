@@ -16,13 +16,13 @@
   "literal": "to swear at, to curse (rudely).",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
-  "strength": 3,
+  "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -39,8 +39,8 @@
   "archaic": false,
   "related": [],
   "example": "абкла́сці печ ка́фляй",
-  "example_romanization": "",
-  "example_translation": "to surround, to cover (with something placed all around).",
+  "example_romanization": "abklásci pječ káfljaj",
+  "example_translation": "to face a stove with tiles",
   "sources": [
    {
     "title": "Wiktionary: абкласці (Belarusian)",
@@ -71,7 +71,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is inherited from Old Ruthenian образливый (obrazlivyj).",
   "first_attested": "Some information unavailable",
@@ -120,7 +120,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Ruthenian огида (ohida).",
   "first_attested": "Some information unavailable",
@@ -163,13 +163,13 @@
   "period": "Some information unavailable",
   "literal": "to come off, to break off (of a button, handle, etc.).",
   "types": [
-   "Offensive"
+   "Slang"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -185,9 +185,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Хло́пчык адско́чыў ад дзвярэ́й.",
-  "example_romanization": "",
-  "example_translation": "to jump away, to jump back, to spring aside.",
+  "example": "Мя́чык адско́чыў ад сцяны́.",
+  "example_romanization": "Mjáčyk adskóčyw ad scjaný.",
+  "example_translation": "The ball bounced off the wall.",
   "sources": [
    {
     "title": "Wiktionary: адскочыць (Belarusian)",
@@ -208,8 +208,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2007 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "doormat (someone who is overly submissive to others' wishes).",
   "types": [
    "Derogatory"
@@ -218,10 +218,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Ruthenian онуча (onuča), from Proto-Slavic *onuťa.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2007.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -235,8 +235,8 @@
   "archaic": false,
   "related": [],
   "example": "Міністэрства абароны Беларусі абвясціла, што намерана адмовіцца ад ботаў і анучаў. Аб’ява была зробленая ў разгар прызыву. Цяпер жаўнеры будуць абувацца ў сучасныя армейскія чаравікі і шкарпэткі.",
-  "example_romanization": "",
-  "example_translation": "footwrap (a strip of cloth worn around the feet before the wide availability of socks or to avoid chafing).",
+  "example_romanization": "Ministerstva abaróny Bjelarusi abvjascila, što namjerana admóvicca ad bótaw i anučaw. Abʺjava byla zróbljenaja w razhar pryzyvu. Cjapjer žawnjery buducʹ abuvacca w sučasnyja armjejskija čaraviki i škarpetki.",
+  "example_translation": "The Ministry of Defense of Belarus has announced its intention to abandon old-style boots and footwraps. The announcement was made in the midst of the conscription. Now soldiers will wear modern army boots and socks.",
   "sources": [
    {
     "title": "Wiktionary: ануча (Belarusian)",
@@ -261,13 +261,14 @@
   "period": "Some information unavailable",
   "literal": "lover, boyfriend.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"colloquial\", \"obsolete\" and \"dialectal\" for this noun, and records one sense, an example of use and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, colloquial and obsolete.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -284,8 +285,8 @@
   "archaic": true,
   "related": [],
   "example": "І ў яе́ ўжо свой ахо́сал завёўся.",
-  "example_romanization": "",
-  "example_translation": "lover, boyfriend.",
+  "example_romanization": "I w jajé wžo svoj axósal zavjówsja.",
+  "example_translation": "And she already got her own lover.",
   "sources": [
    {
     "title": "Wiktionary: ахосал (Belarusian)",
@@ -310,13 +311,14 @@
   "period": "Some information unavailable",
   "literal": "woman, female, broad.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"colloquial\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Slavic *baba.",
   "first_attested": "Some information unavailable",
@@ -333,8 +335,8 @@
   "archaic": false,
   "related": [],
   "example": "не ме́ла ба́ба кло́пату (дык) купі́ла ба́ба парася́",
-  "example_romanization": "",
-  "example_translation": "(any) woman; countrywoman.",
+  "example_romanization": "nje mjéla bába klópatu (dyk) kupíla bába parasjá",
+  "example_translation": "the woman had no trouble but the woman has bought a piglet",
   "sources": [
    {
     "title": "Wiktionary: баба (Belarusian)",
@@ -365,7 +367,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Ruthenian блазенъ (blazen).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1931.",
@@ -382,13 +384,62 @@
   "archaic": false,
   "related": [],
   "example": "„Nečiníte dobře, Švejku,“ řekl polní kurát, „host do domu, bůh do domu. Za dávných dob při hostinách dávali se obveselovat zrůdama. Přiveďte ho sem, ať nás pobaví.“",
-  "example_romanization": "",
-  "example_translation": "buffoon, clown, freak, mooncalf (a person who acts in a silly or ridiculous fashion).",
+  "example_romanization": ", Njadóbra, vy zrabili, Švejk,, skazaw felʹdkurat,, hosʹcʹ u xatu, boh u xatu. U dawnjejšyja časy na bankjetax prymušali blaznaw pacjašacʹ hasʹcjej. Pryvjadzicje-tka jahó sjudy, xaj jon nas tróxu pacješycʹ.",
+  "example_translation": "\"What you did wasn't right, Švejk,\" said the chaplain. \"A guest in the house is God in the house. In old times, they used to have freaks entertain guests at banquets. Bring him here so he can amuse us for a bit.\"",
   "sources": [
    {
     "title": "Wiktionary: блазан (Belarusian)",
     "url": "https://en.wiktionary.org/wiki/%D0%B1%D0%BB%D0%B0%D0%B7%D0%B0%D0%BD#Belarusian",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "be-d735e28244",
+  "headword": "блытацца",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Belarusian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to falter, to slur.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "но́гі блы́таюцца ў траве́",
+  "example_romanization": "nóhi blýtajucca w travjé",
+  "example_translation": "one's feet get tangled in the grass",
+  "sources": [
+   {
+    "title": "Wiktionary: блытацца (Belarusian)",
+    "url": "https://en.wiktionary.org/wiki/%D0%B1%D0%BB%D1%8B%D1%82%D0%B0%D1%86%D1%86%D0%B0#Belarusian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -409,13 +460,14 @@
   "literal": "damn!, dammit!",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from Polish blacha, from Middle High German blëch, from Old High German blëh.",
   "first_attested": "Some information unavailable",
@@ -431,14 +483,63 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "накры́ць ха́ту бля́хай",
+  "example": "Some information unavailable",
   "example_romanization": "",
-  "example_translation": "sheet metal, sheet iron, tin; a sheet of such metal.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: бляха (Belarusian)",
     "url": "https://en.wiktionary.org/wiki/%D0%B1%D0%BB%D1%8F%D1%85%D0%B0#Belarusian",
     "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "be-a74c742ac6",
+  "headword": "вар'яцкі",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Belarusian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "for the insane.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "вар'я́цкі дом",
+  "example_romanization": "varʺjácki dom",
+  "example_translation": "madhouse",
+  "sources": [
+   {
+    "title": "Wiktionary: вар'яцкі (Belarusian)",
+    "url": "https://en.wiktionary.org/wiki/%D0%B2%D0%B0%D1%80'%D1%8F%D1%86%D0%BA%D1%96#Belarusian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -458,13 +559,14 @@
   "period": "Some information unavailable",
   "literal": "rascal, scamp, mischief-maker, libertine, rake.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Polish wisus.",
   "first_attested": "Some information unavailable",
@@ -481,8 +583,8 @@
   "archaic": false,
   "related": [],
   "example": "Ну про́ста во́ка не спуска́й з гэ́тага ві́суса! І ні про́сьбы, ні гро́зьбы не памага́юць.",
-  "example_romanization": "",
-  "example_translation": "rascal, scamp, mischief-maker, libertine, rake.",
+  "example_romanization": "Nu prósta vóka nje spuskáj z hétaha vísusa! I ni prósʹby, ni hrózʹby nje pamahájucʹ.",
+  "example_translation": "You simply can't take your eyes off this rascal! Neither pleas nor threats help.",
   "sources": [
    {
     "title": "Wiktionary: вісус (Belarusian)",
@@ -513,7 +615,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from вы- (vy-) and яба́ць (jabácʹ).",
   "first_attested": "Some information unavailable",
@@ -541,6 +643,57 @@
   ]
  },
  {
+  "id": "be-dd85c3e3c3",
+  "headword": "выскачыць",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Belarusian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to butt in, to pipe up (to interfere or speak out of place).",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "ні́тка вы́скачыла з іго́лкі",
+  "example_romanization": "nítka výskačyla z ihólki",
+  "example_translation": "the thread slipped out of the needle",
+  "sources": [
+   {
+    "title": "Wiktionary: выскачыць (Belarusian)",
+    "url": "https://en.wiktionary.org/wiki/%D0%B2%D1%8B%D1%81%D0%BA%D0%B0%D1%87%D1%8B%D1%86%D1%8C#Belarusian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "be-e74036d383",
   "headword": "высунуцца",
   "romanization": "Some information unavailable",
@@ -556,13 +709,14 @@
   "period": "Some information unavailable",
   "literal": "to butt in, to stick one's neck out (to interfere or speak up inappropriately).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this verb, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -579,8 +733,8 @@
   "archaic": false,
   "related": [],
   "example": "Шафёр вы́сунуўся з кабі́ны.",
-  "example_romanization": "",
-  "example_translation": "to lean out, to stick out, to poke out (to show oneself from somewhere).",
+  "example_romanization": "Šafjór výsunuwsja z kabíny.",
+  "example_translation": "The driver leaned out of the cab.",
   "sources": [
    {
     "title": "Wiktionary: высунуцца (Belarusian)",
@@ -602,7 +756,7 @@
   ],
   "area": "Some information unavailable",
   "era": "Early 20th century (1900–1945)",
-  "period": "1918 (quoted example)",
+  "period": "1940 (quoted example)",
   "literal": "creep, repulsive person, vile creature, scoundrel, cad, asshole, bastard (a mean, grovelling, loathsome or repulsive person).",
   "types": [
    "Derogatory"
@@ -611,10 +765,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Ruthenian гадъ (had), from Old East Slavic гадъ (gadŭ), from Proto-Slavic *gadъ.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1918.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1940.",
   "pos": [
    "Noun"
   ],
@@ -628,8 +782,8 @@
   "archaic": false,
   "related": [],
   "example": "I have two brothers: Arthur, my elder, with a soul like to his father's; and Hugh, younger than I, a mean spirit, covetous, treacherous, vicious, underhanded, a reptile.",
-  "example_romanization": "",
-  "example_translation": "creep, repulsive person, vile creature, scoundrel, cad, asshole, bastard (a mean, grovelling, loathsome or repulsive person).",
+  "example_romanization": "U mjanje astalósja dva braty: Artur, starejšy, dušóju i xaraktaram u bacʹku, i Hʺju, malódšy za mjanje, nizki čalavjek, zajzdrósny, prahny, pódly, vjeralómny, saprawdny had.",
+  "example_translation": "I was left with two brothers: Arthur, my elder, with a soul like to his father's; and Hugh, younger than I, a mean spirit, covetous, treacherous, vicious, underhanded, a real scoundrel.",
   "sources": [
    {
     "title": "Wiktionary: гад (Belarusian)",
@@ -655,13 +809,13 @@
   "literal": "with accusative (of animals) to defecate (on), to soil with excrement.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Slavic *goditi (“to please, to suit”), from *godъ (“suitable time”).",
   "first_attested": "Some information unavailable",
@@ -677,9 +831,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Го́сцю гадзі́, ды і сябе́ глядзі́.",
-  "example_romanization": "",
-  "example_translation": "[with dative] to please, to accommodate, to indulge.",
+  "example": "Галубы́ га́дзяць падако́ннік.",
+  "example_romanization": "Halubý hádzjacʹ padakónnik.",
+  "example_translation": "Pigeons are soiling the windowsill.",
   "sources": [
    {
     "title": "Wiktionary: гадзіць (Belarusian)",
@@ -710,7 +864,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Polish handlarz, from German Händler.",
   "first_attested": "Some information unavailable",
@@ -759,7 +913,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -808,7 +962,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Slavic *govьno.",
   "first_attested": "Some information unavailable",
@@ -852,13 +1006,13 @@
   "literal": "a male homosexual; gay.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -903,13 +1057,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from гру́дзі (hrúdzi) and -а́сты (-ásty).",
   "first_attested": "Some information unavailable",
@@ -953,13 +1107,13 @@
   "literal": "a lot, as hell.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adverb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -976,8 +1130,8 @@
   "archaic": false,
   "related": [],
   "example": "Тут холадна да халеры!",
-  "example_romanization": "",
-  "example_translation": "a lot, as hell.",
+  "example_romanization": "Tut xóladna da xaljery!",
+  "example_translation": "It's cold as hell in here!",
   "sources": [
    {
     "title": "Wiktionary: да халеры (Belarusian)",
@@ -999,7 +1153,7 @@
   ],
   "area": "Some information unavailable",
   "era": "Early 20th century (1900–1945)",
-  "period": "1911 (quoted example)",
+  "period": "1938 (quoted example)",
   "literal": "broad, doxy, hussy, slut, whore (a young woman of loose morals).",
   "types": [
    "Vulgar"
@@ -1008,10 +1162,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1911.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1938.",
   "pos": [
    "Noun"
   ],
@@ -1025,8 +1179,8 @@
   "archaic": false,
   "related": [],
   "example": "\"I know very little good of her, Sir,\" croaked Mrs. Pipchin. \"How dare you come here, you hussy? Go along with you!\"",
-  "example_romanization": "",
-  "example_translation": "broad, doxy, hussy, slut, whore (a young woman of loose morals).",
+  "example_romanization": ", Ja vjedaju pra jaje vjelʹmi mala dóbraha, ser,, prakarkala misis Pipčyn., Jak vy advažylisja pryjsci sjudy, dzjewka? Idzicje von!",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: дзеўка (Belarusian)",
@@ -1057,7 +1211,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1100,13 +1254,14 @@
   "period": "Some information unavailable",
   "literal": "a foolish woman; fool.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1123,8 +1278,8 @@
   "archaic": false,
   "related": [],
   "example": "Што ты ме́леш, дурні́ца?",
-  "example_romanization": "",
-  "example_translation": "a foolish woman; fool.",
+  "example_romanization": "Što ty mjélješ, durníca?",
+  "example_translation": "What are you talking about, you fool?",
   "sources": [
    {
     "title": "Wiktionary: дурніца (Belarusian)",
@@ -1155,7 +1310,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian дилета́нт (diletánt), ultimately from Italian dilettante.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1947.",
@@ -1172,8 +1327,8 @@
   "archaic": false,
   "related": [],
   "example": "Так што Ганс Глюке недарма лічыў сябе не якім там дылетантам, а сапраўдным знаўцам мастацтва.",
-  "example_romanization": "",
-  "example_translation": "dabbler, dilettante (a person with a general but superficial interest in any art or a branch of knowledge).",
+  "example_romanization": "Tak što Hans Hljukje njedarma ličyw sjabje nje jakim tam dyljetantam, a saprawdnym znawcam mastactva.",
+  "example_translation": "So it was not without reason that Hans Gluck considered himself not just some dilettante, but a true connoisseur of art.",
   "sources": [
    {
     "title": "Wiktionary: дылетант (Belarusian)",
@@ -1198,13 +1353,14 @@
   "period": "Some information unavailable",
   "literal": "drunkard, drunk, alcoholic (person who drinks a lot).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, colloquial and proscribed.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Lithuanian žlùgtas (“soaked, washed or freshly washed laundry; (dated) well or tub for soaking, washing clothes”).",
   "first_attested": "Some information unavailable",
@@ -1253,7 +1409,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1270,8 +1426,8 @@
   "archaic": false,
   "related": [],
   "example": "Па дрэ́ве шмыгну́ла не́йкая но́вая жывёліна, кры́ху падо́бная да вавёркі.",
-  "example_romanization": "",
-  "example_translation": "animal, beast, brute (a brutal or uncivilized person).",
+  "example_romanization": "Pa drévje šmyhnúla njéjkaja nóvaja žyvjólina, krýxu padóbnaja da vavjórki.",
+  "example_translation": "Some new animal, a little like a squirrel, darted along the tree.",
   "sources": [
    {
     "title": "Wiktionary: жывёліна (Belarusian)",
@@ -1292,8 +1448,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "19th century (1800–1900)",
-  "period": "1891 (quoted example)",
+  "era": "Early 20th century (1900–1945)",
+  "period": "1911 (quoted example)",
   "literal": "Jew, kike (a miserly or greedy person; a cheapskate).",
   "types": [
    "Offensive"
@@ -1302,10 +1458,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Ruthenian жидъ (žid), from Old East Slavic жидъ (židŭ, “Jew”), from Proto-Slavic *židъ.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1891.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1911.",
   "pos": [
    "Noun"
   ],
@@ -1319,8 +1475,8 @@
   "archaic": false,
   "related": [],
   "example": "Але́ вѣ́дамо жыд, за ґро́шы павѣ́ситца.",
-  "example_romanization": "",
-  "example_translation": "Jew, kike (a miserly or greedy person; a cheapskate).",
+  "example_romanization": "Aljé, vjadóma, žyd, za hróšy pavjésicca.",
+  "example_translation": "But it's known that a Jew would even hang himself if it's for the money.",
   "sources": [
    {
     "title": "Wiktionary: жыд (Belarusian)",
@@ -1351,7 +1507,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2001.",
@@ -1368,8 +1524,8 @@
   "archaic": false,
   "related": [],
   "example": "Ой, Масленіца, у куточку, / Біла цешча зяця па херочку, / Ой, Масленіца, у тулупе, / Біла цешча зяця па залупе.",
-  "example_romanization": "",
-  "example_translation": "phallus, dildo.",
+  "example_romanization": "Oj, Masljenica, u kutóčku, / Bila cješča zjacja pa xjeróčku, / Oj, Masljenica, u tulupje, / Bila cješča zjacja pa zalupje.",
+  "example_translation": "\"Oh, it's Maslenitsa, a mother-in-law cornered her son-in-law, hitting his weenie. Oh, it's Maslenitsa, the fur-coat-clad mother-in-law was battering her son-in-law's dick.\"",
   "sources": [
    {
     "title": "Wiktionary: залупа (Belarusian)",
@@ -1400,7 +1556,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1417,8 +1573,8 @@
   "archaic": false,
   "related": [],
   "example": "Каро́ва здо́хла ад хваро́бы.",
-  "example_romanization": "",
-  "example_translation": "to die.",
+  "example_romanization": "Karóva zdóxla ad xvaróby.",
+  "example_translation": "The cow died of disease.",
   "sources": [
    {
     "title": "Wiktionary: здохнуць (Belarusian)",
@@ -1444,13 +1600,13 @@
   "literal": "to piss off (enrage, make someone angry).",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1466,9 +1622,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Ма́ці злі́ла ваду́ з глí́нянага га́ршка ў ча́шку.",
-  "example_romanization": "",
-  "example_translation": "to pour out, drain, spill.",
+  "example": "Ё́н злі́ўся, калі́ яго́ не́ хто́ не́ пачака́ў.",
+  "example_romanization": "Jón zlíwsja, kalí jahó njé xtó njé pačakáw.",
+  "example_translation": "He got pissed off when no one waited for him.",
   "sources": [
    {
     "title": "Wiktionary: зліць (Belarusian)",
@@ -1499,7 +1655,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1542,6 +1698,7 @@
   "period": "Some information unavailable",
   "literal": "idiot (stupid person).",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -1549,7 +1706,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Polish idiota, with loss of -а due to influence from Russian идио́т (idiót).",
   "first_attested": "Some information unavailable",
@@ -1589,7 +1746,7 @@
   ],
   "area": "Some information unavailable",
   "era": "Early 20th century (1900–1945)",
-  "period": "1922 (quoted example)",
+  "period": "1923 (quoted example)",
   "literal": "old boat, old ship, old tub; sinecure, cushy job (a typically government position that requires little to no work, but still gives an ample payment or work-related benefits).",
   "types": [
    "Derogatory"
@@ -1598,10 +1755,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Slavic *korỳto.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1922.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1923.",
   "pos": [
    "Noun"
   ],
@@ -1615,8 +1772,8 @@
   "archaic": false,
   "related": [],
   "example": "Чаўнок, ня човен, а карыта, / І нос і частка дна адбіта;",
-  "example_romanization": "",
-  "example_translation": "old boat, old ship, old tub.",
+  "example_romanization": "Čawnók, nja čóvjen, a karyta, / I nos i častka dna adbita;",
+  "example_translation": "The canoe is more of an old tub than a boat, both the bow and part of its hull bottom are chipped;",
   "sources": [
    {
     "title": "Wiktionary: карыта (Belarusian)",
@@ -1642,13 +1799,14 @@
   "literal": "katsap, a Russian person, Russian, Russki.",
   "types": [
    "Slur",
+   "Slang",
    "Derogatory"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1692,6 +1850,7 @@
   "literal": "Russia.",
   "types": [
    "Slur",
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -1699,7 +1858,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"ethnic slur\" and \"slang\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1712,7 +1871,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets Russias. Its first definition is: Russia. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Russia. Its first definition is: Russia. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -1748,7 +1907,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Polish kreatura, from Latin creātūra (“creation”).",
   "first_attested": "Some information unavailable",
@@ -1765,8 +1924,8 @@
   "archaic": false,
   "related": [],
   "example": "Ён, крэату́ра свайго́ шэ́фа.",
-  "example_romanization": "",
-  "example_translation": "protégé, creature (a person who owes their position to a patron and does that patron's bidding).",
+  "example_romanization": "Jon, kreatúra svajhó šéfa.",
+  "example_translation": "He is a creature of his boss.",
   "sources": [
    {
     "title": "Wiktionary: крэатура (Belarusian)",
@@ -1797,7 +1956,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"usually derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word probably comes from Turkic.",
   "first_attested": "Some information unavailable",
@@ -1846,7 +2005,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Ruthenian ку́рва (kúrva).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1911.",
@@ -1864,7 +2023,7 @@
   "related": [],
   "example": "Па сусѣ́дству там быў ве́льми бага́ты пан. У еґо́ была́ тǒльки адна́ дачка́. А пра́ўду ка́жуць лю́дзи, што кали́ една́чка, та ку́рва, ци лайда́чка. Так и та́я пане́тка.",
   "example_romanization": "",
-  "example_translation": "bitch, slut.",
+  "example_translation": "A very rich man lived in the neighborhood. He had only one daughter. But there's a saying among people that a single child tends to be a slut or a slob. And so was that girl.",
   "sources": [
    {
     "title": "Wiktionary: курва (Belarusian)",
@@ -1895,7 +2054,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Slavic *lajьno.",
   "first_attested": "Some information unavailable",
@@ -1944,7 +2103,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Polish lokaj, from German Lakai, from French laquais.",
   "first_attested": "Some information unavailable",
@@ -1993,7 +2152,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a blend of Лукашэ́нка (Lukašénka) and фашы́ст (fašýst).",
   "first_attested": "Some information unavailable",
@@ -2036,13 +2195,14 @@
   "period": "Some information unavailable",
   "literal": "mug (the face).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2059,8 +2219,8 @@
   "archaic": false,
   "related": [],
   "example": "даць у лыч",
-  "example_romanization": "",
-  "example_translation": "mug (the face).",
+  "example_romanization": "dacʹ u lyč",
+  "example_translation": "to punch somebody's face",
   "sources": [
    {
     "title": "Wiktionary: лыч (Belarusian)",
@@ -2085,13 +2245,14 @@
   "period": "Some information unavailable",
   "literal": "an ugly person.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Ruthenian ма́лпа (málpa).",
   "first_attested": "Some information unavailable",
@@ -2119,6 +2280,55 @@
   ]
  },
  {
+  "id": "be-3826a78d59",
+  "headword": "надзьмуцца",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Belarusian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to sulk, to pout (to become offended and show displeasure).",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "ве́тразь надзьму́ўся",
+  "example_romanization": "vjétrazʹ nadzʹmúwsja",
+  "example_translation": "the sail puffed up",
+  "sources": [
+   {
+    "title": "Wiktionary: надзьмуцца (Belarusian)",
+    "url": "https://en.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B4%D0%B7%D1%8C%D0%BC%D1%83%D1%86%D1%86%D0%B0#Belarusian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "be-5e1e7f93c2",
   "headword": "паліцай",
   "romanization": "Some information unavailable",
@@ -2140,7 +2350,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from German Polizei.",
   "first_attested": "Some information unavailable",
@@ -2183,13 +2393,14 @@
   "period": "Some information unavailable",
   "literal": "parrot, parroter (a person who does not have their own point of view, always repeating other people's words and thoughts).",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes offensive\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian попуга́й (popugáj).",
   "first_attested": "Some information unavailable",
@@ -2228,8 +2439,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early 20th century (1900–1945)",
-  "period": "1916 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "pig.",
   "types": [
    "Derogatory"
@@ -2238,10 +2449,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Proto-Slavic *porsę.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1916.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -2255,8 +2466,8 @@
   "archaic": false,
   "related": [],
   "example": "Чаго, пудоў каля сямі парсюк быў.",
-  "example_romanization": "",
-  "example_translation": "barrow (castrated male domestic pig).",
+  "example_romanization": "Čahó, pudów kalja sjami parsjuk byw.",
+  "example_translation": "What'd you say, the barrow's weight was around two hundred and fifty pounds.",
   "sources": [
    {
     "title": "Wiktionary: парсюк (Belarusian)",
@@ -2281,13 +2492,14 @@
   "period": "Some information unavailable",
   "literal": "vile, nasty, foul, filthy (repulsive, disgusting); mean, base, dishonest (of a person: despicable, dishonest).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2304,8 +2516,8 @@
   "archaic": false,
   "related": [],
   "example": "паску́дныя сло́вы",
-  "example_romanization": "",
-  "example_translation": "vile, nasty, foul, filthy (repulsive, disgusting).",
+  "example_romanization": "paskúdnyja slóvy",
+  "example_translation": "foul words",
   "sources": [
    {
     "title": "Wiktionary: паскудны (Belarusian)",
@@ -2330,6 +2542,7 @@
   "period": "Some information unavailable",
   "literal": "pussy, cunt.",
   "types": [
+   "Slang",
    "Vulgar",
    "Taboo"
   ],
@@ -2337,7 +2550,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"taboo\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and taboo.",
+  "usage": "Wiktionary labels this word vulgar, taboo and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old East Slavic пизда́ (pizdá), from Proto-Slavic *pīzdà, from Proto-Balto-Slavic *pīˀsdāˀ, from Proto-Indo-European *písdeh₂.",
   "first_attested": "Some information unavailable",
@@ -2381,13 +2594,13 @@
   "literal": "to give up (on), to not give a damn (about).",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2403,9 +2616,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "плю́нуць на падло́гу",
-  "example_romanization": "",
-  "example_translation": "to spit.",
+  "example": "плю́нуць на ўсё",
+  "example_romanization": "pljúnucʹ na wsjo",
+  "example_translation": "to give up on everything",
   "sources": [
    {
     "title": "Wiktionary: плюнуць (Belarusian)",
@@ -2436,7 +2649,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2485,7 +2698,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from праві́нцыя (pravíncyja, “province”); ultimately from Latin prōvinciālis.",
   "first_attested": "Some information unavailable",
@@ -2502,8 +2715,8 @@
   "archaic": false,
   "related": [],
   "example": "правінцыя́льныя но́равы",
-  "example_romanization": "",
-  "example_translation": "provincial, parochial, narrow-minded.",
+  "example_romanization": "pravincyjálʹnyja nóravy",
+  "example_translation": "provincial manners",
   "sources": [
    {
     "title": "Wiktionary: правінцыяльны (Belarusian)",
@@ -2529,13 +2742,13 @@
   "literal": "to curse, to berate, to condemn.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2552,8 +2765,8 @@
   "archaic": false,
   "related": [],
   "example": "Пракліна́ю сябе́ за непаваро́тлівасць.",
-  "example_romanization": "",
-  "example_translation": "to curse, to berate, to condemn.",
+  "example_romanization": "Praklináju sjabjé za njepavarótlivascʹ.",
+  "example_translation": "I curse myself for my clumsiness.",
   "sources": [
    {
     "title": "Wiktionary: праклінаць (Belarusian)",
@@ -2578,13 +2791,14 @@
   "period": "Some information unavailable",
   "literal": "to worm one's way (into a position, by cunning).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this verb, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2601,8 +2815,8 @@
   "archaic": false,
   "related": [],
   "example": "прала́зіць увесь дзень па гара́х",
-  "example_romanization": "",
-  "example_translation": "to spend (some time) climbing.",
+  "example_romanization": "pralázicʹ uvjesʹ dzjenʹ pa haráx",
+  "example_translation": "to spend the whole day climbing in the mountains",
   "sources": [
    {
     "title": "Wiktionary: пралазіць (Belarusian)",
@@ -2627,13 +2841,14 @@
   "period": "Some information unavailable",
   "literal": "to push through (by improper means).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this verb, and records 9 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2650,8 +2865,8 @@
   "archaic": false,
   "related": [],
   "example": "Ён працягну́ў мне ру́ку.",
-  "example_romanization": "",
-  "example_translation": "to stretch out, to hold out, to extend (a hand, a leg); to hand (something to someone).",
+  "example_romanization": "Jon pracjahnúw mnje rúku.",
+  "example_translation": "He held out his hand to me.",
   "sources": [
    {
     "title": "Wiktionary: працягнуць (Belarusian)",
@@ -2682,7 +2897,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"regional\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2699,8 +2914,8 @@
   "archaic": false,
   "related": [],
   "example": "Пашла́ рэ́йда, ні туда́ ні сюда́.",
-  "example_romanization": "",
-  "example_translation": "idler, good-for-nothing; disorderly person.",
+  "example_romanization": "Pašlá réjda, ni tudá ni sjudá.",
+  "example_translation": "The idler went off, neither here nor there.",
   "sources": [
    {
     "title": "Wiktionary: ройда (Belarusian)",
@@ -2727,11 +2942,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"regional\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from рыць (rycʹ, “to dig”); the insect digs burrows in the soil down to the underground parts of plants.",
   "first_attested": "Some information unavailable",
@@ -2774,13 +2989,14 @@
   "period": "Some information unavailable",
   "literal": "rabble, riffraff; scum, vermin; scoundrel, wretch, blackguard.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian сволота́ (svolotá), from волочи́ть (voločítʹ, “to drag, pull”), originally \"that which has been dragged\".",
   "first_attested": "Some information unavailable",
@@ -2797,8 +3013,8 @@
   "archaic": false,
   "related": [],
   "example": "Так, до́брых людзе́й бага́та, але́ свала́ты такса́ма хапа́е.",
-  "example_romanization": "",
-  "example_translation": "rabble, riffraff; scum, vermin.",
+  "example_romanization": "Tak, dóbryx ljudzjéj baháta, aljé svaláty taksáma xapáje.",
+  "example_translation": "Yes, there are plenty of good people, but there is also plenty of scum.",
   "sources": [
    {
     "title": "Wiktionary: свалата (Belarusian)",
@@ -2829,7 +3045,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from спажыва́ць (spažyvácʹ) and -ец (-jec).",
   "first_attested": "Some information unavailable",
@@ -2873,13 +3089,13 @@
   "literal": "to have sex.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Old East Slavic съпати (sŭpati), from Proto-Slavic *sъpati.",
   "first_attested": "Some information unavailable",
@@ -2928,7 +3144,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Proto-Slavic *sьrati.",
   "first_attested": "Some information unavailable",
@@ -2956,6 +3172,57 @@
   ]
  },
  {
+  "id": "be-12a8e51d2d",
+  "headword": "сунуцца",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Belarusian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to meddle, to butt in.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Па не́бе су́нуліся хма́ры.",
+  "example_romanization": "Pa njébje súnulisja xmáry.",
+  "example_translation": "Clouds drifted across the sky.",
+  "sources": [
+   {
+    "title": "Wiktionary: сунуцца (Belarusian)",
+    "url": "https://en.wiktionary.org/wiki/%D1%81%D1%83%D0%BD%D1%83%D1%86%D1%86%D0%B0#Belarusian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "be-055871061f",
   "headword": "сцаць",
   "romanization": "Some information unavailable",
@@ -2977,7 +3244,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Proto-Slavic *sьcati (“to piss”) < *sьkati, from Proto-Indo-European *sikʷ-.",
   "first_attested": "Some information unavailable",
@@ -3026,7 +3293,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3069,13 +3336,14 @@
   "period": "Some information unavailable",
   "literal": "used in place of a list of (usually negative) epithets; so-and-so.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this pronoun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a pronoun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3092,13 +3360,64 @@
   "archaic": false,
   "related": [],
   "example": "сякі́-такі́ кулямёт",
-  "example_romanization": "",
-  "example_translation": "some old, any old; insignificant, trifling.",
+  "example_romanization": "sjakí-takí kuljamjót",
+  "example_translation": "some old machine gun",
   "sources": [
    {
     "title": "Wiktionary: сякі-такі (Belarusian)",
     "url": "https://en.wiktionary.org/wiki/%D1%81%D1%8F%D0%BA%D1%96-%D1%82%D0%B0%D0%BA%D1%96#Belarusian",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "be-9740ea363f",
+  "headword": "улезці",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Belarusian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to butt in, to meddle, to interfere.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "нага́ не ўле́зла ў бот",
+  "example_romanization": "nahá nje wljézla w bot",
+  "example_translation": "the foot did not fit into the boot",
+  "sources": [
+   {
+    "title": "Wiktionary: улезці (Belarusian)",
+    "url": "https://en.wiktionary.org/wiki/%D1%83%D0%BB%D0%B5%D0%B7%D1%86%D1%96#Belarusian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3124,7 +3443,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3141,8 +3460,8 @@
   "archaic": false,
   "related": [],
   "example": "упі́хваць пальча́ткі ў кішэ́ню",
-  "example_romanization": "",
-  "example_translation": "to stuff in, to cram in, to shove in.",
+  "example_romanization": "upíxvacʹ palʹčátki w kišénju",
+  "example_translation": "to stuff gloves into one's pocket",
   "sources": [
    {
     "title": "Wiktionary: упіхваць (Belarusian)",
@@ -3173,7 +3492,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3222,7 +3541,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3271,7 +3590,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3320,7 +3639,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Latin cholera (“bilious disease”), from Ancient Greek χολέρα (kholéra, “cholera”).",
   "first_attested": "Some information unavailable",
@@ -3337,8 +3656,8 @@
   "archaic": false,
   "related": [],
   "example": "да хале́ры",
-  "example_romanization": "",
-  "example_translation": "shit!, damn.",
+  "example_romanization": "da xaljéry",
+  "example_translation": "go to hell!",
   "sources": [
    {
     "title": "Wiktionary: халера (Belarusian)",
@@ -3369,7 +3688,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Polish chamujło.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
@@ -3386,13 +3705,62 @@
   "archaic": false,
   "related": [],
   "example": "Я цябе, хамуйла, навучу, як са шляхціцам паводзіцца!",
-  "example_romanization": "",
-  "example_translation": "peasant; ribald, oik, gruff man.",
+  "example_romanization": "Ja cjabje, xamujla, navuču, jak sa šljaxcicam pavódzicca!",
+  "example_translation": "I'll teach you, peasant, how to treat a nobleman!",
   "sources": [
    {
     "title": "Wiktionary: хамуйла (Belarusian)",
     "url": "https://en.wiktionary.org/wiki/%D1%85%D0%B0%D0%BC%D1%83%D0%B9%D0%BB%D0%B0#Belarusian",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "be-254635bb1e",
+  "headword": "хлёбаць",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Belarusian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to gulp, to slurp (to drink in large gulps).",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word is inherited from Old East Slavic хлѣбати (xlěbati), from Proto-Slavic *xlebati.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "хлёбаць чай",
+  "example_romanization": "xljóbacʹ čaj",
+  "example_translation": "to slurp tea",
+  "sources": [
+   {
+    "title": "Wiktionary: хлёбаць (Belarusian)",
+    "url": "https://en.wiktionary.org/wiki/%D1%85%D0%BB%D1%91%D0%B1%D0%B0%D1%86%D1%8C#Belarusian",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3418,7 +3786,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3461,6 +3829,7 @@
   "period": "Some information unavailable",
   "literal": "dick, prick, cock; dick, prick, cock (referring to a person).",
   "types": [
+   "Slang",
    "Vulgar",
    "Taboo"
   ],
@@ -3468,7 +3837,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"taboo\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and taboo.",
+  "usage": "Wiktionary labels this word vulgar, taboo and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Slavic *xȗjь.",
   "first_attested": "Some information unavailable",
@@ -3517,7 +3886,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from хуй (xuj).",
   "first_attested": "Some information unavailable",
@@ -3560,13 +3929,14 @@
   "period": "2018 (quoted example)",
   "literal": "bum wine (cheap wine of very low quality, sold solely for the purposes of intoxication).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
@@ -3583,8 +3953,8 @@
   "archaic": false,
   "related": [],
   "example": "Невядома, хто яго так назва́ў, напэ́ўна, проста прыжылося ў народзе, але́ гэ́тае азначэ́ньне, «чарні́ла», я пачу́ў ад кагосьці са старшакля́сьнікаў і распавёў свайму́ ся́бру ў чароўны момант непасрэ́днага знаёмства зь віном...",
-  "example_romanization": "",
-  "example_translation": "bum wine (cheap wine of very low quality, sold solely for the purposes of intoxication).",
+  "example_romanization": "Njevjadóma, xto jahó tak nazváw, napéwna, prósta pryžylósja w naródzje, aljé hétaje aznačénʹnje, “čarníla”, ja pačúw ad kahósʹci sa staršakljásʹnikaw i raspavjów svajmú sjábru w čarówny mómant njepasrédnaha znajómstva zʹ vinóm...",
+  "example_translation": "It isn't known, who named it that way. Probably it just caught on among the people, but I heard this definition «bum wine» from one of the upperclassmen and later passed this knowledge on to my friend during the fascinating moment of getting our first wine drinking experience...",
   "sources": [
    {
     "title": "Wiktionary: чарніла (Belarusian)",
@@ -3606,20 +3976,20 @@
   ],
   "area": "Some information unavailable",
   "era": "Early 20th century (1900–1945)",
-  "period": "1905 (quoted example)",
+  "period": "1928 (quoted example)",
   "literal": "to quarrel, swear.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Proto-Slavic *čìstiti.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1905.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1928.",
   "pos": [
    "Verb"
   ],
@@ -3632,9 +4002,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "The parrot sat, preening her plumage, on Long John's shoulder.",
-  "example_romanization": "",
-  "example_translation": "to clean.",
+  "example": "Ну і чысціць ён мяне… І, прызнацца, баліць…",
+  "example_romanization": "Nu i čyscicʹ jon mjanje… I, pryznacca, balicʹ…",
+  "example_translation": "Wow, he's badmouthing me now… And, admittedly, this hurts…",
   "sources": [
    {
     "title": "Wiktionary: чысціць (Belarusian)",
@@ -3665,7 +4035,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Slavic *čeladь; compare Ukrainian че́лядь (čéljadʹ), Russian че́лядь (čéljadʹ).",
   "first_attested": "Some information unavailable",
@@ -3682,8 +4052,8 @@
   "archaic": false,
   "related": [],
   "example": "бара́к для чэ́лядзі",
-  "example_romanization": "",
-  "example_translation": "servants, domestics.",
+  "example_romanization": "barák dlja čéljadzi",
+  "example_translation": "a barrack for the servants",
   "sources": [
    {
     "title": "Wiktionary: чэлядзь (Belarusian)",
@@ -3714,7 +4084,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Proto-Slavic *jěbati, from Proto-Balto-Slavic *jebtei, from Proto-Indo-European *h₃yébʰeti, from *h₃yebʰ-.",
   "first_attested": "Some information unavailable",
@@ -3753,22 +4123,22 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early 20th century (1900–1945)",
-  "period": "1918 (quoted example)",
+  "era": "Contemporary (2000–present)",
+  "period": "2003 (quoted example)",
   "literal": "testicle, ball (the male sex and endocrine gland, found in most types of animals, that produces sperm).",
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Ruthenian ꙗйце (jajce), from Old East Slavic ꙗице (jaice), from Proto-Slavic *ājьcè, diminutive of *ȃje (“egg”), ultimately from Proto-Balto-Slavic *ōjan (“egg”), from Proto-Indo-European.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1918.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 2003.",
   "pos": [
    "Noun"
   ],
@@ -3781,9 +4151,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Kurka mnie jajco źniasie, / Tabie padaruju.",
-  "example_romanization": "",
-  "example_translation": "egg (approximately spherical or ellipsoidal body produced by birds, insects, reptiles, and other animals, housing the embryo within a membrane or shell during its development).",
+  "example": "Па беразе кульгаў прыгорблены Максім Герасімавіч Блонак [...] Яйцы ён гразіў адарваць і піянерам, і піянеркам, хто іх там у вадзе разбярэ.",
+  "example_romanization": "Pa bjerazje kulʹhaw pryhórbljeny Maksim Hjerasimavič Blónak [...] Jajcy jon hraziw adarvacʹ i pijanjeram, i pijanjerkam, xto ix tam u vadzje razbjare.",
+  "example_translation": "Along the shore hobbled the hunched Maksim Hierasimavič Błonak … He was making threats to tear off the testicles of both the pioneer boys and girls alike, not that anyone could tell them apart in the water anyway.",
   "sources": [
    {
     "title": "Wiktionary: яйцо (Belarusian)",

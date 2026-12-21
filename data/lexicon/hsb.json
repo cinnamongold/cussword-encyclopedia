@@ -1,0 +1,100 @@
+[
+ {
+  "id": "knot-hsb",
+  "headword": "knot",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Upper Sorbian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "idiot.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word derogatory.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Proto-Slavic *krъ̀tъ.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: knot (Upper Sorbian)",
+    "url": "https://en.wiktionary.org/wiki/knot#Upper_Sorbian",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "macocha-hsb",
+  "headword": "macocha",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Upper Sorbian",
+  "family": "Indo-European",
+  "branch": "Slavic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Post-war 20th century (1945–2000)",
+  "period": "1962 (quoted example)",
+  "literal": "stepmother.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word derogatory.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Proto-Slavic *màťexa.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1962.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "[…] to su pola nas chodźi burscy synojo, haj \"hłupakojo\" wowčerjo, pastyrjo, dušne holčki, wandrowscy, wusłuženi wojacy, kotryž ze swojimi realnymi abo magiskimi pomocnikami přećiwo złemu w podobje złych kralow, kuzłarjow, macochow abo paliwakow wojuja.",
+  "example_romanization": "",
+  "example_translation": "[…] in our culture, these are wandering peasant sons, indeed \"fools,\" shepherds, herdsmen, good girls, journeymen, retired soldiers, who fight with their real or magical helpers against evil in the form of evil kings, sorcerers, stepmothers or lindworms.",
+  "sources": [
+   {
+    "title": "Wiktionary: macocha (Upper Sorbian)",
+    "url": "https://en.wiktionary.org/wiki/macocha#Upper_Sorbian",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

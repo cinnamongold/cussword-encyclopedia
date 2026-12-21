@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from Italian ambizioso.",
   "first_attested": "Some information unavailable",
@@ -70,7 +70,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -113,13 +113,14 @@
   "period": "Some information unavailable",
   "literal": "testicles.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"colloquial\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic بَيْض (bayḍ).",
   "first_attested": "Some information unavailable",
@@ -163,13 +164,13 @@
   "literal": "pee, piss, urine.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic بَوْل (bawl).",
   "first_attested": "Some information unavailable",
@@ -187,7 +188,7 @@
   "related": [],
   "example": "Kullimkien bewl tal-klieb.",
   "example_romanization": "",
-  "example_translation": "pee, piss, urine.",
+  "example_translation": "There is dog piss everywhere.",
   "sources": [
    {
     "title": "Wiktionary: bewl (Maltese)",
@@ -213,13 +214,13 @@
   "literal": "to pee, piss, urinate.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Arabic بَالَ (bāla).",
   "first_attested": "Some information unavailable",
@@ -237,7 +238,7 @@
   "related": [],
   "example": "Għandi bżonn inbul.",
   "example_romanization": "",
-  "example_translation": "to pee, piss, urinate.",
+  "example_translation": "I need to piss.",
   "sources": [
    {
     "title": "Wiktionary: biel (Maltese)",
@@ -262,13 +263,14 @@
   "period": "Some information unavailable",
   "literal": "excellent.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"colloquial\" for this prepositional phrase, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a prepositional phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -286,7 +288,7 @@
   "related": [],
   "example": "Għandhom ħanut tal-merċa bil-bajd.",
   "example_romanization": "",
-  "example_translation": "excellent.",
+  "example_translation": "They have an excellent grocer's shop.",
   "sources": [
    {
     "title": "Wiktionary: bil-bajd (Maltese)",
@@ -317,7 +319,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adverb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adverb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -335,7 +337,7 @@
   "related": [],
   "example": "Jien x’għala biebi!",
   "example_romanization": "",
-  "example_translation": "to express indifference or unconcern: indifferently; carelessly.",
+  "example_translation": "What do I care!",
   "sources": [
    {
     "title": "Wiktionary: għala bieb (Maltese)",
@@ -366,7 +368,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic عُشّ (ʕušš, “nest”).",
   "first_attested": "Some information unavailable",
@@ -384,7 +386,7 @@
   "related": [],
   "example": "Qisek għoxx, dejjem toqgħod sieket quddiem l-inġustizzji.",
   "example_romanization": "",
-  "example_translation": "wimp, coward.",
+  "example_translation": "You’re such a coward, always staying silent in the face of injustices.",
   "sources": [
    {
     "title": "Wiktionary: għoxx (Maltese)",
@@ -413,10 +415,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is inherited from Arabic حَقّ (ḥaqq).",
   "first_attested": "Some information unavailable",
@@ -465,7 +467,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -501,9 +503,9 @@
   "family": "Afro-Asiatic",
   "branch": "Semitic",
   "regions": [
-   "Oceania"
+   "Not recorded"
   ],
-  "area": "Wiktionary labels this use as Australia.",
+  "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "to shit (defecate); shit (excrement); conceit; trouble; bad, wicked person; fuckfaced person.",
@@ -511,10 +513,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and verb, and records 8 senses, an example of use and Australia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and verb, and records 8 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "The word is inherited from Arabic خَرِئَ (ḵariʔa).",
   "first_attested": "Some information unavailable",
@@ -533,7 +535,7 @@
   "related": [],
   "example": "Kemm hu ħara dak ir-raġel.",
   "example_romanization": "",
-  "example_translation": "bad, wicked person.",
+  "example_translation": "That man is such a piece of shit.",
   "sources": [
    {
     "title": "Wiktionary: ħara (Maltese)",
@@ -565,7 +567,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -614,7 +616,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Arabic لَعِقَ (laʕiqa).",
   "first_attested": "Some information unavailable",
@@ -663,7 +665,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from lagħaq and -i.",
   "first_attested": "Some information unavailable",
@@ -712,7 +714,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic لِبَأ (libaʔ, “beestings”).",
   "first_attested": "Some information unavailable",
@@ -730,7 +732,7 @@
   "related": [],
   "example": "Kemm int liba, terġax teħodli l-lapes.",
   "example_romanization": "",
-  "example_translation": "arsehole, asshole, bastard, cunt, dick, dickhead, cruel, contemptible, brutal.",
+  "example_translation": "You’re such a bastard, don’t take my pencil again.",
   "sources": [
    {
     "title": "Wiktionary: liba (Maltese)",
@@ -759,10 +761,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -811,7 +813,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -860,7 +862,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Arabic نَاكَ (nāka).",
   "first_attested": "Some information unavailable",
@@ -909,7 +911,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sicilian bacioccu.",
   "first_attested": "Some information unavailable",
@@ -958,7 +960,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"humorous\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sicilian pastizzu, which is probably related to Italian pasticcio (“pie, pasty”).",
   "first_attested": "Some information unavailable",
@@ -997,22 +999,22 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early 20th century (1900–1945)",
-  "period": "1932 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "butt, backside, ass.",
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Spanish patata, likely through Sicilian patata.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1932.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -1027,7 +1029,7 @@
   "related": [],
   "example": "Kilt patata waħda biss.",
   "example_romanization": "",
-  "example_translation": "potato, potatoes.",
+  "example_translation": "I only ate one potato.",
   "sources": [
    {
     "title": "Wiktionary: patata (Maltese)",
@@ -1059,7 +1061,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic قَحْبَة (qaḥba).",
   "first_attested": "Some information unavailable",
@@ -1108,7 +1110,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic قِلَّوْط (qillawṭ).",
   "first_attested": "Some information unavailable",
@@ -1157,7 +1159,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Arabic رَضَعَ (raḍaʕa).",
   "first_attested": "Some information unavailable",
@@ -1185,6 +1187,56 @@
   ]
  },
  {
+  "id": "suf-mt",
+  "headword": "suf",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Maltese",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "body hair, especially pubic hair, pubes.",
+  "types": [
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Arabic صُوف (ṣūf).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: suf (Maltese)",
+    "url": "https://en.wiktionary.org/wiki/suf#Maltese",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "telaq-mt",
   "headword": "telaq",
   "romanization": "",
@@ -1196,20 +1248,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2018 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to go insane.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this verb, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Arabic طَلَقَ (ṭalaqa).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -1224,7 +1277,7 @@
   "related": [],
   "example": "Dak telaq.",
   "example_romanization": "",
-  "example_translation": "to go insane.",
+  "example_translation": "He went insane.",
   "sources": [
    {
     "title": "Wiktionary: telaq (Maltese)",
@@ -1255,7 +1308,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1304,7 +1357,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1322,7 +1375,7 @@
   "related": [],
   "example": "Ilek ma taħsel it-toqba ta’ sormok.",
   "example_romanization": "",
-  "example_translation": "anus.",
+  "example_translation": "You haven’t washed your anus for ages.",
   "sources": [
    {
     "title": "Wiktionary: toqba tas-sorm (Maltese)",
@@ -1354,7 +1407,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from toqba and -i.",
   "first_attested": "Some information unavailable",
@@ -1403,7 +1456,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes offensive\" and \"dated\" for this adjective, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and dated.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1421,7 +1474,7 @@
   "related": [],
   "example": "It-tifel għadu Tork.",
   "example_romanization": "",
-  "example_translation": "non-Christian or not properly Christian; impious; not (yet) baptised.",
+  "example_translation": "The child hasn’t been baptised yet.",
   "sources": [
    {
     "title": "Wiktionary: Tork (Maltese)",
@@ -1452,7 +1505,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1501,7 +1554,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from a Maghrebi Arabic word for “posterior”.",
   "first_attested": "Some information unavailable",
@@ -1544,13 +1597,14 @@
   "period": "Some information unavailable",
   "literal": "penis.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from zalza and -ett.",
   "first_attested": "Some information unavailable",
@@ -1599,7 +1653,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from żbub and -i.",
   "first_attested": "Some information unavailable",
@@ -1648,7 +1702,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic زِبْل (zibl).",
   "first_attested": "Some information unavailable",
@@ -1695,10 +1749,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word is inherited from Arabic زُبّ (zubb).",
   "first_attested": "Some information unavailable",
@@ -1715,9 +1769,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Bini kull fejn tħares f’daż-żobb ta’ pajjiż!",
+  "example": "Xi ż-żobb qed tgħid?",
   "example_romanization": "",
-  "example_translation": "fucking (as an intensifier).",
+  "example_translation": "What the fuck are you saying?",
   "sources": [
    {
     "title": "Wiktionary: żobb (Maltese)",

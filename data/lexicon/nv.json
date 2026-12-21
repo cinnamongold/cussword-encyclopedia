@@ -1,0 +1,100 @@
+[
+ {
+  "id": "jaan-nv",
+  "headword": "Jáan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Navajo",
+  "family": "Na-Dene",
+  "branch": "Athabaskan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a rural, often monolingual and/or illiterate Navajo person.",
+  "types": [
+   "Offensive"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this proper noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
+  "strength_system": "name",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word offensive.",
+  "grammar": "Works as a proper noun.",
+  "etymology": "The word comes from English John.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Jáan (Navajo)",
+    "url": "https://en.wiktionary.org/wiki/J%C3%A1an#Navajo",
+    "note": "Wiktionary entry. Tagged \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "kiyaah-sizini-nv",
+  "headword": "kiyąąh sizíní",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Navajo",
+  "family": "Na-Dene",
+  "branch": "Athabaskan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "prostitute, whore, streetwalker, slut.",
+  "types": [
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word vulgar.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Shizhanéʼé kiyąąh sizíní shíká nóotááł",
+  "example_romanization": "",
+  "example_translation": "I’m in luck, she's \"leaning up against the house\", looking everywhere for me!",
+  "sources": [
+   {
+    "title": "Wiktionary: kiyąąh sizíní (Navajo)",
+    "url": "https://en.wiktionary.org/wiki/kiy%C4%85%C4%85h_siz%C3%ADn%C3%AD#Navajo",
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "nigracho-io",
+  "headword": "nigracho",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Ido",
+  "family": "Constructed",
+  "branch": "Esperantido",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "nigger.",
+  "types": [
+   "Slur",
+   "Vulgar",
+   "Offensive"
+  ],
+  "strength": 5,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"offensive\" and \"ethnic slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word vulgar, offensive, a slur and ethnic.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from nigro (“black person”) and -ach (pejorative suffix) and -o.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": true,
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: nigger. The word attacks people for who they are, so it can cause real harm.",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: nigracho (Ido)",
+    "url": "https://en.wiktionary.org/wiki/nigracho#Ido",
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "santa-libro-io",
+  "headword": "santa libro",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Ido",
+  "family": "Constructed",
+  "branch": "Esperantido",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Early 20th century (1900–1945)",
+  "period": "1911 (quoted example)",
+  "literal": "Fundamento de Esperanto or any early work in Esperanto.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this proper noun, and records 2 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
+  "strength_system": "name",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word derogatory and dated.",
+  "grammar": "Works as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1911.",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "1e pro ke, ye -ec-, la santa libro dicas « ec » indikas (abstrakte); do, sen « ec », l'abstrakteso ne indikesas;",
+  "example_romanization": "",
+  "example_translation": "Firstly, because about -ec-, the Fundamento says « ec » indicate (in abstract); therefore, without « ec », the abstractness is not indicated;",
+  "sources": [
+   {
+    "title": "Wiktionary: santa libro (Ido)",
+    "url": "https://en.wiktionary.org/wiki/santa_libro#Ido",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

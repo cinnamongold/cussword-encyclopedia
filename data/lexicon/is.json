@@ -16,13 +16,13 @@
   "literal": "to harass:; to mess with, diss, put down, belittle (to insult once or on one occasion via the use of insulting or dismissive language or behaviour).",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Old Norse abbast upp á, literally “harass upon”, a compound of abbast (“harass”, verb) and upp á (“upon”, preposition), both of uncertain origin; see abbast.",
   "first_attested": "Some information unavailable",
@@ -40,7 +40,7 @@
   "related": [],
   "example": "Ekki abbast upp á ríkisstjórnina!",
   "example_romanization": "",
-  "example_translation": "to harass:.",
+  "example_translation": "Don't mess with the government!",
   "sources": [
    {
     "title": "Wiktionary: abbast upp á (Icelandic)",
@@ -69,10 +69,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective and interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective and an interjection.",
   "etymology": "The word comes from the genitive form of andskoti (“devil”).",
   "first_attested": "Some information unavailable",
@@ -120,10 +120,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -172,7 +172,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"dated\" and \"rare\" for this noun and adverb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, dated and rare.",
   "grammar": "Works as a noun and an adverb.",
   "etymology": "The word is a contraction of andskoti (“devil”) and helvíti (“hell”).",
   "first_attested": "Some information unavailable",
@@ -191,7 +191,7 @@
   "related": [],
   "example": "Ansvítið (neuter) þitt!",
   "example_romanization": "",
-  "example_translation": "bastard.",
+  "example_translation": "You bastard!",
   "sources": [
    {
     "title": "Wiktionary: ansvíti (Icelandic)",
@@ -222,7 +222,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from banani (“banana”) and lýðveldi (“republic”).",
   "first_attested": "Some information unavailable",
@@ -272,7 +272,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records 4 senses. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -317,13 +317,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Danish besyv, modified compound of bøs and syv, modeled after German böse Sieben (“bad seven”).",
   "first_attested": "Some information unavailable",
@@ -366,13 +366,14 @@
   "period": "Some information unavailable",
   "literal": "a fat person; fatso, tubby.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 10 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from the same source as bolli (“drinking cup, bowl”), similar to Danish bolle.",
   "first_attested": "Some information unavailable",
@@ -421,7 +422,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"archaic\" and \"rare\" for this noun, and records 3 senses and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, archaic and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse bǫllr (“ball, globe; glans penis”), from Proto-Germanic *balluz (“ball”), from Proto-Indo-European *bʰoln- (“a bubble”), from Proto-Indo-European *bʰel- (“to blow, to inflate, to swell”).",
   "first_attested": "Some information unavailable",
@@ -464,13 +465,14 @@
   "period": "Some information unavailable",
   "literal": "commie, bolshie, communist.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from boli (“bull”) and -si (diminutive suffix).",
   "first_attested": "Some information unavailable",
@@ -519,7 +521,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from the verb bölva.",
   "first_attested": "Some information unavailable",
@@ -564,13 +566,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English boss.",
   "first_attested": "Some information unavailable",
@@ -613,13 +615,14 @@
   "period": "2008 (quoted example)",
   "literal": "boob, titty, bazonga (female breast).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2008.",
@@ -637,7 +640,7 @@
   "related": [],
   "example": "Það var svo heitt að brullurnar sátu úti.",
   "example_romanization": "",
-  "example_translation": "boob, titty, bazonga (female breast).",
+  "example_translation": "It was so warm that I had my titties out.",
   "sources": [
    {
     "title": "Wiktionary: brulla (Icelandic)",
@@ -665,13 +668,13 @@
    "Blasphemy",
    "Oath",
    "Interjection",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -718,10 +721,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -770,7 +773,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from the genitive form of djöfullinn (“the devil”).",
   "first_attested": "Some information unavailable",
@@ -814,13 +817,13 @@
   "literal": "hump, screw, shag (act of sexual intercourse).",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse dráttr, from Proto-Germanic *drahtuz.",
   "first_attested": "Some information unavailable",
@@ -869,7 +872,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from drepa (“to kill”) and -st.",
   "first_attested": "Some information unavailable",
@@ -887,7 +890,7 @@
   "related": [],
   "example": "Ég er að drepast úr greddu.",
   "example_romanization": "",
-  "example_translation": "to die.",
+  "example_translation": "I'm horny as fuck.",
   "sources": [
    {
     "title": "Wiktionary: drepast (Icelandic)",
@@ -914,13 +917,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -963,13 +966,14 @@
   "period": "Some information unavailable",
   "literal": "shit, garbage (something of no importance) (used to strongly express that the speaker doesn't care about something; cf. English give a shit).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a clipped form of drullusama (literally “shit-same”).",
   "first_attested": "Some information unavailable",
@@ -987,7 +991,7 @@
   "related": [],
   "example": "Mér er drull um þína skoðun.",
   "example_romanization": "",
-  "example_translation": "shit, garbage (something of no importance) (used to strongly express that the speaker doesn't care about something; cf. English give a shit).",
+  "example_translation": "I don't give a flying rat's ass about your opinion.",
   "sources": [
    {
     "title": "Wiktionary: drull (Icelandic)",
@@ -1012,13 +1016,14 @@
   "period": "Some information unavailable",
   "literal": "very, immensely (curse word used for emphasis); to leave, to go away; to get off one's ass and do something.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\" and \"colloquial\" for this noun and verb, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, slang and colloquial.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1037,7 +1042,7 @@
   "related": [],
   "example": "Drullaðu þér út!",
   "example_romanization": "",
-  "example_translation": "to leave, to go away.",
+  "example_translation": "Get the fuck out of this house!",
   "sources": [
    {
     "title": "Wiktionary: drulla (Icelandic)",
@@ -1068,7 +1073,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1086,7 +1091,7 @@
   "related": [],
   "example": "Þegiðu helvítis druslan þín!",
   "example_romanization": "",
-  "example_translation": "slut.",
+  "example_translation": "Shut up you bloody slut!",
   "sources": [
    {
     "title": "Wiktionary: drusla (Icelandic)",
@@ -1113,11 +1118,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"archaic\" for this noun, and records 3 senses and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and archaic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse dyrgja, from Proto-Germanic *durgijǭ.",
   "first_attested": "Some information unavailable",
@@ -1166,7 +1171,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Epal (“a Reykjavík high-end interior design store”) and hommi (“gay man”).",
   "first_attested": "Some information unavailable",
@@ -1215,7 +1220,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1258,13 +1263,14 @@
   "period": "Some information unavailable",
   "literal": "faggot, fag.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English fag, faggot.",
   "first_attested": "Some information unavailable",
@@ -1282,7 +1288,7 @@
   "related": [],
   "example": "Farðu af spjallþræðinum, grunnskólafaggi!",
   "example_romanization": "",
-  "example_translation": "faggot, fag.",
+  "example_translation": "Get off the thread, elementary school faggot!",
   "sources": [
    {
     "title": "Wiktionary: faggi (Icelandic)",
@@ -1308,13 +1314,13 @@
   "literal": "to fap, (of men) to masturbate.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is borrowed from English fap.",
   "first_attested": "Some information unavailable",
@@ -1363,7 +1369,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Danish fjæs, from English face.",
   "first_attested": "Some information unavailable",
@@ -1412,7 +1418,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1440,6 +1446,55 @@
   ]
  },
  {
+  "id": "flippa-ur-is",
+  "headword": "flippaður",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "crazy, insane.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: flippaður (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/flippa%C3%B0ur#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "fokk-is",
   "headword": "fokk",
   "romanization": "",
@@ -1459,10 +1514,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from English fuck.",
   "first_attested": "Some information unavailable",
@@ -1507,13 +1562,13 @@
   "types": [
    "Sexual",
    "Oath",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adverb.",
   "etymology": "The word is borrowed from English fucking.",
   "first_attested": "Some information unavailable",
@@ -1531,7 +1586,7 @@
   "related": [],
   "example": "Er þetta eitthvað fokking grín.",
   "example_romanization": "",
-  "example_translation": "fucking (curse word used for emphasis).",
+  "example_translation": "Is this some sort of a fucking joke?",
   "sources": [
    {
     "title": "Wiktionary: fokking (Icelandic)",
@@ -1562,7 +1617,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from frekur.",
   "first_attested": "Some information unavailable",
@@ -1607,13 +1662,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse fogl, fugl, from Proto-Germanic *fuglaz.",
   "first_attested": "Some information unavailable",
@@ -1658,11 +1713,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from furða and fugl, literally “odd bird”, see furðulegur.",
   "first_attested": "Some information unavailable",
@@ -1711,7 +1766,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from fylgja (“to follow”) and fiskur (“a fish”).",
   "first_attested": "Some information unavailable",
@@ -1729,7 +1784,7 @@
   "related": [],
   "example": "Ráðherra skipaði fylgifiska sína í starfið.",
   "example_romanization": "",
-  "example_translation": "follower, adherent, lackey, henchman.",
+  "example_translation": "The minister gave the job to some of his lackeys.",
   "sources": [
    {
     "title": "Wiktionary: fylgifiskur (Icelandic)",
@@ -1760,7 +1815,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1778,7 +1833,7 @@
   "related": [],
   "example": "Hún fláði gæruna af lambinu.",
   "example_romanization": "",
-  "example_translation": "sheepskin (with wool still attached).",
+  "example_translation": "She flayed the lamb's skin.",
   "sources": [
    {
     "title": "Wiktionary: gæra (Icelandic)",
@@ -1809,7 +1864,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1858,7 +1913,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1902,13 +1957,13 @@
   "literal": "horniness, randiness, sexual arousal.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1926,7 +1981,7 @@
   "related": [],
   "example": "Ég er að drepast úr greddu.",
   "example_romanization": "",
-  "example_translation": "horniness, randiness, sexual arousal.",
+  "example_translation": "I'm dying of horniness.",
   "sources": [
    {
     "title": "Wiktionary: gredda (Icelandic)",
@@ -1952,6 +2007,7 @@
   "literal": "an East Asian person.",
   "types": [
    "Slur",
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -1959,7 +2015,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"ethnic slur\" and \"slang\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse grjón (“groats”), from Proto-Germanic *greuna, a variant of *greutą.",
   "first_attested": "Some information unavailable",
@@ -1987,6 +2043,56 @@
   ]
  },
  {
+  "id": "gullfoss-og-geysir-is",
+  "headword": "Gullfoss og Geysir",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "gastroenteritis with both diarrhea and vomiting.",
+  "types": [
+   "Scatological",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal and humorous.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Gullfoss og Geysir eru ágætir en það er bara svo margt annað.",
+  "example_romanization": "",
+  "example_translation": "Gullfoss and Geysir are great, but there is just so much else.",
+  "sources": [
+   {
+    "title": "Wiktionary: Gullfoss og Geysir (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/Gullfoss_og_Geysir#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "halda-kjafti-is",
   "headword": "halda kjafti",
   "romanization": "",
@@ -2008,7 +2114,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2026,7 +2132,7 @@
   "related": [],
   "example": "Haltu kjafti!",
   "example_romanization": "",
-  "example_translation": "to shut one's mouth; to shut up.",
+  "example_translation": "Shut your fucking mouth!",
   "sources": [
    {
     "title": "Wiktionary: halda kjafti (Icelandic)",
@@ -2051,13 +2157,14 @@
   "period": "Some information unavailable",
   "literal": "old-fashioned, ill-befitting; uncool, embarrassing.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from hallæri (“hard times”) and -legur (“-ly”).",
   "first_attested": "Some information unavailable",
@@ -2106,7 +2213,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from helvíti (“hell”) and -skur.",
   "first_attested": "Some information unavailable",
@@ -2153,10 +2260,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective and interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective and interjection, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective and an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2175,7 +2282,7 @@
   "related": [],
   "example": "Helvítis tölvan mín fraus aftur!",
   "example_romanization": "",
-  "example_translation": "bloody, fucking, sodding.",
+  "example_translation": "My bloody computer froze again!",
   "sources": [
    {
     "title": "Wiktionary: helvítis (Icelandic)",
@@ -2207,7 +2314,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from sofa hjá (“to have sex with”).",
   "first_attested": "Some information unavailable",
@@ -2256,7 +2363,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse hland, from Proto-Germanic *hlandą (“urine”), from Proto-Indo-European *klān- (“liquid, wet ground”).",
   "first_attested": "Some information unavailable",
@@ -2299,13 +2406,14 @@
   "period": "Some information unavailable",
   "literal": "a stereotypical grouping of superficial juveniles associated with sport, fitness and tanning, that often bleach their hair and dress fashionably, somewhat similar to a jock. Used primarily between 2005 and 2010.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse hnakki, from Proto-Germanic *hnakkô.",
   "first_attested": "Some information unavailable",
@@ -2348,6 +2456,7 @@
   "period": "Some information unavailable",
   "literal": "faggot, fag.",
   "types": [
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -2355,7 +2464,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from hommi and tittur, literally “short, homosexual man”.",
   "first_attested": "Some information unavailable",
@@ -2404,7 +2513,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2432,6 +2541,56 @@
   ]
  },
  {
+  "id": "honk-is",
+  "headword": "hönk",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hunk (sexually attractive man or boy).",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang and rare.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Old Norse hǫnk (compare haki (“something bent”)), related to Proto-Germanic *hakô (“hook”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: hönk (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/h%C3%B6nk#Icelandic",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "hora-is",
   "headword": "hóra",
   "romanization": "",
@@ -2447,6 +2606,7 @@
   "period": "Some information unavailable",
   "literal": "whore, (female) prostitute; slut; a contemptible person, male or female.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -2454,7 +2614,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"derogatory\" and \"slang\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse hóra, from Proto-Germanic *hōrǭ, from Proto-Indo-European *kéh₂ros (“dear, loved”).",
   "first_attested": "Some information unavailable",
@@ -2503,7 +2663,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" for this noun, and records 3 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur.",
+  "usage": "Wiktionary labels this word a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from hrís (“rice”) and grjón (“grain”).",
   "first_attested": "Some information unavailable",
@@ -2552,7 +2712,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from hrogn (“roe”) and mál (“language”).",
   "first_attested": "Some information unavailable",
@@ -2596,13 +2756,13 @@
   "literal": "gay, homosexual.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2645,13 +2805,14 @@
   "period": "Some information unavailable",
   "literal": "person who prefers to stay inside rather than going out to play, homebody, couch potato.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from inni and púki, literally “inside imp”.",
   "first_attested": "Some information unavailable",
@@ -2700,7 +2861,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"dated\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and dated.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2743,13 +2904,14 @@
   "period": "Some information unavailable",
   "literal": "boob, titty, bazonga (female breast).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2767,7 +2929,7 @@
   "related": [],
   "example": "Það var svo heitt að ég var úti á júllunum.",
   "example_romanization": "",
-  "example_translation": "boob, titty, bazonga (female breast).",
+  "example_translation": "It was so warm that I had my titties out while outside.",
   "sources": [
    {
     "title": "Wiktionary: júlla (Icelandic)",
@@ -2798,7 +2960,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kennari (“teacher”) and sleikja (“to lick”).",
   "first_attested": "Some information unavailable",
@@ -2816,7 +2978,7 @@
   "related": [],
   "example": "Hún er algjör kennarasleikja.",
   "example_romanization": "",
-  "example_translation": "a student that is excessively eager to please the teacher, ass-kisser, teacher's pet.",
+  "example_translation": "She sucks up to her teachers.",
   "sources": [
    {
     "title": "Wiktionary: kennarasleikja (Icelandic)",
@@ -2847,7 +3009,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kerfi and fræðingur.",
   "first_attested": "Some information unavailable",
@@ -2890,13 +3052,14 @@
   "period": "Some information unavailable",
   "literal": "wuss, wimp (referring to a man or boy); wife.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" and \"informal\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse kerling.",
   "first_attested": "Some information unavailable",
@@ -2924,6 +3087,55 @@
   ]
  },
  {
+  "id": "kexrugla-ur-is",
+  "headword": "kexruglaður",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "insane (of a person), deranged.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal and humorous.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word comes from kex and ruglaður, literally “crazy/confused as a cookie”.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kexruglaður (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/kexrugla%C3%B0ur#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "kjaftur-is",
   "headword": "kjaftur",
   "romanization": "",
@@ -2945,7 +3157,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse kjaptr.",
   "first_attested": "Some information unavailable",
@@ -2988,13 +3200,14 @@
   "period": "Some information unavailable",
   "literal": "crazy (describing a person).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"informal\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from klikka (“to fail”).",
   "first_attested": "Some information unavailable",
@@ -3012,7 +3225,7 @@
   "related": [],
   "example": "Ertu eitthvað klikkaður í hausnum?",
   "example_romanization": "",
-  "example_translation": "crazy (describing a person).",
+  "example_translation": "Are you mental?",
   "sources": [
    {
     "title": "Wiktionary: klikkaður (Icelandic)",
@@ -3037,13 +3250,14 @@
   "period": "Some information unavailable",
   "literal": "a nutter, an insane person.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3071,6 +3285,56 @@
   ]
  },
  {
+  "id": "klobbi-is",
+  "headword": "klobbi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "crotch, groin.",
+  "types": [
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: klobbi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/klobbi#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "kommi-is",
   "headword": "kommi",
   "romanization": "",
@@ -3086,13 +3350,14 @@
   "period": "Some information unavailable",
   "literal": "communist, commie.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"usually derogatory\" and \"informal\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3141,7 +3406,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Germanic *krōgô.",
   "first_attested": "Some information unavailable",
@@ -3191,7 +3456,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3240,7 +3505,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3289,7 +3554,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse kunta, from Proto-Germanic *kuntǭ, cognate with English cunt.",
   "first_attested": "Some information unavailable",
@@ -3338,7 +3603,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3356,7 +3621,7 @@
   "related": [],
   "example": "Hún er glæsikvendi.",
   "example_romanization": "",
-  "example_translation": "woman.",
+  "example_translation": "She is certainly a very elegant woman.",
   "sources": [
    {
     "title": "Wiktionary: kvendi (Icelandic)",
@@ -3387,7 +3652,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kyn and villa, literally “sexual deviation”.",
   "first_attested": "Some information unavailable",
@@ -3436,7 +3701,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3480,13 +3745,13 @@
   "literal": "lesbian.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3531,11 +3796,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ljós (“light; blond”, adjective) and -ka.",
   "first_attested": "Some information unavailable",
@@ -3563,6 +3828,56 @@
   ]
  },
  {
+  "id": "logri-a-is",
+  "headword": "lögríða",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to be over the age of consent, to be old enough to be legally considered mature enough to engage willingly in sexual intercourse.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word is a blend of lögráða (“to be of legal age”) and ríða (“to ride; to have intercourse”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Á Íslandi verður maður lögríða 15 ára.",
+  "example_romanization": "",
+  "example_translation": "In Iceland the age of consent is 15.",
+  "sources": [
+   {
+    "title": "Wiktionary: lögríða (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/l%C3%B6gr%C3%AD%C3%B0a#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "lusablesi-is",
   "headword": "lúsablesi",
   "romanization": "",
@@ -3580,11 +3895,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"dated\" and \"obsolete\" for this noun, and records 2 senses and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, obsolete and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from lús (“lice”) and blesi (“good-for-nothing”).",
   "first_attested": "Some information unavailable",
@@ -3634,7 +3949,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3683,7 +3998,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3732,7 +4047,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Old Norse míga, from Proto-Germanic *mīganą, from Proto-Indo-European *meiǵʰ- (“to urinate”).",
   "first_attested": "Some information unavailable",
@@ -3781,7 +4096,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3832,7 +4147,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"offensive\" and \"ethnic slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar, offensive and a slur.",
+  "usage": "Wiktionary labels this word vulgar, offensive, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3845,7 +4160,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets a black person, negro. Its first definition is: A black person, negro. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets negro. Its first definition is: A black person, negro. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -3856,6 +4171,57 @@
     "title": "Wiktionary: negri (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/negri#Icelandic",
     "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"slur\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "nippla-is",
+  "headword": "nippla",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a nipple (typically female).",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from English nipple.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "að vera á nipplunum",
+  "example_romanization": "",
+  "example_translation": "to be topless",
+  "sources": [
+   {
+    "title": "Wiktionary: nippla (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/nippla#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3881,7 +4247,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English newb, noob.",
   "first_attested": "Some information unavailable",
@@ -3920,8 +4286,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early 20th century (1900–1945)",
-  "period": "1930 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "a pervert, a man with unusual sexual desires; a homosexual.",
   "types": [
    "Derogatory"
@@ -3930,10 +4296,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from öfugur and uggi, literally “with fins turning the wrong way”.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1930.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -3948,12 +4314,163 @@
   "related": [],
   "example": "Hafa ýmsir á það drepið áður, hve miklir öfuguggar vér Íslendingar erum, að kunna ekki að notfæra oss jafn næringarríka og ódýra fæðutegund og síldin er",
   "example_romanization": "",
-  "example_translation": "an eccentric person.",
+  "example_translation": "Various people have brought up before what eccentrics we Icelanders are, not able to take advantage of as nutritious and cheap a food as herring",
   "sources": [
    {
     "title": "Wiktionary: öfuguggi (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/%C3%B6fuguggi#Icelandic",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "oj-bara-is",
+  "headword": "oj bara",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "disgusting!, ew!",
+  "types": [
+   "Insult",
+   "Interjection",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as an interjection.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Interjection"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: oj bara (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/oj_bara#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "oj-barasta-is",
+  "headword": "oj barasta",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "disgusting!, ew!",
+  "types": [
+   "Insult",
+   "Interjection",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as an interjection.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Interjection"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: oj barasta (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/oj_barasta#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "perri-is",
+  "headword": "perri",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a pervert.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: perri (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/perri#Icelandic",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -3973,13 +4490,14 @@
   "period": "Some information unavailable",
   "literal": "a bitch.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse píka.",
   "first_attested": "Some information unavailable",
@@ -4023,13 +4541,13 @@
   "literal": "pee, piss, urine.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from pissa (“to pee”) as a deverbal form.",
   "first_attested": "Some information unavailable",
@@ -4074,11 +4592,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from pláss and frekur.",
   "first_attested": "Some information unavailable",
@@ -4106,6 +4624,55 @@
   ]
  },
  {
+  "id": "plebbi-is",
+  "headword": "plebbi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Contemporary (2000–present)",
+  "period": "2002",
+  "literal": "a pleb, a common person (person out of their class at an event or gathering).",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Wiktionary dates the first recorded use to 2002.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: plebbi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/plebbi#Icelandic",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "polli-is",
   "headword": "polli",
   "romanization": "",
@@ -4121,13 +4688,14 @@
   "period": "Some information unavailable",
   "literal": "a little boy.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" and \"informal\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4176,7 +4744,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Norse pungr, from Proto-Germanic *pungaz (“bag, purse”).",
   "first_attested": "Some information unavailable",
@@ -4194,7 +4762,7 @@
   "related": [],
   "example": "Beint í punginn!",
   "example_romanization": "",
-  "example_translation": "scrotum, balls.",
+  "example_translation": "Right in the balls!",
   "sources": [
    {
     "title": "Wiktionary: pungur (Icelandic)",
@@ -4222,14 +4790,13 @@
    "Insult",
    "Sexual",
    "Anatomical",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from rass (“arse”).",
   "first_attested": "Some information unavailable",
@@ -4278,7 +4845,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from rass (“arse”) and gat (“hole”).",
   "first_attested": "Some information unavailable",
@@ -4296,7 +4863,7 @@
   "related": [],
   "example": "Hún er óttalega mikið rassgat.",
   "example_romanization": "",
-  "example_translation": "an affectionate term for babies denoting cuteness; cutie.",
+  "example_translation": "She's such a sweet little thing.",
   "sources": [
    {
     "title": "Wiktionary: rassgat (Icelandic)",
@@ -4327,7 +4894,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse reið, from Proto-Germanic *raidō.",
   "first_attested": "Some information unavailable",
@@ -4366,8 +4933,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "19th century (1800–1900)",
-  "period": "1877 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to fuck someone, to have sex with.",
   "types": [
    "Vulgar"
@@ -4376,10 +4943,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 6 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Old Norse ríða (“to ride”), from Proto-Germanic *rīdaną, from Proto-Indo-European *reydʰ-, cognate with English ride.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1877.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -4394,7 +4961,7 @@
   "related": [],
   "example": "Langar þig að ríða?",
   "example_romanization": "",
-  "example_translation": "to fuck someone, to have sex with.",
+  "example_translation": "Do you wanna fuck?",
   "sources": [
    {
     "title": "Wiktionary: ríða (Icelandic)",
@@ -4425,7 +4992,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4470,11 +5037,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 6 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a clipped form of kastarolla, kastarola.",
   "first_attested": "Some information unavailable",
@@ -4517,13 +5084,14 @@
   "period": "Some information unavailable",
   "literal": "someone deceitful or scheming.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Middle Low German rotte, from Proto-Germanic *rattō.",
   "first_attested": "Some information unavailable",
@@ -4566,13 +5134,13 @@
   "period": "Some information unavailable",
   "literal": "to shut up, to not talk incessantly.",
   "types": [
-   "Offensive"
+   "Slang"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from sam- (“together”) and kjaftur (“mouth”).",
   "first_attested": "Some information unavailable",
@@ -4590,7 +5158,7 @@
   "related": [],
   "example": "Hún samkjaftar aldrei.",
   "example_romanization": "",
-  "example_translation": "to shut up, to not talk incessantly.",
+  "example_translation": "She never shuts up.",
   "sources": [
    {
     "title": "Wiktionary: samkjafta (Icelandic)",
@@ -4621,7 +5189,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4670,7 +5238,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"archaic\" for this verb, and records one sense and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and archaic.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Old Norse serða, from Proto-Germanic *serþaną.",
   "first_attested": "Some information unavailable",
@@ -4719,7 +5287,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from sér- (“separate”) and trú (“religion”) and söfnuður (“congregation”).",
   "first_attested": "Some information unavailable",
@@ -4764,11 +5332,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4813,11 +5381,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4862,13 +5430,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse sin.",
   "first_attested": "Some information unavailable",
@@ -4918,7 +5486,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from English shit.",
   "first_attested": "Some information unavailable",
@@ -4968,7 +5536,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from English shit and -ur and -inn, literally “the shit”.",
   "first_attested": "Some information unavailable",
@@ -4986,7 +5554,7 @@
   "related": [],
   "example": "Sjitturinn! Ég gleymdi lyklunum heima.",
   "example_romanization": "",
-  "example_translation": "damn! shit! fuck.",
+  "example_translation": "Fuck! I left the keys at home.",
   "sources": [
    {
     "title": "Wiktionary: sjitturinn (Icelandic)",
@@ -5017,7 +5585,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse skarfr, from Proto-Germanic *skarf-, *skarb-, *skraf-, of imitative origin.",
   "first_attested": "Some information unavailable",
@@ -5062,11 +5630,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"rare\" for this noun, and records 8 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse skepna, from Proto-Germanic *skapnijǭ, from the past participle of *skapjaną.",
   "first_attested": "Some information unavailable",
@@ -5115,7 +5683,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"dated\" for this adjective, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and dated.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5133,7 +5701,7 @@
   "related": [],
   "example": "skertar atvinnuleysisbætur",
   "example_romanization": "",
-  "example_translation": "impaired, reduced.",
+  "example_translation": "a reduction in unemployment compensation",
   "sources": [
    {
     "title": "Wiktionary: skertur (Icelandic)",
@@ -5164,7 +5732,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Germanic *skarsjǭ.",
   "first_attested": "Some information unavailable",
@@ -5207,13 +5775,14 @@
   "period": "Some information unavailable",
   "literal": "diarrhea.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"informal\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5262,7 +5831,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Old Norse skíta, from Proto-Germanic *skītaną, from Proto-Indo-European *skeyd-, *sḱeyd- (“to cut off”).",
   "first_attested": "Some information unavailable",
@@ -5305,13 +5874,14 @@
   "period": "Some information unavailable",
   "literal": "to shit in one's pants, to shit oneself; to shit one's pants, to shit oneself; to be extremely frightened; to make an embarrassing mistake.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records 3 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5329,7 +5899,7 @@
   "related": [],
   "example": "Ég skeit á mig af hræðslu.",
   "example_romanization": "",
-  "example_translation": "to shit one's pants, to shit oneself; to be extremely frightened.",
+  "example_translation": "I shat my pants I was so scared.",
   "sources": [
    {
     "title": "Wiktionary: skíta á sig (Icelandic)",
@@ -5354,13 +5924,14 @@
   "period": "Some information unavailable",
   "literal": "to do absolutely horribly; to fail horribly; to make a terrible and embarrassing mistake.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5378,7 +5949,7 @@
   "related": [],
   "example": "Borgarstjórn skeit upp á bak með því að fara ekki strax í framkvæmdir.",
   "example_romanization": "",
-  "example_translation": "to do absolutely horribly; to fail horribly; to make a terrible and embarrassing mistake.",
+  "example_translation": "The city council made an absolutely terrible mistake by not executing the projects immediately.",
   "sources": [
    {
     "title": "Wiktionary: skíta upp á bak (Icelandic)",
@@ -5409,7 +5980,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5458,7 +6029,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from Danish skidt, from Low German schiet, schitt.",
   "first_attested": "Some information unavailable",
@@ -5507,7 +6078,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse skítr, from Proto-Germanic *skītaz, *skitiz.",
   "first_attested": "Some information unavailable",
@@ -5552,11 +6123,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"archaic\" for this noun, and records 3 senses and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and archaic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from skata (“skate, ray”) and hjú (“married couple”).",
   "first_attested": "Some information unavailable",
@@ -5601,11 +6172,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"archaic\" for this noun, and records 2 senses and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and archaic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse skrælingi.",
   "first_attested": "Some information unavailable",
@@ -5654,7 +6225,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5697,13 +6268,14 @@
   "period": "Some information unavailable",
   "literal": "Spaniard.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"informal\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5731,6 +6303,56 @@
   ]
  },
  {
+  "id": "standpina-is",
+  "headword": "standpína",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an erection.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: standpína (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/standp%C3%ADna#Icelandic",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "staurblindur-is",
   "headword": "staurblindur",
   "romanization": "",
@@ -5748,11 +6370,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5801,7 +6423,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from strípa and -lingur.",
   "first_attested": "Some information unavailable",
@@ -5851,7 +6473,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5900,7 +6522,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to the 16th century.",
@@ -5943,13 +6565,14 @@
   "period": "Some information unavailable",
   "literal": "a bitch.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse tík, from Proto-Germanic *tīkō, shared with Old English and Middle Low German tike.",
   "first_attested": "Some information unavailable",
@@ -5998,7 +6621,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from tík (“bitch”) and sonur (“son”), directly translating English son of a bitch.",
   "first_attested": "Some information unavailable",
@@ -6043,13 +6666,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Norse tittlingr, titlingr.",
   "first_attested": "Some information unavailable",
@@ -6098,7 +6721,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6141,13 +6764,14 @@
   "period": "Some information unavailable",
   "literal": "mouth.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"informal\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6190,6 +6814,7 @@
   "period": "Some information unavailable",
   "literal": "vulva (female genitalia); fucking great (used for positive emphasis); a cunt, an extremely unpleasant or objectionable woman.",
   "types": [
+   "Slang",
    "Vulgar",
    "Offensive"
   ],
@@ -6197,7 +6822,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"offensive\" and \"slang\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar, offensive and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6215,7 +6840,7 @@
   "related": [],
   "example": "Þú ert fokking tussa.",
   "example_romanization": "",
-  "example_translation": "a cunt, an extremely unpleasant or objectionable woman.",
+  "example_translation": "You're a fucking cunt.",
   "sources": [
    {
     "title": "Wiktionary: tussa (Icelandic)",
@@ -6242,13 +6867,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6297,7 +6922,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Germanic *turdilaz (whence also Old English tyrdel), related to torð- in torðyfill (“dung beetle of sp.",
   "first_attested": "Some information unavailable",
@@ -6346,7 +6971,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from væla (“to whine”) and kjói (“Arctic skua (a type of bird)”).",
   "first_attested": "Some information unavailable",
@@ -6389,13 +7014,14 @@
   "period": "Some information unavailable",
   "literal": "retarded, imbecilic, idiotic.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"informal\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and informal.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from van- (“too little, short of, lacking in”) and gefinn (“given, gifted”).",
   "first_attested": "Some information unavailable",
@@ -6413,7 +7039,7 @@
   "related": [],
   "example": "Hvað er að þér, ertu eitthvað vangefinn?!",
   "example_romanization": "",
-  "example_translation": "retarded, imbecilic, idiotic.",
+  "example_translation": "What is the matter with you, you imbecile!",
   "sources": [
    {
     "title": "Wiktionary: vangefinn (Icelandic)",
@@ -6444,7 +7070,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6462,12 +7088,61 @@
   "related": [],
   "example": "Ég er svo mikil veimiltíta að ég þori ekki að horfa á hryllingsmyndir.",
   "example_romanization": "",
-  "example_translation": "someone who is faint-hearted or cowardly, a wuss, someone who is unable to bear hardship.",
+  "example_translation": "I'm too faint-hearted for horror films.",
   "sources": [
    {
     "title": "Wiktionary: veimiltíta (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/veimilt%C3%ADta#Icelandic",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "vitlaus-is",
+  "headword": "vitlaus",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "insane, crazy.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\" and \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word comes from Old Norse vitlauss, from Proto-Germanic *witjalausaz, whence also English witless.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Er allt orðið vitlaust hérna?",
+  "example_romanization": "",
+  "example_translation": "Has everything gone mad here?",
+  "sources": [
+   {
+    "title": "Wiktionary: vitlaus (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/vitlaus#Icelandic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -6487,13 +7162,14 @@
   "period": "Some information unavailable",
   "literal": "retarded, imbecilic, idiotic.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"informal\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and informal.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from þroski and heftur.",
   "first_attested": "Some information unavailable",

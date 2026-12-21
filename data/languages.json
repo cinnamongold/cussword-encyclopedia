@@ -1556,6 +1556,879 @@
       "branch": "Iranian",
       "script": "Arabic",
       "wikt": "Pashto"
+    },
+    {
+      "kaikki": "Norwegian Bokmål",
+      "name": "Norwegian Bokmål",
+      "code": "nb",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Norwegian Bokmål"
+    },
+    {
+      "kaikki": "Norwegian Nynorsk",
+      "name": "Norwegian Nynorsk",
+      "code": "nn",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Norwegian Nynorsk"
+    },
+    {
+      "kaikki": "Scottish Gaelic",
+      "name": "Scottish Gaelic",
+      "code": "gd",
+      "family": "Indo-European",
+      "branch": "Celtic",
+      "script": "Latin",
+      "wikt": "Scottish Gaelic"
+    },
+    {
+      "kaikki": "Middle English",
+      "name": "Middle English",
+      "code": "enm",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Middle English"
+    },
+    {
+      "kaikki": "Assyrian Neo-Aramaic",
+      "name": "Assyrian Neo-Aramaic",
+      "code": "aii",
+      "family": "Afro-Asiatic",
+      "branch": "Semitic",
+      "script": "Syriac",
+      "wikt": "Assyrian Neo-Aramaic"
+    },
+    {
+      "kaikki": "Pannonian Rusyn",
+      "name": "Pannonian Rusyn",
+      "code": "rsk",
+      "family": "Indo-European",
+      "branch": "Slavic",
+      "script": "Cyrillic",
+      "wikt": "Pannonian Rusyn"
+    },
+    {
+      "kaikki": "Limburgish",
+      "name": "Limburgish",
+      "code": "li",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Limburgish"
+    },
+    {
+      "kaikki": "Ottoman Turkish",
+      "name": "Ottoman Turkish",
+      "code": "ota",
+      "family": "Turkic",
+      "branch": "Oghuz",
+      "script": "Arabic",
+      "wikt": "Ottoman Turkish"
+    },
+    {
+      "kaikki": "Ancient Greek",
+      "name": "Ancient Greek",
+      "code": "grc",
+      "family": "Indo-European",
+      "branch": "Hellenic",
+      "script": "Greek",
+      "wikt": "Ancient Greek"
+    },
+    {
+      "kaikki": "Alemannic German",
+      "name": "Alemannic German",
+      "code": "gsw",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Alemannic German"
+    },
+    {
+      "kaikki": "Old Norse",
+      "name": "Old Norse",
+      "code": "non",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Old Norse"
+    },
+    {
+      "kaikki": "Low German",
+      "name": "Low German",
+      "code": "nds",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Low German"
+    },
+    {
+      "kaikki": "Old English",
+      "name": "Old English",
+      "code": "ang",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Old English"
+    },
+    {
+      "kaikki": "Papiamentu",
+      "name": "Papiamentu",
+      "code": "pap",
+      "family": "Creole",
+      "branch": "Portuguese-based",
+      "script": "Latin",
+      "wikt": "Papiamentu"
+    },
+    {
+      "kaikki": "Lakota",
+      "name": "Lakota",
+      "code": "lkt",
+      "family": "Siouan",
+      "branch": "Siouan",
+      "script": "Latin",
+      "wikt": "Lakota"
+    },
+    {
+      "kaikki": "Ido",
+      "name": "Ido",
+      "code": "io",
+      "family": "Constructed",
+      "branch": "Esperantido",
+      "script": "Latin",
+      "wikt": "Ido"
+    },
+    {
+      "kaikki": "Cornish",
+      "name": "Cornish",
+      "code": "kw",
+      "family": "Indo-European",
+      "branch": "Celtic",
+      "script": "Latin",
+      "wikt": "Cornish"
+    },
+    {
+      "kaikki": "Manx",
+      "name": "Manx",
+      "code": "gv",
+      "family": "Indo-European",
+      "branch": "Celtic",
+      "script": "Latin",
+      "wikt": "Manx"
+    },
+    {
+      "kaikki": "Lao",
+      "name": "Lao",
+      "code": "lo",
+      "family": "Kra-Dai",
+      "branch": "Tai",
+      "script": "Lao",
+      "wikt": "Lao"
+    },
+    {
+      "kaikki": "Saterland Frisian",
+      "name": "Saterland Frisian",
+      "code": "stq",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Saterland Frisian"
+    },
+    {
+      "kaikki": "Sardinian",
+      "name": "Sardinian",
+      "code": "sc",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Sardinian"
+    },
+    {
+      "kaikki": "Kabuverdianu",
+      "name": "Kabuverdianu",
+      "code": "kea",
+      "family": "Creole",
+      "branch": "Portuguese-based",
+      "script": "Latin",
+      "wikt": "Kabuverdianu"
+    },
+    {
+      "kaikki": "Old East Slavic",
+      "name": "Old East Slavic",
+      "code": "oes",
+      "family": "Indo-European",
+      "branch": "Slavic",
+      "script": "Cyrillic",
+      "wikt": "Old East Slavic"
+    },
+    {
+      "kaikki": "Polabian",
+      "name": "Polabian",
+      "code": "pox",
+      "family": "Indo-European",
+      "branch": "Slavic",
+      "script": "Latin",
+      "wikt": "Polabian"
+    },
+    {
+      "kaikki": "Louisiana Creole",
+      "name": "Louisiana Creole",
+      "code": "lou",
+      "family": "Creole",
+      "branch": "French-based",
+      "script": "Latin",
+      "wikt": "Louisiana Creole"
+    },
+    {
+      "kaikki": "Breton",
+      "name": "Breton",
+      "code": "br",
+      "family": "Indo-European",
+      "branch": "Celtic",
+      "script": "Latin",
+      "wikt": "Breton"
+    },
+    {
+      "kaikki": "Old Swedish",
+      "name": "Old Swedish",
+      "code": "osw",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Old Swedish"
+    },
+    {
+      "kaikki": "Kikuyu",
+      "name": "Kikuyu",
+      "code": "ki",
+      "family": "Niger-Congo",
+      "branch": "Bantu",
+      "script": "Latin",
+      "wikt": "Kikuyu"
+    },
+    {
+      "kaikki": "Old Spanish",
+      "name": "Old Spanish",
+      "code": "osp",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Old Spanish"
+    },
+    {
+      "kaikki": "Dalmatian",
+      "name": "Dalmatian",
+      "code": "dlm",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Dalmatian"
+    },
+    {
+      "kaikki": "Tokelauan",
+      "name": "Tokelauan",
+      "code": "tkl",
+      "family": "Austronesian",
+      "branch": "Oceanic",
+      "script": "Latin",
+      "wikt": "Tokelauan"
+    },
+    {
+      "kaikki": "Betawi",
+      "name": "Betawi",
+      "code": "bew",
+      "family": "Austronesian",
+      "branch": "Malayo-Polynesian",
+      "script": "Latin",
+      "wikt": "Betawi"
+    },
+    {
+      "kaikki": "Nheengatu",
+      "name": "Nheengatu",
+      "code": "yrl",
+      "family": "Tupian",
+      "branch": "Tupi-Guarani",
+      "script": "Latin",
+      "wikt": "Nheengatu"
+    },
+    {
+      "kaikki": "Shona",
+      "name": "Shona",
+      "code": "sn",
+      "family": "Niger-Congo",
+      "branch": "Bantu",
+      "script": "Latin",
+      "wikt": "Shona"
+    },
+    {
+      "kaikki": "Sarawak Malay",
+      "name": "Sarawak Malay",
+      "code": "srwk",
+      "family": "Austronesian",
+      "branch": "Malayo-Polynesian",
+      "script": "Latin",
+      "wikt": "Sarawak Malay"
+    },
+    {
+      "kaikki": "Navajo",
+      "name": "Navajo",
+      "code": "nv",
+      "family": "Na-Dene",
+      "branch": "Athabaskan",
+      "script": "Latin",
+      "wikt": "Navajo"
+    },
+    {
+      "kaikki": "Old Armenian",
+      "name": "Old Armenian",
+      "code": "xcl",
+      "family": "Indo-European",
+      "branch": "Armenian",
+      "script": "Armenian",
+      "wikt": "Old Armenian"
+    },
+    {
+      "kaikki": "Old Irish",
+      "name": "Old Irish",
+      "code": "sga",
+      "family": "Indo-European",
+      "branch": "Celtic",
+      "script": "Latin",
+      "wikt": "Old Irish"
+    },
+    {
+      "kaikki": "Uzbek",
+      "name": "Uzbek",
+      "code": "uz",
+      "family": "Turkic",
+      "branch": "Karluk",
+      "script": "Latin",
+      "wikt": "Uzbek"
+    },
+    {
+      "kaikki": "Yakut",
+      "name": "Yakut",
+      "code": "sah",
+      "family": "Turkic",
+      "branch": "Siberian Turkic",
+      "script": "Cyrillic",
+      "wikt": "Yakut"
+    },
+    {
+      "kaikki": "West Frisian",
+      "name": "West Frisian",
+      "code": "fy",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "West Frisian"
+    },
+    {
+      "kaikki": "Malagasy",
+      "name": "Malagasy",
+      "code": "mg",
+      "family": "Austronesian",
+      "branch": "Barito",
+      "script": "Latin",
+      "wikt": "Malagasy"
+    },
+    {
+      "kaikki": "Classical Syriac",
+      "name": "Classical Syriac",
+      "code": "syc",
+      "family": "Afro-Asiatic",
+      "branch": "Semitic",
+      "script": "Syriac",
+      "wikt": "Classical Syriac"
+    },
+    {
+      "kaikki": "Northern Sami",
+      "name": "Northern Sami",
+      "code": "se",
+      "family": "Uralic",
+      "branch": "Sami",
+      "script": "Latin",
+      "wikt": "Northern Sami"
+    },
+    {
+      "kaikki": "Khiamniungan Naga",
+      "name": "Khiamniungan Naga",
+      "code": "khn",
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman",
+      "script": "Latin",
+      "wikt": "Khiamniungan Naga"
+    },
+    {
+      "kaikki": "Zulu",
+      "name": "Zulu",
+      "code": "zu",
+      "family": "Niger-Congo",
+      "branch": "Bantu",
+      "script": "Latin",
+      "wikt": "Zulu"
+    },
+    {
+      "kaikki": "Walloon",
+      "name": "Walloon",
+      "code": "wa",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Walloon"
+    },
+    {
+      "kaikki": "Swazi",
+      "name": "Swazi",
+      "code": "ss",
+      "family": "Niger-Congo",
+      "branch": "Bantu",
+      "script": "Latin",
+      "wikt": "Swazi"
+    },
+    {
+      "kaikki": "Romagnol",
+      "name": "Romagnol",
+      "code": "rgn",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Romagnol"
+    },
+    {
+      "kaikki": "Northern Mansi",
+      "name": "Northern Mansi",
+      "code": "mns",
+      "family": "Uralic",
+      "branch": "Mansi",
+      "script": "Cyrillic",
+      "wikt": "Northern Mansi"
+    },
+    {
+      "kaikki": "Phuthi",
+      "name": "Phuthi",
+      "code": "phu",
+      "family": "Niger-Congo",
+      "branch": "Bantu",
+      "script": "Latin",
+      "wikt": "Phuthi"
+    },
+    {
+      "kaikki": "Okinawan",
+      "name": "Okinawan",
+      "code": "ryu",
+      "family": "Japonic",
+      "branch": "Ryukyuan",
+      "script": "Japanese (Kanji and Kana)",
+      "wikt": "Okinawan"
+    },
+    {
+      "kaikki": "Mingrelian",
+      "name": "Mingrelian",
+      "code": "xmf",
+      "family": "Kartvelian",
+      "branch": "Zan",
+      "script": "Georgian",
+      "wikt": "Mingrelian"
+    },
+    {
+      "kaikki": "Bambara",
+      "name": "Bambara",
+      "code": "bm",
+      "family": "Niger-Congo",
+      "branch": "Mande",
+      "script": "Latin",
+      "wikt": "Bambara"
+    },
+    {
+      "kaikki": "Fala",
+      "name": "Fala",
+      "code": "fax",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Fala"
+    },
+    {
+      "kaikki": "Pohnpeian",
+      "name": "Pohnpeian",
+      "code": "pon",
+      "family": "Austronesian",
+      "branch": "Micronesian",
+      "script": "Latin",
+      "wikt": "Pohnpeian"
+    },
+    {
+      "kaikki": "Kalmyk",
+      "name": "Kalmyk",
+      "code": "xal",
+      "family": "Mongolic",
+      "branch": "Oirat",
+      "script": "Cyrillic",
+      "wikt": "Kalmyk"
+    },
+    {
+      "kaikki": "Rwanda-Rundi",
+      "name": "Rwanda-Rundi",
+      "code": "rw",
+      "family": "Niger-Congo",
+      "branch": "Bantu",
+      "script": "Latin",
+      "wikt": "Rwanda-Rundi"
+    },
+    {
+      "kaikki": "Tundra Nenets",
+      "name": "Tundra Nenets",
+      "code": "yrk",
+      "family": "Uralic",
+      "branch": "Samoyedic",
+      "script": "Cyrillic",
+      "wikt": "Tundra Nenets"
+    },
+    {
+      "kaikki": "Bourguignon",
+      "name": "Bourguignon",
+      "code": "bfm",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Bourguignon"
+    },
+    {
+      "kaikki": "Ladin",
+      "name": "Ladin",
+      "code": "lld",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Ladin"
+    },
+    {
+      "kaikki": "Proto-West Germanic",
+      "name": "Proto-West Germanic",
+      "code": "pwg",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Proto-West Germanic"
+    },
+    {
+      "kaikki": "Cimbrian",
+      "name": "Cimbrian",
+      "code": "cim",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Cimbrian"
+    },
+    {
+      "kaikki": "Votic",
+      "name": "Votic",
+      "code": "vot",
+      "family": "Uralic",
+      "branch": "Finnic",
+      "script": "Latin",
+      "wikt": "Votic"
+    },
+    {
+      "kaikki": "Middle Dutch",
+      "name": "Middle Dutch",
+      "code": "dum",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Middle Dutch"
+    },
+    {
+      "kaikki": "Old High German",
+      "name": "Old High German",
+      "code": "goh",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Old High German"
+    },
+    {
+      "kaikki": "Zhuang",
+      "name": "Zhuang",
+      "code": "za",
+      "family": "Kra-Dai",
+      "branch": "Tai",
+      "script": "Latin",
+      "wikt": "Zhuang"
+    },
+    {
+      "kaikki": "Veps",
+      "name": "Veps",
+      "code": "vep",
+      "family": "Uralic",
+      "branch": "Finnic",
+      "script": "Latin",
+      "wikt": "Veps"
+    },
+    {
+      "kaikki": "Pennsylvania German",
+      "name": "Pennsylvania German",
+      "code": "pdc",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Pennsylvania German"
+    },
+    {
+      "kaikki": "Chichewa",
+      "name": "Chichewa",
+      "code": "ny",
+      "family": "Niger-Congo",
+      "branch": "Bantu",
+      "script": "Latin",
+      "wikt": "Chichewa"
+    },
+    {
+      "kaikki": "Old Saxon",
+      "name": "Old Saxon",
+      "code": "osx",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Old Saxon"
+    },
+    {
+      "kaikki": "Middle High German",
+      "name": "Middle High German",
+      "code": "gmh",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Middle High German"
+    },
+    {
+      "kaikki": "Romansh",
+      "name": "Romansh",
+      "code": "rm",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Romansh"
+    },
+    {
+      "kaikki": "Turkmen",
+      "name": "Turkmen",
+      "code": "tk",
+      "family": "Turkic",
+      "branch": "Oghuz",
+      "script": "Latin",
+      "wikt": "Turkmen"
+    },
+    {
+      "kaikki": "Unami",
+      "name": "Unami",
+      "code": "unm",
+      "family": "Algonquian",
+      "branch": "Eastern Algonquian",
+      "script": "Latin",
+      "wikt": "Unami"
+    },
+    {
+      "kaikki": "Old Dutch",
+      "name": "Old Dutch",
+      "code": "odt",
+      "family": "Indo-European",
+      "branch": "Germanic",
+      "script": "Latin",
+      "wikt": "Old Dutch"
+    },
+    {
+      "kaikki": "Fula",
+      "name": "Fula",
+      "code": "ff",
+      "family": "Niger-Congo",
+      "branch": "Senegambian",
+      "script": "Latin",
+      "wikt": "Fula"
+    },
+    {
+      "kaikki": "Tày",
+      "name": "Tày",
+      "code": "tyz",
+      "family": "Kra-Dai",
+      "branch": "Tai",
+      "script": "Latin",
+      "wikt": "Tày"
+    },
+    {
+      "kaikki": "Central Kurdish",
+      "name": "Central Kurdish",
+      "code": "ckb",
+      "family": "Indo-European",
+      "branch": "Iranian",
+      "script": "Arabic",
+      "wikt": "Central Kurdish"
+    },
+    {
+      "kaikki": "Gagauz",
+      "name": "Gagauz",
+      "code": "gag",
+      "family": "Turkic",
+      "branch": "Oghuz",
+      "script": "Latin",
+      "wikt": "Gagauz"
+    },
+    {
+      "kaikki": "Komi-Zyrian",
+      "name": "Komi-Zyrian",
+      "code": "kpv",
+      "family": "Uralic",
+      "branch": "Permic",
+      "script": "Cyrillic",
+      "wikt": "Komi-Zyrian"
+    },
+    {
+      "kaikki": "Iban",
+      "name": "Iban",
+      "code": "iba",
+      "family": "Austronesian",
+      "branch": "Malayo-Polynesian",
+      "script": "Latin",
+      "wikt": "Iban"
+    },
+    {
+      "kaikki": "Lule Sami",
+      "name": "Lule Sami",
+      "code": "smj",
+      "family": "Uralic",
+      "branch": "Sami",
+      "script": "Latin",
+      "wikt": "Lule Sami"
+    },
+    {
+      "kaikki": "Ossetian",
+      "name": "Ossetian",
+      "code": "os",
+      "family": "Indo-European",
+      "branch": "Iranian",
+      "script": "Cyrillic",
+      "wikt": "Ossetian"
+    },
+    {
+      "kaikki": "Middle Irish",
+      "name": "Middle Irish",
+      "code": "mga",
+      "family": "Indo-European",
+      "branch": "Celtic",
+      "script": "Latin",
+      "wikt": "Middle Irish"
+    },
+    {
+      "kaikki": "Old Slovak",
+      "name": "Old Slovak",
+      "code": "oslk",
+      "family": "Indo-European",
+      "branch": "Slavic",
+      "script": "Latin",
+      "wikt": "Old Slovak"
+    },
+    {
+      "kaikki": "Ewe",
+      "name": "Ewe",
+      "code": "ee",
+      "family": "Niger-Congo",
+      "branch": "Gbe",
+      "script": "Latin",
+      "wikt": "Ewe"
+    },
+    {
+      "kaikki": "Waray-Waray",
+      "name": "Waray-Waray",
+      "code": "war",
+      "family": "Austronesian",
+      "branch": "Philippine",
+      "script": "Latin",
+      "wikt": "Waray-Waray"
+    },
+    {
+      "kaikki": "Dakota",
+      "name": "Dakota",
+      "code": "dak",
+      "family": "Siouan",
+      "branch": "Siouan",
+      "script": "Latin",
+      "wikt": "Dakota"
+    },
+    {
+      "kaikki": "Mirandese",
+      "name": "Mirandese",
+      "code": "mwl",
+      "family": "Indo-European",
+      "branch": "Romance",
+      "script": "Latin",
+      "wikt": "Mirandese"
+    },
+    {
+      "kaikki": "Dupaningan Agta",
+      "name": "Dupaningan Agta",
+      "code": "duo",
+      "family": "Austronesian",
+      "branch": "Philippine",
+      "script": "Latin",
+      "wikt": "Dupaningan Agta"
+    },
+    {
+      "kaikki": "Sotho",
+      "name": "Sotho",
+      "code": "st",
+      "family": "Niger-Congo",
+      "branch": "Bantu",
+      "script": "Latin",
+      "wikt": "Sotho"
+    },
+    {
+      "kaikki": "Yogad",
+      "name": "Yogad",
+      "code": "yog",
+      "family": "Austronesian",
+      "branch": "Philippine",
+      "script": "Latin",
+      "wikt": "Yogad"
+    },
+    {
+      "kaikki": "Nupe",
+      "name": "Nupe",
+      "code": "nup",
+      "family": "Niger-Congo",
+      "branch": "Nupoid",
+      "script": "Latin",
+      "wikt": "Nupe"
+    },
+    {
+      "kaikki": "Brunei Malay",
+      "name": "Brunei Malay",
+      "code": "kxd",
+      "family": "Austronesian",
+      "branch": "Malayo-Polynesian",
+      "script": "Latin",
+      "wikt": "Brunei Malay"
+    },
+    {
+      "kaikki": "Haitian Creole",
+      "name": "Haitian Creole",
+      "code": "ht",
+      "family": "Creole",
+      "branch": "French-based",
+      "script": "Latin",
+      "wikt": "Haitian Creole"
+    },
+    {
+      "kaikki": "Upper Sorbian",
+      "name": "Upper Sorbian",
+      "code": "hsb",
+      "family": "Indo-European",
+      "branch": "Slavic",
+      "script": "Latin",
+      "wikt": "Upper Sorbian"
     }
   ]
 }

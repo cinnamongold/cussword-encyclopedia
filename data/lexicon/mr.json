@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sanskrit अखण्डसौभाग्यवती (akhaṇḍasaubhāgyavatī).",
   "first_attested": "Some information unavailable",
@@ -70,7 +70,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -98,6 +98,56 @@
   ]
  },
  {
+  "id": "mr-6fe7a57e67",
+  "headword": "उत्सर्ग",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Marathi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "ejaculation.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from Sanskrit उत्सर्ग (utsarga).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: उत्सर्ग (Marathi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97#Marathi",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "mr-f9bd23a781",
   "headword": "काळा",
   "romanization": "Some information unavailable",
@@ -119,7 +169,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Maharastri Prakrit 𑀓𑀸𑀮 (kāla), from Sanskrit काल (kāla).",
   "first_attested": "Some information unavailable",
@@ -168,7 +218,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes offensive\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from काळा (kāḷā) (noun).",
   "first_attested": "Some information unavailable",
@@ -207,8 +257,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2025 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "bitchy, catty.",
   "types": [
    "Offensive"
@@ -217,10 +267,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from an earlier कुचका (kucakā, an alternative form of कुजका (kujakā)), from कुजणे (kujaṇe).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
   ],
@@ -234,8 +284,8 @@
   "archaic": false,
   "related": [],
   "example": "कुचकट टोमणा",
-  "example_romanization": "",
-  "example_translation": "petty, mean-spirited, snide, deliberately hurtful in a small-minded way; said or done with a twisted or nasty intent rather than openly.",
+  "example_romanization": "kuckaṭ ṭomṇā",
+  "example_translation": "snide taunt",
   "sources": [
    {
     "title": "Wiktionary: कुचकट (Marathi)",
@@ -260,13 +310,14 @@
   "period": "Some information unavailable",
   "literal": "asshole, butthole (the anus).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -315,7 +366,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is inherited from Old Marathi 𑘐𑘻𑘨 (gora), from Apabhramsa गउर (gaüra), from Prakrit गोर (gora) and Middle Indo-Aryan -𑀓- (-ka-), from Sanskrit गौ॒र (gaurá).",
   "first_attested": "Some information unavailable",
@@ -332,8 +383,8 @@
   "archaic": false,
   "related": [],
   "example": "संत गोरा कुंभार",
-  "example_romanization": "",
-  "example_translation": "fair, white (of skin).",
+  "example_romanization": "santa gorā kumbhār",
+  "example_translation": "Gora Kumbhar",
   "sources": [
    {
     "title": "Wiktionary: गोरे (Marathi)",
@@ -364,7 +415,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -392,6 +443,55 @@
   ]
  },
  {
+  "id": "mr-83af8e7443",
+  "headword": "जादा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Marathi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "forward, arrogant, brash.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word is borrowed from Classical Persian زیاده (ziyāda), from Arabic زِيَادَة (ziyāda).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: जादा (Marathi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%A6%E0%A4%BE#Marathi",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "mr-30862e8251",
   "headword": "ठोकणे",
   "romanization": "Some information unavailable",
@@ -407,13 +507,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck someone.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records 6 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Proto-New Indo-Aryan *ठोक्कइ (ṭhŏkkaï).",
   "first_attested": "Some information unavailable",
@@ -462,7 +563,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Ashokan Prakrit *𑀣𑁄𑀩𑁆𑀩 (*thobba) and Middle Indo-Aryan -𑀟- (-ḍa-) (compare Old Marathi 𑘞𑘻𑘤𑘚 (thobaḍa, “insipid, tasteless; small”), Sanskrit स्तुव (stuva, “particular part of the head.",
   "first_attested": "Some information unavailable",
@@ -511,7 +612,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Marathi धंदा (dhaṃdā), धांदा (dhāṃdā), from Maharastri Prakrit 𑀥𑀁𑀥 (dhaṃdha), from Sanskrit धन्ध (dhandha).",
   "first_attested": "Some information unavailable",
@@ -539,6 +640,56 @@
   ]
  },
  {
+  "id": "mr-ff36f5ffda",
+  "headword": "बीज",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Marathi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "semen.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\" and \"archaic\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is a learned borrowing from Sanskrit बीज (bīja).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: बीज (Marathi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A5%80%E0%A4%9C#Marathi",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "mr-c8a1c29e9d",
   "headword": "बैल",
   "romanization": "Some information unavailable",
@@ -560,7 +711,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Marathi 𑘤𑘺𑘩 (baila, “bull”), from Maharastri Prakrit 𑀩𑀇𑀮𑁆𑀮 (baïlla, “ox, bull”).",
   "first_attested": "Some information unavailable",
@@ -588,6 +739,56 @@
   ]
  },
  {
+  "id": "mr-70d124de99",
+  "headword": "भंकस",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Marathi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "nonsense, crap.",
+  "types": [
+   "Scatological",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: भंकस (Marathi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A4%82%E0%A4%95%E0%A4%B8#Marathi",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "mr-0662f986ab",
   "headword": "भैया",
   "romanization": "Some information unavailable",
@@ -609,7 +810,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Hindi भैया (bhaiyā, “older brother”).",
   "first_attested": "Some information unavailable",
@@ -658,7 +859,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Marathi 𑘨𑘰𑘪𑘜 (rāvaṇa), from Maharastri Prakrit 𑀭𑀸𑀯𑀡 (rāvaṇa), from Sanskrit रावण (rāvaṇa).",
   "first_attested": "Some information unavailable",
@@ -701,13 +902,14 @@
   "period": "Some information unavailable",
   "literal": "penis, cock, dick.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -756,7 +958,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Marathi 𑘪𑘲𑘘𑘰𑘯 (vīṭāḷa), from Prakrit 𑀯𑀺𑀝𑁆𑀞𑀸 (viṭṭhā) and Middle Indo-Aryan -𑀮- (-la-), from Sanskrit विष्ठा (viṣṭhā).",
   "first_attested": "Some information unavailable",
@@ -784,6 +986,56 @@
   ]
  },
  {
+  "id": "mr-bcf0032f27",
+  "headword": "षंढ",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Marathi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "ejaculate.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from Sanskrit षण्ढ (ṣaṇḍha).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: षंढ (Marathi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B7%E0%A4%82%E0%A4%A2#Marathi",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "mr-d17f123432",
   "headword": "हलवणे",
   "romanization": "Some information unavailable",
@@ -799,13 +1051,14 @@
   "period": "Some information unavailable",
   "literal": "to masturbate, jerk off.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "babo-srwk",
+  "headword": "babo",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Sarawak Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "senile (experiencing a decline in mental faculty due to old age); forgetful.",
+  "types": [
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"humorous\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word vulgar and humorous.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Harap nya sik babo sampe lupak apa kau padah nya tadik.",
+  "example_romanization": "",
+  "example_translation": "I hope he's not so forgetful that he forgets what you told him just now.",
+  "sources": [
+   {
+    "title": "Wiktionary: babo (Sarawak Malay)",
+    "url": "https://en.wiktionary.org/wiki/babo#Sarawak_Malay",
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "paloi-srwk",
+  "headword": "paloi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Sarawak Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "stupid, dumb, idiot, fool.",
+  "types": [
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word vulgar.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Iboh paloi gilak bah!",
+  "example_romanization": "",
+  "example_translation": "Don't be so stupid!",
+  "sources": [
+   {
+    "title": "Wiktionary: paloi (Sarawak Malay)",
+    "url": "https://en.wiktionary.org/wiki/paloi#Sarawak_Malay",
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

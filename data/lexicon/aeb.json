@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -70,7 +70,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -119,7 +119,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -147,6 +147,56 @@
   ]
  },
  {
+  "id": "aeb-827d140fe7",
+  "headword": "خرمولوجيا",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Tunisian Arabic",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bullshit, crapology, pseudo-science.",
+  "types": [
+   "Scatological",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang and humorous.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is a blend of خُرم (ḵorm, “mess”) and لُوجيَا (lūjyə, “-logy”), literally “mess(o)-logy”.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: خرمولوجيا (Tunisian Arabic)",
+    "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D9%85%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7#Tunisian_Arabic",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "aeb-ba36e5ea96",
   "headword": "رهج",
   "romanization": "Some information unavailable",
@@ -169,7 +219,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a verb.",
   "etymology": "The word is a back-formation of رَهج (rahj, “gluttony for food”) which probably comes from Arabic رَهْج (rahj).",
   "first_attested": "Some information unavailable",
@@ -219,7 +269,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a verb.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -268,7 +318,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Arabic سَاقَ (sāqa).",
   "first_attested": "Some information unavailable",
@@ -317,7 +367,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly offensive\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Arabic [Term?].",
   "first_attested": "Some information unavailable",
@@ -334,8 +384,8 @@
   "archaic": false,
   "related": [],
   "example": "ضرَبنَا 10 كِيلُومِاتر",
-  "example_romanization": "",
-  "example_translation": "to consume, to take time, to walk a distance.",
+  "example_romanization": "ḍrabnə 10 kilumētr",
+  "example_translation": "We walked 10 kilometers",
   "sources": [
    {
     "title": "Wiktionary: ضرب (Tunisian Arabic)",
@@ -366,7 +416,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic طَحَّان (ṭaḥḥān).",
   "first_attested": "Some information unavailable",
@@ -415,7 +465,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic طَحِين (ṭaḥīn).",
   "first_attested": "Some information unavailable",
@@ -443,6 +493,56 @@
   ]
  },
  {
+  "id": "aeb-0b8cc93fec",
+  "headword": "فرار",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Tunisian Arabic",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "thug, redneck, street criminal wannabe, unpleasant urbanite.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from French frère.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: فرار (Tunisian Arabic)",
+    "url": "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%A7%D8%B1#Tunisian_Arabic",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "aeb-5c4e36246c",
   "headword": "كاراكوز",
   "romanization": "Some information unavailable",
@@ -464,7 +564,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Ottoman Turkish قرهگوز (karagöz, “Karagöz”).",
   "first_attested": "Some information unavailable",
@@ -507,13 +607,14 @@
   "period": "Some information unavailable",
   "literal": "an unwanted person or item.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -541,6 +642,56 @@
   ]
  },
  {
+  "id": "aeb-cae66264e4",
+  "headword": "كبوط",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Tunisian Arabic",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "condom.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "كلا كبوط",
+  "example_romanization": "klē kabbūṭ",
+  "example_translation": "He was served his own defeat.",
+  "sources": [
+   {
+    "title": "Wiktionary: كبوط (Tunisian Arabic)",
+    "url": "https://en.wiktionary.org/wiki/%D9%83%D8%A8%D9%88%D8%B7#Tunisian_Arabic",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "aeb-e0c50d6b73",
   "headword": "لك",
   "romanization": "Some information unavailable",
@@ -556,13 +707,14 @@
   "period": "Some information unavailable",
   "literal": "to take, to get something, to reclaim.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -579,8 +731,8 @@
   "archaic": false,
   "related": [],
   "example": "وَالله لِا تلُكّهَا",
-  "example_romanization": "",
-  "example_translation": "to take, to get something, to reclaim.",
+  "example_romanization": "wallah le tlokkhə",
+  "example_translation": "You're absolutely not getting it",
   "sources": [
    {
     "title": "Wiktionary: لك (Tunisian Arabic)",
@@ -612,7 +764,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from يَلعِن (yalʕen); the third-person masculine singular non-past active of لعَن (lʕan).",
   "first_attested": "Some information unavailable",

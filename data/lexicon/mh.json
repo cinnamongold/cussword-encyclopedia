@@ -15,13 +15,14 @@
   "period": "Some information unavailable",
   "literal": "troublemaker, rascal, delinquent.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"colloquial\" and \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English boy.",
   "first_attested": "Some information unavailable",
@@ -39,7 +40,7 @@
   "related": [],
   "example": "Aolep kumi eņ ilo kilaaj emān boea wōt.",
   "example_romanization": "",
-  "example_translation": "troublemaker, rascal, delinquent.",
+  "example_translation": "Class four has nothing but troublemakers.",
   "sources": [
    {
     "title": "Wiktionary: boea (Marshallese)",
@@ -65,6 +66,7 @@
   "literal": "stupid!, idiot!, dumbass!",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar",
    "Offensive"
   ],
@@ -72,7 +74,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"slang\", \"vulgar\" and \"offensive\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar, offensive and slang.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from Japanese 馬(ば)鹿野(かや)郎(ろう) (baka yarō, “idiot, dumbass”).",
   "first_attested": "Some information unavailable",
@@ -90,7 +92,7 @@
   "related": [],
   "example": "Bōkāro! Kwōjjab meļeļe ke?",
   "example_romanization": "",
-  "example_translation": "stupid!, idiot!, dumbass.",
+  "example_translation": "You fool! Don't you understand?",
   "sources": [
    {
     "title": "Wiktionary: bōkāro (Marshallese)",
@@ -115,13 +117,14 @@
   "period": "Some information unavailable",
   "literal": "ejaculating prematurely during sexual intercourse (of a male); to ejaculate prematurely during sexual intercourse (of a male).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -171,7 +174,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"euphemistic\" for this noun and verb, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and euphemistic.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "The word is borrowed from Japanese 天(てん)麩(ぷ)羅(ら) (tenpura), from Portuguese tempero (“seasoning”) / têmpora (“Ember days”).",
   "first_attested": "Some information unavailable",
@@ -221,7 +224,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Micronesian *wule, from Proto-Oceanic *ule.",
   "first_attested": "Some information unavailable",

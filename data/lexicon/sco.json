@@ -17,13 +17,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Middle English bal, from Old English *beall, from Proto-West Germanic *ballu, from Proto-Germanic *balluz.",
   "first_attested": "Some information unavailable",
@@ -66,6 +66,7 @@
   "period": "Some information unavailable",
   "literal": "ballbag; scrotum.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -73,7 +74,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from baw and bag.",
   "first_attested": "Some information unavailable",
@@ -91,7 +92,7 @@
   "related": [],
   "example": "For quotations using this term, see Citations:bawbag.",
   "example_romanization": "",
-  "example_translation": "ballbag; scrotum.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: bawbag (Scots)",
@@ -122,7 +123,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -167,11 +168,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"archaic\" and \"dialectal\" for this noun, and records one sense, Hawick usage and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and archaic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -220,7 +221,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -263,13 +264,14 @@
   "period": "Some information unavailable",
   "literal": "Totally exhausted, fucked, knackered; Extremely drunk, paralytic; Under the heavy influence of mind-altering drugs.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this adjective, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -287,7 +289,7 @@
   "related": [],
   "example": "Am pure cuntit.",
   "example_romanization": "",
-  "example_translation": "Totally exhausted, fucked, knackered.",
+  "example_translation": "I'm totally exhausted.",
   "sources": [
    {
     "title": "Wiktionary: cuntit (Scots)",
@@ -312,13 +314,14 @@
   "period": "Some information unavailable",
   "literal": "A child with special needs; by extension, a person of low intelligence or having the appearance of a person with special needs; Someone who is deemed to be a failure by their peers; Used in similar manner to the Scots word glaikit.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -361,13 +364,14 @@
   "period": "Some information unavailable",
   "literal": "arse.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -416,7 +420,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -459,13 +463,14 @@
   "period": "c. 1510 (quoted example)",
   "literal": "to fuck.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Middle Scots fuk, from Early Scots *fuken (“to copulate”), from Middle English *fukken, *fuken, probably of North Germanic origin: possibly from Old Norse *fukka, from Proto-Germanic *fukkōną.",
   "first_attested": "Wiktionary's earliest dated quotation here is from around 1510.",
@@ -483,7 +488,7 @@
   "related": [],
   "example": "He clappit fast, he kist and chukkit, / As with the glaikis he wer ouirgane, / Ȝit be his feirris he wald have fukkit; / ‘Ȝe brek my hart, my bony ane!’",
   "example_romanization": "",
-  "example_translation": "to fuck.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: fuck (Scots)",
@@ -508,6 +513,7 @@
   "period": "Some information unavailable",
   "literal": "Cunt (vagina); Idiot.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -515,7 +521,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"derogatory\" and \"slang\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word probably comes from Old Norse fuð, related to German Fotze, Futze, Fut, Fud.",
   "first_attested": "Some information unavailable",
@@ -533,7 +539,7 @@
   "related": [],
   "example": "\"Howey wi ye coupla fuds!\"",
   "example_romanization": "",
-  "example_translation": "Idiot.",
+  "example_translation": "Go away, you couple of idiots!",
   "sources": [
    {
     "title": "Wiktionary: fud (Scots)",
@@ -564,7 +570,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Romani gaʒe, plural of gaʒo (“a non-Roma”).",
   "first_attested": "Some information unavailable",
@@ -607,13 +613,14 @@
   "period": "Some information unavailable",
   "literal": "A blowjob; fellatio.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense, an example of use and Scotland usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -631,7 +638,7 @@
   "related": [],
   "example": "For quotations using this term, see Citations:gammy.",
   "example_romanization": "",
-  "example_translation": "A blowjob; fellatio.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: gammy (Scots)",
@@ -658,11 +665,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"rare\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and rare.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -711,7 +718,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
@@ -729,7 +736,7 @@
   "related": [],
   "example": "Whattan ane glaikit fool am I / To slay myself with melancholy.",
   "example_romanization": "",
-  "example_translation": "silly, foolish.",
+  "example_translation": "Alexander Scott, ‘To Love Unluvit’",
   "sources": [
    {
     "title": "Wiktionary: glaikit (Scots)",
@@ -760,7 +767,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"rare\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word probably comes from Cumbric *gos and the personal suffix *-ɔg, but note the Scottish National Dictionary's (1956) doubts.",
   "first_attested": "Some information unavailable",
@@ -809,7 +816,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -858,7 +865,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -901,13 +908,14 @@
   "period": "Some information unavailable",
   "literal": "shit, excrement; filth, dirt; Rubbish, crap, not very good.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and adjective, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -957,7 +965,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1000,13 +1008,14 @@
   "period": "Some information unavailable",
   "literal": "ned.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1055,7 +1064,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from numbskull.",
   "first_attested": "Some information unavailable",
@@ -1104,7 +1113,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1153,7 +1162,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1202,7 +1211,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and adjective, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from late Middle English pyshe, variant of pisse.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2017.",
@@ -1221,7 +1230,7 @@
   "related": [],
   "example": "Bein a lesbo is pish. A tell a girl shes bangin nd ye get \"comin from u👸🏼\" lit nah am no sayin tht tae be yer pal am sayin it tae shag ye x",
   "example_romanization": "",
-  "example_translation": "Not very good, in fact quite bad.",
+  "example_translation": "Being a lesbian sucks. I tell a girl she's banging and you get \"coming from you👸🏼\" like nah I'm not saying that to be your pal I'm saying it to shag you x",
   "sources": [
    {
     "title": "Wiktionary: pish (Scots)",
@@ -1252,7 +1261,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1280,6 +1289,56 @@
   ]
  },
  {
+  "id": "rump-sco",
+  "headword": "rump",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Scots",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Sexual intercourse.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial and humorous.",
+  "grammar": "Works as a verb.",
+  "etymology": "The word comes from Old Norse rumpr (“rump”), from Middle Low German rump (“the bulk or trunk of a body, trunk of a tree”), from Proto-Germanic *rumpō (“trunk of a tree, log”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: rump (Scots)",
+    "url": "https://en.wiktionary.org/wiki/rump#Scots",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "sasennach-sco",
   "headword": "sasennach",
   "romanization": "",
@@ -1301,7 +1360,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1350,7 +1409,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1399,7 +1458,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Scottish Gaelic Sasannach (“Saxon”).",
   "first_attested": "Some information unavailable",
@@ -1448,7 +1507,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1497,7 +1556,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1536,8 +1595,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "18th century (1700–1800)",
-  "period": "1784 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "A wastrel, a sanctimonious hypocrite; a reprobate.",
   "types": [
    "Derogatory"
@@ -1546,10 +1605,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Middle Scots sanct, sant, from Northern Middle English sant, partly from Old English sanct (“saint”) and partly from and confluence with Anglo-Norman seint, from Old French saint, seinte; both.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1784.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -1564,7 +1623,7 @@
   "related": [],
   "example": "A saunt o Sannie Lyons, for they were deevils wi gweedness, said of one who never pleaded guilty to a fault.",
   "example_romanization": "",
-  "example_translation": "A wastrel, a sanctimonious hypocrite; a reprobate.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: saunt (Scots)",
@@ -1591,13 +1650,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Middle English stan, stane, the Northern ME form of stone, from Old English stān (“stone”), from Proto-Germanic *stainaz.",
   "first_attested": "Some information unavailable",
@@ -1641,13 +1700,13 @@
   "literal": "a pedophile; one who has sexual relations with somebody who is underage.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1692,13 +1751,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1747,7 +1806,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1970.",
@@ -1765,7 +1824,7 @@
   "related": [],
   "example": "Ye’ve had it, ye big Heilan’ stirk! Ye neep! Ye teuchter, ye!",
   "example_romanization": "",
-  "example_translation": "a Highlander, especially if Gaelic-speaking; a rural Scot in general.",
+  "example_translation": "You've had it, you big Highlander bullock! You turnip! You teuchter, you!",
   "sources": [
    {
     "title": "Wiktionary: teuchter (Scots)",
@@ -1796,7 +1855,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1835,8 +1894,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Contemporary (2000–present)",
-  "period": "2014 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "A stupid or foolish person, idiot.",
   "types": [
    "Derogatory"
@@ -1845,10 +1904,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 2014.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -1863,7 +1922,7 @@
   "related": [],
   "example": "The campaign to save the beloved Halloween tumshie starts here.",
   "example_romanization": "",
-  "example_translation": "A neep lantern or tumshie lantern.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: tumshie (Scots)",
@@ -1894,7 +1953,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"obsolete\" for this noun, and records one sense, an example of use and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and obsolete.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1912,7 +1971,7 @@
   "related": [],
   "example": "I haue ane wallidrag, ane worme, ane auld wobat carle,",
   "example_romanization": "",
-  "example_translation": "A useless person.",
+  "example_translation": "I have a wastrel, a worm, an old caterpillar husband,",
   "sources": [
    {
     "title": "Wiktionary: wallidrag (Scots)",
@@ -1943,7 +2002,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 6 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1961,7 +2020,7 @@
   "related": [],
   "example": "He wis hissel a warlock or a wicht, whit thay kent by thit he teuk 'e witch's pairt.",
   "example_romanization": "",
-  "example_translation": "warlock; a man who is thought to be in league with the powers of darkness and to have supernatural knowledge and means of bewitching and harming others.",
+  "example_translation": "He was himself a warlock, or wizard, which they knew by his taking the witch's part.",
   "sources": [
    {
     "title": "Wiktionary: warlock (Scots)",

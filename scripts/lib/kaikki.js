@@ -19,14 +19,14 @@ const SEVERITY_TAGS = ['vulgar', 'offensive', 'derogatory', 'slur', 'taboo'];
 
 const POS_TO_OURS = {
   noun: 'Noun', verb: 'Verb', adj: 'Adjective', adjective: 'Adjective',
-  adv: 'Adverb', adverb: 'Adverb', interj: 'Interjection', interjection: 'Interjection',
+  adv: 'Adverb', adverb: 'Adverb', interj: 'Interjection', interjection: 'Interjection', intj: 'Interjection',
   pron: 'Pronoun', pronoun: 'Pronoun', det: 'Determiner', determiner: 'Determiner',
   particle: 'Particle', phrase: 'Phrase', prep: 'Preposition', preposition: 'Preposition',
   postp: 'Postposition', postposition: 'Postposition', conj: 'Conjunction', conjunction: 'Conjunction',
   num: 'Numeral', numeral: 'Numeral', article: 'Article', suffix: 'Suffix', prefix: 'Prefix',
   infix: 'Infix', interfix: 'Interfix', circumfix: 'Circumfix', contraction: 'Contraction',
-  proverb: 'Proverb', 'proper noun': 'Proper noun', 'proper-noun': 'Proper noun',
-  'prepositional phrase': 'Prepositional phrase', 'prep phrase': 'Prepositional phrase',
+  proverb: 'Proverb', 'proper noun': 'Proper noun', 'proper-noun': 'Proper noun', name: 'Proper noun',
+  'prepositional phrase': 'Prepositional phrase', 'prep phrase': 'Prepositional phrase', prep_phrase: 'Prepositional phrase',
   letter: 'Letter', symbol: 'Symbol', character: 'Character'
 };
 
@@ -218,7 +218,8 @@ const REGION_GROUPS = {
     'gyeongsang', 'mongolia', 'mongolian', 'tibet', 'tibetan', 'cantonese', 'hokkien', 'mandarin',
     'wu', 'min', 'hakka', 'gan', 'xiang', 'jin', 'teochew', 'sichuanese', 'beijing', 'shanghai',
     'taiwanese mandarin', 'taiwanese hokkien', 'zhangzhou hokkien', 'quanzhou', 'xiamen', 'hainanese',
-    'northeastern mandarin', 'northern mandarin', 'southern min', 'kansai', 'kagoshima', 'okinawan'
+    'northeastern mandarin', 'northern mandarin', 'southern min', 'kansai', 'kagoshima', 'okinawan',
+    'gangwon', 'jeolla', 'gyeonggi', 'chungcheong', 'chungcheongnam', 'chungcheongbuk'
   ],
   'Southeast Asia': [
     'southeast asia', 'vietnam', 'vietnamese', 'thailand', 'thai', 'laos', 'lao', 'cambodia', 'khmer',
@@ -587,11 +588,16 @@ function parseRefYear(ref) {
   return { year: y, approx: Boolean(m[1]) };
 }
 
-function extractDateInfo(lines, selectedSenses) {
-  // 1. Explicit first-attestation statements in etymology text.
+function extractDateInfo(lines, relevantSenses) {
+  // 1. Explicit first-attestation statements in etymology text. Only lines that
+  // carry a relevant sense count; an explicit date for another part of speech
+  // or another word on the page must not date this entry.
   const explicitRe = /\b(first\s+(?:attested|recorded|documented|known|used)|first\s+known\s+use|earliest\s+(?:attested|record|use|known)|attested\s+(?:in|since|from)|recorded\s+(?:in|since|from)|in\s+use\s+since|coined\s+(?:in|by)|attested\s+since|since\s+(?:the\s+)?(?:\d|early|mid|late))\b/i;
+  const dateLines = relevantSenses && relevantSenses.length
+    ? [...new Set(relevantSenses.map(s => s.line).filter(Boolean))]
+    : lines;
   let bestExplicit = null;
-  for (const line of lines) {
+  for (const line of dateLines) {
     const raw = String(line.etymology_text || '');
     if (!raw) continue;
     const sentences = raw.replace(/\s+/g, ' ').split(/(?<=[.!?])\s+/);
@@ -619,9 +625,9 @@ function extractDateInfo(lines, selectedSenses) {
       kind: 'attested'
     };
   }
-  // 2. Fallback: earliest dated quotation given in the entry's examples.
+  // 2. Fallback: earliest dated quotation given in the relevant senses only.
   let earliest = null;
-  for (const sense of selectedSenses) {
+  for (const sense of relevantSenses || []) {
     for (const ex of sense.examples || []) {
       const parsed = parseRefYear(ex.ref);
       if (!parsed) continue;
@@ -662,8 +668,11 @@ function pickExample(selectedSenses, relevantSenses, entry) {
     if (seen.has(key)) return;
     seen.add(key);
     if (/^\(?(?:quotations?|examples?)\)?$/i.test(text)) return;
+    if (/^\([^)]{1,60}\)$/.test(text)) return;
     if (/https?:\/\//i.test(text)) return;
     if (/\{\{|\}\}/.test(text)) return;
+    const translation = cleanExampleText(ex.translation || ex.english || '');
+    const roman = cleanExampleText(ex.roman || '');
     let score = 0;
     if (isRelevant) score += 4;
     if (ex.type === 'example') score += 2;
@@ -677,10 +686,11 @@ function pickExample(selectedSenses, relevantSenses, entry) {
     if (/^[A-Z0-9"'“‘(\[]/.test(text)) score += 1;
     if (/(?:^|[.!?]\s+)(?:It is |This is )/.test(text)) return;
     const glosses = (sense.glosses || []).map(cleanGloss).filter(Boolean);
-    cands.push({ text, type: ex.type || '', ref: ex.ref || '', gloss: glosses[0] || '', score, len: text.length });
+    cands.push({ text, type: ex.type || '', ref: ex.ref || '', gloss: glosses[0] || '', translation, roman, score, len: text.length });
   };
   for (const s of relevantSenses) for (const ex of s.examples || []) add(s, ex, true);
   for (const s of selectedSenses) for (const ex of s.examples || []) add(s, ex, false);
+  // Parents-only notes such as "(not vulgar)" are not usage examples.
   if (!cands.length) return null;
   cands.sort((a, b) => b.score - a.score || a.len - b.len);
   const best = cands[0];
@@ -708,6 +718,19 @@ function slurTargetFromGloss(gloss) {
   if (!g || g.length < 2) return '';
   if (TARGET_BAD_RE.test(g)) return '';
   let m;
+  // A bare synonym list such as "Chink, Chinese" or "Japan, ญี่ปุ่น". Use the
+  // last Latin-script item, which is the neutral target rather than the slur
+  // word itself, and never add a plural "s" to a place name.
+  const firstClause = g.split(/[;.](?:\s|$)/)[0].trim();
+  if (/^[^,]{1,50},\s*[^,]{1,50}$/u.test(firstClause)) {
+    const parts = firstClause.split(',').map(x => x.trim()).filter(Boolean);
+    const latin = parts.filter(p => /^[A-Za-z][A-Za-z' -]*$/.test(p));
+    if (latin.length) return latin[latin.length - 1];
+  }
+  // A plural group phrase such as "Turkish people; used as an insult".
+  if ((m = g.match(/^((?:a |an )?[A-Z][\p{L}-]*(?:\s+[a-z][\p{L}-]*){0,4}?\s+(?:people|persons?|men|women|man|woman|folks?|nationals?))\b/u))) {
+    if (!TARGET_BAD_RE.test(m[1]) && !TARGET_THING_RE.test(m[1])) return m[1].trim();
+  }
   // A parenthetical target after a list of synonyms or a definition, for
   // example "a mudslime, a muzzie, a Mahometist (a Muslim)" or
   // "a hooknose (Jew)".
@@ -718,7 +741,7 @@ function slurTargetFromGloss(gloss) {
     if (/\b(?:used|dated|obsolete|slang|vulgar|chiefly|especially|literally|figuratively)\b/i.test(p)) continue;
     return p;
   }
-  if ((m = g.match(/^(?:derogatory\s+|offensive\s+)?(?:term|slur|insult|name|word)\s+(?:of abuse\s+)?(?:for|against|aimed at|referring to|used for)\s+(a|an|any|the)?\s*(.+?)(?:[,.;]|$)/i))) {
+  if ((m = g.match(/^(?:derogatory\s+|offensive\s+)?(?:pejorative|term|slur|insult|name|word)(?:\s+of\s+abuse)?\s+(?:for|of|against|aimed at|referring to|used for)\s+(a|an|any|the)?\s*(.+?)(?:[,.;]|$)/i))) {
     const art = m[1] ? m[1].toLowerCase() + ' ' : '';
     const t = trimTarget(m[2]);
     if (t && t.length <= 90 && !TARGET_BAD_RE.test(t) && !TARGET_THING_RE.test(art + t)) return art + t;
@@ -761,8 +784,7 @@ function extractSlurTarget(relevantSenses, categories) {
     const t = slurTargetFromGloss(g);
     if (t) {
       const first = glosses[0] || g;
-      let target = t.replace(/^(a|an|the|any)\s+/i, m => m.toLowerCase());
-      if (/^[A-Z][a-z]+$/.test(target) && !/(?:s|ese|ish|ch|i)$/.test(target)) target += 's';
+      const target = t.replace(/^(a|an|the|any)\s+/i, m => m.toLowerCase());
       return { target, gloss: first };
     }
   }
@@ -779,6 +801,41 @@ function extractSlurTarget(relevantSenses, categories) {
 // ---------------------------------------------------------------------------
 // Main signal extraction for one entry
 // ---------------------------------------------------------------------------
+
+const MATCH_STOP = new Set(['a', 'an', 'the', 'to', 'of', 'or', 'and', 'in', 'on', 'with', 'for', 'as', 'is', 'be', 'by', 'at', 'from', 'that', 'this', 'it', 'one', 'used', 'use']);
+
+function matchTokens(text) {
+  return collapse(String(text == null ? '' : text)).normalize('NFC').toLowerCase()
+    .replace(/[.,;:!?'"“”‘’()[\]{}]/g, ' ').split(/\s+/)
+    .filter(t => t && !MATCH_STOP.has(t));
+}
+
+function matchSensesByLiteral(senses, literal) {
+  const lit = new Set(matchTokens(literal));
+  if (!lit.size) return [];
+  const scored = senses.map(s => {
+    const g = new Set(matchTokens((s.glosses || []).join(' ; ')));
+    if (!g.size) return { sense: s, score: 0 };
+    const overlap = [...lit].filter(t => g.has(t)).length;
+    return { sense: s, score: overlap / Math.max(lit.size, 1) };
+  }).filter(x => x.score >= 0.4).sort((a, b) => b.score - a.score);
+  if (!scored.length) return [];
+  const best = scored[0].score;
+  return scored.filter(x => x.score >= best - 0.05).map(x => x.sense);
+}
+
+// Gloss-derived extras have no warning tag on the cited sense. The meaning
+// wording sets the rating base, while the page still shows only real source
+// labels in its tags.
+function inferSeverityFromDefinition(entry) {
+  const types = new Set(entry.types || []);
+  const literal = String(entry.literal || '');
+  if (/\b(?:fuck\w*|shit\w*|cock|cunt|dick|pussy|ass(?:hole)?|bastard|bitch|whore|slut|dickhead|motherfuck\w*|penis|vagina|masturbat\w*|prostitut\w*|buttsex|buttfuck)\b/i.test(literal)) return ['vulgar'];
+  if (types.has('Sexual') || types.has('Anatomical') || types.has('Scatological')) return ['vulgar'];
+  if (types.has('Insult')) return ['derogatory'];
+  if (types.has('Oath') || types.has('Blasphemy')) return ['offensive'];
+  return ['derogatory'];
+}
 
 function extractSignals(entry, lines) {
   const entryPos = new Set(entry.pos || []);
@@ -804,17 +861,31 @@ function extractSignals(entry, lines) {
   if (!selectedSenses.length) return null;
   let relevantSenses = selectedSenses.filter(s => s.tags.some(t => SEVERITY_TAGS.includes(t)));
   if (!relevantSenses.length) {
-    // Fall back to the entry's own severity tags if the page uses different labels.
-    const entrySeverity = (entry.types || []).map(t => t.toLowerCase()).filter(t => SEVERITY_TAGS.includes(t));
-    if (entrySeverity.length) {
-      relevantSenses = selectedSenses.filter(s => s.glosses.length).slice(0, 1);
-      for (const s of relevantSenses) s.inferredSeverity = entrySeverity;
+    // The tag page may attach the sense to a part of speech that differs from
+    // the JSONL line. Check the whole page before falling back to the gloss.
+    const allSenses = wrapSenses(lines);
+    const allRelevant = allSenses.filter(s => s.tags.some(t => SEVERITY_TAGS.includes(t)));
+    if (allRelevant.length) {
+      selectedLines = lines.slice();
+      selectedSenses = allSenses;
+      relevantSenses = allRelevant;
     }
   }
-  if (!relevantSenses.length) relevantSenses = selectedSenses.slice(0, 1);
+  if (!relevantSenses.length) {
+    // Gloss-derived entries have only a register label on the cited sense, so
+    // match the source sense to the definition shown on the page.
+    const matched = matchSensesByLiteral(selectedSenses, entry.literal);
+    relevantSenses = matched.length ? matched : selectedSenses.slice(0, 1);
+  }
+  const hasSourceSeverity = relevantSenses.some(s => s.tags.some(t => SEVERITY_TAGS.includes(t)));
+  if (!hasSourceSeverity && !entry.slur) {
+    const inferred = inferSeverityFromDefinition(entry);
+    if (inferred.length) for (const s of relevantSenses) s.inferredSeverity = inferred;
+  }
 
+  const relevantLines = [...new Set(relevantSenses.map(s => s.line).filter(Boolean))];
   const tlbPhrases = [];
-  for (const line of selectedLines) {
+  for (const line of (relevantLines.length ? relevantLines : selectedLines)) {
     for (const ht of line.head_templates || []) {
       if (ht.name !== 'tlb' || !ht.expansion) continue;
       const inner = String(ht.expansion).replace(/^\(|\)$/g, '');
@@ -833,7 +904,7 @@ function extractSignals(entry, lines) {
   const relevantTags = new Set();
   for (const s of relevantSenses) for (const t of s.tags) relevantTags.add(t);
 
-  const regions = extractRegions([...allTags, ...relevantTags], tlbPhrases, entry.language);
+  const regions = extractRegions([...relevantTags], tlbPhrases, entry.language);
   const example = pickExample(selectedSenses, relevantSenses, entry);
   const categories = new Set();
   for (const line of selectedLines) for (const c of line.categories || []) categories.add(c);
@@ -852,12 +923,12 @@ function extractSignals(entry, lines) {
     const r = rewriteEtymology(x.text);
     if (r) { etymology = r; break; }
   }
-  const date = extractDateInfo(selectedLines, selectedSenses);
+  const date = extractDateInfo(selectedLines, relevantSenses);
 
   const phrasePOS = entry.pos || [];
   const isPhrase = phrasePOS.some(p => ['Phrase', 'Proverb', 'Prepositional phrase'].includes(p)) || /\s/.test(entry.headword || '');
   const isCompound = /\b(?:compound of|blend of|verb-object compound|phonosemantic compound)\b/i.test(etys.map(x => x.text).join(' ')) || (entry.origins || []).includes('Compound');
-  const archaic = [...relevantTags].some(t => ['archaic', 'obsolete'].includes(t)) || [...allTags].some(t => ['archaic', 'obsolete'].includes(t)) && relevantSenses.some(s => s.tags.some(t => ['archaic', 'obsolete'].includes(t)));
+  const archaic = [...relevantTags].some(t => ['archaic', 'obsolete'].includes(t));
 
   return {
     selectedLines, selectedSenses, relevantSenses, tlbPhrases,

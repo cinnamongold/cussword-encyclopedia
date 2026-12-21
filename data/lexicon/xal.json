@@ -1,0 +1,100 @@
+[
+ {
+  "id": "xal-8dcb21b16c",
+  "headword": "охх",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Kalmyk",
+  "family": "Mongolic",
+  "branch": "Oirat",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to fuck, to have sex.",
+  "types": [
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word vulgar.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: охх (Kalmyk)",
+    "url": "https://en.wiktionary.org/wiki/%D0%BE%D1%85%D1%85#Kalmyk",
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "xal-30013d368a",
+  "headword": "цецг",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Kalmyk",
+  "family": "Mongolic",
+  "branch": "Oirat",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "flower.",
+  "types": [
+   "Taboo"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"taboo\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word taboo.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Proto-Mongolic *ceceg, compare Mongolian цэцэг (ceceg), Buryat сэсэг (seseg).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: цецг (Kalmyk)",
+    "url": "https://en.wiktionary.org/wiki/%D1%86%D0%B5%D1%86%D0%B3#Kalmyk",
+    "note": "Wiktionary entry. Tagged \"taboo\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

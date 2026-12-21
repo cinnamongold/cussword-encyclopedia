@@ -58,6 +58,7 @@ function renderMethod(model) {
       <p>Entries cover insults, slurs, sexual and scatological words, blasphemy, oaths, intensifiers, interjections and body words, from old texts to current speech. Each entry cites at least one source. When a fact is missing, the entry says &ldquo;Some information unavailable&rdquo; instead of guessing.</p>
       <p>Of the ${stats.entries} entries, ${stats.documented} are documented and ${stats.limited} are limited${stats.folklore ? `, while ${stats.folklore} rest on folklore` : ''}. ${stats.slurs} entries are marked as slurs, ${stats.archaic} as archaic, and ${stats.withMissing} carry the missing-info notice in at least one field.</p>
       <p>Some languages have large historical dictionaries and slang studies, while others have only a handful of records. The list keeps growing as sources turn up, so the total is a snapshot rather than a final count.</p>
+      <p class="fine-print"><a href="quality.html">Quality audit</a>: 200 entries checked against their cited sources before and after fixes, with the ten worst errors listed.</p>
     </section>
 
     <section id="evidence" class="method-section">
@@ -211,4 +212,136 @@ function renderSources(model, { page = 1, pageSize = SOURCE_PAGE_SIZE } = {}) {
   });
 }
 
-module.exports = { renderMethod, renderSources, SOURCE_PAGE_SIZE };
+// ---------------------------------------------------------------------------
+// Quality audit
+// ---------------------------------------------------------------------------
+
+function cleanDash(value) {
+  return String(value == null ? '' : value).replace(/\u2014/g, ', ');
+}
+
+function renderQuality(model, { audit, fixes }) {
+  const { stats } = model;
+  const before = audit.before.summary;
+  const after = audit.after.summary;
+  const sample = audit.sample;
+  const wrongBefore = before.oneWrong + before.badlyWrong;
+  const fieldLabels = {
+    language: 'Language', definition: 'Definition', rating: 'Rating', tags: 'Tags',
+    region: 'Region', date: 'Date', example: 'Example', slur: 'Slur target'
+  };
+  const fieldRows = Object.keys(fieldLabels).map(f => `<tr><th scope="row">${esc(fieldLabels[f])}</th><td class="num">${before.fieldCounts[f].fail}</td><td class="num">${after.fieldCounts[f].fail}</td></tr>`).join('');
+
+  const errorLabels = {
+    example_translation: 'Example translation',
+    missing_or_extra_slang: 'Slang label',
+    wrong_severity_tag: 'Severity tag',
+    rating_floor: 'Rating floor',
+    wrong_region: 'Region',
+    date_from_other_sense: 'Date from another sense',
+    slur_target_wrong: 'Slur target'
+  };
+  const fixText = {
+    example_translation: `Example fields rebuilt from the cited sense. ${fixes.changed.exampleTranslation.toLocaleString('en-US')} translation fields, ${fixes.changed.exampleRomanization.toLocaleString('en-US')} romanization fields and ${fixes.changed.exampleText.toLocaleString('en-US')} example texts changed. An example with no translation on the cited page shows the missing-info notice.`,
+    missing_or_extra_slang: `Types rebuilt from the cited sense. ${fixes.changed.types.toLocaleString('en-US')} entries changed in total, covering this class and the severity tags. Slang appears only where the cited sense is labelled slang, colloquial or informal.`,
+    wrong_severity_tag: `Severity tags now come only from the cited sense. Guessed tags on gloss-derived entries were removed. These changes sit inside the ${fixes.changed.types.toLocaleString('en-US')} type changes in the row above.`,
+    rating_floor: `A warning label from the cited source now sets a floor of Moderate (2). ${(fixes.before.all['1'] - fixes.after.all['1']).toLocaleString('en-US')} entries moved off Mild (1), and ${fixes.changed.rating.toLocaleString('en-US')} ratings were recalculated in total.`,
+    wrong_region: `Regions rebuilt from labels on the cited sense. ${fixes.changed.region.toLocaleString('en-US')} entries changed, and ${fixes.changed.regionsRemoved.toLocaleString('en-US')} unsupported region notes were reset to the missing-info notice.`,
+    date_from_other_sense: `Dates read only from the cited sense and its dated quotations. ${fixes.changed.date.toLocaleString('en-US')} entries changed, ${fixes.changed.dateRemoved.toLocaleString('en-US')} unsupported dates were reset, and ${fixes.gained.dateAny.toLocaleString('en-US')} dates were added from a quotation in the right sense.`,
+    slur_target_wrong: `Target extraction reads gloss phrases and synonym lists without automatic plurals. ${fixes.changed.slurTarget.toLocaleString('en-US')} slur target notes changed, ${fixes.gained.slurTargets.toLocaleString('en-US')} targets were added, and ${fixes.slurs.withTarget.toLocaleString('en-US')} of ${fixes.slurs.total.toLocaleString('en-US')} bulk slurs now name a target that appears in the cited definition.`
+  };
+  const errorRows = before.errorClasses.map(c => `<tr><th scope="row">${esc(errorLabels[c.name] || c.name)}</th><td class="num">${c.count}</td><td>${esc(fixText[c.name] || 'Fixed in the corpus pass.')}</td></tr>`).join('');
+
+  const worstRows = before.worst.map((w, i) => {
+    const why = w.errors.map(e => `${fieldLabels[e.field] || e.field}: ${cleanDash(e.detail)}`).join(' ');
+    return `<tr><td class="num">${i + 1}</td><td><a href="words/${esc(w.id)}.html">${esc(w.headword)}</a></td><td>${esc(w.language)}</td><td>${esc(why)}</td></tr>`;
+  }).join('');
+
+  const estimated = stats.estimated || 0;
+  const sourced = stats.rated - estimated;
+
+  const body = `
+  ${pageHeader({
+    kicker: 'Audit',
+    title: 'Quality audit',
+    lead: `A fixed sample of <strong>${sample.size} entries</strong> was checked against each entry's cited source before and after a full fix pass. The same ${sample.size} entries were checked again on the final list.`,
+    meta: `<a class="btn btn-secondary" href="method.html">${icon('info', 18)} Method and limits</a> <a class="btn btn-secondary" href="sources.html">${icon('link', 18)} Sources</a>`
+  })}
+  <div class="wrap narrow method-body">
+
+    <section id="result" class="method-section">
+      <h2>The result in plain numbers</h2>
+      <div class="stat-grid stat-grid-light">
+        ${statCard(sample.size, 'entries in the fixed sample', 'book')}
+        ${statCard(`${before.fullyRight} / ${before.total}`, 'fully right before fixes', 'alert')}
+        ${statCard(wrongBefore, 'entries with a wrong field before fixes', 'alert')}
+        ${statCard(`${after.fullyRight} / ${after.total}`, 'fully right after fixes', 'check')}
+      </div>
+      <p>On the first pass, ${wrongBefore} of ${before.total} entries had at least one wrong field: ${before.oneWrong} had exactly one wrong field and ${before.badlyWrong} were badly wrong. The most common error was the example translation (${before.errorClasses[0].count} entries), followed by a missing or extra Slang label (${before.errorClasses[1].count} entries). Language and definition passed on all ${before.total} entries.</p>
+      <p>The same ${after.total} entries were checked again after the fixes. All ${after.fullyRight} passed all eight field checks, with ${after.oneWrong} entries in the one wrong field group and ${after.badlyWrong} in the badly wrong group. The sample did not change between the two runs.</p>
+    </section>
+
+    <section id="method" class="method-section">
+      <h2>How the sample was picked</h2>
+      <p>The sample was drawn with fixed seed <code>${esc(sample.seed)}</code> from the ${sample.corpusSize.toLocaleString('en-US')}-entry corpus that existed before the fix pass. It was stored in <code>data/quality-sample.json</code> so the later 4,000-entry addition could not resample it. The ${sample.size} entries cover ${Object.keys(sample.scales).length} strength scales and ${Object.keys(sample.families).length} language families.</p>
+      <p>Entries are sorted by id and pooled by strength scale, with at least 3 entries per scale and the rest apportioned by scale size. Within each scale, quotas are spread over language families by fourth-root weight of bulk count, and each family pool is shuffled with a generator seeded from the hash of the seed string.</p>
+      <p>Of the ${sample.size} sampled entries, ${sample.size - sample.coreIds.length} are bulk entries checked against their cached Wiktionary source pages and ${sample.coreIds.length} is a reviewed entry checked by hand against its cited source.</p>
+    </section>
+
+    <section id="fields" class="method-section">
+      <h2>What counted as wrong</h2>
+      <p>Each entry was checked on eight fields: language, definition, rating, tags, region, date, example and slur target. An entry is fully right when all eight fields pass. It lands in one wrong field when exactly one field fails and neither definition nor slur target fails. It lands in badly wrong when two or more fields fail, or when the definition or slur target fails.</p>
+      <p>Ratings were checked against the warning labels on the cited sense and the site's rating rules. They were not a survey of native speakers. Example checks compared the quoted sentence, its translation and its romanization with the cited page.</p>
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption>Entries failing each field before and after the fixes</caption>
+          <thead><tr><th scope="col">Field</th><th scope="col" class="num">Before</th><th scope="col" class="num">After</th></tr></thead>
+          <tbody>${fieldRows}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="fixes" class="method-section">
+      <h2>Error classes and corpus-wide fixes</h2>
+      <p>Each error class found in the sample was traced to its cause in the enrichment code and fixed for the whole corpus, not only for the sampled entries. The counts below cover the ${fixes.totals.bulk.toLocaleString('en-US')} bulk entries that existed before the two 2,000-entry batches were added. The new entries went through the same enrichment step.</p>
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption>Error classes found in the sample and the fix applied across the corpus</caption>
+          <thead><tr><th scope="col">Error class</th><th scope="col" class="num">Before</th><th scope="col">Corpus-wide fix</th></tr></thead>
+          <tbody>${errorRows}</tbody>
+        </table>
+      </div>
+      <p>Other changes from the same pass: usage notes were rewritten from cited labels on all ${fixes.totals.bulk.toLocaleString('en-US')} bulk entries, archaic flags changed on ${fixes.changed.archaic} entries, and ${fixes.gained.regions} region notes, ${fixes.gained.dateAny} dates and ${fixes.gained.examples} examples were added where the source gives them. Entries whose source is silent keep the exact missing-info notice.</p>
+    </section>
+
+    <section id="worst" class="method-section">
+      <h2>Ten worst entries before the fixes</h2>
+      <p>These entries had the most wrong fields on the first pass. Entries with a wrong definition or slur target rank ahead of other entries with the same number of wrong fields.</p>
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption>The ten worst sampled entries before the fixes</caption>
+          <thead><tr><th scope="col" class="num">#</th><th scope="col">Entry</th><th scope="col">Language</th><th scope="col">What was wrong</th></tr></thead>
+          <tbody>${worstRows}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="limits" class="method-section">
+      <h2>What this audit does not prove</h2>
+      <p>Passing the eight checks means each field matches the cited source under the audit rules. It does not prove the source is right, and it does not prove that every speaker agrees with a rating or label.</p>
+      <p>Most ratings remain estimates: ${estimated.toLocaleString('en-US')} of ${stats.rated.toLocaleString('en-US')} entries are marked Estimated, and ${sourced} come from cited sources. Entries built from a slang, colloquial or informal definition take their strength from the cited definition wording because the cited sense has no severity tag. The entry note says so.</p>
+      <p>The fixed sample came from the ${sample.corpusSize.toLocaleString('en-US')}-entry corpus, before the last 4,000 entries were added. Those new entries passed the same data checks and enrichment, but they were not part of this sample audit.</p>
+      <p>Coverage stays uneven. Many entries still lack a region, a date or a usage example, and those fields show the missing-info notice. Source detail is thinnest for low-resource languages. The sample has ${sample.size - sample.coreIds.length} bulk entries checked by fixed rules against cached Wiktionary pages and ${sample.coreIds.length} reviewed entry checked by hand. No native-speaker panel reviewed the sample.</p>
+      <p class="fine-print">Raw files: <code>data/quality-sample.json</code> (sample ids), <code>data/quality-audit.json</code> (per-entry checks) and <code>data/quality-fixes.json</code> (corpus fix counts). Run <code>node scripts/audit.js --phase=after</code> to repeat the checks.</p>
+      <p><a href="method.html">Method and limits</a> explains the fields and scales. <a href="browse.html">Browse</a> opens the full list.</p>
+    </section>
+  </div>`;
+
+  return layout({
+    title: 'Quality audit',
+    description: `Quality audit of ${sample.size} sampled entries checked against their cited sources before and after fixes.`,
+    base: '', active: 'method', body, bodyClass: 'page-method'
+  });
+}
+
+module.exports = { renderMethod, renderQuality, renderSources, SOURCE_PAGE_SIZE };

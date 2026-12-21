@@ -309,6 +309,12 @@ function computeRating(entry, signals) {
   else if (score < thresholds[3]) rating = 4;
   else rating = 5;
 
+  // A word with a warning label from the cited source cannot sit at Mild (1).
+  // Register modifiers and a high sense count may lower the score, but they
+  // must not hide the warning label that put the word in the list.
+  const hasWarningLabel = entrySlur || rel.some(s => severityTagsForSense(s).length > 0);
+  if (hasWarningLabel && rating < 2) rating = 2;
+
   return {
     system, rating, score, strongest, general, diff, strongSenseNote,
     labels: labelsForSignals(entry, signals || { relevantSenses: rel, tlbPhrases: [] }),

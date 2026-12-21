@@ -22,7 +22,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive and derogatory.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from ჰიმ (him, “he, she, it”).",
   "first_attested": "Some information unavailable",
@@ -39,8 +39,8 @@
   "archaic": false,
   "related": [],
   "example": "აჰიმ ხორძა გიშკურან სტერი ვარ ონ.",
-  "example_romanization": "",
-  "example_translation": "that.",
+  "example_romanization": "ahim xorża gişǩuran st͏̌eri var on.",
+  "example_translation": "That woman, she's not like you know.",
   "sources": [
    {
     "title": "Wiktionary: აჰიმ (Laz)",
@@ -71,7 +71,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -88,8 +88,8 @@
   "archaic": false,
   "related": [],
   "example": "ბანგა კოჩი კოჩეფექ მთელი ბანგა წოფხუმან.",
-  "example_romanization": "",
-  "example_translation": "stupid, foolish, silly, dumb, fool, idiot.",
+  "example_romanization": "banga ǩoçi ǩoçepek mteli banga ǯopxuman.",
+  "example_translation": "Stupid people are made stupid by people.",
   "sources": [
    {
     "title": "Wiktionary: ბანგა (Laz)",
@@ -120,7 +120,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from Turkish budala, derived from Arabic اَبْدَال pl (abdāl).",
   "first_attested": "Some information unavailable",
@@ -137,8 +137,8 @@
   "archaic": false,
   "related": [],
   "example": "ბუდალა კოჩეფე კალა მუთუ დულჲა ვარიხენენ.",
-  "example_romanization": "",
-  "example_translation": "stupid, foolish, silly, dumb, fool, idiot.",
+  "example_romanization": "budala ǩoçepe ǩala mutu dulya varixenen.",
+  "example_translation": "Nothing can be done with stupid people.",
   "sources": [
    {
     "title": "Wiktionary: ბუდალა (Laz)",
@@ -163,13 +163,14 @@
   "period": "Some information unavailable",
   "literal": "someone having sexual intercourse with many men; whore, prostitute, bitch.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"slang\" for this noun and adjective, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and slang.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from Proto-Kartvelian *zur(a)- (“female”).",
   "first_attested": "Some information unavailable",
@@ -187,8 +188,8 @@
   "archaic": false,
   "related": [],
   "example": "ზურა სტერი იქთენ",
-  "example_romanization": "",
-  "example_translation": "whore, prostitute, bitch.",
+  "example_romanization": "zura st͏̌eri ikten",
+  "example_translation": "She is walking around like a bitch",
   "sources": [
    {
     "title": "Wiktionary: ზურა (Laz)",
@@ -219,7 +220,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Turkish kalın kaburgalı (ermeni) (literally “thick-ribbed (Armenian)”).",
   "first_attested": "Some information unavailable",
@@ -268,7 +269,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -285,8 +286,8 @@
   "archaic": false,
   "related": [],
   "example": "კოჶტე ონ",
-  "example_romanization": "",
-  "example_translation": "fool, idiot.",
+  "example_romanization": "ǩoft͏̌e on",
+  "example_translation": "S/he is stupid",
   "sources": [
    {
     "title": "Wiktionary: კოჶტე (Laz)",
@@ -317,7 +318,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from ლალ- (lal-) and -უმ (-um) and -ს (-s).",
   "first_attested": "Some information unavailable",
@@ -334,8 +335,8 @@
   "archaic": false,
   "related": [],
   "example": "დიდო მოთლალუმ! წიწეფე გეგიხვარე.",
-  "example_romanization": "",
-  "example_translation": "to talk.",
+  "example_romanization": "dido motlalum! ǯiǯepe gegixvare.",
+  "example_translation": "Don't talk too much! I'll spill your intestines.",
   "sources": [
    {
     "title": "Wiktionary: ლალუმს (Laz)",
@@ -366,7 +367,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 6 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -383,8 +384,8 @@
   "archaic": false,
   "related": [],
   "example": "ჯავიდიქ “დულჲაზ ამაფთარე” ჲა დო კატა ნდღაზ რეისიზ მუნდიზ ჭიშუნ",
-  "example_romanization": "",
-  "example_translation": "back (of someone).",
+  "example_romanization": "cavidik “dulyaz amaptare” ya do ǩat͏̌a ndğaz reisiz mundiz ç̌işun",
+  "example_translation": "Cavid runs after the chief ('s back) every day to get a job",
   "sources": [
    {
     "title": "Wiktionary: მუნდი (Laz)",
@@ -415,7 +416,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ჩქინ- (çkin-, “to know”) and -ერი (-eri).",
   "first_attested": "Some information unavailable",
@@ -432,8 +433,8 @@
   "archaic": false,
   "related": [],
   "example": "არ დუჲლა იქომტაში ჰემუში ჩქინერის კითხარე",
-  "example_romanization": "",
-  "example_translation": "scientist, scholar.",
+  "example_romanization": "ar duyla ikomt͏̌aşi hemuşi çkineris ǩitxare",
+  "example_translation": "When you are doing something, you shall ask (consult) its scholar",
   "sources": [
    {
     "title": "Wiktionary: ჩქინერი (Laz)",

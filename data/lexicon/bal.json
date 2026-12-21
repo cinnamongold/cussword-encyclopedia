@@ -16,6 +16,7 @@
   "literal": "nigger; a slur for a black male, generally a Sheedi.",
   "types": [
    "Slur",
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -23,7 +24,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"ethnic slur\" and \"slang\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive, a slur and derogatory.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -66,6 +67,7 @@
   "period": "Some information unavailable",
   "literal": "to fuck, shag; copulate; to fuck up, botch up, destroy; fuck, to hell with (used to express condemnation, dislike, or dismissal).",
   "types": [
+   "Slang",
    "Vulgar",
    "Offensive",
    "Derogatory"
@@ -74,7 +76,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\", \"derogatory\" and \"offensive\" for this verb, and records 3 senses and an example of use. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar, offensive and derogatory.",
+  "usage": "Wiktionary labels this word vulgar, offensive, derogatory and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -91,8 +93,8 @@
   "archaic": false,
   "related": [],
   "example": "آ گاڑیءِ چیرءَ کسےءَ گایگ ات۔",
-  "example_romanization": "",
-  "example_translation": "to fuck, shag; copulate.",
+  "example_romanization": "á gáří'i cer'a kase'a gáyag at.",
+  "example_translation": "He was shagging someone under the vehicle.",
   "sources": [
    {
     "title": "Wiktionary: گایگ (Baluchi)",
@@ -117,13 +119,14 @@
   "period": "Some information unavailable",
   "literal": "fingering (sexual act).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sindhi گَڏِي (gaḏī, “fingering”).",
   "first_attested": "Some information unavailable",

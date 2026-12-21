@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -70,7 +70,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sanskrit अम्बष्ठ (ambaṣṭha).",
   "first_attested": "Some information unavailable",
@@ -119,7 +119,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-South Dravidian *cām-.",
   "first_attested": "Some information unavailable",
@@ -163,13 +163,13 @@
   "literal": "faeces, excrement, poop.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"literary\" and \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\" and \"literary\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Dravidian *āy (“mother”).",
   "first_attested": "Some information unavailable",
@@ -213,13 +213,13 @@
   "literal": "excrement and urine; number two.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial and euphemistic.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Dravidian *ir-aṇ-ṭu (“two”).",
   "first_attested": "Some information unavailable",
@@ -266,10 +266,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -286,8 +286,8 @@
   "archaic": false,
   "related": [],
   "example": "என்ன இழவு இது?",
-  "example_romanization": "",
-  "example_translation": "an expression of disgust or impatience.",
+  "example_romanization": "eṉṉa iḻavu itu?",
+  "example_translation": "What the hell is this?",
   "sources": [
    {
     "title": "Wiktionary: இழவு (Tamil)",
@@ -312,13 +312,14 @@
   "period": "Some information unavailable",
   "literal": "initialism of உடன்பிறப்பு (uṭaṉpiṟappu, “sibling”): a member or supporter of DMK.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -367,7 +368,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -416,7 +417,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English item.",
   "first_attested": "Some information unavailable",
@@ -465,7 +466,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ஒட்டு (oṭṭu, “to stick”) and உண்ணி (uṇṇi, “eater, tick”).",
   "first_attested": "Some information unavailable",
@@ -508,6 +509,7 @@
   "period": "Some information unavailable",
   "literal": "A transsexual, person, usually a trans woman.",
   "types": [
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -515,7 +517,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -558,13 +560,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -613,7 +616,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ஓடு (ōṭu, “to run”) and கால் (kāl, “leg”) and -இ (-i, feminine suffix).",
   "first_attested": "Some information unavailable",
@@ -663,7 +666,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ஒரு (oru, “same, of the same”) and இனம் (iṉam, “species”) and சேர்க்கை (cērkkai, “breeding”).",
   "first_attested": "Some information unavailable",
@@ -706,13 +709,14 @@
   "period": "Some information unavailable",
   "literal": "semen, jizz, spunk.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Dravidian *kañci (“gruel”).",
   "first_attested": "Some information unavailable",
@@ -755,13 +759,14 @@
   "period": "Some information unavailable",
   "literal": "cheat, scoundrel, rascal, rogue.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -804,13 +809,14 @@
   "period": "Some information unavailable",
   "literal": "boobs, tits.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 12 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Dravidian *kāy (“unripe fruit”).",
   "first_attested": "Some information unavailable",
@@ -855,13 +861,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -910,7 +916,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word probably comes from the root குறு (kuṟu), from Proto-South Dravidian *kuṯ-V (“short”).",
   "first_attested": "Some information unavailable",
@@ -956,10 +962,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"obsolete\" and \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Dravidian *kuṇṭV (“heart”).",
   "first_attested": "Some information unavailable",
@@ -1008,7 +1014,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"chiefly derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from குருடு (kuruṭu, “blind”) and -அன் (-aṉ).",
   "first_attested": "Some information unavailable",
@@ -1057,7 +1063,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1106,7 +1112,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from கூத்து (kūttu, “dance, performance”) and -இ (-i, feminine suffix); female equivalent of கூத்தன் (kūttaṉ).",
   "first_attested": "Some information unavailable",
@@ -1149,13 +1155,14 @@
   "period": "Some information unavailable",
   "literal": "semen, jizz, spunk, cum.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word probably comes from English gruel.",
   "first_attested": "Some information unavailable",
@@ -1199,13 +1206,13 @@
   "literal": "to be damned.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
-  "strength": 3,
+  "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Proto-Dravidian *keṭu (“to perish, decay”).",
   "first_attested": "Some information unavailable",
@@ -1221,9 +1228,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "என் வேலையைக் கெடுக்காதே.",
-  "example_romanization": "",
-  "example_translation": "to frustrate, hinder.",
+  "example": "என்னைத் தொட்டான், அவன் கெட்டான்.",
+  "example_romanization": "eṉṉait toṭṭāṉ, avaṉ keṭṭāṉ.",
+  "example_translation": "If he touches me, he's toast.",
   "sources": [
    {
     "title": "Wiktionary: கெடு (Tamil)",
@@ -1248,13 +1255,14 @@
   "period": "Some information unavailable",
   "literal": "to jack off, masturbate; masturbation.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and verb, and records 6 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "The word is a compound of கை (kai, “hand”) and அடி (aṭi, “to strike, beat”).",
   "first_attested": "Some information unavailable",
@@ -1304,7 +1312,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1347,13 +1355,14 @@
   "period": "Some information unavailable",
   "literal": "a supporter of DMK.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from கொத்து (kottu, “family; masonry”) and அடிமை (aṭimai, “slavery, bondage, slave”).",
   "first_attested": "Some information unavailable",
@@ -1397,13 +1406,13 @@
   "literal": "an idiot or stupid person.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1448,13 +1457,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1503,7 +1512,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Hindi संघी (saṅghī), from संघ (saṅgh, “association, union”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2025.",
@@ -1520,8 +1529,8 @@
   "archaic": false,
   "related": [],
   "example": "“தற்காலத்தில் சங்கி என்பது ஒரு குறிப்பிட்ட சித்தாந்தம் பேசக்கூடிய அரசியல் கட்சி சார்புள்ளவர்களைக் கூறுகிறார்கள். முன்பு, ஒரு சங்கத்தில், அமைப்பில் இருந்தவர்கள் தங்களை சங் உறுப்பினர் – சங்கி என அடையாளப்படுத்திக் கொண்டனர்,” என்றார்.",
-  "example_romanization": "",
-  "example_translation": "sanghi.",
+  "example_romanization": "tamiḻnāṭṭil 'caṅki' eṉṟa col paravalākap payaṉpaṭuttappaṭum kāraṇamum piṉṉaṇiyum",
+  "example_translation": "“Nowadays, a sanghi refers to those who are affiliated with a political party that communicates a particular ideology. Earlier, those who were in an association, or an organization, identified themselves as Sangh members – sanghi,” they said.",
   "sources": [
    {
     "title": "Wiktionary: சங்கி (Tamil)",
@@ -1552,7 +1561,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from சடை (caṭai, “dreadlocks, long plaited hair”, from Sanskrit जटा (jaṭā)) and -அன் (-aṉ, masculine suffix particle), translates to 'he who has dreadlocks.'.",
   "first_attested": "Some information unavailable",
@@ -1597,13 +1606,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1646,13 +1655,14 @@
   "period": "Some information unavailable",
   "literal": "to suck (perform fellatio).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 6 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1669,8 +1679,8 @@
   "archaic": false,
   "related": [],
   "example": "வீக்கம் சப்பிவிட்டது.",
-  "example_romanization": "",
-  "example_translation": "to be reduced; to subside.",
+  "example_romanization": "vīkkam cappiviṭṭatu.",
+  "example_translation": "The swelling has subsided.",
   "sources": [
    {
     "title": "Wiktionary: சப்பு (Tamil)",
@@ -1695,13 +1705,14 @@
   "period": "Some information unavailable",
   "literal": "petty, trashy, paltry (as of a person).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from சில் (cil, “small”) and அறை (aṟai, “stone, piece”, from அறு (aṟu, “to cut”)).",
   "first_attested": "Some information unavailable",
@@ -1750,7 +1761,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sanskrit दरिद्र (daridra).",
   "first_attested": "Some information unavailable",
@@ -1799,7 +1810,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from தறிதலை (taṟitalai), probably from தறி (taṟi, “to cut, get cut”) and தலை (talai).",
   "first_attested": "Some information unavailable",
@@ -1848,7 +1859,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from தன் (taṉ) and குறி (kuṟi).",
   "first_attested": "Some information unavailable",
@@ -1897,7 +1908,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from தன் (taṉ, “self, one's own”) and பால் (pāl, “gender, sex”) and சேர்க்கை (cērkkai, “breeding”).",
   "first_attested": "Some information unavailable",
@@ -1947,7 +1958,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of தாய் (tāy, “mother”) and ஓளி (ōḷi, “fucker”), the latter from ஓள் (ōḷ), from ஓ (ō, “to fuck”).",
   "first_attested": "Some information unavailable",
@@ -1975,6 +1986,57 @@
   ]
  },
  {
+  "id": "ta-b3bb9cd480",
+  "headword": "தெங்கு",
+  "romanization": "Some information unavailable",
+  "script": "Tamil",
+  "language": "Tamil",
+  "family": "Dravidian",
+  "branch": "South Dravidian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "quality of a fighting cock.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Japanese 天狗(てんぐ) (tengu).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: தெங்கு (Tamil)",
+    "url": "https://en.wiktionary.org/wiki/%E0%AE%A4%E0%AF%86%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81#Tamil",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "ta-c956f2d22e",
   "headword": "தேவாங்கு",
   "romanization": "Some information unavailable",
@@ -1996,7 +2058,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from தேய் (tēy, “to rub, worn, scrape, to become thin, to become malnourished”).",
   "first_attested": "Some information unavailable",
@@ -2044,10 +2106,10 @@
    "Derogatory"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"derogatory\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"derogatory\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from Proto-Dravidian *naHay.",
   "first_attested": "Some information unavailable",
@@ -2090,13 +2152,14 @@
   "period": "Some information unavailable",
   "literal": "a brahmin man (or anyone who wears a பூணூல் (pūṇūl, yajnopavita)).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Dravidian *nūl (“thread”), first attested as Old Tamil 𑀦𑀽𑀮𑁆 (nūl).",
   "first_attested": "Some information unavailable",
@@ -2132,9 +2195,9 @@
   "family": "Dravidian",
   "branch": "South Dravidian",
   "regions": [
-   "South Asia"
+   "Not recorded"
   ],
-  "area": "Wiktionary labels this use as Sri Lanka.",
+  "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "a lame person or animal.",
@@ -2142,10 +2205,10 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 5 senses and Sri Lanka usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from நொண்டு (noṇṭu).",
   "first_attested": "Some information unavailable",
@@ -2195,7 +2258,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often offensive\" and \"often derogatory\" for this noun, and records 2 senses and compound status. One sense is stronger, and Wiktionary labels it \"often offensive\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of பட்டி (paṭṭi) and காடு (kāṭu).",
   "first_attested": "Some information unavailable",
@@ -2223,6 +2286,56 @@
   ]
  },
  {
+  "id": "ta-391eb28e08",
+  "headword": "பயந்தாங்கொள்ளி",
+  "romanization": "Some information unavailable",
+  "script": "Tamil",
+  "language": "Tamil",
+  "family": "Dravidian",
+  "branch": "South Dravidian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "coward, chicken-heart.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from பய (paya, “to fear”) or பயம் (payam, “fear”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: பயந்தாங்கொள்ளி (Tamil)",
+    "url": "https://en.wiktionary.org/wiki/%E0%AE%AA%E0%AE%AF%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%8A%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%BF#Tamil",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "ta-904cf68fa2",
   "headword": "பாடு",
   "romanization": "Some information unavailable",
@@ -2244,7 +2357,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 6 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English bawd.",
   "first_attested": "Some information unavailable",
@@ -2262,7 +2375,7 @@
   "related": [],
   "example": "மாறு (māṟu, “to change”) + பாடு (pāṭu) → மாறுபாடு (māṟupāṭu, “variation”)",
   "example_romanization": "",
-  "example_translation": "a nominaliser signifying experience or change of being.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: பாடு (Tamil)",
@@ -2287,13 +2400,14 @@
   "period": "Some information unavailable",
   "literal": "to accomplish.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2310,13 +2424,63 @@
   "archaic": false,
   "related": [],
   "example": "உன் வாழ்க்கைல இது வரைக்கும் என்னடா பெருசா புடுங்கிருக்க?",
-  "example_romanization": "",
-  "example_translation": "to accomplish.",
+  "example_romanization": "uṉ vāḻkkaila itu varaikkum eṉṉaṭā perucā puṭuṅkirukka?",
+  "example_translation": "What the hell have you accomplished thus far in your life?",
   "sources": [
    {
     "title": "Wiktionary: பிடுங்கு (Tamil)",
     "url": "https://en.wiktionary.org/wiki/%E0%AE%AA%E0%AE%BF%E0%AE%9F%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81#Tamil",
     "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ta-fb19871d20",
+  "headword": "பிட்டு படம்",
+  "romanization": "Some information unavailable",
+  "script": "Tamil",
+  "language": "Tamil",
+  "family": "Dravidian",
+  "branch": "South Dravidian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pornographic film, porno movie.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word probably comes from English bit and படம் (paṭam).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: பிட்டு படம் (Tamil)",
+    "url": "https://en.wiktionary.org/wiki/%E0%AE%AA%E0%AE%BF%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81_%E0%AE%AA%E0%AE%9F%E0%AE%AE%E0%AF%8D#Tamil",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2337,13 +2501,13 @@
   "literal": "prostitution, harlotry, adultery.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English brothel.",
   "first_attested": "Some information unavailable",
@@ -2392,7 +2556,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2437,11 +2601,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 6 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2490,7 +2654,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Dravidian *pī.",
   "first_attested": "Some information unavailable",
@@ -2507,8 +2671,8 @@
   "archaic": false,
   "related": [],
   "example": "சோத்த தின்கிறியா பீய தின்கிறியா?",
-  "example_romanization": "",
-  "example_translation": "shit.",
+  "example_romanization": "cōtta tiṉkiṟiyā pīya tiṉkiṟiyā?",
+  "example_translation": "(literally) Do you eat cooked rice or do you eat shit?",
   "sources": [
    {
     "title": "Wiktionary: பீ (Tamil)",
@@ -2539,7 +2703,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2582,13 +2746,14 @@
   "period": "Some information unavailable",
   "literal": "anus.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2631,13 +2796,14 @@
   "period": "Some information unavailable",
   "literal": "a naive person; nerd.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2686,7 +2852,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from பேது (pētu, “bewilderment, confusion”), probably from Sanskrit भेद (bheda).",
   "first_attested": "Some information unavailable",
@@ -2730,13 +2896,13 @@
   "literal": "to ease oneself, defecate.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Proto-Dravidian *pēḷnt-.",
   "first_attested": "Some information unavailable",
@@ -2785,7 +2951,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from a derivation of பொட்டை (poṭṭai, corruption of பெட்டை (peṭṭai)) and -ச்சி (-cci).",
   "first_attested": "Some information unavailable",
@@ -2828,13 +2994,14 @@
   "period": "Some information unavailable",
   "literal": "shut up.",
   "types": [
-   "Interjection"
+   "Interjection",
+   "Slang"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2850,9 +3017,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "வாயை பொத்து!",
+  "example": "Some information unavailable",
   "example_romanization": "",
-  "example_translation": "to shut (said of body parts).",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: பொத்து (Tamil)",
@@ -2877,13 +3044,14 @@
   "period": "Some information unavailable",
   "literal": "to have sex with.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records 21 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2900,8 +3068,8 @@
   "archaic": false,
   "related": [],
   "example": "புகையிலை போடுகிறவன்",
-  "example_romanization": "",
-  "example_translation": "to use, as tobacco; to be addicted to.",
+  "example_romanization": "pukaiyilai pōṭukiṟavaṉ",
+  "example_translation": "(Chronic) smoker",
   "sources": [
    {
     "title": "Wiktionary: போடு (Tamil)",
@@ -2932,7 +3100,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sanskrit श्मश्रु (śmaśru).",
   "first_attested": "Some information unavailable",
@@ -2977,13 +3145,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from the above, மணி (maṇi, “bell sound”).",
   "first_attested": "Some information unavailable",
@@ -3000,8 +3168,8 @@
   "archaic": false,
   "related": [],
   "example": "இப்போது நேரம் காலை பத்து மணி.",
-  "example_romanization": "",
-  "example_translation": "hour, o'clock.",
+  "example_romanization": "ippōtu nēram kālai pattu maṇi.",
+  "example_translation": "That is now ten o'clock in the morning.",
   "sources": [
    {
     "title": "Wiktionary: மணி (Tamil)",
@@ -3032,7 +3200,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 6 senses and India usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is derived from Sanskrit ஶ்மஶ்ரு (śmaśru).",
   "first_attested": "Some information unavailable",
@@ -3060,6 +3228,56 @@
   ]
  },
  {
+  "id": "ta-63614cd927",
+  "headword": "மாங்கா",
+  "romanization": "Some information unavailable",
+  "script": "Tamil",
+  "language": "Tamil",
+  "family": "Dravidian",
+  "branch": "South Dravidian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "dolt, fool, dumdum, baka.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: மாங்கா (Tamil)",
+    "url": "https://en.wiktionary.org/wiki/%E0%AE%AE%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE#Tamil",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "ta-f62824ba3a",
   "headword": "மாமா",
   "romanization": "Some information unavailable",
@@ -3082,7 +3300,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Dravidian *māma.",
   "first_attested": "Some information unavailable",
@@ -3131,7 +3349,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sanskrit मृग (mṛga, “beast”).",
   "first_attested": "Some information unavailable",
@@ -3174,13 +3392,14 @@
   "period": "Some information unavailable",
   "literal": "shut up, shut your mouth.",
   "types": [
-   "Interjection"
+   "Interjection",
+   "Slang"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3196,13 +3415,63 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "கதவை மூடுகிறான்",
+  "example": "Some information unavailable",
   "example_romanization": "",
-  "example_translation": "to shut, close.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: மூடு (Tamil)",
     "url": "https://en.wiktionary.org/wiki/%E0%AE%AE%E0%AF%82%E0%AE%9F%E0%AF%81#Tamil",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ta-24ad266f49",
+  "headword": "லூசு",
+  "romanization": "Some information unavailable",
+  "script": "Tamil",
+  "language": "Tamil",
+  "family": "Dravidian",
+  "branch": "South Dravidian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fool, madperson.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from English loose, as in screw loose.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: லூசு (Tamil)",
+    "url": "https://en.wiktionary.org/wiki/%E0%AE%B2%E0%AF%82%E0%AE%9A%E0%AF%81#Tamil",
     "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
@@ -3223,13 +3492,14 @@
   "period": "Some information unavailable",
   "literal": "North Indian, (especially) a Hindi speaker.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" and \"informal\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from வடக்கு (vaṭakku) and -அன் (-aṉ).",
   "first_attested": "Some information unavailable",
@@ -3272,13 +3542,14 @@
   "period": "Some information unavailable",
   "literal": "to enter one’s life; to be encountered (esp. by chance or fate).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3295,8 +3566,8 @@
   "archaic": false,
   "related": [],
   "example": "சனியனே! சனியனே! வந்து வாச்சிருக்கியே! ஏண்டா உன்ன பெத்தேன்னு கூட தெரியல.",
-  "example_romanization": "",
-  "example_translation": "to enter one’s life; to be encountered (esp. by chance or fate).",
+  "example_romanization": "caṉiyaṉē! caṉiyaṉē! vantu vāccirukkiyē! ēṇṭā uṉṉa pettēṉṉu kūṭa teriyala.",
+  "example_translation": "You nuisance! Oh, that you have manifested here! I don't even know why I bore you.",
   "sources": [
    {
     "title": "Wiktionary: வாய் (Tamil)",
@@ -3321,13 +3592,14 @@
   "period": "Some information unavailable",
   "literal": "a gay person, a homosexual.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"colloquial\" for this noun, and records 2 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of வான (vāṉa, adjectival of வானம் (vāṉam, “sky, rain”)) and வில் (vil, “bow”).",
   "first_attested": "Some information unavailable",
@@ -3376,7 +3648,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sanskrit वेश्य (veśya).",
   "first_attested": "Some information unavailable",
@@ -3425,7 +3697,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sanskrit जन्मन् (janman).",
   "first_attested": "Some information unavailable",

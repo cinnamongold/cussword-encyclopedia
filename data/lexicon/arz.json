@@ -22,7 +22,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -71,7 +71,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"obsolete\" for this noun, and records 2 senses and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and obsolete.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Ottoman Turkish اویون (oyun, “game, entertainment”).",
   "first_attested": "Some information unavailable",
@@ -120,7 +120,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic مَتَاع (matāʕ, “thing, possession”).",
   "first_attested": "Some information unavailable",
@@ -137,8 +137,8 @@
   "archaic": false,
   "related": [],
   "example": "أحمد هات البتاع!",
-  "example_romanization": "",
-  "example_translation": "thing whose name is unknown or cannot be remembered by the speaker; thingy.",
+  "example_romanization": "ʔaḥmad hāt il-bitāʕ!",
+  "example_translation": "Ahmad, get the thing!",
   "sources": [
    {
     "title": "Wiktionary: بتاع (Egyptian Arabic)",
@@ -165,13 +165,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic بَيْض (bayḍ).",
   "first_attested": "Some information unavailable",
@@ -220,7 +220,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"humorous\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -269,7 +269,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Ottoman Turkish چیزمه (çizme, “boot”).",
   "first_attested": "Some information unavailable",
@@ -286,8 +286,8 @@
   "archaic": false,
   "related": [],
   "example": "دا ابن كلب عايز الضرب بستين جزمة",
-  "example_romanization": "",
-  "example_translation": "associated with uncleanliness and impurity.",
+  "example_romanization": "da bni kalb ʕāyiz iḍ-ḍarb b-sittīn gazma.",
+  "example_translation": "He is a son of a bitch and needs to be beaten with sixty shoes.",
   "sources": [
    {
     "title": "Wiktionary: جزمة (Egyptian Arabic)",
@@ -318,7 +318,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often vulgar\" and \"humorous\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and humorous.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Arabic أَخَذَ (ʔaḵaḏa).",
   "first_attested": "Some information unavailable",
@@ -368,7 +368,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"usually vulgar\" and \"offensive\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -415,14 +415,13 @@
    "Insult",
    "Sexual",
    "Anatomical",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and rare.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -471,7 +470,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from a European language.",
   "first_attested": "Some information unavailable",
@@ -520,7 +519,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is a learned borrowing from Arabic شَاذّ (šāḏḏ, “irregular, queer”).",
   "first_attested": "Some information unavailable",
@@ -563,13 +562,14 @@
   "period": "Some information unavailable",
   "literal": "to grunt; to produce a loud, low-pitched sound through the nose (often as a sign of indignation, disapproval, or disparagement), to grunt or snort like a pig.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Arabic شَخَرَ (šaḵara).",
   "first_attested": "Some information unavailable",
@@ -597,6 +597,56 @@
   ]
  },
  {
+  "id": "arz-1715c7a9ff",
+  "headword": "شمال",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Egyptian Arabic",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "shady, sketchy, crooked.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word is inherited from Arabic شِمَال (šimāl).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: شمال (Egyptian Arabic)",
+    "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D8%A7%D9%84#Egyptian_Arabic",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "arz-d5923e96a7",
   "headword": "طيز",
   "romanization": "Some information unavailable",
@@ -618,7 +668,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -667,7 +717,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Arabic عُرْفِيّ (ʕurfiyy).",
   "first_attested": "Some information unavailable",
@@ -710,13 +760,14 @@
   "period": "Some information unavailable",
   "literal": "pervert, deviant.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"informal\", \"slang\" and \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang and informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -765,7 +816,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is inherited from Arabic عَيَّان (ʕayyān).",
   "first_attested": "Some information unavailable",
@@ -808,6 +859,7 @@
   "period": "Some information unavailable",
   "literal": "a farmer; a rustic, a peasant, a provincial; a farmer; an ignorant, a peasant.",
   "types": [
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -815,7 +867,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"slang\" and \"humorous\" for this noun, and records 2 senses. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive and derogatory.",
+  "usage": "Wiktionary labels this word offensive, derogatory, slang and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -864,7 +916,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic قَعْر (qaʕr).",
   "first_attested": "Some information unavailable",
@@ -881,8 +933,8 @@
   "archaic": false,
   "related": [],
   "example": "قعر الكباية",
-  "example_romanization": "",
-  "example_translation": "bottom.",
+  "example_romanization": "ʔaʕr il-kubbāya",
+  "example_translation": "the bottom of the cup",
   "sources": [
    {
     "title": "Wiktionary: قعر (Egyptian Arabic)",
@@ -913,7 +965,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Persian کس (kos, “cunt”).",
   "first_attested": "Some information unavailable",
@@ -963,7 +1015,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1014,7 +1066,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1042,6 +1094,56 @@
   ]
  },
  {
+  "id": "arz-db63e9eb83",
+  "headword": "لبن",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Egyptian Arabic",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "semen, cum.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Arabic لَبَن (laban).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: لبن (Egyptian Arabic)",
+    "url": "https://en.wiktionary.org/wiki/%D9%84%D8%A8%D9%86#Egyptian_Arabic",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "arz-2bc37a286d",
   "headword": "لبوة",
   "romanization": "Some information unavailable",
@@ -1063,7 +1165,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic لَبْوَة (labwa).",
   "first_attested": "Some information unavailable",
@@ -1081,7 +1183,7 @@
   "related": [],
   "example": "افتحى افتحى يا لبوة! تنتعش ويفور لحمها كلما شتمتها زيادة، ذكرى يغوص بداخلها وكأنها تسحبه وتسحبنى معه إلى الجنة.",
   "example_romanization": "",
-  "example_translation": "a slut; a bitch.",
+  "example_translation": "\"Spread them apart, slut\". She quivers and her flesh tingles the more I degrade her, and my cock sinks inside her, as if she were sucking it in and drawing me along into Paradise.",
   "sources": [
    {
     "title": "Wiktionary: لبوة (Egyptian Arabic)",
@@ -1113,7 +1215,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and derogatory.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic مَرَّة (marra).",
   "first_attested": "Some information unavailable",
@@ -1162,7 +1264,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is inherited from Arabic مَرِيض (marīḍ).",
   "first_attested": "Some information unavailable",
@@ -1211,7 +1313,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Arabic مَيِّتِينَ (mayyitīna).",
   "first_attested": "Some information unavailable",
@@ -1228,8 +1330,8 @@
   "archaic": false,
   "related": [],
   "example": "مش عارف أقرأ ميّتين دي الصفحة",
-  "example_romanization": "",
-  "example_translation": "An intensifier: fucking.",
+  "example_romanization": "miš ʕārif aʔra mayyitīn di ṣafḥa",
+  "example_translation": "I can't read this fucking page",
   "sources": [
    {
     "title": "Wiktionary: ميتين (Egyptian Arabic)",
@@ -1260,7 +1362,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Arabic نَاكَ (nāka).",
   "first_attested": "Some information unavailable",

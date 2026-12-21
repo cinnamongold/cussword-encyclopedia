@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -70,7 +70,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -119,7 +119,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -169,7 +169,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun and adjective, and records 2 senses, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from around 1500.",
@@ -187,8 +187,8 @@
   "archaic": false,
   "related": [],
   "example": "...(शिश्नदेवाः) अब्रह्मचर्याः कामिनो ये शिश्नेन दीव्यन्ति क्रीडन्ति ते।",
-  "example_romanization": "",
-  "example_translation": "unchaste, lustful.",
+  "example_romanization": "...(śiśnadevāḥ) abrahmacaryāḥ kāmino ye śiśnena dīvyanti krīḍanti te.",
+  "example_translation": "Śiśnadevas are those unchaste and lustful [people] who play or sport with their penis.",
   "sources": [
    {
     "title": "Wiktionary: शिश्नदेव (Sanskrit)",
@@ -219,7 +219,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Indo-European *serd⁽ʰ⁾H- (“to rub (obscenely)”) and Proto-Indo-Iranian *gr̥dás (“genital”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from around 1200.",
@@ -236,13 +236,64 @@
   "archaic": false,
   "related": [],
   "example": "य स्त्री॒णां जी॑व॒भोज॑नो॒ य आ॑सां बिल॒धाव॑नः । प्रि॒य स्त्री॒णाम् अ॑पी॒च्यः॑ । य आ॑सां कृ॒ष्णे लक्ष्म॑णि॒ सर्दि॑गृदिं प॒राव॑धीत् ॥",
-  "example_romanization": "",
-  "example_translation": "a facetious term for the pudenda muliebria.",
+  "example_romanization": "yá strīṇā́ṃ jīvabhójano yá āsāṃ biladhā́vanaḥ. priyá strīṇā́m apīcyàḥ. yá āsāṃ kṛṣṇé lákṣmaṇi sárdigṛdiṃ parā́vadhīt.",
+  "example_translation": "[The inseminator,] the one who is the women’s pleasure, the purifier of their hole, the pleasing secret of women whose vagina he struck beyond the black spot.",
   "sources": [
    {
     "title": "Wiktionary: सर्दिगृदि (Sanskrit)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%97%E0%A5%83%E0%A4%A6%E0%A4%BF#Sanskrit",
     "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "sa-b1ce39475d",
+  "headword": "हास्यास्पद",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Sanskrit",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "butt.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is a compound of हास्य (hāsya) and आस्पद (āspada).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: हास्यास्पद (Sanskrit)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B9%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A6#Sanskrit",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  }

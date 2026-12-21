@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Turkic *eči (“a close male relative younger than one's father and older than oneself”).",
   "first_attested": "Some information unavailable",
@@ -38,8 +38,8 @@
   "archaic": false,
   "related": [],
   "example": "кунта ҫухалса кайма та пулать, ача!",
-  "example_romanization": "",
-  "example_translation": "man!, boy!, dude! (used to express surprise, frustration, or emphasis).",
+  "example_romanization": "kunt̬a ś̬uh̬als̬a k̬ajma t̬a p̬ulatʹ, ač̬a!",
+  "example_translation": "one could easily get lost here, dude!",
   "sources": [
    {
     "title": "Wiktionary: ача (Chuvash)",
@@ -65,13 +65,13 @@
   "literal": "a male homosexual; gay.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian гей (gej), from English gay.",
   "first_attested": "Some information unavailable",
@@ -114,13 +114,14 @@
   "period": "Some information unavailable",
   "literal": "gay, male homosexual.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\", \"colloquial\" and \"euphemistic\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang, colloquial and euphemistic.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a calque of Russian голубо́й (golubój, “gay”).",
   "first_attested": "Some information unavailable",
@@ -164,13 +165,14 @@
   "literal": "fucking; Shit!, Fuck! (an expression of anger or frustration); pussy, cunt, twat.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, adjective and interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, adjective and interjection, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun, an adjective and an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -215,6 +217,7 @@
   "period": "Some information unavailable",
   "literal": "cuntlicker.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -222,7 +225,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and derogatory.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -272,7 +275,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this adverb, and records 5 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as an adverb.",
   "etymology": "The word is inherited from Proto-Turkic *bīrlä.",
   "first_attested": "Some information unavailable",
@@ -300,6 +303,106 @@
   ]
  },
  {
+  "id": "cv-cf1e44895d",
+  "headword": "порно",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Chuvash",
+  "family": "Turkic",
+  "branch": "Oghur",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "porn, porno.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from Russian по́рно (pórno).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: порно (Chuvash)",
+    "url": "https://en.wiktionary.org/wiki/%D0%BF%D0%BE%D1%80%D0%BD%D0%BE#Chuvash",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "cv-c86306d985",
+  "headword": "сӑмса",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Chuvash",
+  "family": "Turkic",
+  "branch": "Oghur",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "snot, snivel.",
+  "types": [
+   "Scatological",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from Middle Mongol ᠰᠠᠮᠰᠠ (samsa, “nasal septum”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: сӑмса (Chuvash)",
+    "url": "https://en.wiktionary.org/wiki/%D1%81%D3%91%D0%BC%D1%81%D0%B0#Chuvash",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "cv-ba9c0c618f",
   "headword": "ҫӑмарта",
   "romanization": "Some information unavailable",
@@ -317,13 +420,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Turkic *yumurtga (“egg”).",
   "first_attested": "Some information unavailable",

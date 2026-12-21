@@ -22,7 +22,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -71,7 +71,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word possibly comes from a- and Latin nidum and Galician -icar.",
   "first_attested": "Some information unavailable",
@@ -114,6 +114,7 @@
   "period": "Some information unavailable",
   "literal": "distracted; dumb; dickhead; dumbass.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -121,7 +122,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\" and \"derogatory\" for this noun and adjective, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from apirolar, from pirola (“dick”).",
   "first_attested": "Some information unavailable",
@@ -171,7 +172,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from a- and pirola (“dick”) and -ar.",
   "first_attested": "Some information unavailable",
@@ -220,7 +221,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Argallo (“plot; worthless thing”) and -ada.",
   "first_attested": "Some information unavailable",
@@ -269,7 +270,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Late Latin ergalium, from Ancient Greek ἐργαλεῖον (ergaleîon).",
   "first_attested": "Some information unavailable",
@@ -319,7 +320,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is a blend of arre demo and carallo.",
   "first_attested": "Some information unavailable",
@@ -364,13 +365,13 @@
   "types": [
    "Oath",
    "Interjection",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is a blend of arre (“giddy up”) and arreda (“go away”) and arrenégote (“I reject you”), demo (“demon; Devil”): \"Go away, Devil!\".",
   "first_attested": "Some information unavailable",
@@ -415,11 +416,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -469,7 +470,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from ave (“bird”) and a reduplication of the pejorative suffix -ucho.",
   "first_attested": "Some information unavailable",
@@ -487,7 +488,7 @@
   "related": [],
   "example": "Tres avichouchos pasan o mar: a rula, o cuco e o paspallar",
   "example_romanization": "",
-  "example_translation": "bird.",
+  "example_translation": "Three birds pass the sea: the turtle dove, the cuckoo and the quail",
   "sources": [
    {
     "title": "Wiktionary: avechucho (Galician)",
@@ -518,7 +519,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to the 19th century.",
@@ -563,13 +564,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -608,8 +609,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "19th century (1800–1900)",
-  "period": "1812 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "rascal; idleton; a despicable or untidy person.",
   "types": [
    "Derogatory"
@@ -618,10 +619,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1812.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -636,7 +637,7 @@
   "related": [],
   "example": "Máis que digan que este mundo Foi e será un bandallo, Decote detras da porta Non hemos de ver o trasno;",
   "example_romanization": "",
-  "example_translation": "calamity, disgrace.",
+  "example_translation": "No matter how much they say that this world was and is a calamity, Not always are we to see the demon behind the door",
   "sources": [
    {
     "title": "Wiktionary: bandallo (Galician)",
@@ -667,7 +668,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to c. 1750.",
@@ -716,7 +717,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from barruzo and -eiro.",
   "first_attested": "Wiktionary's earliest dated quotation here is from around 1810.",
@@ -734,7 +735,7 @@
   "related": [],
   "example": "A estes Facos pegoulles á mania de morder os meus versos critiqueiros dispreciabanos muito ó outro dia diante de tres ou catro compañeiros; é p[o]r tanto con toda cortesia dou gracias á dous Facos Burrufeiros dicindolles q[u]e ó Trasgo os desafia.",
   "example_romanization": "",
-  "example_translation": "sprinkled with dirt; nag-like.",
+  "example_translation": "These two hacks became fixated on biting my verses, captious, they were despising them heavily the other day in front of three or four companions; and therefore, courteously, I thank these two Dirty Hacks telling them that the Goblin defy them",
   "sources": [
    {
     "title": "Wiktionary: barrufeiro (Galician)",
@@ -761,11 +762,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this noun and adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -805,8 +806,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "High medieval (1100–1400)",
-  "period": "c. 1300 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "big lip.",
   "types": [
    "Derogatory"
@@ -815,10 +816,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Wiktionary's earliest dated quotation here is from around 1300.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -833,7 +834,7 @@
   "related": [],
   "example": "et tornarõselle os ollos, et aboca, et os beyços, et os ombros, et as mãos, todo fremoso, tal cõmo deuja seer de [dõna] et jnfanta filla de rrey",
   "example_romanization": "",
-  "example_translation": "lip (of the mouth).",
+  "example_translation": "and her eyes, and mouth, and lips, and shoulders, and hands turned gorgeous, as they should be of a lady and princess, daughter of a king",
   "sources": [
    {
     "title": "Wiktionary: beizo (Galician)",
@@ -864,7 +865,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to c. 1300.",
@@ -913,7 +914,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -962,7 +963,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1011,7 +1012,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Late Latin brodium, from Suevic or Frankish *broþ, from Proto-Germanic *bruþą (“broth”), from Proto-Indo-European *bʰrewh₁- (“to seethe, brew”).",
   "first_attested": "Some information unavailable",
@@ -1060,7 +1061,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a derivative of Latin būteō (“buzzard”) and -aco.",
   "first_attested": "Some information unavailable",
@@ -1110,7 +1111,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese cabron (13th century, Cantigas de Santa Maria), from cabra and -ón.",
   "first_attested": "Some information unavailable",
@@ -1155,13 +1156,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Galician-Portuguese cachas (13th century, Cantigas de Santa Maria), from Vulgar Latin *cappla, contracted form of *cappula, from the plural of capulum (“hilt”).",
   "first_attested": "Some information unavailable",
@@ -1179,7 +1180,7 @@
   "related": [],
   "example": "Antes os pais dicían ós fillos: \"se te portas mal vas levar nas cachas!\"",
   "example_romanization": "",
-  "example_translation": "buttock.",
+  "example_translation": "In the past the parents used to say to their children: \"if you misbehave you'll be spanked [on your buttocks]!\"",
   "sources": [
    {
     "title": "Wiktionary: cacha (Galician)",
@@ -1210,7 +1211,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Spanish cacique, from Taíno *kasike or Lokono kassequa, cazaqah (“chieftain; power”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1885.",
@@ -1227,8 +1228,8 @@
   "archaic": false,
   "related": [],
   "example": "este pandeiro que toco por moito que repenique non teñas medo que rache",
-  "example_romanization": "",
-  "example_translation": "a very powerful person, in particular one who abuses and imposes his power locally for political gain; fat cat; tyrant.",
+  "example_romanization": "que é de coiro de cacique",
+  "example_translation": "this tambourine I play, no matter how much I drum it, have no fear, it won't break, 'cause is made of tyrant skin",
   "sources": [
    {
     "title": "Wiktionary: cacique (Galician)",
@@ -1255,11 +1256,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 7 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Galician-Portuguese cadela, from Latin catella (“female pup, young bitch”).",
   "first_attested": "Some information unavailable",
@@ -1302,13 +1303,14 @@
   "period": "Some information unavailable",
   "literal": "mistake, fuckup.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from cagar and -ada.",
   "first_attested": "Some information unavailable",
@@ -1351,13 +1353,14 @@
   "period": "Some information unavailable",
   "literal": "cowardly; alike.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\" and \"colloquial\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, slang and colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from cagar.",
   "first_attested": "Some information unavailable",
@@ -1406,7 +1409,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from cagar (“to shit”) and -alla.",
   "first_attested": "Some information unavailable",
@@ -1455,7 +1458,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from cagalla (“droppin”) and -eta.",
   "first_attested": "Some information unavailable",
@@ -1498,13 +1501,14 @@
   "period": "Some information unavailable",
   "literal": "a large turd, excrement or dropping: horse shit; pig shit; large human shit; drunkenness.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from cagalla (“dropping”) and -ón.",
   "first_attested": "Some information unavailable",
@@ -1522,7 +1526,7 @@
   "related": [],
   "example": "Vou mamado de todo! Vaia cagallón que levo!",
   "example_romanization": "",
-  "example_translation": "drunkenness.",
+  "example_translation": "\"I'm totally sucked! What a big piece of shit I'm carrying!\"",
   "sources": [
    {
     "title": "Wiktionary: cagallón (Galician)",
@@ -1553,7 +1557,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Old Galician-Portuguese cagar.",
   "first_attested": "Some information unavailable",
@@ -1571,7 +1575,7 @@
   "related": [],
   "example": "Vai cagar!",
   "example_romanization": "",
-  "example_translation": "to tell someone off, exclamation of rejection.",
+  "example_translation": "Go s yourself!",
   "sources": [
    {
     "title": "Wiktionary: cagar (Galician)",
@@ -1602,7 +1606,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from cagar (“to shit”).",
   "first_attested": "Some information unavailable",
@@ -1651,7 +1655,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from caldeiro (“cauldron, pot”) and -ada.",
   "first_attested": "Wiktionary dates the first recorded use to the 18th century.",
@@ -1700,7 +1704,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this determiner, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a determiner.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1744,13 +1748,14 @@
   "literal": "rats!",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"colloquial\" for this interjection, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"colloquial\" for this interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from carallo.",
   "first_attested": "Some information unavailable",
@@ -1766,9 +1771,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Ese coche é caro de carai!",
+  "example": "Some information unavailable",
   "example_romanization": "",
-  "example_translation": "a mild, colloquial alternative form of carallo.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: carai (Galician)",
@@ -1799,7 +1804,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Carallo (“dick, cock”) and -ada.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2001.",
@@ -1817,7 +1822,7 @@
   "related": [],
   "example": "Estivemos toda a noite de carallada.",
   "example_romanization": "",
-  "example_translation": "diversion, fun.",
+  "example_translation": "We had fun all night.",
   "sources": [
    {
     "title": "Wiktionary: carallada (Galician)",
@@ -1843,13 +1848,14 @@
   "literal": "penis; damn; shit!; go to hell, piss off, fucking hell, fuck, damn it.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun and interjection, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word is inherited from Old Galician-Portuguese caralho, from Latin *characulum, a Latinized diminutive of Ancient Greek χάραξ (khárax, “stick”).",
   "first_attested": "Some information unavailable",
@@ -1899,7 +1905,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from carallo (“dick, dong”) and -udo (“having a big”).",
   "first_attested": "Some information unavailable",
@@ -1938,8 +1944,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "High medieval (1100–1400)",
-  "period": "1370 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to carry voters to the polling stations, usually with preselected ballots.",
   "types": [
    "Derogatory"
@@ -1948,10 +1954,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1370.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -1966,7 +1972,7 @@
   "related": [],
   "example": "Et alý acharõ quantas viandas quiserõ, et carretarõ et leuarõ quanta uianda se lles antollou.",
   "example_romanization": "",
-  "example_translation": "to cart; to load and transport by means of a cart or wagon.",
+  "example_translation": "And they found there as many viands as they could want, and they loaded and carried as many as they wanted to",
   "sources": [
    {
     "title": "Wiktionary: carretar (Galician)",
@@ -1987,8 +1993,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "High medieval (1100–1400)",
-  "period": "1371 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "hauling of voters.",
   "types": [
    "Derogatory"
@@ -1997,10 +2003,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1371.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -2015,7 +2021,7 @@
   "related": [],
   "example": "quando chamaren os outros caseiros para carreto de madeyras et de vinno ou de seruentia de pedras et de madeyra para obras de dito conuento",
   "example_romanization": "",
-  "example_translation": "carriage, haulage, transportation.",
+  "example_translation": "whenever they call the other tenants for the carriage of wood and wine or for the service of stones and wood for works of the aforementioned abbey",
   "sources": [
    {
     "title": "Wiktionary: carreto (Galician)",
@@ -2046,7 +2052,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Vulgar Latin *quassicāre, frequentative from Latin quassāre (“strike”).",
   "first_attested": "Some information unavailable",
@@ -2064,7 +2070,7 @@
   "related": [],
   "example": "Déixame estar, ho! Vai cascala!",
   "example_romanization": "",
-  "example_translation": "to wank, to masturbate.",
+  "example_translation": "Leave me alone! Go wank yourself!",
   "sources": [
    {
     "title": "Wiktionary: cascar (Galician)",
@@ -2089,13 +2095,14 @@
   "period": "1812",
   "literal": "wedding.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" and \"informal\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 1812.",
@@ -2140,11 +2147,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" and \"humorous\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Spanish castellano, substituting the phoneme /ʎ/ for the Spanish /x/, a perceived equivalence between both languages.",
   "first_attested": "Some information unavailable",
@@ -2193,7 +2200,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a blend of castelán (“Castilian Spanish”) and trapo (“rag”).",
   "first_attested": "Some information unavailable",
@@ -2242,7 +2249,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from cerro and -alla, ultimately from Latin cirrus (“curl”).",
   "first_attested": "Some information unavailable",
@@ -2291,7 +2298,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from chamberga (“long coat”), after the Chamberga or Royal Guard of Spain, whose popular name -given to them because of the coats they wore- was a corruption of the name of the 17th-century French general.",
   "first_attested": "Some information unavailable",
@@ -2334,13 +2341,14 @@
   "period": "Some information unavailable",
   "literal": "to swot; to cram or memorize for an exam.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" and \"colloquial\" for this verb, and records 6 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from chapa (“plate”).",
   "first_attested": "Some information unavailable",
@@ -2358,7 +2366,7 @@
   "related": [],
   "example": "Escusen chapar para o exame se aínda nen entenden os conceptos máis básicos.",
   "example_romanization": "",
-  "example_translation": "to swot; to cram or memorize for an exam.",
+  "example_translation": "You should avoid cramming for the exam if you don't even understand the most basic concepts yet.",
   "sources": [
    {
     "title": "Wiktionary: chapar (Galician)",
@@ -2389,7 +2397,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from cheira (“he/she sniffs”) and cus (“asses”), literally “ass-sniffer”.",
   "first_attested": "Some information unavailable",
@@ -2417,6 +2425,57 @@
   ]
  },
  {
+  "id": "chulo-gl",
+  "headword": "chulo",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Galician",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "cocky.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: chulo (Galician)",
+    "url": "https://en.wiktionary.org/wiki/chulo#Galician",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "ciringallo-gl",
   "headword": "ciringallo",
   "romanization": "",
@@ -2438,7 +2497,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -2487,7 +2546,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from coiro and -ón.",
   "first_attested": "Some information unavailable",
@@ -2536,7 +2595,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese colhon, from Late Latin cōleōnem, derived from Latin cōleus (“sack, scrotum”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1409.",
@@ -2554,7 +2613,7 @@
   "related": [],
   "example": "E Nota que o poo dos collos das abroteas ual mays que todos llos outros, et dos ditos poos deuen vsar nos llugarres neruossos et jntrincados de veas et darterias",
   "example_romanization": "",
-  "example_translation": "root of asphodelus.",
+  "example_translation": "Take note that the powder of the rhizomes [lit. bollocks] of the asphodels has more value than all the rest, and that these powders should be used in places that are nervous and entangled with veins and arteries",
   "sources": [
    {
     "title": "Wiktionary: collón (Galician)",
@@ -2581,11 +2640,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" and \"humorous\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Late Latin commāter, from com- (“together”) and māter (“mother”).",
   "first_attested": "Some information unavailable",
@@ -2634,7 +2693,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from compango and -eiro.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1835.",
@@ -2652,7 +2711,7 @@
   "related": [],
   "example": "un governo hasta aquí tan deixado ê compangeiro en consentelos",
   "example_romanization": "",
-  "example_translation": "sweet-talker; complacent.",
+  "example_translation": "a govern that to this point has been so negligent and complacent on consenting them",
   "sources": [
    {
     "title": "Wiktionary: compangueiro (Galician)",
@@ -2681,10 +2740,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word is inherited from Old Galician-Portuguese cono m (13th century), from Latin cunnus m.",
   "first_attested": "Some information unavailable",
@@ -2734,7 +2793,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from cona (“cunt”) and -acha.",
   "first_attested": "Some information unavailable",
@@ -2783,7 +2842,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from conacha (“cunt”) and -ada.",
   "first_attested": "Some information unavailable",
@@ -2832,7 +2891,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2871,20 +2930,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "18th century (1700–1800)",
-  "period": "1750 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "orgasm; cumshot, cum.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from correr.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1750.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -2899,7 +2959,7 @@
   "related": [],
   "example": "Agora si, que cai ben aquel conto do Boy manso, que nunha corrida de Touros, se ò pican, â ollos cerrados â hùs lles fura os calzòs, outros os pincha rodando, este quero, aquel non quero, esparcendolle os fargallos, hasta que queda à Praza espoada âô seu mandado:",
   "example_romanization": "",
-  "example_translation": "a bullfight.",
+  "example_translation": "Now it sits well that tale of the docile ox, that in a bullfight, if they sting him, as with closed eyes, he bores the pants of some, others he takes down rolling, this one I want, that I don't, scattering their rags, till the plaza is left sieved [dusted?] at his command",
   "sources": [
    {
     "title": "Wiktionary: corrida (Galician)",
@@ -2930,7 +2990,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 1332.",
@@ -2948,7 +3008,7 @@
   "related": [],
   "example": "Fillo, arromba o teu cuarto que está feito un cortello!",
   "example_romanization": "",
-  "example_translation": "untidy and small place.",
+  "example_translation": "Son, clean you room: it is a pigsty!",
   "sources": [
    {
     "title": "Wiktionary: cortello (Galician)",
@@ -2979,7 +3039,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3024,11 +3084,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from crego (“clergyman”) and -axe (“-age”).",
   "first_attested": "Some information unavailable",
@@ -3056,6 +3116,57 @@
   ]
  },
  {
+  "id": "crica-gl",
+  "headword": "crica",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Galician",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pussy.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "The source says the origin is unknown.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: crica (Galician)",
+    "url": "https://en.wiktionary.org/wiki/crica#Galician",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "croio-gl",
   "headword": "croio",
   "romanization": "",
@@ -3071,13 +3182,14 @@
   "period": "Some information unavailable",
   "literal": "ugly person.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"informal\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Paleo-Hispanic, from Proto-Celtic *krowdi- (“crude, rude, raw > hard, severe”); compare Irish crua.",
   "first_attested": "Some information unavailable",
@@ -3095,7 +3207,7 @@
   "related": [],
   "example": "Viches o seu novo mozo? É un croio!",
   "example_romanization": "",
-  "example_translation": "ugly person.",
+  "example_translation": "Have you seen her new boyfriend? He's very ugly!",
   "sources": [
    {
     "title": "Wiktionary: croio (Galician)",
@@ -3126,7 +3238,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese cuu, from Latin cūlum (“ass”).",
   "first_attested": "Some information unavailable",
@@ -3175,7 +3287,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -3224,7 +3336,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from de (“of”) merda (“shit”), \"shitty\".",
   "first_attested": "Some information unavailable",
@@ -3242,7 +3354,7 @@
   "related": [],
   "example": "ano de herba, ano de merda",
   "example_romanization": "",
-  "example_translation": "shitty; lousy; despicable.",
+  "example_translation": "A grassy year, a bad year",
   "sources": [
    {
     "title": "Wiktionary: de merda (Galician)",
@@ -3273,7 +3385,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is derived from Latin energumenus.",
   "first_attested": "Some information unavailable",
@@ -3322,7 +3434,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Old Galician-Portuguese, from escarallar, from es- (“ex-”) and carallo (“penis”).",
   "first_attested": "Some information unavailable",
@@ -3371,7 +3483,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"rare\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and rare.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Old Galician-Portuguese escarallar (13th century, Cantigas de Santa Maria).",
   "first_attested": "Some information unavailable",
@@ -3420,7 +3532,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this verb, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from es- and perrecha (“cunt”).",
   "first_attested": "Some information unavailable",
@@ -3469,7 +3581,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Catalan esquirol, see above.",
   "first_attested": "Some information unavailable",
@@ -3518,7 +3630,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is derived from French strychnine, from Greek στρύχνος (strýchnos, “sleepy nightshade”).",
   "first_attested": "Some information unavailable",
@@ -3567,7 +3679,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3610,6 +3722,7 @@
   "period": "Some information unavailable",
   "literal": "fascist; right-wing; right-wing person.",
   "types": [
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -3617,7 +3730,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\", \"informal\" and \"derogatory\" for this noun and adjective, and records 8 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive, derogatory and informal.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from Spanish facha, from Italian fascista.",
   "first_attested": "Some information unavailable",
@@ -3635,8 +3748,8 @@
   "archaic": false,
   "related": [],
   "example": "c1350, Kelvin M. Parker (ed.), Historia Troyana. Santiago: Instituto \"Padre Sarmiento\", p. 57",
-  "example_romanization": "",
-  "example_translation": "torch (especially made from a bunch or faggot of straw).",
+  "example_romanization": "Et ẽna camara avia moy grã lume de candeas et de fachas que y ardiam",
+  "example_translation": "in the room there were a great light because of the candles and torches burning there",
   "sources": [
    {
     "title": "Wiktionary: facha (Galician)",
@@ -3661,13 +3774,14 @@
   "period": "Some information unavailable",
   "literal": "windbag, big mouth, bigmouth, chatterbox (someone who talks too much).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from falar (“to speak”) and barato (\"cheap\", compare English barter).",
   "first_attested": "Some information unavailable",
@@ -3716,7 +3830,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"archaic\" for this noun, and records one sense, an example of use and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and archaic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Farruco, a hypocoristic of Francisco.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1810.",
@@ -3734,7 +3848,7 @@
   "related": [],
   "example": "tomeiche o camiño de Neira de Rei para dar cos meus fillos, mais acheiche cinco mil farrucos que estaban alí acampados",
   "example_romanization": "",
-  "example_translation": "Frenchy; frog.",
+  "example_translation": "I took the road to Neira de Rei to find my sons, by I was met by five thousand Frenchies who were camping there",
   "sources": [
    {
     "title": "Wiktionary: farruco (Galician)",
@@ -3766,7 +3880,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun and adjective, and records 2 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word is a calque of English feminazi: blend of feminista and nazi.",
   "first_attested": "Some information unavailable",
@@ -3816,7 +3930,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from feminazi and -ismo.",
   "first_attested": "Some information unavailable",
@@ -3865,7 +3979,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a back-formation from fender.",
   "first_attested": "Some information unavailable",
@@ -3915,7 +4029,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to the 13th century.",
@@ -3933,7 +4047,7 @@
   "related": [],
   "example": "ñChamaruos am fyllo de puta, mays nõ fillo de traedor; ca fio por Deus que en tal guisa obrarey eu, que nõ auerey ende uergonça",
   "example_romanization": "",
-  "example_translation": "son of a bitch, son of a whore.",
+  "example_translation": "They will call you son of whore, but not son of a traitor; because, by God, I'll act in such a manner that I would have not shame on me",
   "sources": [
    {
     "title": "Wiktionary: fillo de puta (Galician)",
@@ -3964,7 +4078,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4013,7 +4127,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a back-formation from foder (“to fuck”).",
   "first_attested": "Some information unavailable",
@@ -4063,7 +4177,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\", \"ethnic slur\" and \"humorous\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory, a slur, humorous and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to c. 1970.",
@@ -4112,7 +4226,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from foder and -dor.",
   "first_attested": "Some information unavailable",
@@ -4161,7 +4275,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4179,7 +4293,7 @@
   "related": [],
   "example": "Merda! Fodéronme os cartos na praia!",
   "example_romanization": "",
-  "example_translation": "to steal.",
+  "example_translation": "Shit! They stole my money while on the beach!",
   "sources": [
    {
     "title": "Wiktionary: foder (Galician)",
@@ -4205,13 +4319,13 @@
   "literal": "sexual intercourse.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
-  "strength": 3,
+  "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial, euphemistic and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to c. 1750.",
@@ -4254,13 +4368,14 @@
   "period": "Some information unavailable",
   "literal": "blowjob.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Galician-Portuguese frances (13th century, Cantigas de Santa Maria).",
   "first_attested": "Some information unavailable",
@@ -4309,7 +4424,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Galician-Portuguese frecha, borrowed from Old French fleche, from Vulgar Latin *fleccia, borrowed from Frankish *fliukkijā, from Proto-West Germanic *fleuk(k)ōn and *-jā.",
   "first_attested": "Some information unavailable",
@@ -4358,7 +4473,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "The word is borrowed from Old Spanish fulán, from Arabic فُلَان (fulān).",
   "first_attested": "Some information unavailable",
@@ -4407,7 +4522,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to c. 1539.",
@@ -4456,7 +4571,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from furrica (“diarrhoea”) and -oso.",
   "first_attested": "Some information unavailable",
@@ -4505,7 +4620,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from gaita and -eiro.",
   "first_attested": "Some information unavailable",
@@ -4554,7 +4669,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from galdrumar and -ada.",
   "first_attested": "Some information unavailable",
@@ -4603,7 +4718,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from galdrumar and -eiro.",
   "first_attested": "Wiktionary's earliest dated quotation here is from around 1850.",
@@ -4621,7 +4736,7 @@
   "related": [],
   "example": "“Vaite, calzon galdrumeiro,” dixo ó probe decontado, “tes para hencher un pucheiro por porte diante ó furado.”",
   "example_romanization": "",
-  "example_translation": "gluttonous.",
+  "example_translation": "\"Get away, you gluttonous pants\", said the poor thing right away, \"you have enough to fill a pot for standing before the hole\"",
   "sources": [
    {
     "title": "Wiktionary: galdrumeiro (Galician)",
@@ -4652,7 +4767,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -4696,6 +4811,7 @@
   "literal": "Frenchy.",
   "types": [
    "Slur",
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -4703,7 +4819,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\", \"ethnic slur\" and \"slang\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, vulgar and a slur.",
+  "usage": "Wiktionary labels this word vulgar, derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 1808.",
@@ -4716,7 +4832,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets Frenchys. Its first definition is: Frenchy. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Frenchy. Its first definition is: Frenchy. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -4752,7 +4868,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to c. 1750.",
@@ -4796,13 +4912,13 @@
   "literal": "to give a damn.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4820,7 +4936,7 @@
   "related": [],
   "example": "Impórtame un corno que estés anoxado",
   "example_romanization": "",
-  "example_translation": "to give a damn.",
+  "example_translation": "I don't give a damn you are angry",
   "sources": [
    {
     "title": "Wiktionary: importar un corno (Galician)",
@@ -4851,7 +4967,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from lamber and crica, literally “pussy-licker”.",
   "first_attested": "Some information unavailable",
@@ -4900,7 +5016,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from lamber (“lick”) and foula (“milldust”).",
   "first_attested": "Some information unavailable",
@@ -4949,7 +5065,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from lapar (“lick”) and caldos (“broth”).",
   "first_attested": "Some information unavailable",
@@ -4998,7 +5114,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"archaic\" for this noun, and records one sense, an example of use and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and archaic.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1596.",
@@ -5016,7 +5132,7 @@
   "related": [],
   "example": "fan mais mal que no'a lagostra son como abes de Rapiña Lagumeiros lapuzes e lacoeiros que con achaque da guerra quedou ynsinada a terra a consentir lacoeiros",
   "example_romanization": "",
-  "example_translation": "a miserable person.",
+  "example_translation": "they cause more harm than the locust, they are like birds of prey marsh-alikes miserables and loafers cause with the excuse of war the land was taught to consent freeloaders",
   "sources": [
    {
     "title": "Wiktionary: lapuz (Galician)",
@@ -5047,7 +5163,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5096,7 +5212,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun and adjective, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 1814.",
@@ -5136,20 +5252,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Late medieval (1400–1500)",
-  "period": "1417 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "fisherman; a stingy person.",
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"dated\" and \"mildly derogatory\" for this noun, and records 5 senses. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Paleo-Hispanic *lour-, *lōr-, *lūr-.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1417.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -5185,8 +5301,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "19th century (1800–1900)",
-  "period": "1838 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "slut; hag; bitch; meddler.",
   "types": [
    "Derogatory"
@@ -5195,10 +5311,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1838.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -5213,12 +5329,62 @@
   "related": [],
   "example": "Espello de Diputados, donde se deben mirar eses lurpias enmeigados, que quixeren diputar,",
   "example_romanization": "",
-  "example_translation": "hag, witch.",
+  "example_translation": "Mirror of representatives where they should watch themselves those bewitched witches who would want to represent",
   "sources": [
    {
     "title": "Wiktionary: lurpia (Galician)",
     "url": "https://en.wiktionary.org/wiki/lurpia#Galician",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "mamada-gl",
+  "headword": "mamada",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Galician",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "blowjob.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from mamar.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: mamada (Galician)",
+    "url": "https://en.wiktionary.org/wiki/mamada#Galician",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -5244,7 +5410,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5283,20 +5449,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Early modern (1500–1700)",
-  "period": "1519 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "to bang (to engage in sexual intercourse).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" and \"slang\" for this verb, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from maza (“mace”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1519.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Verb"
   ],
@@ -5311,7 +5478,7 @@
   "related": [],
   "example": "Cacháronos mazando nos servizos!",
   "example_romanization": "",
-  "example_translation": "to bang (to engage in sexual intercourse).",
+  "example_translation": "They found them banging in the bathroom!",
   "sources": [
    {
     "title": "Wiktionary: mazar (Galician)",
@@ -5337,13 +5504,13 @@
   "literal": "short and fat.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5390,10 +5557,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and interjection, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word is inherited from Old Galician-Portuguese merda, from Latin merda, from Proto-Italic *(s)merdā, from Proto-Indo-European *smerd-h₂- (“stench”).",
   "first_attested": "Some information unavailable",
@@ -5443,7 +5610,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from merda (“shit”) and -án.",
   "first_attested": "Some information unavailable",
@@ -5462,7 +5629,7 @@
   "related": [],
   "example": "Un día díxolle merdán a xa non falan máis",
   "example_romanization": "",
-  "example_translation": "shitty (unpleasant; miserable).",
+  "example_translation": "Once he called him piece of shit and they don't talk any more",
   "sources": [
    {
     "title": "Wiktionary: merdán (Galician)",
@@ -5493,7 +5660,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from merda and eiro.",
   "first_attested": "Some information unavailable",
@@ -5542,7 +5709,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from mexar.",
   "first_attested": "Some information unavailable",
@@ -5591,7 +5758,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Old Galician-Portuguese mejar, from Vulgar Latin *mēiāre, from Latin mēiō, mēiere.",
   "first_attested": "Some information unavailable",
@@ -5640,7 +5807,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Mexo (“piss”) and -eira.",
   "first_attested": "Some information unavailable",
@@ -5689,7 +5856,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a back-formation from mexar (“to piss”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2020.",
@@ -5706,8 +5873,8 @@
   "archaic": false,
   "related": [],
   "example": "convertín o viño en mexo; non veño do medio do crucifixo",
-  "example_romanization": "",
-  "example_translation": "piss, urine.",
+  "example_romanization": "pero montei algún cristo.",
+  "example_translation": "I turned wine into piss; I don't come from the middle of the crucifix But I made some scenes.",
   "sources": [
    {
     "title": "Wiktionary: mexo (Galician)",
@@ -5738,7 +5905,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word probably comes from Occitan amoinà (“to beg”), from Latin eleemosyna (“alms”), from Ancient Greek ἐλεημοσύνη (eleēmosúnē).",
   "first_attested": "Some information unavailable",
@@ -5787,7 +5954,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 1807.",
@@ -5805,7 +5972,7 @@
   "related": [],
   "example": "Ollo aló, que eses son un fato de moinantes!",
   "example_romanization": "",
-  "example_translation": "someone from whom low morality is presupposed.",
+  "example_translation": "Take care there, these guys are nothing but a group of rascals!",
   "sources": [
    {
     "title": "Wiktionary: moinante (Galician)",
@@ -5836,7 +6003,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -5885,7 +6052,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese nabo (attested from 1257 in Galician documents), from Latin nāpus (“turnip”).",
   "first_attested": "Wiktionary dates the first recorded use to 1257.",
@@ -5902,8 +6069,8 @@
   "archaic": false,
   "related": [],
   "example": "Pedro Periz filou vun nabo con ſuas uerſſas na mao da dita curtina τ meteuo ao dito abade na mao, dizendo que la entregaua a dita curtina τ aſ ditas caſas como ſuas",
-  "example_romanization": "",
-  "example_translation": "turnip (Brassica rapa).",
+  "example_romanization": "Pedro Pérez took in his hand a turnip of the aforementioned farmland, with its greens, and put it in the hand of the abbot, while saying that the was giving back this farmland with its buildings",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: nabo (Galician)",
@@ -5934,7 +6101,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from Late Latin operāre, from Latin operārī.",
   "first_attested": "Some information unavailable",
@@ -5983,7 +6150,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese olho do cuu (“asshole”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1807.",
@@ -6001,7 +6168,7 @@
   "related": [],
   "example": "outros contaban que Beja lle apretara as carabillas. Esto ben podrà ser certo, p[o]rq[u]e cando este Señor lle berraba, el tembraba, é aposto eu que tiña ó ollo do cu tan cerrado, que era imposible coupese un grau de millo p[o]r el;",
   "example_romanization": "",
-  "example_translation": "asshole.",
+  "example_translation": "others told that Beja had tightened his pegs. That is probably true, because when this lord was shouting him, he was trembling and I bet that his asshole was so tight that it was not possible that a corn grain entered in it",
   "sources": [
    {
     "title": "Wiktionary: ollo do cu (Galician)",
@@ -6022,20 +6189,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "High medieval (1100–1400)",
-  "period": "1276 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "a wank.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"informal\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese palha (Cantigas de Santa Maria), from Latin palea.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1276.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -6050,7 +6218,7 @@
   "related": [],
   "example": "Jtem. deue o potro comer feo, palla, herua, orio, auea, espelqa, que quer dizer melga, et as qousas semellauelles a esto, que naturalmente som para seu comer.",
   "example_romanization": "",
-  "example_translation": "straw.",
+  "example_translation": "Item. The foal must eat hay, straw, grass, barley, oat, spelt, that is, melga, and things that are similar to these, which are naturally for them to eat",
   "sources": [
    {
     "title": "Wiktionary: palla (Galician)",
@@ -6077,13 +6245,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"dated\" and \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\" and \"dated\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6133,7 +6301,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from papar (“to gulp, eat”) and hostias (“communion wafer”).",
   "first_attested": "Some information unavailable",
@@ -6183,7 +6351,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from papar (“to gulp, eat”) and Ecclesiastical Latin eleison (“have mercy”): \"mass-eater\".",
   "first_attested": "Some information unavailable",
@@ -6211,6 +6379,57 @@
   ]
  },
  {
+  "id": "papuxa-gl",
+  "headword": "papuxa",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Galician",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "vulva.",
+  "types": [
+   "Sexual",
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\" and \"archaic\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "ponlle papuxas de farellos coytas en vinagre et con pouco de seuo",
+  "example_romanization": "",
+  "example_translation": "apply a poultice of bran boiled in vinegar, with some tallow",
+  "sources": [
+   {
+    "title": "Wiktionary: papuxa (Galician)",
+    "url": "https://en.wiktionary.org/wiki/papuxa#Galician",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "parrocha-gl",
   "headword": "parrocha",
   "romanization": "",
@@ -6219,9 +6438,9 @@
   "family": "Indo-European",
   "branch": "Romance",
   "regions": [
-   "Europe"
+   "Not recorded"
   ],
-  "area": "Wiktionary labels this use as Galicia.",
+  "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "cunt.",
@@ -6229,14 +6448,13 @@
    "Insult",
    "Sexual",
    "Anatomical",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -6285,7 +6503,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"euphemistic\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and euphemistic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from paxaro (“bird”).",
   "first_attested": "Some information unavailable",
@@ -6334,7 +6552,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6384,7 +6602,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese peideiro, from peido (“fart”) and -eiro.",
   "first_attested": "Some information unavailable",
@@ -6429,11 +6647,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this noun, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from pelica (“pelt, hide”) and -eiro.",
   "first_attested": "Some information unavailable",
@@ -6472,8 +6690,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "High medieval (1100–1400)",
-  "period": "1370 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "testicle.",
   "types": [
    "Vulgar"
@@ -6482,10 +6700,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Occitan pelota or Old French pelote, from Latin pila (“ball”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1370.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -6500,7 +6718,7 @@
   "related": [],
   "example": "tijña ẽna mão hũa pelota pequena, et asynaua pera a deytar á agia, et ela fogía et voaua ata que a pelota passaua per ela",
   "example_romanization": "",
-  "example_translation": "ball.",
+  "example_translation": "he hold in his hand a small ball, and he was making signals to throw it to the eagle, and the eagle fled and flew until the ball passed by",
   "sources": [
    {
     "title": "Wiktionary: pelota (Galician)",
@@ -6526,13 +6744,13 @@
   "literal": "masturbation.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese pera (13th century, Alfonso X), from Vulgar Latin *pira, from the plural of Latin pirum, reanalyzed as a feminine singular.",
   "first_attested": "Some information unavailable",
@@ -6581,7 +6799,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word possibly comes from perra and -echa.",
   "first_attested": "Some information unavailable",
@@ -6630,7 +6848,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from pescar (“to fish”).",
   "first_attested": "Some information unavailable",
@@ -6648,7 +6866,7 @@
   "related": [],
   "example": "Es máis burro que tres pescos!",
   "example_romanization": "",
-  "example_translation": "fisherman.",
+  "example_translation": "You are more stupid than three fishermen!",
   "sources": [
    {
     "title": "Wiktionary: pesco (Galician)",
@@ -6679,7 +6897,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to the 18th century.",
@@ -6728,7 +6946,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a diminutive (-ola) of pixa (“penis”).",
   "first_attested": "Some information unavailable",
@@ -6777,7 +6995,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to c. 1750.",
@@ -6826,7 +7044,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from pinar and -ador.",
   "first_attested": "Some information unavailable",
@@ -6875,7 +7093,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6924,7 +7142,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The source says the origin is unknown.",
   "first_attested": "Some information unavailable",
@@ -6967,13 +7185,14 @@
   "period": "Some information unavailable",
   "literal": "dickslap, cockslap.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from pirola (“dick, cock”) and -azo.",
   "first_attested": "Some information unavailable",
@@ -7012,22 +7231,22 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "High medieval (1100–1400)",
-  "period": "1348",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "penis.",
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Wiktionary dates the first recorded use to 1348.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -7040,9 +7259,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "ſſete ouellas τ dous años τ ſſete cabras τ quatro cabritos τ duas porcas τ mea doutra τ hũa porcalla con ſſeus fillos τ dose patas τ treσe gallinas cõ quatorze pĩtoos",
+  "example": "Dimpois de comer dúas cuncas de caldo, deitouse na cama, sacou da faltrica do chaleque dous cigarros e unha navalla e liando un pito, púxose a fumegar polas ventas das narices, o mesmo có tren.",
   "example_romanization": "",
-  "example_translation": "chick.",
+  "example_translation": "After eating two bowls of broth he lay down on the bed; he took two cigars and a pocket knife from the vest's pocket and, rolling a cigarette, began to throw smoke by the nostrils, not unlike a train.",
   "sources": [
    {
     "title": "Wiktionary: pito (Galician)",
@@ -7073,7 +7292,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7118,13 +7337,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from pis.",
   "first_attested": "Some information unavailable",
@@ -7152,6 +7371,56 @@
   ]
  },
  {
+  "id": "porno-gl",
+  "headword": "porno",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Galician",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pornographic.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: porno (Galician)",
+    "url": "https://en.wiktionary.org/wiki/porno#Galician",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "poubea-gl",
   "headword": "poubea",
   "romanization": "",
@@ -7173,7 +7442,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 1877.",
@@ -7191,7 +7460,7 @@
   "related": [],
   "example": "Cada quen á súa poubea",
   "example_romanization": "",
-  "example_translation": "home.",
+  "example_translation": "mind one's own business",
   "sources": [
    {
     "title": "Wiktionary: poubea (Galician)",
@@ -7222,7 +7491,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Latin pābulum (“pasture”).",
   "first_attested": "Some information unavailable",
@@ -7271,7 +7540,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1876.",
@@ -7289,7 +7558,7 @@
   "related": [],
   "example": ", Ben, home, ben; ti xuzgas que fixeche unha gran cousa, pois velaí tes como vives enganado. Os argallás e pousafoles a quen lembras, ouvirán o que falas, como quen oi ouvear os lobos de lonxe.",
   "example_romanization": "",
-  "example_translation": "sycophant.",
+  "example_translation": "«Good luck with this; you consider that you have made a great deed but, behold, you are living a lie. The machinators and sycophants you remember will hear what you say as the ones who hear the wolves howling in the distance.»",
   "sources": [
    {
     "title": "Wiktionary: pousafoles (Galician)",
@@ -7321,7 +7590,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun and adjective, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from Old Galician-Portuguese puta, probably from a Vulgar Latin *pūtta, variant of *puta, female form of *puttus, putus (“boy”), which is however a hapax legomenon of dubious reading.",
   "first_attested": "Some information unavailable",
@@ -7340,7 +7609,7 @@
   "related": [],
   "example": "Tes unha puta sorte!",
   "example_romanization": "",
-  "example_translation": "an intensifier used in a similar way as fucking, freaking or damn may be used in the USA. May mean \"huge\", \"impressive\" and/or \"problematic\" and can even be used in a good way, if the person is jealous.",
+  "example_translation": "You're so freaking lucky! / You're so freaking unlucky!",
   "sources": [
    {
     "title": "Wiktionary: puta (Galician)",
@@ -7365,13 +7634,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck around, bother.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is borrowed from Spanish putear.",
   "first_attested": "Some information unavailable",
@@ -7414,13 +7684,14 @@
   "period": "2016 (quoted example)",
   "literal": "what the hell, what the heck (an intensive form of what); what the hell, what the heck (Indicating acceptance, indulgence, or insouciance: Why not? Who cares?).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this phrase, and records 2 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2016.",
@@ -7438,7 +7709,7 @@
   "related": [],
   "example": "Esta comida non é saudábel pero, que carallo, un día é un día.",
   "example_romanization": "",
-  "example_translation": "what the hell, what the heck (Indicating acceptance, indulgence, or insouciance: Why not? Who cares?).",
+  "example_translation": "This food is not healthy but, what the hell, a day is just a day.",
   "sources": [
    {
     "title": "Wiktionary: que carallo (Galician)",
@@ -7469,7 +7740,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7518,7 +7789,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from quentar (“heat up/excite”) and pirolas (“cocks”).",
   "first_attested": "Some information unavailable",
@@ -7557,8 +7828,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Late medieval (1400–1500)",
-  "period": "1438 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "aroused sexually.",
   "types": [
    "Vulgar"
@@ -7567,10 +7838,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Old Galician-Portuguese caente (“hot; warm”), from Latin calēns, calēntem, present participle of caleō.",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1438.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Adjective"
   ],
@@ -7585,7 +7856,7 @@
   "related": [],
   "example": "Et outrosy, que faça a parede dos ditos baños dos homes, a que caeu, que está ena rúa que ven da çibdade pera os ditos baños, et mais que faça a outra parede, que sal contra as ortas, honde está a fonte dágoa queente.",
   "example_romanization": "",
-  "example_translation": "hot; warm.",
+  "example_translation": "And also, that he must build the wall of said men's baths, the one that fell down, which in on the street that comes from the city to said baths, and also that he must build the other wall, the one that exits to the gardens, where it is the hot spring",
   "sources": [
    {
     "title": "Wiktionary: quente (Galician)",
@@ -7606,20 +7877,20 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "High medieval (1100–1400)",
-  "period": "1370 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "lackey.",
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"archaic\" for this noun, and records 4 senses, an example of use and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and archaic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese rapaz (13th century, Cantigas de Santa Maria), borrowed from Latin rapāx, rapācem (“who robs, plunders”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1370.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -7634,7 +7905,7 @@
   "related": [],
   "example": "da outra parte en dereyto estaua hũ rrapaz pequeno [...] tijña ẽna mão hũa pelota pequena, et asynaua pera a deytar á agia, et ela fogía et voaua ata que a pelota passaua per ela",
   "example_romanization": "",
-  "example_translation": "boy; adolescent.",
+  "example_translation": "in the other side, on the right, there was a young boy … who held in his hand a small ball, and he was making signals to throw it to the eagle, and the eagle fled and flew until the ball passed by",
   "sources": [
    {
     "title": "Wiktionary: rapaz (Galician)",
@@ -7661,11 +7932,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 6 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from rebolar.",
   "first_attested": "Some information unavailable",
@@ -7714,7 +7985,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from a form derived from Latin retro (“backwards”) (compare arredar, derradeiro).",
   "first_attested": "Some information unavailable",
@@ -7759,13 +8030,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
-  "strength": 3,
+  "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial and euphemistic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to 1409.",
@@ -7810,11 +8081,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this noun, and records 7 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Proto-Celtic *tasko- (“peg”).",
   "first_attested": "Some information unavailable",
@@ -7857,13 +8128,14 @@
   "period": "2011 (quoted example)",
   "literal": "trash TV, junk TV.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from tele- and lixo.",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2011.",
@@ -7881,7 +8153,7 @@
   "related": [],
   "example": "Un alegado a favor da Poesía nestes tempos paupérrimos nos que o telelixo o fagocita todo\"",
   "example_romanization": "",
-  "example_translation": "trash TV, junk TV.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: telelixo (Galician)",
@@ -7912,7 +8184,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7930,7 +8202,7 @@
   "related": [],
   "example": "Non me toque-lo carallo!",
   "example_romanization": "",
-  "example_translation": "to bother, annoy.",
+  "example_translation": "Leave me alone! Stop annoying me!",
   "sources": [
    {
     "title": "Wiktionary: tocar o carallo (Galician)",
@@ -7957,11 +8229,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"mildly derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from toupa and -ello, \"little mole\".",
   "first_attested": "Some information unavailable",
@@ -8004,6 +8276,7 @@
   "period": "Some information unavailable",
   "literal": "native or inhabitant of the city of A Coruña, Galicia, Spain (usually male).",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -8011,7 +8284,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Galician-Portuguese turquo, from Medieval Latin Turcus, borrowed from Medieval Greek Τοῦρκος (Toûrkos), borrowed from Classical Persian تُرْک (turk), from Middle Persian [script needed].",
   "first_attested": "Some information unavailable",
@@ -8061,7 +8334,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this phrase, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -8100,8 +8373,8 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Late medieval (1400–1500)",
-  "period": "1409 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "human penis.",
   "types": [
    "Vulgar"
@@ -8110,10 +8383,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Latin virga (“twig, stick”), possibly from Proto-Indo-European *wisgeh₂ (“flexible rod or stick”).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1409.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Noun"
   ],
@@ -8128,7 +8401,7 @@
   "related": [],
   "example": "por o que as uezes lle faz huun pouco jnchar os Colloos et a verga et faz lle a mehude feryr os jllaaes",
   "example_romanization": "",
-  "example_translation": "pizzle; animal penis.",
+  "example_translation": "because sometimes it causes the horse's testicles and penis to slightly swell, and frequently injuries his belly",
   "sources": [
    {
     "title": "Wiktionary: verga (Galician)",
@@ -8150,7 +8423,7 @@
   ],
   "area": "Some information unavailable",
   "era": "Late medieval (1400–1500)",
-  "period": "1417 (quoted example)",
+  "period": "1423 (quoted example)",
   "literal": "peasant, rustic.",
   "types": [
    "Derogatory"
@@ -8159,10 +8432,10 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Galician-Portuguese vilão, from Late Latin vīllānus (“farm worker”), from Latin vīlla and -ānus (adjectival suffix).",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1417.",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1423.",
   "pos": [
    "Noun"
   ],
@@ -8177,7 +8450,7 @@
   "related": [],
   "example": "Cando o vilán enriquece, a ninguén coñece.",
   "example_romanization": "",
-  "example_translation": "peasant, rustic.",
+  "example_translation": "When the rustic gets rich, he knows no one.",
   "sources": [
    {
     "title": "Wiktionary: vilán (Galician)",
@@ -8208,7 +8481,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"dated\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and dated.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Old Galician-Portuguese gente befua, used by the Galician author Airas Nunes; from xente (“people”) and bafúa (“smelly; miserable, despicable”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 1820.",
@@ -8226,7 +8499,7 @@
   "related": [],
   "example": "tanpouco deixan entrar as Autoridàs á oir Misa na Capilla mayore e solo lle poñen os bancos xûnto as reixâs, como si fora xênte bafúa",
   "example_romanization": "",
-  "example_translation": "miserable people, rabble.",
+  "example_translation": "they would neither allow the [civil] authorities to hear mass at the main chapel, and they just put some benches by the gates, as if they were low people",
   "sources": [
    {
     "title": "Wiktionary: xente bafúa (Galician)",
@@ -8257,7 +8530,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary dates the first recorded use to c. 1800.",

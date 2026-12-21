@@ -1,0 +1,103 @@
+[
+ {
+  "id": "beisht-gv",
+  "headword": "beisht",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Manx",
+  "family": "Indo-European",
+  "branch": "Celtic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "toad.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word derogatory.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Middle Irish péist, from Old Irish píast, from Latin bēstia.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: beisht (Manx)",
+    "url": "https://en.wiktionary.org/wiki/beisht#Manx",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "keck-gv",
+  "headword": "keck",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Manx",
+  "family": "Indo-European",
+  "branch": "Celtic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "shit, crap; Shit!, Fuck!, Crap!; to shit, crap.",
+  "types": [
+   "Interjection",
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, verb and interjection, and records 7 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word vulgar.",
+  "grammar": "Works as a noun, a verb and an interjection.",
+  "etymology": "The word comes from Old Irish cacc (“dung, excrement”), from Proto-Celtic *kakkā, from Proto-Indo-European *kakka- (“to shit”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Verb",
+   "Interjection"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: keck (Manx)",
+    "url": "https://en.wiktionary.org/wiki/keck#Manx",
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

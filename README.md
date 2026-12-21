@@ -10,14 +10,14 @@ The `main` branch holds the source.
 ## Current corpus
 
 <!-- stats:start -->
-- **32100 entries** in **194 languages** and **30 language families**
-- **331 filter values** across **13 filter fields**
-- **32371 sources**
-- **202 documented**, **31898 limited**, **0 folklore**
-- **1652 slur entries**, each with a target and harm note
-- **545 archaic entries**
-- **31023 entries** with at least one "Some information unavailable" field
-- **32100 entries rated**: **31898 estimated** and **202 from cited sources**
+- **36100 entries** in **284 languages** and **30 language families**
+- **424 filter values** across **13 filter fields**
+- **36371 sources**
+- **202 documented**, **35898 limited**, **0 folklore**
+- **1664 slur entries**, each with a target and harm note
+- **562 archaic entries**
+- **35823 entries** with at least one "Some information unavailable" field
+- **36100 entries rated**: **35898 estimated** and **202 from cited sources**
 <!-- stats:end -->
 
 Counts come from the data. Run `npm run check` to print them without building.

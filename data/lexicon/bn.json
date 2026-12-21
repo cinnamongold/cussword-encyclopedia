@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from অ- (o-) and শিক্ষিত (śikṣito).",
   "first_attested": "Some information unavailable",
@@ -64,13 +64,14 @@
   "period": "Some information unavailable",
   "literal": "idleness, laziness, state of doing nothing.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -87,8 +88,8 @@
   "archaic": false,
   "related": [],
   "example": "সে সারাদিন আকাম করে।",
-  "example_romanization": "",
-  "example_translation": "idleness, laziness, state of doing nothing.",
+  "example_romanization": "śe śaradin akam kore.",
+  "example_translation": "He does nothing all day.",
   "sources": [
    {
     "title": "Wiktionary: আকাম (Bengali)",
@@ -119,7 +120,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Portuguese intelectual (/⁠ĩtelêktwal⁠/), from Latin intellectualis.",
   "first_attested": "Some information unavailable",
@@ -162,13 +163,14 @@
   "period": "Some information unavailable",
   "literal": "A slang used by the people from outside of Cumilla to refer to people from the Greater Cumilla region (Cumilla, Brahmanbaria, and Chandpur), stereotyping them as very intelligent, clever and always successful.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English ITOR, It is an acronym that stands for \"Information Technology Organizer\".",
   "first_attested": "Some information unavailable",
@@ -211,13 +213,14 @@
   "period": "Some information unavailable",
   "literal": "mischief; misdeeds; shenanigans; antics; escapades.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\", \"colloquial\" and \"humorous\" for this noun, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, colloquial and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -234,8 +237,8 @@
   "archaic": false,
   "related": [],
   "example": "ছেলেটার কর্মকাণ্ড আর সহ্য হয় না।",
-  "example_romanization": "",
-  "example_translation": "mischief; misdeeds; shenanigans; antics; escapades.",
+  "example_romanization": "cheleṭar kormokanḍo ar śojjho hoẏ na.",
+  "example_translation": "The boy's mischief is no longer tolerable.",
   "sources": [
    {
     "title": "Wiktionary: কর্মকাণ্ড (Bengali)",
@@ -266,7 +269,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic كَافِر (kāfir, “denier, unbeliever”).",
   "first_attested": "Some information unavailable",
@@ -315,7 +318,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"usually offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Sanskrit কাল (kāla), with extension -আ (-a).",
   "first_attested": "Some information unavailable",
@@ -358,13 +361,14 @@
   "period": "Some information unavailable",
   "literal": "dog.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" and \"informal\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Prakrit 𑀓𑀼𑀢𑁆𑀢 (kutta).",
   "first_attested": "Some information unavailable",
@@ -407,6 +411,7 @@
   "period": "Some information unavailable",
   "literal": "son of a bitch.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -414,7 +419,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from কুত্তার (kuttar) and বাচ্চা (bacca).",
   "first_attested": "Some information unavailable",
@@ -457,13 +462,14 @@
   "period": "Some information unavailable",
   "literal": "erection, boner, stiffy.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -506,13 +512,14 @@
   "period": "Some information unavailable",
   "literal": "erection, boner, stiffy.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -561,7 +568,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Middle Bengali খানগি (khanogi, “domestic woman, mistress”), borrowed from Classical Persian خانگی (xāna-gī, “domestic”).",
   "first_attested": "Some information unavailable",
@@ -578,8 +585,8 @@
   "archaic": false,
   "related": [],
   "example": "খানকির পোলা!",
-  "example_romanization": "",
-  "example_translation": "prostitute, harlot, whore.",
+  "example_romanization": "khanokir pōla!",
+  "example_translation": "Son of a bitch!",
   "sources": [
    {
     "title": "Wiktionary: খানকি (Bengali)",
@@ -610,7 +617,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic غَدَّار (ḡaddār, “traitor, swindler”).",
   "first_attested": "Some information unavailable",
@@ -659,7 +666,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a learned borrowing from Sanskrit গর্দভ (gardabha).",
   "first_attested": "Some information unavailable",
@@ -708,7 +715,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often offensive\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -725,8 +732,8 @@
   "archaic": false,
   "related": [],
   "example": "কামাই না কইরতে পাইরলে গলাত দাও দিয়া মর্.",
-  "example_romanization": "",
-  "example_translation": "to commit suicide, to take one's own life, to kill oneself.",
+  "example_romanization": "kamai na kôirte pairle gôlat dao diẏa môr.",
+  "example_translation": "If you can't earn, kill yourself.",
   "sources": [
    {
     "title": "Wiktionary: গলাত দাও দেওয়া (Bengali)",
@@ -757,7 +764,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Bengali গাংড (gāṃḍa), from Magadhi Prakrit 𑀕𑀟𑁆𑀟 (gaḍḍa) with nasalization, from Ashokan Prakrit *𑀕𑀭𑁆𑀤 (*garda), related to Sanskrit गर्त (garta).",
   "first_attested": "Some information unavailable",
@@ -807,7 +814,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Hindi गांडू.",
   "first_attested": "Some information unavailable",
@@ -824,8 +831,8 @@
   "archaic": false,
   "related": [],
   "example": "গাণ্ডু কোথাকার একটা!",
-  "example_romanization": "",
-  "example_translation": "dumbass.",
+  "example_romanization": "ganḍu kōthakar ekṭa!",
+  "example_translation": "Bloody dumbass!",
   "sources": [
    {
     "title": "Wiktionary: গাণ্ডু (Bengali)",
@@ -856,7 +863,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"uncommon\" for this noun, and records 2 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Magadhi Prakrit 𑀕𑁄𑀭𑀽𑀯 (gorūva), from Sanskrit गोरूप (gorūpa, “cow-shaped”), a compound of गो (go, “cow”) and रूप (rūpa, “shape”).",
   "first_attested": "Some information unavailable",
@@ -899,13 +906,14 @@
   "period": "Some information unavailable",
   "literal": "A person with an epicanthic fold.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Chakma 𑄌𑄇𑄴𑄟 (cakma), 𑄌𑄋𑄴𑄟𑄳𑄦 (caṅmha), from earlier သ𑄇𑄴𑄟 (sakma), from Sanskrit शक्तिमान (śaktimāna, literally “powerful”), composed of शक्ति (śakti, “power”) and -मान (-māna).",
   "first_attested": "Some information unavailable",
@@ -948,13 +956,14 @@
   "period": "Some information unavailable",
   "literal": "A supporter of the Rashtriya Swayamsevak Sangh, a Hindu nationalist paramilitary volunteer organisation; by extension, a member of any Hindu nationalist party.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Hindi चड्डी (caḍḍī) from Punjabi ਚੱਡੀ (caḍḍī, “underwear”) from Sanskrit छद्दी (chaddī), from छद् (chad, “to cover”).",
   "first_attested": "Some information unavailable",
@@ -999,13 +1008,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Ashokan Prakrit *𑀘𑀼𑀘𑁆𑀘𑀺, *𑀘𑀼𑀜𑁆𑀘𑀺 (*cucci, *cuñci), of onomatopoeic origin, mimicking suckling sounds.",
   "first_attested": "Some information unavailable",
@@ -1054,7 +1063,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "The word is inherited from Ashokan Prakrit *𑀘𑁄𑀤𑁆𑀤𑀢𑀺 (*coddati, “to copulate”), from Sanskrit चोदति (codati, “to impel, to cause to move”).",
   "first_attested": "Some information unavailable",
@@ -1072,8 +1081,8 @@
   "archaic": false,
   "related": [],
   "example": "তোর মা’রে চুদি!",
-  "example_romanization": "",
-  "example_translation": "to fuck (copulate).",
+  "example_romanization": "tōr ma’re cudi!",
+  "example_translation": "Fuck your mother!",
   "sources": [
    {
     "title": "Wiktionary: চুদা (Bengali)",
@@ -1104,7 +1113,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1147,6 +1156,7 @@
   "period": "Some information unavailable",
   "literal": "gay; eunuch.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -1154,7 +1164,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records 5 senses and India usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Sanskrit षट्क (ṣáṭka).",
   "first_attested": "Some information unavailable",
@@ -1203,7 +1213,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a learned borrowing from Sanskrit ছাগল (chāgala), vriddhi derivative of ছগল (chagala).",
   "first_attested": "Some information unavailable",
@@ -1220,8 +1230,8 @@
   "archaic": false,
   "related": [],
   "example": "এই ছাগলটি একটি সামান্য কাম করতে পারেনি।",
-  "example_romanization": "",
-  "example_translation": "fool, idiot, moron.",
+  "example_romanization": "ei chagolṭi ekṭi śamanno kam korote pareni.",
+  "example_translation": "This moron couldn’t do a simple job.",
   "sources": [
    {
     "title": "Wiktionary: ছাগল (Bengali)",
@@ -1252,7 +1262,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Ashokan Prakrit *𑀙𑁄𑀓𑁆𑀓-𑀭 (*chokka-ra).",
   "first_attested": "Some information unavailable",
@@ -1302,7 +1312,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1345,13 +1355,14 @@
   "period": "Some information unavailable",
   "literal": "Somebody who is bald, baldie.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" and \"informal\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is formed from টাক (ṭak) and -লা (-la).",
   "first_attested": "Some information unavailable",
@@ -1400,7 +1411,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1449,7 +1460,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic دَيُّوث (dayyūṯ).",
   "first_attested": "Some information unavailable",
@@ -1498,7 +1509,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Magadhi Prakrit 𑀤𑀫𑁆𑀫𑀟 (dammaḍa), from 𑀤𑀫𑁆𑀫 (damma) and Middle Indo-Aryan -𑀟- (-ḍa-), from Sanskrit दम्य (damya, “tameable; young bull to be tamed”), from Proto-Indo-Iranian *damHyás.",
   "first_attested": "Some information unavailable",
@@ -1516,7 +1527,7 @@
   "related": [],
   "example": "Holonyms: বলদ (bolod), ষাঁড় (śãṛ)",
   "example_romanization": "",
-  "example_translation": "castrated bullock.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: দামড়া (Bengali)",
@@ -1543,13 +1554,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Prakrit 𑀤𑀼𑀤𑁆𑀥 (duddha), from Sanskrit दुग्ध (dugdhá).",
   "first_attested": "Some information unavailable",
@@ -1598,7 +1609,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from দেহ (deho, “body”) and ব্যবসায়ী (bêbśaẏi, “trader”).",
   "first_attested": "Some information unavailable",
@@ -1641,13 +1652,14 @@
   "period": "Some information unavailable",
   "literal": "penis, cock, dick.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a learned borrowing from Sanskrit ধন (dhana).",
   "first_attested": "Some information unavailable",
@@ -1664,8 +1676,8 @@
   "archaic": false,
   "related": [],
   "example": "খাড়া ধন",
-  "example_romanization": "",
-  "example_translation": "penis, cock, dick.",
+  "example_romanization": "khaṛa dhon",
+  "example_translation": "erect penis",
   "sources": [
    {
     "title": "Wiktionary: ধন (Bengali)",
@@ -1691,13 +1703,14 @@
   "literal": "damn it!",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1746,7 +1759,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1791,13 +1804,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a variant of নুনি (nuni), from Prakrit 𑀡𑀽𑀡𑀺𑀓𑀸 (ṇūṇikā), from 𑀡𑀽𑀡 (ṇūṇa) and Middle Indo-Aryan -𑀇𑀓𑀸- (-ikā-), from Sanskrit न्यून (nyūna, “vulva”).",
   "first_attested": "Some information unavailable",
@@ -1847,7 +1860,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is formed from নুনু (nunu) and -তন্ত্র (-tontro).",
   "first_attested": "Some information unavailable",
@@ -1875,6 +1888,56 @@
   ]
  },
  {
+  "id": "bn-6ec5aa7789",
+  "headword": "পর্নো",
+  "romanization": "Some information unavailable",
+  "script": "Bengali",
+  "language": "Bengali",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "porno.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "এখন ইন্টারনেটের সাহায্যে সবাই নিজের নিজের মোবাইলেই পর্নো দেখতে পারে।",
+  "example_romanization": "ekhon inṭarneṭer śahajje śobai nijer nijer mōbailei pornō dekhte pare.",
+  "example_translation": "Now with the help of internet, everyone can watch porn on their own mobile.",
+  "sources": [
+   {
+    "title": "Wiktionary: পর্নো (Bengali)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A7%8B#Bengali",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "bn-6ae60bd5b8",
   "headword": "পাছা",
   "romanization": "Some information unavailable",
@@ -1892,13 +1955,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Magadhi Prakrit 𑀧𑀘𑁆𑀙𑀸 (pacchā), from Sanskrit पश्चा (paścā).",
   "first_attested": "Some information unavailable",
@@ -1949,7 +2012,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records one sense, Bangladesh usage and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English pajeet, an invented Indian-sounding name.",
   "first_attested": "Some information unavailable",
@@ -1962,7 +2025,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets an Indian. Its first definition is: An Indian, especially non-Muslim. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets especially non-Muslim. Its first definition is: An Indian, especially non-Muslim. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -1973,6 +2036,56 @@
     "title": "Wiktionary: পাজিত (Bengali)",
     "url": "https://en.wiktionary.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%A4#Bengali",
     "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "bn-18215c71e1",
+  "headword": "পানু",
+  "romanization": "Some information unavailable",
+  "script": "Bengali",
+  "language": "Bengali",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pornography.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from English porno.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "ও পানু দেখছে।",
+  "example_romanization": "ō panu dekhoche.",
+  "example_translation": "He/She is watching porn.",
+  "sources": [
+   {
+    "title": "Wiktionary: পানু (Bengali)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%81#Bengali",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1993,13 +2106,13 @@
   "literal": "shit, excrement.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Classical Persian پایخانه (pāy-xāna).",
   "first_attested": "Some information unavailable",
@@ -2016,8 +2129,8 @@
   "archaic": false,
   "related": [],
   "example": "পায়খানা করা",
-  "example_romanization": "",
-  "example_translation": "defecation, bowel movement.",
+  "example_romanization": "paẏkhana kora",
+  "example_translation": "to defecate",
   "sources": [
    {
     "title": "Wiktionary: পায়খানা (Bengali)",
@@ -2048,7 +2161,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2066,7 +2179,7 @@
   "related": [],
   "example": "আমি তোমার পুতকি চুদবো.",
   "example_romanization": "",
-  "example_translation": "asshole, butthole.",
+  "example_translation": "I'll fuck your ass.",
   "sources": [
    {
     "title": "Wiktionary: পুটকি (Bengali)",
@@ -2097,7 +2210,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2147,7 +2260,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun and verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "The word comes from পুটকি (puṭki, “asshole, butthole”) and চোদা (cōda, “to fuck”).",
   "first_attested": "Some information unavailable",
@@ -2191,13 +2304,14 @@
   "period": "Some information unavailable",
   "literal": "female beggar.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2242,11 +2356,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this adjective, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from Classical Persian فَضِیل (fazīl), from Arabic فَضِيل (faḍīl, “virtuous, excellent, respectable”), with semantic inversion by antiphrasis.",
   "first_attested": "Some information unavailable",
@@ -2295,7 +2409,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "The word is a blend of বঙ্গবন্ধু (boṅgobondhu) and বল্টু (bolṭu).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2024.",
@@ -2312,8 +2426,8 @@
   "archaic": false,
   "related": [],
   "example": "জাতির পিতা বঙ্গবল্টু",
-  "example_romanization": "",
-  "example_translation": "Sheikh Mujibur Rahman.",
+  "example_romanization": "jatir pita boṅgobolṭu",
+  "example_translation": "Father of the nation 'Bangabaltu'",
   "sources": [
    {
     "title": "Wiktionary: বঙ্গবল্টু (Bengali)",
@@ -2344,7 +2458,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Classical Persian بدمعاش (badma'āš), from بد (bad, “bad”), and Arabic مَعَاش (maʕāš, “life, living, livelihood”).",
   "first_attested": "Some information unavailable",
@@ -2393,7 +2507,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Prakrit 𑀩𑀮𑀤𑁆𑀤 (baladda), a vowel-variant of 𑀩𑀮𑀺𑀤𑁆𑀤 (balidda), syncopated from earlier 𑀩𑀮𑀺𑀯𑀤𑁆𑀤 (balivadda), from Sanskrit बलिवर्द (balivarda).",
   "first_attested": "Some information unavailable",
@@ -2411,7 +2525,7 @@
   "related": [],
   "example": "Meronym: দামড়া (damṛa)",
   "example_romanization": "",
-  "example_translation": "ox, bull.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: বলদ (Bengali)",
@@ -2438,13 +2552,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2461,8 +2575,8 @@
   "archaic": false,
   "related": [],
   "example": "তোর বল্টু কেটে ফেলব!",
-  "example_romanization": "",
-  "example_translation": "penis.",
+  "example_romanization": "tōr bolṭu keṭe phelob!",
+  "example_translation": "I shall cut your penis!",
   "sources": [
    {
     "title": "Wiktionary: বল্টু (Bengali)",
@@ -2488,13 +2602,14 @@
   "literal": "dick, penis; fuck; bro; fucking, fuck.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"colloquial\" and \"humorous\" for this noun and interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"colloquial\" and \"humorous\" for this noun and interjection, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, colloquial and humorous.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2511,9 +2626,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
-  "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example": "এ বাঁড়া কী করছিস?",
+  "example_romanization": "e bãṛa ki korchis?",
+  "example_translation": "What the fuck are you doing?",
   "sources": [
    {
     "title": "Wiktionary: বাঁড়া (Bengali)",
@@ -2544,7 +2659,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Prakrit 𑀯𑀸𑀁𑀤𑀭 (vāṃdara), from Sanskrit *वान्दर (*vāndara), a plosive-added form of earlier वानर (vānara) (compare সুন্দর (śundor)).",
   "first_attested": "Some information unavailable",
@@ -2593,7 +2708,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Sanskrit वाणिज (vāṇija).",
   "first_attested": "Some information unavailable",
@@ -2636,13 +2751,14 @@
   "period": "Some information unavailable",
   "literal": "pubes, pubic hair.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Sanskrit वाल (vāla, “(animal) hair”).",
   "first_attested": "Some information unavailable",
@@ -2659,8 +2775,8 @@
   "archaic": false,
   "related": [],
   "example": "আমার বাল কাটা লাগবে।",
-  "example_romanization": "",
-  "example_translation": "pubes, pubic hair.",
+  "example_romanization": "amar bal kaṭa lagbe.",
+  "example_translation": "I need to trim my pubes.",
   "sources": [
    {
     "title": "Wiktionary: বাল (Bengali)",
@@ -2692,7 +2808,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Hindi बिहारी (bihārī).",
   "first_attested": "Some information unavailable",
@@ -2742,7 +2858,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2792,7 +2908,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from বোকা (bōka) and চোদা (cōda).",
   "first_attested": "Some information unavailable",
@@ -2842,7 +2958,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slur\" for this proper noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory and a slur.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2855,7 +2971,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets Vedas. Its first definition is: Veda. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Veda. Its first definition is: Veda. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -2866,6 +2982,56 @@
     "title": "Wiktionary: ব্যাদ (Bengali)",
     "url": "https://en.wiktionary.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A6#Bengali",
     "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "bn-809b9b42cb",
+  "headword": "ব্লোজব",
+  "romanization": "Some information unavailable",
+  "script": "Bengali",
+  "language": "Bengali",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "blowjob.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from English blowjob.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ব্লোজব (Bengali)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%9C%E0%A6%AC#Bengali",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2891,7 +3057,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is derived from Hindi भगवा (bhagvā, “saffron”).",
   "first_attested": "Some information unavailable",
@@ -2934,13 +3100,14 @@
   "period": "Some information unavailable",
   "literal": "vagina.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2957,8 +3124,8 @@
   "archaic": false,
   "related": [],
   "example": "তোর ভোদায় খাড়া ধন!",
-  "example_romanization": "",
-  "example_translation": "vagina.",
+  "example_romanization": "tōr bhōdaẏ khaṛa dhon!",
+  "example_translation": "I shall fuck your vagina (literally, \"Erect penis on your vagina\")",
   "sources": [
    {
     "title": "Wiktionary: ভোদা (Bengali)",
@@ -2986,10 +3153,10 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "The word is derived from Pali Magadha.",
   "first_attested": "Some information unavailable",
@@ -3038,7 +3205,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Prakrit *𑀫𑀁𑀕 (*maṃga), nasalized variant of 𑀫𑀕𑁆𑀕 (magga), from Sanskrit मार्ग (mārga, “road (originally, of a wild animal)”), vriddhi of मृग (mṛga, “wild animal”), with extensive semantic.",
   "first_attested": "Some information unavailable",
@@ -3087,7 +3254,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Prakrit 𑀫𑀕𑁆𑀕 (magga), from Sanskrit मार्ग (mārga, “road (originally, of a wild animal)”), vriddhi of मृग (mṛga, “wild animal”), with extensive semantic shift: \"road of wild animal\" > \"road.",
   "first_attested": "Some information unavailable",
@@ -3137,7 +3304,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 3 senses and compound status. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of মাগ (mag) and -ঈ (-i).",
   "first_attested": "Some information unavailable",
@@ -3183,10 +3350,10 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "The word is borrowed from Pali Magadha.",
   "first_attested": "Some information unavailable",
@@ -3214,6 +3381,106 @@
   ]
  },
  {
+  "id": "bn-2e2db0b17b",
+  "headword": "মাল",
+  "romanization": "Some information unavailable",
+  "script": "Bengali",
+  "language": "Bengali",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "semen, cum, spunk.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is borrowed from Sanskrit माल (māla), comparisons to मलय (malaya, “name of a mountain range on the west of Malabar”) have been suggested, though this is semantically suspect.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "আমি তোমাকে মালে ডুবাতে চাই.",
+  "example_romanization": "ami tōmake male ḍubate cai.",
+  "example_translation": "I want to drown you in spunk.",
+  "sources": [
+   {
+    "title": "Wiktionary: মাল (Bengali)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%B2#Bengali",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "bn-5fd96de3a9",
+  "headword": "মাল ফেলা",
+  "romanization": "Some information unavailable",
+  "script": "Bengali",
+  "language": "Bengali",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to cum, to ejaculate.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "আমি তোমার মুখে মাল ফেলতে চাই.",
+  "example_romanization": "Ami tomar mukhe mal phelte cai.",
+  "example_translation": "I want to cum in your mouth.",
+  "sources": [
+   {
+    "title": "Wiktionary: মাল ফেলা (Bengali)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%B2_%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A6%BE#Bengali",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "bn-3bf16915da",
   "headword": "মালাউন",
   "romanization": "Some information unavailable",
@@ -3237,7 +3504,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"slur\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory and a slur.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic مَلْعُون (malʕūn, “cursed”), ultimately from the root ل ع ن (l ʕ n).",
   "first_attested": "Some information unavailable",
@@ -3250,7 +3517,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets a Hindu person from Bangladesh. Its first definition is: a Hindu person from Bangladesh. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets a Hindu person. Its first definition is: a Hindu person from Bangladesh. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -3280,13 +3547,14 @@
   "period": "Some information unavailable",
   "literal": "a grown-up man; man, husband.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Sanskrit मनुष्य (manuṣya).",
   "first_attested": "Some information unavailable",
@@ -3335,7 +3603,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from the name of Mir Jafar.",
   "first_attested": "Some information unavailable",
@@ -3379,13 +3647,13 @@
   "literal": "piss, urine.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Sanskrit मूत्र (mū́tra), from Proto-Indo-Aryan *múHtram, from Proto-Indo-Iranian *múHtram, from Proto-Indo-European *múHtrom.",
   "first_attested": "Wiktionary dates the first recorded use to the 16th century.",
@@ -3428,13 +3696,14 @@
   "period": "16th century",
   "literal": "to piss, urinate; pissing, urination.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often vulgar\" and \"slang\" for this noun and verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun and a verb.",
   "etymology": "The word is inherited from Sanskrit मूत्रयति (mūtrayati).",
   "first_attested": "Wiktionary dates the first recorded use to the 16th century.",
@@ -3484,7 +3753,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"humorous\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3533,7 +3802,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Prakrit 𑀮𑀉𑀟 (laüḍa), *𑀮𑀬𑀼𑀟 (*layuḍa), from Sanskrit लकुट (lakuṭa), *लगुट (*laguṭa), लगुड (laguḍa, “stick”), or possibly from or conflated with *लेगुट ~ *लेङ्गुट (*leguṭa ~ *leṅguṭa.",
   "first_attested": "Some information unavailable",
@@ -3582,7 +3851,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic شَيْطَان (šayṭān), at least a semantic borrowing from Hebrew שָׂטָן (śāṭān).",
   "first_attested": "Some information unavailable",
@@ -3632,7 +3901,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Sanskrit स्याल ~ श्याल (syāla ~ śyāla).",
   "first_attested": "Some information unavailable",
@@ -3675,13 +3944,14 @@
   "period": "Some information unavailable",
   "literal": "A liberal or a leftist; in Bangladeshi politics, one who favours a secular society; An ardent left-wing netizen, especially an atheist or Islamophobe.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from শাহবাগ (śahbag), a locality in Dhaka, Bangladesh home to the 2013 Shahbag protests, and -ঈ (-ī, “of or pertaining to”).",
   "first_attested": "Some information unavailable",
@@ -3724,13 +3994,14 @@
   "period": "Some information unavailable",
   "literal": "The behavior associated with a Shahbagi; often implying blind allegiance to media trials and mob justice; The behavior associated with an atheist or an Islamophobe.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses and Bangladesh usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is formed from শাহবাগী (śahbagi) and তা (ta).",
   "first_attested": "Some information unavailable",
@@ -3779,7 +4050,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a learned borrowing from Sanskrit শূদ্র (śūdra).",
   "first_attested": "Some information unavailable",
@@ -3828,7 +4099,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Old Bengali শুয়র (śuar), from Magadhi Prakrit *𑀲𑀽𑀅𑀭 (*sūara), from Sanskrit सूकर (sūkara), from Proto-Indo-Iranian *suHkarás, from Proto-Indo-European *suH-kéh₂ (“pig, swine”).",
   "first_attested": "Some information unavailable",
@@ -3877,7 +4148,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, Bangladesh usage and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a blend of সেকুলার (śekular) and কুলাঙ্গার (kulaṅgar).",
   "first_attested": "Some information unavailable",
@@ -3921,13 +4192,13 @@
   "literal": "sex.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English sex.",
   "first_attested": "Some information unavailable",
@@ -3976,7 +4247,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"obsolete\" for this noun, and records one sense and an archaic or obsolete label. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and obsolete.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Hindi हरिजन (harijan, a name given by Gandhi to the Dalits, literally “children of God”); equivalent to হরি (hori) and জন (jon).",
   "first_attested": "Some information unavailable",
@@ -4020,13 +4291,13 @@
   "literal": "wanking, fapping, masturbation.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4043,8 +4314,8 @@
   "archaic": false,
   "related": [],
   "example": "আমি তোমার হাত মারা দেখছি",
-  "example_romanization": "",
-  "example_translation": "wanking, fapping, masturbation.",
+  "example_romanization": "ami tōmar hat mara dekhochi",
+  "example_translation": "I see you masturbating",
   "sources": [
    {
     "title": "Wiktionary: হাত মারা (Bengali)",
@@ -4075,7 +4346,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Classical Persian حرامزاده (harām-zāda).",
   "first_attested": "Some information unavailable",
@@ -4124,7 +4395,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic حَرَامِيّ (ḥarāmiyy).",
   "first_attested": "Some information unavailable",

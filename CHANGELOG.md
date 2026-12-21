@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-21: Quality audit, corpus-wide fixes and 4,000 new entries
+
+- Audited a fixed sample of 200 entries (seed `20261221`) against their cited sources. Before fixes, 91 were fully right, 77 had one wrong field and 32 were badly wrong. After corpus-wide fixes, the same 200 passed all eight field checks.
+- Fixed each error class across the corpus: example translations, romanizations and example text rebuilt from the cited sense; types rebuilt with a real `Slang` label and no guessed severity tags; severe labels now floor at Moderate (2); regions and dates read only from the cited sense; slur targets read from gloss phrases and synonym lists without automatic plurals.
+- Added `quality.html` and a one-line link to it on the Method page. The page gives the plain numbers, the error classes, the corpus-wide fix counts and the ten worst entries before the fixes.
+- Added 4,000 entries in two batches of 2,000: 97 new languages (616 entries) and 3,384 slang, colloquial or informal entries with a profane or insulting cited definition. The corpus is now 36,100 entries in 284 languages and 30 language families, with 35,898 estimated ratings and 202 from cited sources.
+- Built size after batch 1 was 457.1 MiB (479,267,525 bytes); after batch 2 it was 483.8 MiB, and the final build with `quality.html` is 507,288,831 bytes, below the 700 MiB stop point.
+
 ## 2026-12-21: Signal-based bulk ratings, sourced facts and 2,000 new entries
 
 - Replaced the coarse tag mapping for 29,836 bulk entries with estimates built from every signal the cited Wiktionary entry gives: sense labels and wording, regions, part of speech, sense count, slur flag, compound or phrase status and examples. A strong sense sets a floor and gets a note when it is much stronger than general use. All 202 cited-source ratings stay unchanged.

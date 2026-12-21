@@ -18,13 +18,13 @@
    "Blasphemy",
    "Oath",
    "Interjection",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is borrowed from Turkish Allah vursun (“may God strike”).",
   "first_attested": "Some information unavailable",
@@ -68,13 +68,13 @@
   "literal": "gay person; a homosexual.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Northwest Caucasian *t:aq:a.",
   "first_attested": "Some information unavailable",
@@ -124,7 +124,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this adjective, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from ахъщэ (aꭓśɛ, “money”) and псэ (psɛ, “soul”).",
   "first_attested": "Some information unavailable",
@@ -174,7 +174,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this adjective, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -217,13 +217,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck, to have sexual intercourse with.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -240,8 +241,8 @@
   "archaic": false,
   "related": [],
   "example": "Удэзгъэнэщт иджы сыкъэпгъэгуабжымэ",
-  "example_romanization": "",
-  "example_translation": "to fuck, to have sexual intercourse with.",
+  "example_romanization": "Wudɛzğɛnɛśt jidžə səqɛpğɛgʷabžəmɛ",
+  "example_translation": "I gonna fuck you if you now gonna make me angry.",
   "sources": [
    {
     "title": "Wiktionary: дэгъэнэн (West Circassian)",
@@ -266,13 +267,14 @@
   "period": "Some information unavailable",
   "literal": "to use something too much exaggeratedly, to use the hell out of.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from ишъуты (jišʷutə, “buttock”) and ипхын (jipxən, “to take our of”).",
   "first_attested": "Some information unavailable",
@@ -289,8 +291,8 @@
   "archaic": false,
   "related": [],
   "example": "Сомпыютэрым ишъуты ипхыжьта",
-  "example_romanization": "",
-  "example_translation": "to use something too much exaggeratedly, to use the hell out of.",
+  "example_romanization": "Sompəjəwtɛrəm jišʷutə jipxəźta",
+  "example_translation": "Are you gonna use the hell out of the computer?",
   "sources": [
    {
     "title": "Wiktionary: ишъуты ипхын (West Circassian)",
@@ -321,7 +323,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from ишъуты (jišʷutə, “his/its buttock”) and исагъ (jisağ, “penetrated in it”), literally “it is penetrated in his buttocks”.",
   "first_attested": "Some information unavailable",
@@ -338,8 +340,8 @@
   "archaic": false,
   "related": [],
   "example": "А кӏалэм ишъуты исагъ",
-  "example_romanization": "",
-  "example_translation": "the hell with it.",
+  "example_romanization": "A kʼalɛm jišʷutə jisağ",
+  "example_translation": "The hell with that boy!",
   "sources": [
    {
     "title": "Wiktionary: ишъуты исагъ (West Circassian)",
@@ -371,7 +373,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this adjective, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -420,7 +422,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic قَحْبَة (qaḥba).",
   "first_attested": "Some information unavailable",
@@ -470,7 +472,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\", \"ethnic slur\" and \"humorous\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur, humorous and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Circassian *kʲʼākʷa.",
   "first_attested": "Some information unavailable",
@@ -513,13 +515,14 @@
   "period": "Some information unavailable",
   "literal": "dick (penis).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -536,8 +539,8 @@
   "archaic": false,
   "related": [],
   "example": "Кьэтыум икӏьэ утэмыпкь",
-  "example_romanization": "",
-  "example_translation": "tail.",
+  "example_romanization": "Kʲɛtəwum jikʲʼɛ wutɛməpkʲ",
+  "example_translation": "Don't jump/step on the cat's tail.",
   "sources": [
    {
     "title": "Wiktionary: кӏьэ (West Circassian)",
@@ -562,13 +565,14 @@
   "period": "Some information unavailable",
   "literal": "to not care, to give a shit about.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from кӏьэ (kʲʼɛ, “dick”) and тримылъхьэн (triməlˢḥɛn, “to not put on”).",
   "first_attested": "Some information unavailable",
@@ -585,8 +589,8 @@
   "archaic": false,
   "related": [],
   "example": "кӏьэ къуптэсылъхьэрэп",
-  "example_romanization": "",
-  "example_translation": "to not care, to give a shit about.",
+  "example_romanization": "kʲʼɛ qʷuptɛsəlˢḥɛrɛp",
+  "example_translation": "I don't give a shit on you",
   "sources": [
    {
     "title": "Wiktionary: кӏьэ тримылъхьэн (West Circassian)",
@@ -611,13 +615,14 @@
   "period": "Some information unavailable",
   "literal": "dick (penis).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Circassian *kʲʼa.",
   "first_attested": "Some information unavailable",
@@ -634,8 +639,8 @@
   "archaic": false,
   "related": [],
   "example": "Чэтыум икӏэ утэмыпкӏ",
-  "example_romanization": "",
-  "example_translation": "tail.",
+  "example_romanization": "Čɛtəwum jikʼɛ wutɛməpkʼ",
+  "example_translation": "Don't jump/step on the cat's tail.",
   "sources": [
    {
     "title": "Wiktionary: кӏэ (West Circassian)",
@@ -666,7 +671,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -716,7 +721,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\", \"ethnic slur\" and \"humorous\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur, humorous and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from лъэ (lˢɛ, “leg”) and пако (pakʷo, “short”).",
   "first_attested": "Some information unavailable",
@@ -760,13 +765,14 @@
   "literal": "a Russian or Cossack; merciless, despot, unjust, oppressor; infidel.",
   "types": [
    "Slur",
+   "Slang",
    "Derogatory"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"colloquial\" for this noun, and records 4 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur, colloquial and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Ottoman Turkish مسقوف (moskof), ultimately from Russian Москва́ (Moskvá, “Moscow”).",
   "first_attested": "Some information unavailable",
@@ -783,8 +789,8 @@
   "archaic": false,
   "related": [],
   "example": "Мо лӏыр Адыгэп, ар москоф.",
-  "example_romanization": "",
-  "example_translation": "a Russian or Cossack.",
+  "example_romanization": "Mo lˢʼər Adəɣɛp, ar moskʷof.",
+  "example_translation": "That man is not Circassian, he is Russian.",
   "sources": [
    {
     "title": "Wiktionary: москоф (West Circassian)",
@@ -809,13 +815,14 @@
   "period": "Some information unavailable",
   "literal": "an uncultured or rough man; a boor.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Russian мужи́к (mužík, “peasant, muzhik”).",
   "first_attested": "Some information unavailable",
@@ -832,8 +839,8 @@
   "archaic": false,
   "related": [],
   "example": "Ечъэжьэжьыгъэ гущэр, Мыжыкъыжъы шыуа.",
-  "example_romanization": "",
-  "example_translation": "Russian settler, peasant, mujik (historically referring to ethnic Russian peasants who were settled in Circassian lands).",
+  "example_romanization": "Jeĉɛźɛźəğɛ gʷuśɛr, Məžəqəẑə šəwa.",
+  "example_translation": "Those who fled running were vile mujik cavalrymen.",
   "sources": [
    {
     "title": "Wiktionary: мыжыкъ (West Circassian)",
@@ -864,7 +871,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -881,8 +888,8 @@
   "archaic": false,
   "related": [],
   "example": "Ар пӏысыгъэжъ",
-  "example_romanization": "",
-  "example_translation": "screwed, fucked.",
+  "example_romanization": "Ar pʼəsəğɛẑ",
+  "example_translation": "He is fucked.",
   "sources": [
    {
     "title": "Wiktionary: пӏысыгъэжъ (West Circassian)",
@@ -913,7 +920,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -930,8 +937,8 @@
   "archaic": false,
   "related": [],
   "example": "Cэпӏыс а кӏалэм ыӏорэ",
-  "example_romanization": "",
-  "example_translation": "to fuck.",
+  "example_romanization": "Cɛpʼəs a kʼalɛm əʼworɛ",
+  "example_translation": "Screw what that boy says.",
   "sources": [
    {
     "title": "Wiktionary: пӏысын (West Circassian)",
@@ -956,13 +963,14 @@
   "period": "Some information unavailable",
   "literal": "to masturbate watching someone.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -979,8 +987,8 @@
   "archaic": false,
   "related": [],
   "example": "Тэщтэу ущ тэшъошӏыкӏы",
-  "example_romanization": "",
-  "example_translation": "to masturbate watching someone.",
+  "example_romanization": "Tɛśtɛwu wuś tɛšʷošʼəkʼə",
+  "example_translation": "How are you (plural) masturbating to that.",
   "sources": [
    {
     "title": "Wiktionary: тэшӏыкӏын (West Circassian)",
@@ -1011,7 +1019,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1028,8 +1036,8 @@
   "archaic": false,
   "related": [],
   "example": "Къэсцолъ",
-  "example_romanization": "",
-  "example_translation": "to perform fellatio.",
+  "example_romanization": "Qɛscʷolˢ",
+  "example_translation": "Blow me.",
   "sources": [
    {
     "title": "Wiktionary: уцолъын (West Circassian)",
@@ -1061,7 +1069,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1111,7 +1119,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this adjective, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1161,7 +1169,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1210,7 +1218,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from хьэ (ḥɛ, “dog”) and шъуты (šʷutə, “buttock”) and убэтэн (wubɛtɛn, “to break”).",
   "first_attested": "Some information unavailable",
@@ -1227,8 +1235,8 @@
   "archaic": false,
   "related": [],
   "example": "Кӏалэм хьэшъутыубат къиӏуатэрэр",
-  "example_romanization": "",
-  "example_translation": "bullshit; horseshit (nonsense).",
+  "example_romanization": "Kʼalɛm ḥɛšʷutəwubat qiʼwatɛrɛr",
+  "example_translation": "The boy talks nonsense.",
   "sources": [
    {
     "title": "Wiktionary: хьэшъутыубат (West Circassian)",
@@ -1259,7 +1267,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from хьэ (ḥɛ, “dog”) and шъуты (šʷutə, “buttock”) and убэтэн (wubɛtɛn, “to break”).",
   "first_attested": "Some information unavailable",
@@ -1276,8 +1284,8 @@
   "archaic": false,
   "related": [],
   "example": "Хьэшъуты уубатэ",
-  "example_romanization": "",
-  "example_translation": "to bullshit; to talk bullshit; to talk horseshit (to talk nonsense).",
+  "example_romanization": "Ḥɛšʷutə wubatɛ",
+  "example_translation": "You talk nonsense.",
   "sources": [
    {
     "title": "Wiktionary: хьэшъутыубэтэн (West Circassian)",
@@ -1308,7 +1316,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from цу (cʷu, “ox”) and манэ (manɛ, “dick”), literally “ox's dick”.",
   "first_attested": "Some information unavailable",
@@ -1325,8 +1333,8 @@
   "archaic": false,
   "related": [],
   "example": "Цуманэр тиунэ къэкӏуагъ",
-  "example_romanization": "",
-  "example_translation": "idiot, dumb fuck.",
+  "example_romanization": "Cʷumanɛr tiwunɛ qɛkʷʼağ",
+  "example_translation": "The idiot came to my house.",
   "sources": [
    {
     "title": "Wiktionary: цуманэ (West Circassian)",
@@ -1357,7 +1365,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1406,7 +1414,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1423,8 +1431,8 @@
   "archaic": false,
   "related": [],
   "example": "Укъэмыцӏ",
-  "example_romanization": "",
-  "example_translation": "to take a shit.",
+  "example_romanization": "Wuqɛməcʼ",
+  "example_translation": "Don't shit.",
   "sources": [
    {
     "title": "Wiktionary: цӏын (West Circassian)",
@@ -1455,7 +1463,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1498,13 +1506,14 @@
   "period": "Some information unavailable",
   "literal": "a Russian (historically applied to Russian soldiers and settlers during and after the Caucasian War).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"colloquial\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic كَافِر (kāfir, “infidel, unbeliever”).",
   "first_attested": "Some information unavailable",
@@ -1547,13 +1556,14 @@
   "period": "Some information unavailable",
   "literal": "cunning, scheming, devilishness.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from чыфыт (čəfət, “Jew”) and -гъэ (-ğɛ, abstract noun-forming suffix).",
   "first_attested": "Some information unavailable",
@@ -1602,7 +1612,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1619,8 +1629,8 @@
   "archaic": false,
   "related": [],
   "example": "Фылым уигъэшынэным кӏалэр къычӏигъэцӏагъ",
-  "example_romanization": "",
-  "example_translation": "to scare the shit out of, to make someone feel very frightened.",
+  "example_romanization": "Fələm wujiğɛšənɛnəm kʼalɛr qəĉʼiğɛcʼağ",
+  "example_translation": "The harrow movie scared the shit out of the boy.",
   "sources": [
    {
     "title": "Wiktionary: чӏэгъэцӏэн (West Circassian)",
@@ -1645,13 +1655,14 @@
   "period": "Some information unavailable",
   "literal": "to take a shit under; to withdraw, to chicken out.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1668,8 +1679,8 @@
   "archaic": false,
   "related": [],
   "example": "Хьэр унэ чӏэгъым чӏэцӏагъ",
-  "example_romanization": "",
-  "example_translation": "to take a shit under.",
+  "example_romanization": "Ḥɛr wunɛ ĉʼɛğəm ĉʼɛcʼağ",
+  "example_translation": "The dog took a shit under the house.",
   "sources": [
    {
     "title": "Wiktionary: чӏэцӏэн (West Circassian)",
@@ -1694,13 +1705,14 @@
   "period": "Some information unavailable",
   "literal": "to butthurt; to overly annoyed or bothered by a perceived insult; needlessly offended.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1743,13 +1755,14 @@
   "period": "Some information unavailable",
   "literal": "to fool someone.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word comes from шъуты (šʷutə, “buttock”) and лэн (lɛn, “to color”), literally “to color one's butt”.",
   "first_attested": "Some information unavailable",
@@ -1766,13 +1779,63 @@
   "archaic": false,
   "related": [],
   "example": "Сишъуты улэшъутэп",
-  "example_romanization": "",
-  "example_translation": "to fool someone.",
+  "example_romanization": "Sišʷutə wulɛšʷutɛp",
+  "example_translation": "You can't fool me.",
   "sources": [
    {
     "title": "Wiktionary: шъуты лэн (West Circassian)",
     "url": "https://en.wiktionary.org/wiki/%D1%88%D1%8A%D1%83%D1%82%D1%8B_%D0%BB%D1%8D%D0%BD#West_Circassian",
     "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ady-5d7e2de2d7",
+  "headword": "шъутыжъ",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "West Circassian",
+  "family": "Northwest Caucasian",
+  "branch": "Circassian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "sexy (Of a person, very physically or sexually attractive).",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "сигъусэ пшъашъэ шъутыжъ",
+  "example_romanization": "siğʷusɛ pŝaŝɛ šʷutəẑ",
+  "example_translation": "My girlfriend is hot.",
+  "sources": [
+   {
+    "title": "Wiktionary: шъутыжъ (West Circassian)",
+    "url": "https://en.wiktionary.org/wiki/%D1%88%D1%8A%D1%83%D1%82%D1%8B%D0%B6%D1%8A#West_Circassian",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -1792,13 +1855,14 @@
   "period": "Some information unavailable",
   "literal": "to do a certain activity repetitively many times to the point that one gets bored or burned out from that activity.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1848,7 +1912,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1891,13 +1955,14 @@
   "period": "Some information unavailable",
   "literal": "a Arab person.",
   "types": [
-   "Slur"
+   "Slur",
+   "Slang"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"ethnic slur\" and \"colloquial\" for this noun, and records 2 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur.",
+  "usage": "Wiktionary labels this word a slur, colloquial and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Circassian *ɕʷʼət͡sʼa.",
   "first_attested": "Some information unavailable",
@@ -1914,8 +1979,8 @@
   "archaic": false,
   "related": [],
   "example": "шӏуцӏэкӏэ дэпкъыр лэ",
-  "example_romanization": "",
-  "example_translation": "black.",
+  "example_romanization": "šʷʼucʼɛkʼɛ dɛpqər lɛ",
+  "example_translation": "Color the wall in black.",
   "sources": [
    {
     "title": "Wiktionary: шӏуцӏэ (West Circassian)",
@@ -1947,7 +2012,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this adjective, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1997,7 +2062,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this adjective, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word a slur and derogatory.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2040,13 +2105,14 @@
   "period": "Some information unavailable",
   "literal": "to have sexual intercourse; to fuck.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2063,8 +2129,8 @@
   "archaic": false,
   "related": [],
   "example": "Лӏым ыкӏалэ лъагэу еӏэты",
-  "example_romanization": "",
-  "example_translation": "to lift, to raise.",
+  "example_romanization": "Lˢʼəm əkʼalɛ lˢaɣɛwu jeʼɛtə",
+  "example_translation": "The man lifts his child high.",
   "sources": [
    {
     "title": "Wiktionary: ӏэтын (West Circassian)",

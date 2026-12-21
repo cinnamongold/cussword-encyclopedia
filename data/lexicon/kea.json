@@ -1,0 +1,100 @@
+[
+ {
+  "id": "badiu-kea",
+  "headword": "badiu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Kabuverdianu",
+  "family": "Creole",
+  "branch": "Portuguese-based",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "vagabond, layabout (lazy person).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word derogatory.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is derived from Portuguese vadio (“vagabond, lazy”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Txika fla-m m'el é ka nanse pa lanbuxa ku prétu / Txika fla-m m'e ka ta pari nen ku badiu, kifari sanpadjudu",
+  "example_romanization": "",
+  "example_translation": "Txika told me that she wasn't born to be smearing herself with a black man / Txika told me that she won't bear children even with a badiu, let alone a sanpadjudu",
+  "sources": [
+   {
+    "title": "Wiktionary: badiu (Kabuverdianu)",
+    "url": "https://en.wiktionary.org/wiki/badiu#Kabuverdianu",
+    "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "polpa-kea",
+  "headword": "polpa",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Kabuverdianu",
+  "family": "Creole",
+  "branch": "Portuguese-based",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "butt, buttocks; bottom, bum; ass.",
+  "types": [
+   "Vulgar"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word vulgar.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word comes from Portuguese polpa in the meaning of \"flesh\".",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: polpa (Kabuverdianu)",
+    "url": "https://en.wiktionary.org/wiki/polpa#Kabuverdianu",
+    "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

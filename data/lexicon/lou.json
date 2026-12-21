@@ -1,0 +1,53 @@
+[
+ {
+  "id": "neg-lou",
+  "headword": "nèg",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Louisiana Creole",
+  "family": "Creole",
+  "branch": "French-based",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Post-war 20th century (1945–2000)",
+  "period": "1978 (quoted example)",
+  "literal": "(a) Black person, (a) Negro; (a) buddy, (a) pal, (a) friend, (a) fellow; the Louisiana Creole language.",
+  "types": [
+   "Slang",
+   "Offensive",
+   "Derogatory"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"dated\", \"sometimes offensive\" and \"informal\" for this noun, and records 4 senses and an example of use. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word offensive, derogatory, informal and dated.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Louisiana French nègre (“Black person, Negro; buddy, friend”).",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1978.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Mwa, mo çé vyé nèg.",
+  "example_romanization": "",
+  "example_translation": "Me, I'm an old fella.",
+  "sources": [
+   {
+    "title": "Wiktionary: nèg (Louisiana Creole)",
+    "url": "https://en.wiktionary.org/wiki/n%C3%A8g#Louisiana_Creole",
+    "note": "Wiktionary entry. Tagged \"offensive\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

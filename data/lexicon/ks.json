@@ -22,7 +22,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun and adjective, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and derogatory.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from بَنٛگال (bangāl, “Bengal”) and ـؠ.",
   "first_attested": "Some information unavailable",
@@ -66,6 +66,7 @@
   "period": "Some information unavailable",
   "literal": "dark-complexioned; a dark-complexioned person; North Indian (non-Kashmiri); a North Indian (non-Kashmiri) person.",
   "types": [
+   "Slang",
    "Vulgar",
    "Offensive",
    "Derogatory"
@@ -74,7 +75,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes offensive\", \"colloquial\", \"derogatory\" and \"vulgar\" for this noun and adjective, and records 6 senses. One sense is stronger, and Wiktionary labels it \"derogatory\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar, offensive and derogatory.",
+  "usage": "Wiktionary labels this word vulgar, offensive, derogatory and colloquial.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "The word comes from بِہار (bihār, “Bihar”) and ـؠ.",
   "first_attested": "Some information unavailable",
@@ -118,13 +119,14 @@
   "period": "Some information unavailable",
   "literal": "Indian (non-Kashmiri); An Indian (non-Kashmiri) person.",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes offensive\" and \"colloquial\" for this noun and adjective, and records 5 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive and colloquial.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -174,7 +176,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -217,13 +219,14 @@
   "period": "Some information unavailable",
   "literal": "to fuck.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -272,7 +275,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"rare\" for this noun, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word ultimately comes from Sanskrit मक्षिका (makṣikā).",
   "first_attested": "Some information unavailable",
@@ -296,6 +299,55 @@
     "title": "Wiktionary: مٔچھ (Kashmiri)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D9%94%DA%86%DA%BE#Kashmiri",
     "note": "Wiktionary entry. Tagged \"vulgar\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "ks-5459dbcb2c",
+  "headword": "وَتہِ روومُت",
+  "romanization": "Some information unavailable",
+  "script": "Arabic",
+  "language": "Kashmiri",
+  "family": "Indo-European",
+  "branch": "Dardic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "madman.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: وَتہِ روومُت (Kashmiri)",
+    "url": "https://en.wiktionary.org/wiki/%D9%88%D9%8E%D8%AA%DB%81%D9%90_%D8%B1%D9%88%D9%88%D9%85%D9%8F%D8%AA#Kashmiri",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  }

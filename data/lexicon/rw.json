@@ -1,0 +1,53 @@
+[
+ {
+  "id": "inyenzi-rw",
+  "headword": "inyenzi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Rwanda-Rundi",
+  "family": "Niger-Congo",
+  "branch": "Bantu",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Post-war 20th century (1945–2000)",
+  "period": "1994 (quoted example)",
+  "literal": "a Tutsi.",
+  "types": [
+   "Slur",
+   "Slang",
+   "Derogatory"
+  ],
+  "strength": 4,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"ethnic slur\" and \"slang\" for this noun, and records 2 senses, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word derogatory, a slur, slang and ethnic.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Wiktionary's earliest dated quotation here is from 1994.",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": true,
+  "slur_target": "Wiktionary says this slur targets a Tutsi. Its first definition is: a Tutsi. The word attacks people for who they are, so it can cause real harm.",
+  "archaic": false,
+  "related": [],
+  "example": "[W]e will be heading for a brighter future, for the day when we will be able to say \"There isn’t a single Inyenzi left in the country.\"",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: inyenzi (Rwanda-Rundi)",
+    "url": "https://en.wiktionary.org/wiki/inyenzi#Rwanda-Rundi",
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ }
+]

@@ -21,7 +21,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Arabic أَحْمَق (ʔaḥmaq).",
   "first_attested": "Some information unavailable",
@@ -65,13 +65,13 @@
   "literal": "excrement, faeces, poop.",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -115,13 +115,13 @@
   "literal": "urine (liquid excrement).",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -170,7 +170,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes offensive\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Hakka 阿妹 (a-moi, “younger sister”) or Zhangzhou Hokkien 阿妹 (a-mōe, “younger sister”).",
   "first_attested": "Some information unavailable",
@@ -219,7 +219,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Malayo-Polynesian *puət with epenthesis.",
   "first_attested": "Some information unavailable",
@@ -268,7 +268,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes vulgar\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of anak (“child”) and haram (“haram; unlawful; forbidden”), literally “forbidden child”.",
   "first_attested": "Some information unavailable",
@@ -317,7 +317,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -367,7 +367,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -385,7 +385,7 @@
   "related": [],
   "example": "Ultras Malaya ekor harimau Malaya! Kami turun ke Shah Alam, Satu jiwa sokong Malaysia, Singapore Anjing dibunuh saja",
   "example_romanization": "",
-  "example_translation": "a contemptible person; a bastard.",
+  "example_translation": "Ultras Malaya is a Malayan tiger! We will go to Shah Alam, support Malaysia together [\"with one life\"], and defeat [\"kill off\"] the Singaporean bastards [\"dogs\"] - a football chant",
   "sources": [
    {
     "title": "Wiktionary: anjing (Malay)",
@@ -410,13 +410,14 @@
   "period": "Some information unavailable",
   "literal": "banal, everyday.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this adjective, and records 3 senses, an example of use and Malaysia and Singapore usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from Arabic عَوَامّ (ʕawāmm), plural of عَامَّة (ʕāmma).",
   "first_attested": "Some information unavailable",
@@ -434,7 +435,7 @@
   "related": [],
   "example": "muka minah tu awam siot",
   "example_romanization": "",
-  "example_translation": "banal, everyday.",
+  "example_translation": "that girl's face is so common",
   "sources": [
    {
     "title": "Wiktionary: awam (Malay)",
@@ -460,13 +461,13 @@
   "literal": "female prostitute.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from earlier hayam, from Proto-Malayic *hayam, from Proto-Malayo-Polynesian *qayam.",
   "first_attested": "Some information unavailable",
@@ -482,9 +483,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Ayam goreng",
+  "example": "Kita ni ayam je",
   "example_romanization": "",
-  "example_translation": "chicken, a domesticated subspecies of red junglefowl (Gallus gallus).",
+  "example_translation": "I'm just a nobody",
   "sources": [
    {
     "title": "Wiktionary: ayam (Malay)",
@@ -515,7 +516,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -565,7 +566,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Malayic *babi, from Proto-Malayo-Polynesian *babuy, from Proto-Austronesian *babuy.",
   "first_attested": "Some information unavailable",
@@ -583,7 +584,7 @@
   "related": [],
   "example": "Coordinate term: anjing",
   "example_romanization": "",
-  "example_translation": "contemptible person.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: babi (Malay)",
@@ -603,18 +604,18 @@
   "regions": [
    "Southeast Asia"
   ],
-  "area": "Wiktionary labels this use as Malaysia, Singapore and Indonesia.",
+  "area": "Wiktionary labels this use as Indonesia, Malaysia and Singapore.",
   "era": "Not dated",
   "period": "Some information unavailable",
   "literal": "A gay man; a lesbian woman.",
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"dialectal\" and \"derogatory\" for this noun, and records 4 senses and Malaysia, Singapore and Indonesia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength": 2,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 4 senses and Indonesia, Malaysia and Singapore usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Sanskrit वाशी (vāśī, “adze, chisel”), from Tamil வாச்சி (vācci, “adze”).",
   "first_attested": "Some information unavailable",
@@ -662,10 +663,10 @@
    "Offensive"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun and interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun and interjection, and records 4 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word is borrowed from Hokkien 木蝨 /木虱 (ba̍k-sat, “bedbug”).",
   "first_attested": "Some information unavailable",
@@ -694,6 +695,55 @@
   ]
  },
  {
+  "id": "bapak-ayam-ms",
+  "headword": "bapak ayam",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "male pimp.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is a compound of bapak and ayam, literally “father chicken”.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bapak ayam (Malay)",
+    "url": "https://en.wiktionary.org/wiki/bapak_ayam#Malay",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "bapuk-ms",
   "headword": "bapuk",
   "romanization": "",
@@ -715,7 +765,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -765,7 +815,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Hindi भड़ुआ (bhaṛuā).",
   "first_attested": "Some information unavailable",
@@ -814,7 +864,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 10 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Malayic *bataŋ, from Proto-Malayo-Polynesian *bataŋ.",
   "first_attested": "Some information unavailable",
@@ -859,13 +909,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\", \"slang\" and \"obsolete\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Malayic *batu, from Proto-Malayo-Polynesian *batu, from Proto-Austronesian *batux.",
   "first_attested": "Some information unavailable",
@@ -883,7 +933,7 @@
   "related": [],
   "example": "Batu besi, batu lada",
   "example_romanization": "",
-  "example_translation": "rock; any natural material with a distinctive composition of minerals.",
+  "example_translation": "Granite, laterite",
   "sources": [
    {
     "title": "Wiktionary: batu (Malay)",
@@ -914,7 +964,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from Persian بدبخت (badbaxt).",
   "first_attested": "Some information unavailable",
@@ -958,13 +1008,13 @@
   "literal": "annoyed; angry; frustrated; pissed off (feeling strong displeasure or irritation).",
   "types": [
    "Scatological",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -982,7 +1032,7 @@
   "related": [],
   "example": "Jangan buat saya bengang.",
   "example_romanization": "",
-  "example_translation": "annoyed; angry; frustrated; pissed off (feeling strong displeasure or irritation).",
+  "example_translation": "Do not make me angry.",
   "sources": [
    {
     "title": "Wiktionary: bengang (Malay)",
@@ -1013,7 +1063,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is inherited from Classical Malay بیاَدَب, from Iranian Persian بیاَدَب (bi-adab).",
   "first_attested": "Some information unavailable",
@@ -1062,7 +1112,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic بدعة.",
   "first_attested": "Some information unavailable",
@@ -1105,13 +1155,14 @@
   "period": "Some information unavailable",
   "literal": "clitoris.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Sanskrit बीज (bīja, “seed”).",
   "first_attested": "Some information unavailable",
@@ -1129,7 +1180,7 @@
   "related": [],
   "example": "Biji kolestrol",
   "example_romanization": "",
-  "example_translation": "bumps or warts on skin.",
+  "example_translation": "milia (lit. 'cholestrol seed')",
   "sources": [
    {
     "title": "Wiktionary: biji (Malay)",
@@ -1161,7 +1212,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"offensive\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1179,7 +1230,7 @@
   "related": [],
   "example": "Lelaki kejam itu berkelakuan seperti binatang.",
   "example_romanization": "",
-  "example_translation": "animal; beast; brute; scoundrel (a cruel, uncivilized, or ruthless person; also used as an insult).",
+  "example_translation": "That cruel man behaves like a beast.",
   "sources": [
    {
     "title": "Wiktionary: binatang (Malay)",
@@ -1204,13 +1255,14 @@
   "period": "Some information unavailable",
   "literal": "Usually tagged at the end of a sentence to express discontent, shock, exhaustion or exasperation, in a familiar expression.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this particle, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a particle.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1253,13 +1305,14 @@
   "period": "Some information unavailable",
   "literal": "Damn.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes vulgar\" and \"slang\" for this adverb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an adverb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1308,7 +1361,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"usually derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English bourgeois, from French bourgeois (“a class of citizens who were wealthier members of the Third Estate”), from Old French burgeis (“town dweller”), from Frankish *burg, ultimately from.",
   "first_attested": "Some information unavailable",
@@ -1336,6 +1389,56 @@
   ]
  },
  {
+  "id": "boti-ms",
+  "headword": "boti",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a bottom (person who has a receptive role during intercourse).",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "'U' mesti sukakan dapat main dengan boti sorang.",
+  "example_romanization": "",
+  "example_translation": "(I bet) 'you' just love having sex with a bottom, don’t you?",
+  "sources": [
+   {
+    "title": "Wiktionary: boti (Malay)",
+    "url": "https://en.wiktionary.org/wiki/boti#Malay",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "brekmok-ms",
   "headword": "brekmok",
   "romanization": "",
@@ -1357,10 +1460,10 @@
    "Derogatory"
   ],
   "strength": 4,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"offensive\" for this noun and interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"offensive\" for this noun and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar, offensive and derogatory.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word is borrowed from Terengganu Malay brekmok.",
   "first_attested": "Some information unavailable",
@@ -1410,7 +1513,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of budaya (“culture”) and kuning (“yellow”).",
   "first_attested": "Some information unavailable",
@@ -1428,7 +1531,7 @@
   "related": [],
   "example": "Pada pandangan pihak tertentu, ia adalah 'ejen' keruntuhan moral anak-anak muda, penyebar budaya kuning, terbabit dengan dadah dan tak berpelajaran.",
   "example_romanization": "",
-  "example_translation": "\"yellow culture\" (entertainment, usually from Western countries, that is seen to conservative Malaysians as a threat to society and Muslim faith).",
+  "example_translation": "In the view of certain parties, it is an 'agent' of moral decay among young people, a spreader of yellow culture, involved in drugs and being uneducated.",
   "sources": [
    {
     "title": "Wiktionary: budaya kuning (Malay)",
@@ -1459,7 +1562,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of budaya (“culture”) and songsang (“deviant”), literally “deviant culture”.",
   "first_attested": "Some information unavailable",
@@ -1477,7 +1580,7 @@
   "related": [],
   "example": "Masyarakat disaran menggunakan istilah “budaya songsang” bagi menggantikan rujukan terhadap komuniti LGBT (lesbian, gay, biseksual dan transgender) bagi mengelak normalisasi serta mengekang peluasan algoritma kandungan berkenaan di platform media sosial.",
   "example_romanization": "",
-  "example_translation": "LGBTQ or queer culture.",
+  "example_translation": "The public is advised to use the term \"deviant culture\" to replace references to the LGBT (lesbian, gay, bisexual and transgender) community to avoid normalisation and curb the expansion of content algorithms on social media platforms.",
   "sources": [
    {
     "title": "Wiktionary: budaya songsang (Malay)",
@@ -1508,7 +1611,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1553,13 +1656,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Malayic *buruŋ.",
   "first_attested": "Some information unavailable",
@@ -1603,13 +1706,14 @@
   "literal": "damn! shit!; bullshit! nonsense!",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1658,7 +1762,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Malayic *butuh, from Proto-Malayo-Polynesian *butuq, from Proto-Austronesian *buCuq.",
   "first_attested": "Some information unavailable",
@@ -1676,7 +1780,7 @@
   "related": [],
   "example": "Dalam rancangan Eksotika Malaysia keluaran Astro misalnya, sudah dua kali saya mendengar perkataan butuh atau membutuhkan digunakan untuk membawa maksud 'memerlukan' seperti yang digunakan di Indonesia, walhal di Malaysia ia sering digunakan untuk maksud 'alat kelamin lelaki'.",
   "example_romanization": "",
-  "example_translation": "penis, testicle.",
+  "example_translation": "In the Exotic Malaysia television program produced by Astro for example, I have twice heard the word \"butuh\" or \"membutuhkan\" used for the meaning 'to need' as used in Indonesia, whereas in Malaysia the term is often used for the meaning 'male genitalia'.",
   "sources": [
    {
     "title": "Wiktionary: butuh (Malay)",
@@ -1701,6 +1805,7 @@
   "period": "Some information unavailable",
   "literal": "retarded.",
   "types": [
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -1708,7 +1813,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\", \"offensive\" and \"slang\" for this adjective, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "usage": "Wiktionary labels this word offensive, derogatory and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1759,7 +1864,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"humorous\", \"Internet slang\", \"derogatory\" and \"offensive\" for this noun, and records one sense, an example of use and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur, rare, humorous and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1777,7 +1882,7 @@
   "related": [],
   "example": "Adalah cite one Cainis uncle yang tegur sorang influencer sebab kedai tu non halal. As a Cainis uncle, I agree.",
   "example_romanization": "",
-  "example_translation": "a Chinese person, especially one who behaves in an arrogant, rude manner.",
+  "example_translation": "That is a quote from a Chinese uncle who scolded an influencer because the shop was non-halal. As a Chinese uncle, I agree.",
   "sources": [
    {
     "title": "Wiktionary: cainis (Malay)",
@@ -1807,10 +1912,10 @@
    "Derogatory"
   ],
   "strength": 2,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun and interjection, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun and interjection, and records 3 senses. One sense is stronger, and Wiktionary labels it \"vulgar\". Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word comes from Sanskrit छलक (chalaka, “delusive, cheating”).",
   "first_attested": "Some information unavailable",
@@ -1861,7 +1966,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this noun, and records one sense, a slur tag and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Cina (“Chinese”) and apek (“uncle”); \"apek\" was from Hakka 阿伯 (“uncle”).",
   "first_attested": "Some information unavailable",
@@ -1910,7 +2015,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from duit (“money”) and kopi (“coffee”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2019.",
@@ -1928,7 +2033,7 @@
   "related": [],
   "example": "Menawarkan 'duit kopi' bagi mengelak laporan dibuat kepada pihak berkuasa. Itu antara pengakuan salah seorang penduduk di sekitar kawasan aktiviti mengorek pasir dekat Bestari Jaya di sini.",
   "example_romanization": "",
-  "example_translation": "coffee money; bribe.",
+  "example_translation": "Bidding 'bribes' to avoid being reported to the authorities. That is among the accounts from one of the residents there at a place for sand excavation close to Bestari Jaya.",
   "sources": [
    {
     "title": "Wiktionary: duit kopi (Malay)",
@@ -1959,7 +2064,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Javanese ꦒꦩ꧀ꦥꦁ (gampang), from Old Javanese gampaṅ (“easy, easy-going, careless, unconcerned”), from Western Proto-Malayo-Polynesian *hampaŋ (“easy, promiscuous”).",
   "first_attested": "Some information unavailable",
@@ -2002,13 +2107,14 @@
   "period": "2016 (quoted example)",
   "literal": "UMNO members who form noisy groups and organise rallies.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2016.",
@@ -2026,7 +2132,7 @@
   "related": [],
   "example": "Para peserta Geng Baju Merah kelihatan berpusat di Jalan Raja Laut dengan memenuhi beberapa hotel utama di kawasan itu sejak semalam.",
   "example_romanization": "",
-  "example_translation": "UMNO members who form noisy groups and organise rallies.",
+  "example_translation": "The members of the Red Shirt Gang appear to be centred on Jalan Raja Laut by occupying several main hotels in the area since yesterday.",
   "sources": [
    {
     "title": "Wiktionary: geng baju merah (Malay)",
@@ -2051,13 +2157,14 @@
   "period": "Some information unavailable",
   "literal": "LGBT supporters and advocacy groups.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"slang\" and \"derogatory\" for this noun, and records one sense, an example of use, Malaysia usage and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from the rainbow flag being used by pro-LGBT activists.",
   "first_attested": "Some information unavailable",
@@ -2075,7 +2182,7 @@
   "related": [],
   "example": "Lagu dikritik geng ‘pelangi’, netizen akui Bunkface jaga solat sebelum nyanyi",
   "example_romanization": "",
-  "example_translation": "LGBT supporters and advocacy groups.",
+  "example_translation": "The song was criticised by the \"rainbow\" gang, netizens admitted that Bunkface prayed before singing.",
   "sources": [
    {
     "title": "Wiktionary: geng pelangi (Malay)",
@@ -2101,13 +2208,14 @@
   "literal": "syllabic abbreviation of pergi mampus.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\" and \"humorous\" for this verb and interjection, and records one sense, an example of use and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\" and \"humorous\" for this verb and interjection, and records 2 senses, an example of use and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, slang and humorous.",
   "grammar": "Works as a verb and an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2018.",
@@ -2126,7 +2234,7 @@
   "related": [],
   "example": "Duit pun dah terbang, aku give up, lebih baik aku gimam.",
   "example_romanization": "",
-  "example_translation": "syllabic abbreviation of pergi mampus.",
+  "example_translation": "Moneys gone, I gave up, it's better that I go to hell.",
   "sources": [
    {
     "title": "Wiktionary: gimam (Malay)",
@@ -2151,13 +2259,14 @@
   "period": "Some information unavailable",
   "literal": "useless.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"possibly vulgar\" and \"slang\" for this adjective, and records one sense and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2206,7 +2315,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2250,13 +2359,13 @@
   "literal": "damn, bloody.",
   "types": [
    "Oath",
-   "Offensive"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from Arabic حَرَام (ḥarām).",
   "first_attested": "Some information unavailable",
@@ -2274,7 +2383,7 @@
   "related": [],
   "example": "Apa dia cakap ni? Sepatah haram pun aku tak faham.",
   "example_romanization": "",
-  "example_translation": "(not a) single, damn.",
+  "example_translation": "What's he talking about? I can't even understand a damn thing.",
   "sources": [
    {
     "title": "Wiktionary: haram (Malay)",
@@ -2303,11 +2412,11 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun and interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"rare\" for this noun and interjection, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and rare.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word comes from Classical Persian حَرَامْزَادَه (harām-zāda) of حَرَامْ (harām-, “forbidden, illegitimate”) and زَادَه (zāda, “offspring”).",
   "first_attested": "Some information unavailable",
@@ -2351,13 +2460,14 @@
   "period": "Some information unavailable",
   "literal": "a corrupt politician or an elite person.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Austroasiatic *klaːŋ.",
   "first_attested": "Some information unavailable",
@@ -2406,7 +2516,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from hisap (“to suck”) and batang (“rod, stick”).",
   "first_attested": "Some information unavailable",
@@ -2434,6 +2544,55 @@
   ]
  },
  {
+  "id": "ibu-ayam-ms",
+  "headword": "ibu ayam",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "female pimp.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is a compound of ibu and ayam, literally “mother chicken”.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ibu ayam (Malay)",
+    "url": "https://en.wiktionary.org/wiki/ibu_ayam#Malay",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "indogsial-ms",
   "headword": "Indogsial",
   "romanization": "",
@@ -2450,6 +2609,7 @@
   "literal": "An Indonesian.",
   "types": [
    "Slur",
+   "Slang",
    "Offensive",
    "Derogatory"
   ],
@@ -2457,7 +2617,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"ethnic slur\" and \"slang\" for this noun, and records one sense, a slur tag and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a blend of Indonesia and dog and sial.",
   "first_attested": "Some information unavailable",
@@ -2500,13 +2660,14 @@
   "period": "Some information unavailable",
   "literal": "alternative form of zadah.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"colloquial\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2553,10 +2714,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records 7 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection.",
   "etymology": "The word comes from Arabic جَهَنَّم (jahannam).",
   "first_attested": "Some information unavailable",
@@ -2574,7 +2735,7 @@
   "related": [],
   "example": "Jahanam dia!",
   "example_romanization": "",
-  "example_translation": "damn, to hell with.",
+  "example_translation": "To hell with it!",
   "sources": [
    {
     "title": "Wiktionary: jahanam (Malay)",
@@ -2600,13 +2761,14 @@
   "literal": "jakun: being too excited, bad-tempered, unruly, or unsophisticated.",
   "types": [
    "Slur",
+   "Slang",
    "Offensive"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\", \"ethnic slur\" and \"informal\" for this adjective, and records one sense, Malaysia usage and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, a slur, informal and ethnic.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from extension of the Malay Jakun, an indigenous ethnic group inhabiting the jungles of Pahang, Johor and Negeri Sembilan.",
   "first_attested": "Some information unavailable",
@@ -2655,7 +2817,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2700,13 +2862,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2749,13 +2911,14 @@
   "period": "Some information unavailable",
   "literal": "A notional system of time which others sometimes derogatorily ascribe to Malaysians, and which they sometimes jocularly ascribe to themselves, to account for their supposed tendency to be leisurely, not rigorous about scheduling, and often tardy.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"slang\" and \"sometimes derogatory\" for this noun, and records one sense, Malaysia usage and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of Janji (“promise”) and Melayu (“Malay”), literally “Malay promise”.",
   "first_attested": "Some information unavailable",
@@ -2800,14 +2963,13 @@
   "types": [
    "Insult",
    "Sexual",
-   "Vulgar",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Old Javanese jantĕn.",
   "first_attested": "Some information unavailable",
@@ -2850,13 +3012,14 @@
   "period": "Some information unavailable",
   "literal": "olive or tan-skinned – especially used by those of fair complexion.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"informal\" for this adjective, and records 2 senses, an example of use and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and informal.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2874,7 +3037,7 @@
   "related": [],
   "example": "Si abang pos yang kau kata \"muka Jawa\" tulah yang tolong jumpa beg tangan kau.",
   "example_romanization": "",
-  "example_translation": "olive or tan-skinned - especially used by those of fair complexion.",
+  "example_translation": "That postman that you call \"ugly\" was the same guy that found your purse.",
   "sources": [
    {
     "title": "Wiktionary: Jawa (Malay)",
@@ -2906,7 +3069,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" and \"slur\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive and a slur.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic كَافِر (kāfir, “denier, unbeliever”).",
   "first_attested": "Some information unavailable",
@@ -2955,7 +3118,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Proto-Malayic *kampuŋ.",
   "first_attested": "Some information unavailable",
@@ -2973,12 +3136,61 @@
   "related": [],
   "example": "kopi kampung",
   "example_romanization": "",
-  "example_translation": "folk, homemade, local, popular.",
+  "example_translation": "folk / traditional coffee",
   "sources": [
    {
     "title": "Wiktionary: kampung (Malay)",
     "url": "https://en.wiktionary.org/wiki/kampung#Malay",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "kat-ms",
+  "headword": "kat",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Southeast Asia"
+  ],
+  "area": "Wiktionary labels this use as Malaysia.",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "On, toward, or regarding; marks the object of an emotional or psychological attitude.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a preposition.",
+  "etymology": "The word is a clipped form of dekat.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Preposition"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Dia masih marah kat aku.",
+  "example_romanization": "",
+  "example_translation": "She is still angry with (at) me.",
+  "sources": [
+   {
+    "title": "Wiktionary: kat (Malay)",
+    "url": "https://en.wiktionary.org/wiki/kat#Malay",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -2998,13 +3210,14 @@
   "period": "Some information unavailable",
   "literal": "defector, turncoat, turncloak: a politician who simply switches between different political parties.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3053,7 +3266,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"often derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2021.",
@@ -3071,7 +3284,7 @@
   "related": [],
   "example": "Jadi, ikutlah sistem SOP yang ditetapkan tidak kiralah siapa kita, rak­yat marhaen ke atau orang ‘ka­yangan’ ke, pokoknya patuhlah SOP yang ditetapkan.",
   "example_romanization": "",
-  "example_translation": "the elite, the high and mighty (a wealthy upper class disconnected from the living reality of the masses).",
+  "example_translation": "So please, follow the stipulated SOP (= standard operating procedure) no matter if you are commonfolk or the upper crust, by all means follow the stipulated SOP.",
   "sources": [
    {
     "title": "Wiktionary: kayangan (Malay)",
@@ -3103,7 +3316,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"derogatory\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3152,7 +3365,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3170,7 +3383,7 @@
   "related": [],
   "example": "Pakailah kepala otak tu sikit!",
   "example_romanization": "",
-  "example_translation": "head, brain (mental faculty).",
+  "example_translation": "Use your head a little more, will you?",
   "sources": [
    {
     "title": "Wiktionary: kepala otak (Malay)",
@@ -3202,7 +3415,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"ethnic slur\" for this noun, and records 3 senses, an example of use, Malaysia usage and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "usage": "Wiktionary labels this word derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3220,7 +3433,7 @@
   "related": [],
   "example": "kicap sotong: fish sauce (lit. 'squid sauce')",
   "example_romanization": "",
-  "example_translation": "any dark liquid sauce or condiment.",
+  "example_translation": "Some information unavailable",
   "sources": [
    {
     "title": "Wiktionary: kicap (Malay)",
@@ -3251,7 +3464,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3300,7 +3513,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3349,7 +3562,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "The word ultimately comes from Japanese 木ノ葉隠れ (“Hidden Leaf Village”), a fictional village mentioned in the Naruto franchise whose characters and character dynamics are noted for some similarities between it and Indonesia.",
   "first_attested": "Some information unavailable",
@@ -3398,7 +3611,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3441,13 +3654,13 @@
   "period": "Some information unavailable",
   "literal": "shaken; upset; triggered; emotionally rattled; butthurt (unable to handle criticism or pressure; easily provoked or distressed).",
   "types": [
-   "Offensive"
+   "Slang"
   ],
-  "strength": 3,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3463,9 +3676,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Baju lamanya sudah koyak pada lengan.",
+  "example": "Dia cepat koyak apabila diejek rakan.",
   "example_romanization": "",
-  "example_translation": "torn; ripped; shredded (damaged by being pulled apart or split, as cloth, paper, or skin).",
+  "example_translation": "He gets easily rattled when teased by friends.",
   "sources": [
    {
     "title": "Wiktionary: koyak (Malay)",
@@ -3490,13 +3703,14 @@
   "period": "Some information unavailable",
   "literal": "a sissy, an effeminate man, a faggot.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Malayo-Polynesian *kunij.",
   "first_attested": "Some information unavailable",
@@ -3545,7 +3759,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this adjective, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an adjective.",
   "etymology": "The word comes from Arabic لَعْنَة (laʕna).",
   "first_attested": "Some information unavailable",
@@ -3594,7 +3808,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from laknat and Allah, both borrowed from Arabic لَعْنَةُ الله (laʕnatu llāh, “cursed by God”).",
   "first_attested": "Some information unavailable",
@@ -3612,7 +3826,7 @@
   "related": [],
   "example": "Saudara-saudara kita di Palestin sekarang sedang menangis dianiayai Zionis laknatullah dan tangisan ‘berdarah’ itu didengari dunia termasuk beberapa bintang Hollywood yang lantang bersuara tentang isu berkenaan.",
   "example_romanization": "",
-  "example_translation": "cursed by God, reprobate.",
+  "example_translation": "Our brothers and sisters in Palestine are now crying over the persecution of the accursed Zionists and the ‘bleeding’ cries are being heard by the world, including some Hollywood stars who are vocal about this issue. - Kosmo!",
   "sources": [
    {
     "title": "Wiktionary: laknatullah (Malay)",
@@ -3637,13 +3851,14 @@
   "period": "Some information unavailable",
   "literal": "someone who forces people to follow a more conservative attitude; conservative know-it-all; member of the Malaysian Islamic Party (PAS), esp. one who behaves in a hypocritical manner; supporter of the Malaysian Islamic Party (PAS).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 5 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Tamil லப்பை (lappai), a name of a trading community.",
   "first_attested": "Some information unavailable",
@@ -3661,7 +3876,7 @@
   "related": [],
   "example": "Masyarakat tidak sepatutnya lagi menggelar Pas sebagai sebuah parti ‘tok lebai’ dan Pilihan Raya Negeri (PRN) Mela­ka akan membuktikan bahawa tanggapan itu salah.",
   "example_romanization": "",
-  "example_translation": "supporter of the Malaysian Islamic Party (PAS).",
+  "example_translation": "The community should no longer call the PAS Party as a party of \"know-it-alls\", and the State Election of Melaka will prove that notion wrong.",
   "sources": [
    {
     "title": "Wiktionary: lebai (Malay)",
@@ -3686,13 +3901,14 @@
   "period": "Some information unavailable",
   "literal": "a liberal, especially one perceived to be hostile to conservatives, Islam, or traditional Malay culture; a \"libtard\".",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3735,13 +3951,14 @@
   "period": "Some information unavailable",
   "literal": "Mahathir Mohamad, former prime minister of Malaysia.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"slang\" and \"humorous\" for this proper noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory, slang and humorous.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3785,13 +4002,13 @@
   "literal": "to fuck; to have sex.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Proto-Malayic *main, likely a phonemical reduction from Pre-Proto-Malayic *qumaim, *qumayam, from Proto-Malayo-Polynesian *-um- and *qayam (“domesticated animal, plaything”).",
   "first_attested": "Some information unavailable",
@@ -3835,13 +4052,13 @@
   "literal": "to masturbate.",
   "types": [
    "Sexual",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3885,13 +4102,14 @@
   "literal": "An expression of contempt.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"slang\" and \"humorous\" for this interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar, slang and humorous.",
   "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3940,7 +4158,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Arabic مَلْعُون (malʕūn).",
   "first_attested": "Some information unavailable",
@@ -3984,14 +4202,15 @@
   "literal": "to die, to perish; Expression of failure.",
   "types": [
    "Interjection",
+   "Slang",
    "Vulgar",
    "Offensive"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this verb and interjection, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"offensive\" and \"slang\" for this verb and interjection, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar, offensive and slang.",
   "grammar": "Works as a verb and an interjection.",
   "etymology": "The word comes from Proto-Malayic *mampus, probably from Proto-Malayo-Polynesian *ma- and *qa(m)pus (“come to an end, be destroyed”).",
   "first_attested": "Some information unavailable",
@@ -4008,9 +4227,9 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Mampus aku, mercun aku meletup kena kat kerusi santai pak cik Lee!",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "Shit, my rocket burst a hole on Uncle Lee's lawnchair!",
   "sources": [
    {
     "title": "Wiktionary: mampus (Malay)",
@@ -4036,13 +4255,13 @@
   "literal": "idiot; fool.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Japanese まんこ (“cunt; pussy”).",
   "first_attested": "Some information unavailable",
@@ -4093,7 +4312,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\", \"ethnic slur\" and \"humorous\" for this noun, and records one sense and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur, humorous and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from a racist misspelling of English Malays, itself from Malay Melayu.",
   "first_attested": "Some information unavailable",
@@ -4106,7 +4325,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Malay people who behave with a backwards attitude, especially with conservative, racist, or extremely religious views. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets Malay people. Its first definition is: Malay people who behave with a backwards attitude, especially with conservative, racist, or extremely religious views. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -4142,7 +4361,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\" for this adjective, and records 3 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4186,13 +4405,13 @@
   "literal": "to insult, to mock, to make fun of.",
   "types": [
    "Insult",
-   "Derogatory"
+   "Slang"
   ],
   "strength": 2,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4220,6 +4439,55 @@
   ]
  },
  {
+  "id": "mental-ms",
+  "headword": "mental",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Mental:; Not sane; crazy, insane.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word informal.",
+  "grammar": "Works as an adjective.",
+  "etymology": "The word is borrowed from English mental, from Middle French mental, from Late Latin mentālis, from mēns (“mind, disposition; heart, soul”) and -ālis (“-al”, adjectival suffix).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: mental (Malay)",
+    "url": "https://en.wiktionary.org/wiki/mental#Malay",
+    "note": "Wiktionary entry tagged \"informal\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "nasi-lemak-ms",
   "headword": "nasi lemak",
   "romanization": "",
@@ -4237,13 +4505,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of nasi (“rice”) and lemak (“rich; creamy, fatty”), literally “rich rice”.",
   "first_attested": "Some information unavailable",
@@ -4292,7 +4560,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a clipped form of binatang.",
   "first_attested": "Some information unavailable",
@@ -4310,7 +4578,7 @@
   "related": [],
   "example": "Apa natang yang melekat kat tayar keta aku?",
   "example_romanization": "",
-  "example_translation": "Used as an intensifier in phrases grammatically requiring a noun.",
+  "example_translation": "What the heck is sticking on my car's tyres?",
   "sources": [
    {
     "title": "Wiktionary: natang (Malay)",
@@ -4335,13 +4603,14 @@
   "period": "Some information unavailable",
   "literal": "hung (having large penis).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this adjective, and records one sense, Malaysia usage and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is a blend of konek (“penis”) and besar (“large”), literally “large penis”.",
   "first_attested": "Some information unavailable",
@@ -4390,7 +4659,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this adjective, and records one sense and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4439,7 +4708,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4457,7 +4726,7 @@
   "related": [],
   "example": "Hidup ini macam palat, tapi esok masih ada.",
   "example_romanization": "",
-  "example_translation": "penis.",
+  "example_translation": "Life's a bitch, but there's still tomorrow.",
   "sources": [
    {
     "title": "Wiktionary: palat (Malay)",
@@ -4482,13 +4751,14 @@
   "period": "Some information unavailable",
   "literal": "Someone who claims to know more, but actually does not know something properly; a know-it-all, a smarty pants; A stupid person.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from kepala (head) and tahu (to know).",
   "first_attested": "Some information unavailable",
@@ -4531,13 +4801,14 @@
   "period": "Some information unavailable",
   "literal": "A know-it-all.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a blend of kepala and tahu.",
   "first_attested": "Some information unavailable",
@@ -4586,7 +4857,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4629,13 +4900,14 @@
   "period": "Some information unavailable",
   "literal": "flat-chested.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" and \"slang\" for this adjective, and records one sense and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is inherited from Proto-Malayic *papan, from Proto-Malayo-Polynesian *papan.",
   "first_attested": "Some information unavailable",
@@ -4684,7 +4956,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory or humorous\" for this proper noun, and records one sense, an example of use, Malaysia usage and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and humorous.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2009.",
@@ -4702,7 +4974,7 @@
   "related": [],
   "example": "Asal usul pun dah tak betul, patutlah sekarang jadi Parti Ajaran Sesat.",
   "example_romanization": "",
-  "example_translation": "Pan-Malaysian Islamic Party.",
+  "example_translation": "Even the origins are already wrong, no wonder it has now become a Party of Deviant's Teaching.",
   "sources": [
    {
     "title": "Wiktionary: Parti Ajaran Sesat (Malay)",
@@ -4733,7 +5005,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses, an example of use and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4751,7 +5023,7 @@
   "related": [],
   "example": "Ini pembaris siapa?",
   "example_romanization": "",
-  "example_translation": "A ruler; a narrow flat object usually used to draw straight lines and measure things.",
+  "example_translation": "Whose ruler is this?",
   "sources": [
    {
     "title": "Wiktionary: pembaris (Malay)",
@@ -4784,7 +5056,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records 2 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4827,13 +5099,14 @@
   "period": "Some information unavailable",
   "literal": "someone who opportunistically appears devout to the public despite very antithetical or hypocritical personal views; a religious extremist.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses, Malaysia usage and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4882,7 +5155,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4930,10 +5203,10 @@
    "Offensive"
   ],
   "strength": 4,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this verb and interjection, and records one sense and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this verb and interjection, and records 2 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a verb and an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4950,14 +5223,63 @@
   "slur_target": "",
   "archaic": false,
   "related": [],
-  "example": "Some information unavailable",
+  "example": "Peminat bola sepak menjerit kepada pasukan yang kalah: \"Pergi mampus!\"",
   "example_romanization": "",
-  "example_translation": "Some information unavailable",
+  "example_translation": "The football fans are yelling at the losing team: \"Get lost!\"",
   "sources": [
    {
     "title": "Wiktionary: pergi mampus (Malay)",
     "url": "https://en.wiktionary.org/wiki/pergi_mampus#Malay",
     "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "pipit-ms",
+  "headword": "pipit",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Southeast Asia"
+  ],
+  "area": "Wiktionary labels this use as Malaysia.",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "commoner; pleb.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is inherited from Proto-Malayic *pipit, from Proto-Malayo-Polynesian *pitpit (“kind of small bird and its cry”).",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "enggang sama enggang, pipit sama pipit: people seek company of those in their same stature (lit. hornbills flock with hornbills, sparrows flock with sparrows)",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pipit (Malay)",
+    "url": "https://en.wiktionary.org/wiki/pipit#Malay",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -4983,7 +5305,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 2 senses and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is a compound of pisau (“knife”) and cukur (“shave”).",
   "first_attested": "Some information unavailable",
@@ -5026,13 +5348,14 @@
   "period": "1923",
   "literal": "corrupt or unpopular politician.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Dutch politicus, from Latin polīticus, from Ancient Greek πολιτικός (politikós).",
   "first_attested": "Wiktionary dates the first recorded use to 1923.",
@@ -5050,7 +5373,7 @@
   "related": [],
   "example": "Selamatkan anak kita Orde baru politikus usang",
   "example_romanization": "",
-  "example_translation": "politician.",
+  "example_translation": "Save our children new order, [but same] old politicians",
   "sources": [
    {
     "title": "Wiktionary: politikus (Malay)",
@@ -5077,11 +5400,11 @@
   "types": [
    "Derogatory"
   ],
-  "strength": 1,
+  "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"sometimes derogatory\" for this noun, and records 3 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Tamil பெண்டன் (peṇṭaṉ).",
   "first_attested": "Some information unavailable",
@@ -5124,13 +5447,14 @@
   "period": "Some information unavailable",
   "literal": "to cockblock, to dampen or spoil one's excitement or enthusiasm; to kill the buzz over something.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records 2 senses, Malaysia usage and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is a compound of potong (“to cut”) and stim (“steam; excitement or arousal esp.",
   "first_attested": "Some information unavailable",
@@ -5158,6 +5482,56 @@
   ]
  },
  {
+  "id": "poyo-ms",
+  "headword": "poyo",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "lame, pathetic.",
+  "types": [
+   "Insult",
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page is an insult, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Poyolah cerita ini. Setengah jalan je aku tertidur.",
+  "example_romanization": "",
+  "example_translation": "This show sucked. I dozed off halfway through [watching it].",
+  "sources": [
+   {
+    "title": "Wiktionary: poyo (Malay)",
+    "url": "https://en.wiktionary.org/wiki/poyo#Malay",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "puki-ms",
   "headword": "puki",
   "romanization": "",
@@ -5179,7 +5553,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Malayic *puki, from Proto-Malayo-Polynesian *puki, from Proto-Austronesian *puki.",
   "first_attested": "Some information unavailable",
@@ -5226,11 +5600,11 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": 4,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"vulgar\" for this noun and interjection, and records 2 senses, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength": 3,
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"derogatory\" for this noun and interjection, and records 3 senses, an example of use and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar and derogatory.",
   "grammar": "Works as a noun and an interjection.",
   "etymology": "The word is a compound of puki (“vagina/pussy”) and mak (“mother”).",
   "first_attested": "Some information unavailable",
@@ -5249,7 +5623,7 @@
   "related": [],
   "example": "Takyah layan pukimak tu.",
   "example_romanization": "",
-  "example_translation": "motherfucker; asshole.",
+  "example_translation": "Don't talk to that motherfucker.",
   "sources": [
    {
     "title": "Wiktionary: pukimak (Malay)",
@@ -5276,13 +5650,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Malayic *punay, from Proto-Malayo-Polynesian *punay, from Proto-Austronesian *punay (“greenish fruit dove”).",
   "first_attested": "Some information unavailable",
@@ -5325,6 +5699,7 @@
   "period": "Some information unavailable",
   "literal": "vulva; vagina; cunt (female genitalia); a severe insult or term of abuse; cunt; motherfucker; bastard.",
   "types": [
+   "Slang",
    "Vulgar",
    "Offensive"
   ],
@@ -5332,7 +5707,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\", \"offensive\" and \"slang\" for this noun, and records 2 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar, offensive and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Tamil புண்டை (puṇṭai, “vulva, vagina”).",
   "first_attested": "Some information unavailable",
@@ -5350,7 +5725,7 @@
   "related": [],
   "example": "Diamlah, dasar pundek!",
   "example_romanization": "",
-  "example_translation": "a severe insult or term of abuse; cunt; motherfucker; bastard.",
+  "example_translation": "Shut up, you cunt!",
   "sources": [
    {
     "title": "Wiktionary: pundek (Malay)",
@@ -5381,7 +5756,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this proper noun, and records one sense, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2019.",
@@ -5399,12 +5774,61 @@
   "related": [],
   "example": "Pelan yang disokong Amerika Syarikat bagi menamatkan perang di Gaza kini memasuki fasa kedua, meskipun gencatan senjata fasa pertama gagal dipatuhi rejim Zionis Israel.",
   "example_romanization": "",
-  "example_translation": "Israel, as the \"Zionist entity\"; Zionist regime.",
+  "example_translation": "The US-backed plan to end the war in Gaza has now entered its second phase, despite the first phase of the ceasefire fails to be respected by the Zionist regime of Israel.",
   "sources": [
    {
     "title": "Wiktionary: rejim Zionis (Malay)",
     "url": "https://en.wiktionary.org/wiki/rejim_Zionis#Malay",
     "note": "Wiktionary entry. Tagged \"derogatory\". Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "rumah-ayam-ms",
+  "headword": "rumah ayam",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "brothel.",
+  "types": [
+   "Slang"
+  ],
+  "strength": 2,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page gives the strong sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word slang.",
+  "grammar": "Works as a noun.",
+  "etymology": "The word is a compound of rumah and ayam, literally “chicken house”.",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: rumah ayam (Malay)",
+    "url": "https://en.wiktionary.org/wiki/rumah_ayam#Malay",
+    "note": "Wiktionary entry tagged \"slang\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
    }
   ]
  },
@@ -5425,13 +5849,14 @@
   "literal": "an Orang Asli person; an unsophisticated person; a subordinate.",
   "types": [
    "Slur",
+   "Slang",
    "Offensive"
   ],
   "strength": 4,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\", \"ethnic slur\" and \"slang\" for this noun, and records 3 senses and a slur tag. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, a slur, slang and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Semai mensakai (\"work together\"), East Austroasiatic.",
   "first_attested": "Some information unavailable",
@@ -5459,6 +5884,106 @@
   ]
  },
  {
+  "id": "sangap-ms",
+  "headword": "sangap",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "horny; lustful, aroused.",
+  "types": [
+   "Sexual",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sangap (Malay)",
+    "url": "https://en.wiktionary.org/wiki/sangap#Malay",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
+  "id": "sembang-ms",
+  "headword": "sembang",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Southeast Asia"
+  ],
+  "area": "Wiktionary labels this use as Malaysia and Singapore.",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to talk, to speak; to exaggerate, to speak nonsense, to talk out of one's ass.",
+  "types": [
+   "Anatomical",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Si Leman tu sembang je lebih.",
+  "example_romanization": "",
+  "example_translation": "That Leman is just all talk.",
+  "sources": [
+   {
+    "title": "Wiktionary: sembang (Malay)",
+    "url": "https://en.wiktionary.org/wiki/sembang#Malay",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "sembang-konek-ms",
   "headword": "sembang konek",
   "romanization": "",
@@ -5474,13 +5999,14 @@
   "period": "Some information unavailable",
   "literal": "to exaggerate, to speak nonsense, to talk out of one's ass.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense, Malaysia usage and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is a compound of sembang (“talk”) and konek (“penis”).",
   "first_attested": "Some information unavailable",
@@ -5523,13 +6049,14 @@
   "period": "Some information unavailable",
   "literal": "to exaggerate, to speak nonsense, to talk out of one's ass.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this verb, and records one sense, Malaysia usage and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as a verb.",
   "etymology": "The word is a compound of sembang (“talk”) and kote (“penis”).",
   "first_attested": "Some information unavailable",
@@ -5579,7 +6106,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"offensive\" for this noun, and records 3 senses and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "usage": "Wiktionary labels this word vulgar and offensive.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from Hokkien 新客 (sin-kheeh / sin-kheh, “newcomer”, literally “new guest”), a term used to refer to relatively new Chinese arrivals in British Malaya, Straits Settlements, Dutch East Indies (as opposed.",
   "first_attested": "Some information unavailable",
@@ -5628,7 +6155,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Arabic شَيْطَان (šayṭān).",
   "first_attested": "Some information unavailable",
@@ -5646,7 +6173,7 @@
   "related": [],
   "example": "Pergi belah lah, setan!",
   "example_romanization": "",
-  "example_translation": "An irritating or contemptible person.",
+  "example_translation": "Go to hell, arsehole!",
   "sources": [
    {
     "title": "Wiktionary: setan (Malay)",
@@ -5671,13 +6198,14 @@
   "period": "Some information unavailable",
   "literal": "apheretic form of tekshar (“busty”); apheretic form of nekshar (“hung”).",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this adjective, and records 2 senses and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5724,10 +6252,10 @@
    "Vulgar"
   ],
   "strength": 3,
-  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection and particle, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this interjection and particle, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as an interjection and a particle.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5773,13 +6301,13 @@
   "types": [
    "Oath",
    "Interjection",
-   "Offensive"
+   "Slang"
   ],
   "strength": 2,
-  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the colloquial label.",
+  "usage": "Wiktionary labels this word colloquial and euphemistic.",
   "grammar": "Works as an interjection.",
   "etymology": "The word is a minced oath of sial.",
   "first_attested": "Some information unavailable",
@@ -5828,7 +6356,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun and adjective, and records 4 senses, an example of use and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5847,7 +6375,7 @@
   "related": [],
   "example": "sotong katak",
   "example_romanization": "",
-  "example_translation": "any soft-bodied cephalopod.",
+  "example_translation": "cuttlefish",
   "sources": [
    {
     "title": "Wiktionary: sotong (Malay)",
@@ -5872,13 +6400,14 @@
   "period": "Some information unavailable",
   "literal": "aroused, excited, horny.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"informal\" for this adjective, and records one sense and Malaysia usage. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and informal.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is borrowed from English steam.",
   "first_attested": "Some information unavailable",
@@ -5906,6 +6435,56 @@
   ]
  },
  {
+  "id": "sumpah-ms",
+  "headword": "sumpah",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Malay",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Southeast Asia"
+  ],
+  "area": "Wiktionary labels this use as Malaysia.",
+  "era": "Early medieval (500–1100)",
+  "period": "683",
+  "literal": "seriously, no joke, I swear, on God - emphasizing the seriousness or truthfulness of a statement.",
+  "types": [
+   "Oath",
+   "Slang"
+  ],
+  "strength": 3,
+  "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\". The definition on the same page gives an oath or an offensive sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary labels this word colloquial.",
+  "grammar": "Works as an adverb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Wiktionary dates the first recorded use to 683.",
+  "pos": [
+   "Adverb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Mi tarik pedas ni kasi kenyang gila, sumpah!",
+  "example_romanization": "",
+  "example_translation": "These spicy lamian are so mad filling, on God!",
+  "sources": [
+   {
+    "title": "Wiktionary: sumpah (Malay)",
+    "url": "https://en.wiktionary.org/wiki/sumpah#Malay",
+    "note": "Wiktionary entry tagged \"colloquial\". The definition on the same page is the source of the strength signal. Labels, senses, examples and history come from the same entry through the Kaikki.org extract."
+   }
+  ]
+ },
+ {
   "id": "susu-ms",
   "headword": "susu",
   "romanization": "",
@@ -5927,7 +6506,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"rare\" for this noun, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and rare.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Malayic *susu(ʔ), from Proto-Malayo-Polynesian *susu, from Proto-Austronesian *susu.",
   "first_attested": "Some information unavailable",
@@ -5970,6 +6549,7 @@
   "period": "Some information unavailable",
   "literal": "a conspiracy theorist, especially a very annoying or stupid one; a conspiratard.",
   "types": [
+   "Slang",
    "Vulgar",
    "Derogatory"
   ],
@@ -5977,7 +6557,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"vulgar\" and \"slang\" for this noun, and records one sense, Malaysia usage and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "usage": "Wiktionary labels this word vulgar, derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6016,20 +6596,21 @@
    "Not recorded"
   ],
   "area": "Some information unavailable",
-  "era": "Post-war 20th century (1945–2000)",
-  "period": "1961 (quoted example)",
+  "era": "Not dated",
+  "period": "Some information unavailable",
   "literal": "(used to refer to mental illness).",
   "types": [
+   "Slang",
    "Offensive"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"offensive\", \"colloquial\" and \"informal\" for this proper noun, and records 3 senses, an example of use and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the name scale.",
   "strength_system": "name",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word offensive.",
+  "usage": "Wiktionary labels this word offensive, colloquial and informal.",
   "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
-  "first_attested": "Wiktionary's earliest dated quotation here is from 1961.",
+  "first_attested": "Some information unavailable",
   "pos": [
    "Proper noun"
   ],
@@ -6044,7 +6625,7 @@
   "related": [],
   "example": "Nampaknya, lama-lama aku nak masuk Tanjung Rambutan!",
   "example_romanization": "",
-  "example_translation": "the Hospital Bahagia Ulu Kinta, formerly known as the Tanjung Rambutan Asylum, a psychiatric hospital.",
+  "example_translation": "Looks like, I'll land in Tanjung Rambutan soon!",
   "sources": [
    {
     "title": "Wiktionary: Tanjung Rambutan (Malay)",
@@ -6071,13 +6652,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"informal\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the informal label.",
+  "usage": "Wiktionary labels this word informal.",
   "grammar": "Works as a verb.",
   "etymology": "The word is inherited from Proto-Malayic *tapak (“sole of the foot, footprint, base”), from Proto-Austronesian *tapaq (“footprint, mark”).",
   "first_attested": "Some information unavailable",
@@ -6126,7 +6707,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" for this verb, and records 2 senses. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar.",
   "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6169,13 +6750,14 @@
   "period": "Some information unavailable",
   "literal": "flat-chested.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this adjective, and records one sense, Malaysia usage and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is a blend of tetek (“boob”) and kecik (“small”).",
   "first_attested": "Some information unavailable",
@@ -6218,13 +6800,14 @@
   "period": "Some information unavailable",
   "literal": "big-boob, busty.",
   "types": [
+   "Slang",
    "Vulgar"
   ],
   "strength": 3,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"vulgar\" and \"slang\" for this adjective, and records one sense, an example of use, Malaysia usage and compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word vulgar.",
+  "usage": "Wiktionary labels this word vulgar and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "The word is a blend of tetek (“boob”) and besar (“large”).",
   "first_attested": "Some information unavailable",
@@ -6242,7 +6825,7 @@
   "related": [],
   "example": "Teksharnya amoi tu.",
   "example_romanization": "",
-  "example_translation": "big-boob, busty.",
+  "example_translation": "That Chinese girl is really a big-boobed.",
   "sources": [
    {
     "title": "Wiktionary: tekshar (Malay)",
@@ -6269,13 +6852,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"colloquial\" and \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and colloquial.",
   "grammar": "Works as a noun.",
   "etymology": "The word is inherited from Proto-Malayic *təlur, from Proto-Malayo-Polynesian *qitəluʀ, *qatəluʀ, from Proto-Austronesian *qiCəluʀ.",
   "first_attested": "Some information unavailable",
@@ -6293,7 +6876,7 @@
   "related": [],
   "example": "Telur hang mana?",
   "example_romanization": "",
-  "example_translation": "testicles, balls.",
+  "example_translation": "Where's your courage?",
   "sources": [
    {
     "title": "Wiktionary: telur (Malay)",
@@ -6324,7 +6907,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory.",
   "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6342,7 +6925,7 @@
   "related": [],
   "example": "tukang besi",
   "example_romanization": "",
-  "example_translation": "craftsman; handyman; workman; seller.",
+  "example_translation": "blacksmith",
   "sources": [
    {
     "title": "Wiktionary: tukang (Malay)",
@@ -6375,7 +6958,7 @@
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\", \"offensive\" and \"ethnic slur\" for this noun, and records 2 senses, Malaysia usage, a slur tag and phrase or compound status. Those signals set the rating because the dictionary doesn't print a 1 to 5 score. Rating uses the expression scale.",
   "strength_system": "expression",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "usage": "Wiktionary labels this word offensive, derogatory, a slur and ethnic.",
   "grammar": "Works as a noun.",
   "etymology": "The word is borrowed from English type C.",
   "first_attested": "Some information unavailable",
@@ -6388,7 +6971,7 @@
   "evidence": "limited",
   "evidence_note": "Wiktionary records the word, its labels and the details shown here. The strength rating is an estimate from those signals, not a number printed in the dictionary.",
   "slur": true,
-  "slur_target": "Wiktionary says this slur targets a Chinese person. Its first definition is: a Chinese person, especially one seen as hostile towards other races. The word attacks people for who they are, so it can cause real harm.",
+  "slur_target": "Wiktionary says this slur targets especially one seen as hostile towards other races. Its first definition is: a Chinese person, especially one seen as hostile towards other races. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -6420,13 +7003,13 @@
   "types": [
    "Sexual",
    "Anatomical",
-   "Vulgar"
+   "Slang"
   ],
   "strength": 3,
   "strength_note": "Estimated from the Wiktionary label and the definition wording. Wiktionary tags this word \"slang\". The definition on the same page names an explicit sexual, bodily or scatological sense, so that meaning sets the strength. The dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary lists this word under the slang label.",
+  "usage": "Wiktionary labels this word slang and humorous.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from Proto-Malayic *ular, from Proto-Malayo-Polynesian *hulaʀ, from Proto-Austronesian *Sulaʀ.",
   "first_attested": "Some information unavailable",
@@ -6469,13 +7052,14 @@
   "period": "Some information unavailable",
   "literal": "cursed.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this adjective, and records one sense and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6493,7 +7077,7 @@
   "related": [],
   "example": "Tukang masyhur itu menggunakan ‘waknat’ untuk mengungkapkan rasa marah.",
   "example_romanization": "",
-  "example_translation": "cursed.",
+  "example_translation": "The craftsman used \"cursed\" to express his anger. - Selangor Kini",
   "sources": [
    {
     "title": "Wiktionary: waknat (Malay)",
@@ -6518,13 +7102,14 @@
   "period": "Some information unavailable",
   "literal": "A supporter of policies and actions of Anwar Ibrahim and his administration.",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records one sense. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from walak (“obedience, loyalty”) or walaun (“PAS supporter”) and Bang Non (“nickname for Anwar Ibrahim”).",
   "first_attested": "Some information unavailable",
@@ -6567,13 +7152,14 @@
   "period": "2023 (quoted example)",
   "literal": "A devout supporter of the Malaysian Islamic Party (PAS) and its leadership, i.e., a lebai; Any opponent or critic of Anwar Ibrahim and his administration, regardless of actual politics (including left-wing critics).",
   "types": [
+   "Slang",
    "Derogatory"
   ],
   "strength": 2,
   "strength_note": "Estimated from several Wiktionary signals. Wiktionary uses \"derogatory\" and \"slang\" for this noun, and records 3 senses and an example of use. Those signals set the rating because the dictionary doesn't print a 1 to 5 score.",
   "strength_system": "standard",
   "strength_estimated": true,
-  "usage": "Wiktionary tags this word derogatory.",
+  "usage": "Wiktionary labels this word derogatory and slang.",
   "grammar": "Works as a noun.",
   "etymology": "The word comes from walak (“obedience, loyalty”) and malaun (“disaster”).",
   "first_attested": "Wiktionary's earliest dated quotation here is from 2023.",
@@ -6591,7 +7177,7 @@
   "related": [],
   "example": "Kalau dh bodo tu bodo jgklah korang walaun.",
   "example_romanization": "",
-  "example_translation": "Any opponent or critic of Anwar Ibrahim and his administration, regardless of actual politics (including left-wing critics).",
+  "example_translation": "You walaun are already that dumb but you keep getting dumber too.",
   "sources": [
    {
     "title": "Wiktionary: walaun (Malay)",

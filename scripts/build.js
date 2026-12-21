@@ -16,7 +16,7 @@ const path = require('path');
 const { ROOT, OUT_DIR, ASSETS_DIR, loadEntries, buildModel, byAlpha } = require('./lib/common');
 const { renderHome, renderBrowse, buildBrowseFiles, renderCategories, renderCategoryShell, CATEGORY_PAGE_SIZE } = require('./lib/pages');
 const { renderWordPage } = require('./lib/word-page');
-const { renderMethod, renderSources, SOURCE_PAGE_SIZE } = require('./lib/info-pages');
+const { renderMethod, renderQuality, renderSources, SOURCE_PAGE_SIZE } = require('./lib/info-pages');
 const { runCopyCheck } = require('./check-copy');
 
 // GitHub Pages serves sites up to 1 GiB. Keep the published build below
@@ -111,6 +111,9 @@ function main() {
   write(path.join(OUT_DIR, 'browse.html'), renderBrowse(model));
   write(path.join(OUT_DIR, 'categories.html'), renderCategories(model));
   write(path.join(OUT_DIR, 'method.html'), renderMethod(model));
+  const qualityAudit = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quality-audit.json'), 'utf8'));
+  const qualityFixes = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quality-fixes.json'), 'utf8'));
+  write(path.join(OUT_DIR, 'quality.html'), renderQuality(model, { audit: qualityAudit, fixes: qualityFixes }));
 
   // Browse loads a small index first. Display chunks load for the languages on
   // the current page, and search chunks load once on the first search.
