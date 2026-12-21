@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["lakota"]=[["Female genitals.","The online Lakota-English Dictionary lists the word (transcribed there as s^a~' ) as female genitals and adds: \"S^a~' is regarded by Lakota speakers as a vulgar term.\""]];

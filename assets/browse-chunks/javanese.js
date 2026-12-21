@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["javanese"]=[["A strong expletive, roughly 'fuck!' or 'damn!'; from ancuk/encuk ('to fuck') in one proposed derivation.","A signature swear word of East Java, used as an exclamation when angry or frustrated, as an intensifier, and sometimes as a marker of Surabaya identity or male camaraderie."]];

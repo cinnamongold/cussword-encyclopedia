@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["norwegian"]=[["the devil; (interjection) damn, hell","A very common oath and intensifier: 'Faen!' (Damn!), 'Hva faen' (What the hell), 'faen meg' (damn well), 'Faen ta deg!' (Damn you!)."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["cherokee"]=[["Cross, ugly or mean; ugly, mean.","The Cherokee Nation dictionary lists asgasiti as \"cross, ugly or mean\" and notes that the Cherokee language contained no profanity.","asgasiti"]];

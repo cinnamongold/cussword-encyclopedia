@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["warlpiri"]=[["Excrement; anus; guts.","Warlpiri dictionaries and grammatical sources gloss kuna as \"excrement; anus; guts\" and include it among body-part terms."]];

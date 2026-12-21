@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["guarani"]=[["Penis, male member.","The Argentine Ministry of Education Guaraní-Spanish dictionary glosses tembo as \"pene, miembro viril\"."]];

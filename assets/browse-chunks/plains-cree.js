@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["plains-cree"]=[["Penis; used as an angry interjection like \"prick!\" or \"dammit!\"","The Cree Literacy Network, citing Arok Wolvengrey, lists takay!"]];

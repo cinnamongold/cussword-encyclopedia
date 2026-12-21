@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["hawaiian"]=[["excrement, dung, feces; filth, residue","The normal Hawaiian noun for excrement and filth, also used of residue (kūkaehao 'rust', kūkaenalo 'beeswax')."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["nahuatl"]=[["Buzzard excrement; a vulgar word used to offend someone.","The Wired Humanities Nahuatl Dictionary (IDIEZ entry) gives two senses: \"buzzard excrement\" and \"vulgar word used to offend someone\"."]];

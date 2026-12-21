@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["navajo"]=[["Feces, dung, excrement, shit; also belly.","Wiktionary states that although chąąʼ can be translated as \"shit\", it is not considered nearly as vulgar as English shit."]];

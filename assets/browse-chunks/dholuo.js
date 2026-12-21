@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["dholuo"]=[["Your mother's vagina; a severe insult.","A study of Dholuo insults lists ther meru as \"the vagina of your mother\" and says such insults are very disrespectful, humiliating and harmful because parents are revered in Luo culture."]];

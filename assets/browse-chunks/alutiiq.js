@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["alutiiq"]=[["To curse or cuss; cursing, cussing.","The Alutiiq Museum word-of-the-week entry gives qanerluni (North dialect) and qan'rluni (South dialect) for \"cursing, cussing\", with an example sentence."]];

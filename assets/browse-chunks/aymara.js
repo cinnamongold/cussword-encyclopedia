@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["aymara"]=[["\"Cagón\" (coward; literally a shitter), according to the cited Bolivian article.","A Bolivian newspaper article on Aymara insults lists jamarara among direct insults and glosses it with Spanish cagón, a vulgar word meaning coward and also a person who defecates."]];

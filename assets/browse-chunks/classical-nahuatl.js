@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["classical-nahuatl"]=[["Excrement, dung, shit.","The Wired Humanities Nahuatl Dictionary records Alonso de Molina's 1571 gloss mierda (\"shit\") and modern Nahuatl excrement senses."]];

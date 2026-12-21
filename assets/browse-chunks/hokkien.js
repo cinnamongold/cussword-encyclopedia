@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["hokkien"]=[["Fuck your mother.","A kinship insult that targets a person's mother, used both as a direct curse ('kàn-lín-niâ!') and as a strong exclamation when something goes wrong.","kàn-lín-niâ (also heard as kàn lí niâ)"]];
