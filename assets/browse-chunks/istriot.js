@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["istriot"]=[["fart, flatus.","Wiktionary tags this word vulgar."],["brothel.","Wiktionary tags this word vulgar."],["aroused, horny.","Wiktionary tags this word vulgar."],["shit (solid excretory product evacuated from the bowels; feces.).","Wiktionary tags this word vulgar."]];

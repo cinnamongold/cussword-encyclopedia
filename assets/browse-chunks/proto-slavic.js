@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["proto-slavic"]=[["to defecate (for animals).","Wiktionary tags this word derogatory."],["to fuck.","Wiktionary tags this word vulgar."],["male who has sex, fucker.","Wiktionary tags this word vulgar."],["to fuck.","Wiktionary tags this word vulgar."]];

@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["lower-sorbian"]=[["head.","Wiktionary tags this word derogatory."],["slut (promiscuous woman).","Wiktionary tags this word derogatory."],["bitch, slut.","Wiktionary tags this word derogatory."],["to fuck.","Wiktionary tags this word vulgar."],["churl, cad.","Wiktionary tags this word derogatory."]];

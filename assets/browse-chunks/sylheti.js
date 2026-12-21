@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["sylheti"]=[["habitual quality.","Wiktionary tags this word derogatory."],["often used to express anger or frustration.","Wiktionary tags this word derogatory."],["A lazy girl.","Wiktionary tags this word derogatory."],["beggar.","Wiktionary tags this word derogatory."]];

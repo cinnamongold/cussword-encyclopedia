@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["pashto"]=[["prostitute, hooker, whore, harlot; slut.","Wiktionary tags this word vulgar and derogatory."],["penis, dick, cock.","Wiktionary tags this word vulgar."],["ass, butt, backside.","Wiktionary tags this word vulgar."]];

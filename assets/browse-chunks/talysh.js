@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["talysh"]=[["whore.","Wiktionary tags this word vulgar."],["ass.","Wiktionary tags this word vulgar."],["bottomless (not wearing clothes below the waist).","Wiktionary tags this word vulgar."],["shit.","Wiktionary tags this word vulgar."]];

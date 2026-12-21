@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["hiligaynon"]=[["sluttish.","Wiktionary tags this word derogatory."],["coitus; sexual intercourse; to have sex; to screw; to fuck.","Wiktionary tags this word vulgar."],["idiot.","Wiktionary tags this word derogatory."],["term of abuse.","Wiktionary tags this word vulgar."]];

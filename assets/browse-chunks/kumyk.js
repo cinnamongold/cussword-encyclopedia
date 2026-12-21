@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["kumyk"]=[["ass, butt.","Wiktionary tags this word vulgar."],["arrogant, toplofty.","Wiktionary tags this word vulgar."],["sycophant, flatterer.","Wiktionary tags this word vulgar."],["Azerbaijani, Azeri (modern usage, especially in Dagestan).","Wiktionary tags this word a slur."]];

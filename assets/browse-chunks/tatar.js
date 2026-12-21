@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["tatar"]=[["dick, cock.","Wiktionary tags this word vulgar."],["dickhead, glans penis.","Wiktionary tags this word vulgar."],["to fuck.","Wiktionary tags this word vulgar."],["Term of abuse.","Wiktionary tags this word derogatory."]];

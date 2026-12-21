@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["norman"]=[["vain girl in makeup.","Wiktionary tags this word derogatory."],["simpleton.","Wiktionary tags this word derogatory."],["simpleton.","Wiktionary tags this word derogatory."],["son of a bitch.","Wiktionary tags this word derogatory."]];
