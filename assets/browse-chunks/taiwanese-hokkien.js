@@ -1,0 +1,1 @@
+window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__["taiwanese-hokkien"]=[["A big fool; a simpleton.","The Ministry of Education's Dictionary of Frequently-Used Taiwan Minnan lists 戇大呆 (gōng-tuā-tai) as a noun meaning 大傻瓜 (a big fool) and gives the example sentence 伊是好心欲幫助人，煞予人笑講是戇大呆.","gōng-tuā-tai"]];

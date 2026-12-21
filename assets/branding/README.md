@@ -15,12 +15,14 @@ The source PNGs stay in git and are not copied into `dist/`.
 
 | File | Use |
 | --- | --- |
-| `banner-1600.webp`, `banner-1200.webp`, `banner-800.webp`, `banner-480.webp` | Hero `srcset` for browsers that support WebP. 480 px is the phone option; high-density screens get 800 or 1200 px. The largest WebP is about 65 KB. |
-| `banner-1200.png`, `banner-800.png`, `banner-480.png` | Fallback `srcset` for browsers without WebP. |
-| `logo-96.webp`, `logo-192.webp`, `logo-96.png`, `logo-192.png` | Header and footer logo at 1× and 2× density. |
-| `favicon.ico` | Browser tab icon with 16, 32 and 48 px sizes. |
-| `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png` | PNG favicons and home-screen icon for phones. |
+| `banner-1600.webp`, `banner-1200.webp`, `banner-800.webp`, `banner-480.webp` | Hero `srcset` for browsers that support WebP. 480 px is the phone option; high-density screens get 800 or 1200 px. The largest WebP is about 64 KB. |
+| `banner-800.png` | Single fallback for browsers without WebP. |
+| `logo-96.webp` | Header and footer logo (48 CSS px, served at 2× density). |
+| `favicon.ico` | Browser tab icon with 16, 32 and 48 px sizes and the only favicon link in the page head. |
+| `apple-touch-icon.png` | Home-screen icon for phones. |
 | `starfield.svg` | Small transparent pixel-star tile behind the page, header and footer. It is a design helper, not part of Nico's source art. |
+
+The size pass removed unused derivatives: `banner-480.png`, `banner-1200.png`, `logo-96.png`, `logo-192.png`, `logo-192.webp`, `favicon-32.png` and `favicon-192.png`. The site uses one CSS file (`assets/style.css`), which now holds the retro theme.
 
 ## Rebuilding the sizes
 
@@ -32,4 +34,4 @@ python3 scripts/make-branding.py
 npm run build
 ```
 
-The helper checks that the source images are still 1024×1024 and 1600×520 before it writes anything. See `CHANGELOG.md` for the history.
+The helper checks that the source images are still 1024×1024 and 1600×520 before it writes anything. It writes only the files the site uses: the four WebP banner sizes, `banner-800.png`, `logo-96.webp`, `apple-touch-icon.png`, `favicon.ico` and `starfield.svg`. See `CHANGELOG.md` for the history.
