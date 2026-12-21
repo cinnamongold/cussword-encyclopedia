@@ -282,6 +282,53 @@
   ]
  },
  {
+  "id": "ml-9d3c2140dc",
+  "headword": "കരിങ്കാലി",
+  "romanization": "Some information unavailable",
+  "script": "Malayalam",
+  "language": "Malayalam",
+  "family": "Dravidian",
+  "branch": "South Dravidian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "A person who works despite an ongoing strike; blackleg, strikebreaker.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: കരിങ്കാലി (Malayalam)",
+    "url": "https://en.wiktionary.org/wiki/%E0%B4%95%E0%B4%B0%E0%B4%BF%E0%B4%99%E0%B5%8D%E0%B4%95%E0%B4%BE%E0%B4%B2%E0%B4%BF#Malayalam",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "ml-6d36b82e44",
   "headword": "കഴപ്പൻ",
   "romanization": "Some information unavailable",
@@ -565,6 +612,53 @@
   ]
  },
  {
+  "id": "ml-95283d9e4e",
+  "headword": "ചരക്ക്",
+  "romanization": "Some information unavailable",
+  "script": "Malayalam",
+  "language": "Malayalam",
+  "family": "Dravidian",
+  "branch": "South Dravidian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "sexy girl, hot chick.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ചരക്ക് (Malayalam)",
+    "url": "https://en.wiktionary.org/wiki/%E0%B4%9A%E0%B4%B0%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8D#Malayalam",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "ml-855eaee04e",
   "headword": "ചെവിടൻ",
   "romanization": "Some information unavailable",
@@ -769,11 +863,12 @@
   "period": "Some information unavailable",
   "literal": "shit, rubbish.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -796,7 +891,7 @@
    {
     "title": "Wiktionary: തീട്ടം (Malayalam)",
     "url": "https://en.wiktionary.org/wiki/%E0%B4%A4%E0%B5%80%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%82#Malayalam",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -816,11 +911,12 @@
   "period": "Some information unavailable",
   "literal": "an abuse.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -843,7 +939,7 @@
    {
     "title": "Wiktionary: നായ (Malayalam)",
     "url": "https://en.wiktionary.org/wiki/%E0%B4%A8%E0%B4%BE%E0%B4%AF#Malayalam",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -863,11 +959,12 @@
   "period": "Some information unavailable",
   "literal": "scoundrel; rascal.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -890,7 +987,7 @@
    {
     "title": "Wiktionary: നാറി (Malayalam)",
     "url": "https://en.wiktionary.org/wiki/%E0%B4%A8%E0%B4%BE%E0%B4%B1%E0%B4%BF#Malayalam",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1004,11 +1101,12 @@
   "period": "Some information unavailable",
   "literal": "a Tamilian.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1031,7 +1129,7 @@
    {
     "title": "Wiktionary: പാണ്ടി (Malayalam)",
     "url": "https://en.wiktionary.org/wiki/%E0%B4%AA%E0%B4%BE%E0%B4%A3%E0%B5%8D%E0%B4%9F%E0%B4%BF#Malayalam",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1425,13 +1523,14 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "semen; ejaculate.",
+  "literal": "semen; ejaculate; A useless person; a failure; someone who is perceived as weak or ineffective.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1454,7 +1553,7 @@
    {
     "title": "Wiktionary: വാണം (Malayalam)",
     "url": "https://en.wiktionary.org/wiki/%E0%B4%B5%E0%B4%BE%E0%B4%A3%E0%B4%82#Malayalam",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1502,6 +1601,53 @@
     "title": "Wiktionary: വാണം വിടുക (Malayalam)",
     "url": "https://en.wiktionary.org/wiki/%E0%B4%B5%E0%B4%BE%E0%B4%A3%E0%B4%82_%E0%B4%B5%E0%B4%BF%E0%B4%9F%E0%B5%81%E0%B4%95#Malayalam",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ml-149a0b9aea",
+  "headword": "വെടി",
+  "romanization": "Some information unavailable",
+  "script": "Malayalam",
+  "language": "Malayalam",
+  "family": "Dravidian",
+  "branch": "South Dravidian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "slut.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: വെടി (Malayalam)",
+    "url": "https://en.wiktionary.org/wiki/%E0%B4%B5%E0%B5%86%E0%B4%9F%E0%B4%BF#Malayalam",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },

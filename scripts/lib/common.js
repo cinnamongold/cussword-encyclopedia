@@ -17,10 +17,10 @@ const STRENGTH_UNKNOWN = 'unknown';
 // Controlled vocabulary (must match data/SCHEMA.md)
 // ---------------------------------------------------------------------------
 
-const FAMILIES = ['Indo-European', 'Afro-Asiatic', 'Sino-Tibetan', 'Niger-Congo', 'Austronesian', 'Austroasiatic', 'Kra-Dai', 'Japonic', 'Koreanic', 'Turkic', 'Uralic', 'Dravidian', 'Mongolic', 'Kartvelian', 'Constructed', 'Quechuan', 'Uto-Aztecan', 'Na-Dene', 'Language isolate'];
+const FAMILIES = ['Indo-European', 'Afro-Asiatic', 'Sino-Tibetan', 'Niger-Congo', 'Austronesian', 'Austroasiatic', 'Kra-Dai', 'Japonic', 'Koreanic', 'Turkic', 'Uralic', 'Dravidian', 'Mongolic', 'Kartvelian', 'Quechuan', 'Uto-Aztecan', 'Na-Dene', 'Mayan', 'Tupian', 'Aymaran', 'Siouan', 'Algonquian', 'Iroquoian', 'Eskimo-Aleut', 'Nilo-Saharan', 'Pama-Nyungan', 'Constructed', 'Language isolate'];
 const REGIONS = ['Global', 'Europe', 'Middle East & North Africa', 'South Asia', 'East Asia', 'Southeast Asia', 'Central Asia', 'Sub-Saharan Africa', 'North America', 'South America', 'Caribbean', 'Oceania', 'Not recorded'];
 const ERAS = ['Ancient (to 500 CE)', 'Early medieval (500–1100)', 'High medieval (1100–1400)', 'Late medieval (1400–1500)', 'Early modern (1500–1700)', '18th century (1700–1800)', '19th century (1800–1900)', 'Early 20th century (1900–1945)', 'Post-war 20th century (1945–2000)', 'Contemporary (2000–present)', 'Not dated'];
-const TYPES = ['Insult', 'Sexual', 'Scatological', 'Blasphemy', 'Slur', 'Oath', 'Intensifier', 'Interjection', 'Anatomical', 'Vulgar', 'Offensive', 'Taboo'];
+const TYPES = ['Insult', 'Sexual', 'Scatological', 'Blasphemy', 'Slur', 'Oath', 'Intensifier', 'Interjection', 'Anatomical', 'Vulgar', 'Offensive', 'Taboo', 'Derogatory'];
 const POS = ['Noun', 'Verb', 'Adjective', 'Adverb', 'Interjection', 'Pronoun', 'Determiner', 'Particle', 'Phrase', 'Preposition', 'Postposition', 'Conjunction', 'Numeral', 'Article', 'Suffix', 'Prefix', 'Infix', 'Interfix', 'Circumfix', 'Contraction', 'Proverb', 'Proper noun', 'Prepositional phrase', 'Letter', 'Symbol', 'Character'];
 const ORIGINS = ['Inherited', 'Borrowed', 'Derived', 'Compound', 'Minced oath', 'Calque', 'Unknown / disputed'];
 const SCRIPTS = ['Latin', 'Cyrillic', 'Greek', 'Arabic', 'Hebrew', 'Devanagari', 'Bengali', 'Gurmukhi', 'Gujarati', 'Tamil', 'Telugu', 'Kannada', 'Malayalam', 'Sinhala', 'Hangul', 'Han characters', 'Han characters (Simplified)', 'Han characters (Traditional)', 'Japanese (Kanji and Kana)', 'Thai', 'Lao', 'Khmer', 'Burmese', 'Tibetan', 'Mongolian', 'Ethiopic', 'Georgian', 'Armenian', 'Cherokee', 'Syriac', 'Cuneiform', 'Egyptian hieroglyphs'];
@@ -52,7 +52,8 @@ const TYPE_DESCRIPTIONS = {
   Anatomical: 'A vulgar word for a body part, outside neutral or medical use.',
   Vulgar: 'A word that dictionaries mark as vulgar: crude or taboo in polite speech.',
   Offensive: 'A word that dictionaries mark as offensive or insulting.',
-  Taboo: 'A word that dictionaries mark as taboo.'
+  Taboo: 'A word that dictionaries mark as taboo.',
+  Derogatory: 'A word that a dictionary marks as derogatory: insulting or belittling.'
 };
 const ORIGIN_DESCRIPTIONS = {
   Inherited: 'Comes from an older stage of the language or its parent language.',

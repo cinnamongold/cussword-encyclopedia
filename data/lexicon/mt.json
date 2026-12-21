@@ -1,5 +1,52 @@
 [
  {
+  "id": "ambizzjuz-mt",
+  "headword": "ambizzjuż",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Maltese",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "ambitious.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ambizzjuż (Maltese)",
+    "url": "https://en.wiktionary.org/wiki/ambizzju%C5%BC#Maltese",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "badbad-mt",
   "headword": "badbad",
   "romanization": "",
@@ -818,11 +865,12 @@
   "period": "Some information unavailable",
   "literal": "whore; slut; harlot (a prostitute or promiscuous woman).",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -845,7 +893,54 @@
    {
     "title": "Wiktionary: qaħba (Maltese)",
     "url": "https://en.wiktionary.org/wiki/qa%C4%A7ba#Maltese",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "qallut-mt",
+  "headword": "qallut",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Maltese",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "dwarf.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: qallut (Maltese)",
+    "url": "https://en.wiktionary.org/wiki/qallut#Maltese",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -893,6 +988,53 @@
     "title": "Wiktionary: reda' (Maltese)",
     "url": "https://en.wiktionary.org/wiki/reda'#Maltese",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "telaq-mt",
+  "headword": "telaq",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Maltese",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to go insane.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: telaq (Maltese)",
+    "url": "https://en.wiktionary.org/wiki/telaq#Maltese",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1006,11 +1148,12 @@
   "period": "Some information unavailable",
   "literal": "faggy, homosexual.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1033,7 +1176,7 @@
    {
     "title": "Wiktionary: toqbi (Maltese)",
     "url": "https://en.wiktionary.org/wiki/toqbi#Maltese",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1269,6 +1412,53 @@
     "title": "Wiktionary: żbubi (Maltese)",
     "url": "https://en.wiktionary.org/wiki/%C5%BCbubi#Maltese",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "zibel-mt",
+  "headword": "żibel",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Maltese",
+  "family": "Afro-Asiatic",
+  "branch": "Semitic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "someone who is very drunk.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: żibel (Maltese)",
+    "url": "https://en.wiktionary.org/wiki/%C5%BCibel#Maltese",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },

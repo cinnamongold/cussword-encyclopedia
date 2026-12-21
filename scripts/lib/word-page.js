@@ -12,7 +12,7 @@ function linkTo(base, dimKey, value, label) {
 }
 
 function fact(label, valueHtml, iconName) {
-  return `<div class="fact"><dt>${icon(iconName, 15)}${esc(label)}</dt><dd>${valueHtml}</dd></div>`;
+  return `<div class="fact"><dt>${esc(label)}</dt><dd>${valueHtml}</dd></div>`;
 }
 
 // Fields that can hold the "Some information unavailable" notice get a small

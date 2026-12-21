@@ -145,6 +145,53 @@
   ]
  },
  {
+  "id": "bananaly-veldi-is",
+  "headword": "bananalýðveldi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "banana republic.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bananalýðveldi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/bananal%C3%BD%C3%B0veldi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "belja-is",
   "headword": "belja",
   "romanization": "",
@@ -158,13 +205,14 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "disgusting woman; bitch.",
+  "literal": "disgusting woman; bitch; fat woman, plump woman.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -187,7 +235,54 @@
    {
     "title": "Wiktionary: belja (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/belja#Icelandic",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bolla-is",
+  "headword": "bolla",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a fat person; fatso, tubby.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bolla (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/bolla#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -235,6 +330,53 @@
     "title": "Wiktionary: böllur (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/b%C3%B6llur#Icelandic",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bolsi-is",
+  "headword": "bolsi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "commie, bolshie, communist.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bolsi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/bolsi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -617,6 +759,100 @@
   ]
  },
  {
+  "id": "dyrgja-is",
+  "headword": "dyrgja",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a female dwarf, midget (a very short woman); plump woman, fat woman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: dyrgja (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/dyrgja#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "epalhommi-is",
+  "headword": "epalhommi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a stereotypical adult gay man who's a fan of high-end interior design products.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: epalhommi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/epalhommi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "eta-is",
   "headword": "éta",
   "romanization": "",
@@ -711,6 +947,100 @@
   ]
  },
  {
+  "id": "fes-is",
+  "headword": "fés",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "face, mug.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: fés (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/f%C3%A9s#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "flenna-is",
+  "headword": "flenna",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hussy, tart.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: flenna (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/flenna#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "fokk-is",
   "headword": "fokk",
   "romanization": "",
@@ -755,6 +1085,241 @@
     "title": "Wiktionary: fokk (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/fokk#Icelandic",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "frekja-is",
+  "headword": "frekja",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pushiness; the act of demanding too much and becoming upset if one doesn't get one's way; an ill-mannered and importunate person; a person that demands things and who will get upset if he doesn't get his way (often describing a child).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: frekja (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/frekja#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "fur-ufugl-is",
+  "headword": "furðufugl",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a weirdo, an eccentric person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: furðufugl (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/fur%C3%B0ufugl#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "fylgifiskur-is",
+  "headword": "fylgifiskur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "follower, adherent, lackey, henchman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: fylgifiskur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/fylgifiskur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "g-ra-is",
+  "headword": "gæra",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "tart, slut.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: gæra (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/g%C3%A6ra#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "gala-is",
+  "headword": "gála",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hussy, tart.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: gála (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/g%C3%A1la#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -822,11 +1387,12 @@
   "literal": "an East Asian person.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -849,7 +1415,7 @@
    {
     "title": "Wiktionary: grjón (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/grj%C3%B3n#Icelandic",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -897,6 +1463,100 @@
     "title": "Wiktionary: halda kjafti (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/halda_kjafti#Icelandic",
     "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hall-rislegur-is",
+  "headword": "hallærislegur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "old-fashioned, ill-befitting; uncool, embarrassing.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: hallærislegur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/hall%C3%A6rislegur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "helviskur-is",
+  "headword": "helvískur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "damn, goddamn.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: helvískur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/helv%C3%ADskur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -965,11 +1625,12 @@
   "period": "Some information unavailable",
   "literal": "a sexual partner; someone with whom one has casual sexual relations; friend with benefits.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -992,7 +1653,7 @@
    {
     "title": "Wiktionary: hjásvæfa (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/hj%C3%A1sv%C3%A6fa#Icelandic",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1044,6 +1705,53 @@
   ]
  },
  {
+  "id": "hnakki-is",
+  "headword": "hnakki",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a stereotypical grouping of superficial juveniles associated with sport, fitness and tanning, that often bleach their hair and dress fashionably, somewhat similar to a jock. Used primarily between 2005 and 2010.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: hnakki (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/hnakki#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hommatittur-is",
   "headword": "hommatittur",
   "romanization": "",
@@ -1059,11 +1767,12 @@
   "period": "Some information unavailable",
   "literal": "faggot, fag.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1086,7 +1795,7 @@
    {
     "title": "Wiktionary: hommatittur (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/hommatittur#Icelandic",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1153,11 +1862,12 @@
   "period": "Some information unavailable",
   "literal": "whore, (female) prostitute; slut; a contemptible person, male or female.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1180,7 +1890,7 @@
    {
     "title": "Wiktionary: hóra (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/h%C3%B3ra#Icelandic",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1228,6 +1938,100 @@
     "title": "Wiktionary: hrísgrjón (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/hr%C3%ADsgrj%C3%B3n#Icelandic",
     "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hrognamal-is",
+  "headword": "hrognamál",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "speech (or a certain language) which is deemed poorly enunciated, guttural, perverted, difficult for non-natives, and the like; gibberish.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: hrognamál (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/hrognam%C3%A1l#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "innipuki-is",
+  "headword": "innipúki",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "person who prefers to stay inside rather than going out to play, homebody, couch potato.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: innipúki (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/innip%C3%BAki#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1326,6 +2130,147 @@
   ]
  },
  {
+  "id": "kennarasleikja-is",
+  "headword": "kennarasleikja",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a student that is excessively eager to please the teacher, ass-kisser, teacher's pet.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kennarasleikja (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/kennarasleikja#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kerfisfr-ingur-is",
+  "headword": "kerfisfræðingur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "someone who manipulates a benefits system in their favor (e.g. extracting value from the welfare system).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kerfisfræðingur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/kerfisfr%C3%A6%C3%B0ingur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kerling-is",
+  "headword": "kerling",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "wuss, wimp (referring to a man or boy); wife.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kerling (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/kerling#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "kjaftur-is",
   "headword": "kjaftur",
   "romanization": "",
@@ -1373,6 +2318,194 @@
   ]
  },
  {
+  "id": "klikka-ur-is",
+  "headword": "klikkaður",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "crazy (describing a person).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: klikkaður (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/klikka%C3%B0ur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "klikkhaus-is",
+  "headword": "klikkhaus",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a nutter, an insane person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: klikkhaus (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/klikkhaus#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kommi-is",
+  "headword": "kommi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "communist, commie.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kommi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/kommi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "krogi-is",
+  "headword": "krógi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "baby, infant, tot.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: krógi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/kr%C3%B3gi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "kukalabbi-is",
   "headword": "kúkalabbi",
   "romanization": "",
@@ -1388,11 +2521,12 @@
   "period": "Some information unavailable",
   "literal": "scumbag, jerk, buttface.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1415,7 +2549,54 @@
    {
     "title": "Wiktionary: kúkalabbi (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/k%C3%BAkalabbi#Icelandic",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kukur-is",
+  "headword": "kúkur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a term of abuse (usually directed at males); jerk, turd.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kúkur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/k%C3%BAkur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1467,6 +2648,241 @@
   ]
  },
  {
+  "id": "kvendi-is",
+  "headword": "kvendi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "broad, hussy.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kvendi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/kvendi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kynvilla-is",
+  "headword": "kynvilla",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "homosexuality.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kynvilla (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/kynvilla#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "labbi-is",
+  "headword": "labbi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "jerk, dork.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: labbi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/labbi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ljoska-is",
+  "headword": "ljóska",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "blonde (stupid woman or stupid person generally); dimwit.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ljóska (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/lj%C3%B3ska#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "lusablesi-is",
+  "headword": "lúsablesi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a loser, a worthless person; man who has lice.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: lúsablesi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/l%C3%BAsablesi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "melur-is",
   "headword": "melur",
   "romanization": "",
@@ -1482,11 +2898,12 @@
   "period": "Some information unavailable",
   "literal": "twat, dumbass (term of abuse).",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1509,7 +2926,7 @@
    {
     "title": "Wiktionary: melur (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/melur#Icelandic",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1608,6 +3025,53 @@
   ]
  },
  {
+  "id": "mongoliti-is",
+  "headword": "mongólíti",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "person with Down's syndrome.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: mongólíti (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/mong%C3%B3l%C3%ADti#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "negri-is",
   "headword": "negri",
   "romanization": "",
@@ -1657,6 +3121,100 @@
   ]
  },
  {
+  "id": "nubbi-is",
+  "headword": "núbbi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "noob, beginner, especially in computer games.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: núbbi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/n%C3%BAbbi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ofuguggi-is",
+  "headword": "öfuguggi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a pervert, a man with unusual sexual desires; a homosexual.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: öfuguggi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/%C3%B6fuguggi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "pika-is",
   "headword": "píka",
   "romanization": "",
@@ -1700,6 +3258,147 @@
     "title": "Wiktionary: píka (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/p%C3%ADka#Icelandic",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "plassfrekur-is",
+  "headword": "plássfrekur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "taking up an excessive amount of space; excessively prominent.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: plássfrekur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/pl%C3%A1ssfrekur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "polli-is",
+  "headword": "polli",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a little boy.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: polli (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/polli#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "pungur-is",
+  "headword": "pungur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a small ship; a contemptible or obnoxious man or boy.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pungur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/pungur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1845,6 +3544,194 @@
   ]
  },
  {
+  "id": "rola-is",
+  "headword": "rola",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "wimp, wuss, pansy; slowcoach, slowpoke.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: rola (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/rola#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "rolla-is",
+  "headword": "rolla",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "ewe.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: rolla (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/rolla#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "rotta-is",
+  "headword": "rotta",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "someone deceitful or scheming.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: rotta (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/rotta#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "senditik-is",
+  "headword": "senditík",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "subordinate, henchman, underling.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: senditík (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/sendit%C3%ADk#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "ser-a-is",
   "headword": "serða",
   "romanization": "",
@@ -1888,6 +3775,147 @@
     "title": "Wiktionary: serða (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/ser%C3%B0a#Icelandic",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "sertruarsofnu-ur-is",
+  "headword": "sértrúarsöfnuður",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "religious cult, sect.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sértrúarsöfnuður (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/s%C3%A9rtr%C3%BAars%C3%B6fnu%C3%B0ur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "servitringur-is",
+  "headword": "sérvitringur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an eccentric person, person who does things in their own unusual way.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sérvitringur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/s%C3%A9rvitringur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "servitur-is",
+  "headword": "sérvitur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "eccentric, unusual (of a person).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sérvitur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/s%C3%A9rvitur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1988,6 +4016,100 @@
   ]
  },
  {
+  "id": "skarfur-is",
+  "headword": "skarfur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "rascal, scoundrel; glutton.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: skarfur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/skarfur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "skepna-is",
+  "headword": "skepna",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pig, bastard, cow (denoting a beastly, dastardly person); slut (promiscuous woman).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: skepna (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/skepna#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "skertur-is",
   "headword": "skertur",
   "romanization": "",
@@ -2031,6 +4153,53 @@
     "title": "Wiktionary: skertur (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/skertur#Icelandic",
     "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "skessa-is",
+  "headword": "skessa",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fat and ugly woman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: skessa (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/skessa#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2223,6 +4392,53 @@
   ]
  },
  {
+  "id": "skith-ll-is",
+  "headword": "skíthæll",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "shithead, piece of shit (person).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: skíthæll (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/sk%C3%ADth%C3%A6ll#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "skitt-is",
   "headword": "skítt",
   "romanization": "",
@@ -2317,6 +4533,288 @@
   ]
  },
  {
+  "id": "skotuhju-is",
+  "headword": "skötuhjú",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an unmarried couple; a contemptible couple (a man and a woman).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: skötuhjú (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/sk%C3%B6tuhj%C3%BA#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "skr-lingi-is",
+  "headword": "skrælingi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Greenlander, person from Greenland.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: skrælingi (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/skr%C3%A6lingi#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "smetti-is",
+  "headword": "smetti",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "face, mug.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: smetti (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/smetti#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "spanjoli-is",
+  "headword": "Spanjóli",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Spaniard.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Spanjóli (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/Spanj%C3%B3li#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "staurblindur-is",
+  "headword": "staurblindur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "blind as a bat, someone with terrible vision.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: staurblindur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/staurblindur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "stripalingur-is",
+  "headword": "strípalingur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a nudist.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: strípalingur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/str%C3%ADpalingur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "surtur-is",
   "headword": "surtur",
   "romanization": "",
@@ -2332,11 +4830,12 @@
   "period": "Some information unavailable",
   "literal": "nigger, spade, coon.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2359,7 +4858,195 @@
    {
     "title": "Wiktionary: surtur (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/surtur#Icelandic",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "t-fa-is",
+  "headword": "tæfa",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bitch.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: tæfa (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/t%C3%A6fa#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "tik-is",
+  "headword": "tík",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a bitch.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: tík (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/t%C3%ADk#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "tikarsonur-is",
+  "headword": "tíkarsonur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "son of a bitch.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: tíkarsonur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/t%C3%ADkarsonur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "tittur-is",
+  "headword": "tittur",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "short man, runt, midget.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: tittur (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/tittur#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2459,6 +5146,100 @@
   ]
  },
  {
+  "id": "tyr-ill-is",
+  "headword": "tyrðill",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a small man.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: tyrðill (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/tyr%C3%B0ill#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "v-lukjoi-is",
+  "headword": "vælukjói",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a person who whines a lot, a whiner, a complainer.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: vælukjói (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/v%C3%A6lukj%C3%B3i#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "vangefinn-is",
   "headword": "vangefinn",
   "romanization": "",
@@ -2502,6 +5283,53 @@
     "title": "Wiktionary: vangefinn (Icelandic)",
     "url": "https://en.wiktionary.org/wiki/vangefinn#Icelandic",
     "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "veimiltita-is",
+  "headword": "veimiltíta",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Icelandic",
+  "family": "Indo-European",
+  "branch": "Germanic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "someone who is faint-hearted or cowardly, a wuss, someone who is unable to bear hardship; a weakling, a scrawny person or animal.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: veimiltíta (Icelandic)",
+    "url": "https://en.wiktionary.org/wiki/veimilt%C3%ADta#Icelandic",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },

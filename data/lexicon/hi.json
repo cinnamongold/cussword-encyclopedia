@@ -1,5 +1,146 @@
 [
  {
+  "id": "hi-0838e35877",
+  "headword": "अंधभक्त",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a blind devotee, a fanatic.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: अंधभक्त (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%A7%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-d190037f5a",
+  "headword": "अंधभक्ति",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "blind devotion, fanaticism.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: अंधभक्ति (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%A7%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-bad36fbdde",
+  "headword": "अंधभक्ती",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "blind devotion, fanaticism.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: अंधभक्ती (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%A7%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hi-abec77eeef",
   "headword": "अन्ना लोग",
   "romanization": "Some information unavailable",
@@ -16,11 +157,12 @@
   "literal": "South Indians.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -43,7 +185,148 @@
    {
     "title": "Wiktionary: अन्ना लोग (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%BE_%E0%A4%B2%E0%A5%8B%E0%A4%97#Hindi",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-87ccca3f1f",
+  "headword": "अफ़लातून",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an arrogant or boastful person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: अफ़लातून (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%85%E0%A4%AB%E0%A4%BC%E0%A4%B2%E0%A4%BE%E0%A4%A4%E0%A5%82%E0%A4%A8#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-e3d620bd69",
+  "headword": "आंदोलनजीवी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "“one living off movements”: a person regarded as constantly engaging in movements or activism for a living; career agitator; serial protester; professional demonstrator.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: आंदोलनजीवी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%86%E0%A4%82%E0%A4%A6%E0%A5%8B%E0%A4%B2%E0%A4%A8%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-2d0d62e994",
+  "headword": "उजागर",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "notorious, infamous.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: उजागर (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%89%E0%A4%9C%E0%A4%BE%E0%A4%97%E0%A4%B0#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -110,11 +393,12 @@
   "period": "Some information unavailable",
   "literal": "an idiot, moron, dunderhead.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -137,7 +421,7 @@
    {
     "title": "Wiktionary: उल्लू का पट्ठा (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%89%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%82_%E0%A4%95%E0%A4%BE_%E0%A4%AA%E0%A4%9F%E0%A5%8D%E0%A4%A0%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -205,11 +489,12 @@
   "literal": "a Bangladeshi person.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -232,7 +517,102 @@
    {
     "title": "Wiktionary: कंगलू (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A5%82#Hindi",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-ffec1b8299",
+  "headword": "कठमुल्ला",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an ignorant person; one falsely claiming to be knowledgeable; a bigot.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: कठमुल्ला (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%A0%E0%A4%AE%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-efec6b6ffc",
+  "headword": "कमबख़्त",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "cursed, damned, wretched; a wretched person or object.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: कमबख़्त (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%AE%E0%A4%AC%E0%A4%96%E0%A4%BC%E0%A5%8D%E0%A4%A4#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -252,11 +632,12 @@
   "period": "Some information unavailable",
   "literal": "bastardly, lowly, base; bastard, wretch, lowlife.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun or adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -280,7 +661,102 @@
    {
     "title": "Wiktionary: कमीना (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%AE%E0%A5%80%E0%A4%A8%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-9433bf046c",
+  "headword": "कलूटा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "dark-complexioned.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: कलूटा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%B2%E0%A5%82%E0%A4%9F%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-fe205bebc3",
+  "headword": "काफ़िर",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "wretched, villainous, ruthless; wretch, villain.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: काफ़िर (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%AB%E0%A4%BC%E0%A4%BF%E0%A4%B0#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -347,11 +823,12 @@
   "period": "Some information unavailable",
   "literal": "a dark-skinned person.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -374,7 +851,7 @@
    {
     "title": "Wiktionary: कालू (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A5%82#Hindi",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -394,11 +871,12 @@
   "period": "Some information unavailable",
   "literal": "bitch (term of abuse for a female).",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -421,7 +899,7 @@
    {
     "title": "Wiktionary: कुतिया (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%81%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -520,6 +998,53 @@
   ]
  },
  {
+  "id": "hi-089321920f",
+  "headword": "कुप्पा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a portly person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: कुप्पा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A5%81%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hi-2fefb52718",
   "headword": "खटमल",
   "romanization": "Some information unavailable",
@@ -535,11 +1060,12 @@
   "period": "Some information unavailable",
   "literal": "a Twelver Shia Muslim.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -562,7 +1088,196 @@
    {
     "title": "Wiktionary: खटमल (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%96%E0%A4%9F%E0%A4%AE%E0%A4%B2#Hindi",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-18153961ce",
+  "headword": "खटारा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "working flakily; barely functioning; decrepit; wrecky; rickety; ramshackle; useless; an old, worn-out, unreliable vehicle, machine, or gadget; a creaky or clattery vehicle or machine; beater; junker; jalopy; crate; wreck; hunk of junk; rustbucket.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: खटारा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%96%E0%A4%9F%E0%A4%BE%E0%A4%B0%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-08abf7b8af",
+  "headword": "ख़ुशामदी टट्टू",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a sycophant.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ख़ुशामदी टट्टू (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%96%E0%A4%BC%E0%A5%81%E0%A4%B6%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A5%80_%E0%A4%9F%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%82#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-dd08e0fd4c",
+  "headword": "गपोड़पंथ",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a denomination or sect of a perceived false religion, especially one that proselytizes.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: गपोड़पंथ (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%97%E0%A4%AA%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%AA%E0%A4%82%E0%A4%A5#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-3752aeef69",
+  "headword": "गपोड़पंथी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "A cultist or person who believes in a perceived false religion, especially one that proselytizes.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: गपोड़पंथी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%97%E0%A4%AA%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%AA%E0%A4%82%E0%A4%A5%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -582,11 +1297,12 @@
   "period": "Some information unavailable",
   "literal": "dumbass, idiot; buttfucker, sodomizer (a man who plays the active role in anal sex with other men).",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -609,7 +1325,7 @@
    {
     "title": "Wiktionary: गांडू (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%97%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A5%82#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -849,6 +1565,148 @@
   ]
  },
  {
+  "id": "hi-aa0507246f",
+  "headword": "घनचक्कर",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a volatile or inconstant person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: घनचक्कर (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%98%E0%A4%A8%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A4%B0#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-852cf545d8",
+  "headword": "घोंचू",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "stupid, foolish, blockheaded; fool, idiot, dunce, blockhead.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: घोंचू (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%98%E0%A5%8B%E0%A4%82%E0%A4%9A%E0%A5%82#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-857789fd3a",
+  "headword": "चड्डी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "A supporter of the Rashtriya Swayamsevak Sangh, a Hindu nationalist paramilitary volunteer organisation; by extension, a member of any Hindu nationalist party.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: चड्डी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hi-84495b68a9",
   "headword": "चमन चूतिया",
   "romanization": "Some information unavailable",
@@ -864,11 +1722,12 @@
   "period": "Some information unavailable",
   "literal": "fool, idiot, dolt, moron.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -891,7 +1750,195 @@
    {
     "title": "Wiktionary: चमन चूतिया (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%AE%E0%A4%A8_%E0%A4%9A%E0%A5%82%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-8c7818d61d",
+  "headword": "चमार",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "tanner; cobbler; chamar (person of low standing).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: चमार (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%AE%E0%A4%BE%E0%A4%B0#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-1587d141c2",
+  "headword": "चश्मिश",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "four-eyes.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: चश्मिश (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%B6%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%B6#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-a2a893ae03",
+  "headword": "चाय पानी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bribe.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: चाय पानी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%AF_%E0%A4%AA%E0%A4%BE%E0%A4%A8%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-b72f1200ad",
+  "headword": "चुड़ैल",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hag, harpy, ugly old woman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: चुड़ैल (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A5%88%E0%A4%B2#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1193,11 +2240,12 @@
   "period": "Some information unavailable",
   "literal": "idiocy, stupidity, foolishness, dumbfuckery.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1220,7 +2268,7 @@
    {
     "title": "Wiktionary: चूतियापा (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A5%82%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1366,6 +2414,53 @@
   ]
  },
  {
+  "id": "hi-9fd052b64f",
+  "headword": "चोर",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a dishonest merchant; a stinge.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: चोर (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A5%8B%E0%A4%B0#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hi-da900b8090",
   "headword": "छक्का",
   "romanization": "Some information unavailable",
@@ -1381,11 +2476,12 @@
   "period": "Some information unavailable",
   "literal": "a eunuch; a transgender person.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1408,7 +2504,148 @@
    {
     "title": "Wiktionary: छक्का (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%9B%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-41bbee57b2",
+  "headword": "छपरी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a chapri; a South Asian person, usually of lower-class background, who tries to copy modern fashion trends.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: छपरी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9B%E0%A4%AA%E0%A4%B0%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-d732ccc5f7",
+  "headword": "छोकरी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "young girl.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: छोकरी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9B%E0%A5%8B%E0%A4%95%E0%A4%B0%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-af7ef04a6e",
+  "headword": "जयचंद",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "A traitor.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: जयचंद (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A4%AF%E0%A4%9A%E0%A4%82%E0%A4%A6#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1507,6 +2744,666 @@
   ]
  },
  {
+  "id": "hi-e9b2789f5b",
+  "headword": "ठरकी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pervert, creep.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ठरकी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A0%E0%A4%B0%E0%A4%95%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-f3263f35dd",
+  "headword": "ठुल्ला",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "policeman, cop.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ठुल्ला (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A0%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-2520d5effc",
+  "headword": "डेढ़ फुटिया",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "A very short person; a dwarf or midget.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: डेढ़ फुटिया (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A1%E0%A5%87%E0%A4%A2%E0%A4%BC_%E0%A4%AB%E0%A5%81%E0%A4%9F%E0%A4%BF%E0%A4%AF%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-45724961d2",
+  "headword": "तवायफ़",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "harlot, whore, prostitute.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: तवायफ़ (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A4%E0%A4%B5%E0%A4%BE%E0%A4%AF%E0%A4%AB%E0%A4%BC#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-cc883fd6f6",
+  "headword": "दक़ियानूसी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "old-fashioned, conservative.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: दक़ियानूसी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A4%95%E0%A4%BC%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A5%82%E0%A4%B8%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-d09bcdf9b5",
+  "headword": "दादा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bully.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: दादा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A4%BE%E0%A4%A6%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-799d1ed5fe",
+  "headword": "देहाती",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "unsophisticated, mannerless; an unsophisticated person; a mannerless person; yokel.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: देहाती (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A6%E0%A5%87%E0%A4%B9%E0%A4%BE%E0%A4%A4%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-7ee7040192",
+  "headword": "नकटा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "one having a small flat nose; snub-nosed.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: नकटा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%95%E0%A4%9F%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-b97edc031a",
+  "headword": "नशाख़ोर",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a drunkard, one who takes drugs.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: नशाख़ोर (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%B6%E0%A4%BE%E0%A4%96%E0%A4%BC%E0%A5%8B%E0%A4%B0#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-977d3b0e56",
+  "headword": "नशेड़ी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "druggie, addict, junkie.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: नशेड़ी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%B6%E0%A5%87%E0%A4%A1%E0%A4%BC%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-b4e9e6a133",
+  "headword": "नालायक़",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "one who is incompetent or undignified.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: नालायक़ (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%BE%E0%A4%B2%E0%A4%BE%E0%A4%AF%E0%A4%95%E0%A4%BC#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-ee9a44504c",
+  "headword": "निकम्मा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "useless, idle.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: निकम्मा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-b93cfbc4f6",
+  "headword": "नौकरशाही",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "excessive bureaucracy; rule by the bureaucracy.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: नौकरशाही (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%A8%E0%A5%8C%E0%A4%95%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B9%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-a2eb76cc17",
+  "headword": "पाजी",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "mean, lowly, base; low-caste; naughty, mischievous; knave, scoundrel, blackguard; a low-caste slave or servant; a mischievous person; rascal.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: पाजी (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%9C%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hi-b51c65c7ed",
   "headword": "पिछवाड़ा",
   "romanization": "Some information unavailable",
@@ -1569,11 +3466,12 @@
   "period": "Some information unavailable",
   "literal": "lapdog, pander.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1596,7 +3494,148 @@
    {
     "title": "Wiktionary: पिल्ला (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-5bacf7225a",
+  "headword": "पेशा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "prostitution, prostitute’s occupation.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: पेशा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A5%87%E0%A4%B6%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-ce211fb170",
+  "headword": "प्रेत",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "villain.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: प्रेत (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A4#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-bc3cbffede",
+  "headword": "फ़ुकरा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a lazy or useless person, slacker, idler (usually a teenager).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: फ़ुकरा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AB%E0%A4%BC%E0%A5%81%E0%A4%95%E0%A4%B0%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1644,6 +3683,53 @@
     "title": "Wiktionary: फुद्दी (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AB%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%80#Hindi",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-1a32626821",
+  "headword": "फेंकना",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to bluff, to brag.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: फेंकना (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AB%E0%A5%87%E0%A4%82%E0%A4%95%E0%A4%A8%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1758,11 +3844,12 @@
   "literal": "sisterfucker (a term of abuse); sisterfucker (a term of address among close friends); fuck! (an expression of dismay or discontent).",
   "types": [
    "Interjection",
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun or interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1786,7 +3873,197 @@
    {
     "title": "Wiktionary: बहनचोद (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A4%B9%E0%A4%A8%E0%A4%9A%E0%A5%8B%E0%A4%A6#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-ca08b254f7",
+  "headword": "बुड्ढा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "old man, geezer; old (in age).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: बुड्ढा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A5%81%E0%A4%A1%E0%A5%8D%E0%A4%A2%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-2017280b24",
+  "headword": "बेवक़ूफ़",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an idiot, fool, dunce; nincompoop.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: बेवक़ूफ़ (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A5%87%E0%A4%B5%E0%A4%95%E0%A4%BC%E0%A5%82%E0%A4%AB%E0%A4%BC#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-3482350b6c",
+  "headword": "बेवड़ा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "drunk; drunkard, boozer.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: बेवड़ा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A5%87%E0%A4%B5%E0%A4%A1%E0%A4%BC%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-25cbb023d9",
+  "headword": "बौड़म",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "stupid, silly, nincompoop.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: बौड़म (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AC%E0%A5%8C%E0%A4%A1%E0%A4%BC%E0%A4%AE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1806,11 +4083,12 @@
   "period": "Some information unavailable",
   "literal": "pimp (term of abuse).",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1833,7 +4111,54 @@
    {
     "title": "Wiktionary: भड़ुआ (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A4%A1%E0%A4%BC%E0%A5%81%E0%A4%86#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-5b444bf241",
+  "headword": "भोंदू",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "simple (a person).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: भोंदू (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A5%8B%E0%A4%82%E0%A4%A6%E0%A5%82#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1853,11 +4178,12 @@
   "period": "Some information unavailable",
   "literal": "chump, jackass, nincompoop.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1880,7 +4206,7 @@
    {
     "title": "Wiktionary: भोसड़पप्पू (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A5%8B%E0%A4%B8%E0%A4%A1%E0%A4%BC%E0%A4%AA%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A5%82#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1900,11 +4226,12 @@
   "period": "Some information unavailable",
   "literal": "an objectionable, despicable person.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1927,7 +4254,7 @@
    {
     "title": "Wiktionary: भोसड़ीका (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A5%8B%E0%A4%B8%E0%A4%A1%E0%A4%BC%E0%A5%80%E0%A4%95%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1994,11 +4321,12 @@
   "period": "Some information unavailable",
   "literal": "an objectionable, despicable person.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2021,7 +4349,7 @@
    {
     "title": "Wiktionary: भोसड़ीवाला (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AD%E0%A5%8B%E0%A4%B8%E0%A4%A1%E0%A4%BC%E0%A5%80%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2041,11 +4369,12 @@
   "period": "Some information unavailable",
   "literal": "a Sunni Muslim.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2068,7 +4397,7 @@
    {
     "title": "Wiktionary: मच्छर (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%B0#Hindi",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2167,6 +4496,53 @@
   ]
  },
  {
+  "id": "hi-c8b5fc1cb6",
+  "headword": "महाराज",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "said to an annoying person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: महाराज (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%9C#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hi-3f410e7238",
   "headword": "माँ चोदना",
   "romanization": "Some information unavailable",
@@ -2230,11 +4606,12 @@
   "period": "Some information unavailable",
   "literal": "an attractive woman; item girl.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2257,7 +4634,7 @@
    {
     "title": "Wiktionary: माल (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%B2#Hindi",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2356,6 +4733,54 @@
   ]
  },
  {
+  "id": "hi-8e4fc12f37",
+  "headword": "म्लेच्छ",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "mleccha, foreigner, barbarian.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: म्लेच्छ (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%9A%E0%A5%8D%E0%A4%9B#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hi-c0989c71f5",
   "headword": "रंडी",
   "romanization": "Some information unavailable",
@@ -2371,11 +4796,12 @@
   "period": "Some information unavailable",
   "literal": "prostitute; whore, slut, bitch.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2398,7 +4824,7 @@
    {
     "title": "Wiktionary: रंडी (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A4%82%E0%A4%A1%E0%A5%80#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2493,6 +4919,194 @@
     "title": "Wiktionary: रपटना (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A4%AA%E0%A4%9F%E0%A4%A8%E0%A4%BE#Hindi",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-bf39857be4",
+  "headword": "रेवड़ी की राजनीति",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "“politics of freebies”: political strategy in which political parties or leaders offer free or heavily subsidized goods, services, or benefits to the people or a group of people in exchange for electoral support.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: रेवड़ी की राजनीति (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A5%87%E0%A4%B5%E0%A4%A1%E0%A4%BC%E0%A5%80_%E0%A4%95%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%BF#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-cb879b1784",
+  "headword": "रेवड़ी पॉलिटिक्स",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "“freebie politics”: synonym of रेवड़ी की राजनीति (revṛī kī rājnīti).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: रेवड़ी पॉलिटिक्स (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A5%87%E0%A4%B5%E0%A4%A1%E0%A4%BC%E0%A5%80_%E0%A4%AA%E0%A5%89%E0%A4%B2%E0%A4%BF%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-29d6dc1837",
+  "headword": "रेवड़ी राजनीति",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "“freebie politics”: synonym of रेवड़ी की राजनीति (revṛī kī rājnīti).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: रेवड़ी राजनीति (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A5%87%E0%A4%B5%E0%A4%A1%E0%A4%BC%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%BF#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-e156d641be",
+  "headword": "रेवड़ीवाल",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Arvind Kejriwal, the 7th chief minister of Delhi, regarded as pursuing politics of freebies.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: रेवड़ीवाल (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B0%E0%A5%87%E0%A4%B5%E0%A4%A1%E0%A4%BC%E0%A5%80%E0%A4%B5%E0%A4%BE%E0%A4%B2#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2734,6 +5348,194 @@
   ]
  },
  {
+  "id": "hi-8c9fe60df4",
+  "headword": "लौंडा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a boy of low caste or social standing; a slave, servant; a boy of low caste or social standing; a prostitute, gigolo (especially homosexual); a boy of low caste or social standing; a vulgar or unrefined boy or young man.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: लौंडा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B2%E0%A5%8C%E0%A4%82%E0%A4%A1%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-59f6ceb018",
+  "headword": "शाही",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "regime, rule, reign.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: शाही (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B6%E0%A4%BE%E0%A4%B9%E0%A5%80#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-595e3493bc",
+  "headword": "सरग़ना",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "leader, chief.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: सरग़ना (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%B0%E0%A4%97%E0%A4%BC%E0%A4%A8%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-50367efbca",
+  "headword": "साठे पर पाठा",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an old man who behaves as a young man.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: साठे पर पाठा (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%87_%E0%A4%AA%E0%A4%B0_%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A4%BE#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "hi-dbad84f282",
   "headword": "साला",
   "romanization": "Some information unavailable",
@@ -2749,11 +5551,12 @@
   "period": "Some information unavailable",
   "literal": "saala/sala: a term of abuse; bastard, bugger, scoundrel; saala/sala: a person, guy, bloke, bugger; bloody, damned (term of abuse); bloody, damned (intensifier).",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun or adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2777,7 +5580,7 @@
    {
     "title": "Wiktionary: साला (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2844,11 +5647,12 @@
   "period": "Some information unavailable",
   "literal": "dark-skinned African, Negro, black man.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2871,7 +5675,7 @@
    {
     "title": "Wiktionary: हब्शी (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%B9%E0%A4%AC%E0%A5%8D%E0%A4%B6%E0%A5%80#Hindi",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2889,13 +5693,14 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "a person who benefits from something without working towards it; a freeloader; a person who benefits from something without working towards it; a freeloader; bastard, bugger, scoundrel; a generic term of abuse.",
+  "literal": "a person who benefits from something without working towards it; a freeloader; a person who benefits from something without working towards it; a freeloader; bastard, bugger, scoundrel; a generic term of abuse; a person who earns their livelihood through dishonest means.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2918,7 +5723,7 @@
    {
     "title": "Wiktionary: हरामख़ोर (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%B9%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%96%E0%A4%BC%E0%A5%8B%E0%A4%B0#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2938,11 +5743,12 @@
   "period": "Some information unavailable",
   "literal": "bastard, son of a bitch.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2965,7 +5771,7 @@
    {
     "title": "Wiktionary: हरामज़ादा (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%B9%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%A6%E0%A4%BE#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2985,11 +5791,12 @@
   "period": "Some information unavailable",
   "literal": "bloody, goddamn; illegitimate; bastard; scoundrel.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun or adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3013,7 +5820,54 @@
    {
     "title": "Wiktionary: हरामी (Hindi)",
     "url": "https://en.wiktionary.org/wiki/%E0%A4%B9%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%80#Hindi",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hi-8802141ca9",
+  "headword": "हरिजन",
+  "romanization": "Some information unavailable",
+  "script": "Devanagari",
+  "language": "Hindi",
+  "family": "Indo-European",
+  "branch": "Indo-Aryan",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "synonym of दलित (dalit): Harijans.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: हरिजन (Hindi)",
+    "url": "https://en.wiktionary.org/wiki/%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%9C%E0%A4%A8#Hindi",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  }

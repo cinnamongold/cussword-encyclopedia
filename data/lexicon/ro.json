@@ -1,5 +1,52 @@
 [
  {
+  "id": "ajuns-ro",
+  "headword": "ajuns",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "upstart; nouveau riche.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ajuns (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/ajuns#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "ala-ro",
   "headword": "ăla",
   "romanization": "",
@@ -15,11 +62,12 @@
   "period": "Some information unavailable",
   "literal": "that one.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a pronoun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -42,7 +90,7 @@
    {
     "title": "Wiktionary: ăla (Romanian)",
     "url": "https://en.wiktionary.org/wiki/%C4%83la#Romanian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -62,11 +110,12 @@
   "period": "Some information unavailable",
   "literal": "Yank.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -89,7 +138,54 @@
    {
     "title": "Wiktionary: amerloc (Romanian)",
     "url": "https://en.wiktionary.org/wiki/amerloc#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "aplaudac-ro",
+  "headword": "aplaudac",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a person who is applauding the powers that be, a political sycophant.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: aplaudac (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/aplaudac#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -188,6 +284,147 @@
   ]
  },
  {
+  "id": "aragaz-cu-patru-ochi-ro",
+  "headword": "aragaz cu patru ochi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a person wearing glasses.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: aragaz cu patru ochi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/aragaz_cu_patru_ochi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "asta-ro",
+  "headword": "ăsta",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "this one.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a pronoun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Pronoun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ăsta (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C4%83sta#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "autorlac-ro",
+  "headword": "autorlâc",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "authorship.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: autorlâc (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/autorl%C3%A2c#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "babaciune-ro",
   "headword": "băbăciune",
   "romanization": "",
@@ -231,6 +468,53 @@
     "title": "Wiktionary: băbăciune (Romanian)",
     "url": "https://en.wiktionary.org/wiki/b%C4%83b%C4%83ciune#Romanian",
     "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "babalac-ro",
+  "headword": "babalâc",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "geezer, old man.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: babalâc (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/babal%C3%A2c#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -325,6 +609,100 @@
     "title": "Wiktionary: babardi (Romanian)",
     "url": "https://en.wiktionary.org/wiki/babardi#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "babornita-ro",
+  "headword": "baborniță",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hag.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: baborniță (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/baborni%C8%9B%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "baccea-ro",
+  "headword": "baccea",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "old man.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: baccea (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/baccea#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -522,6 +900,194 @@
   ]
  },
  {
+  "id": "bahornita-ro",
+  "headword": "bahorniță",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hag.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bahorniță (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/bahorni%C8%9B%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "balabusta-ro",
+  "headword": "balabustă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a fat woman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: balabustă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/balabust%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "baragladina-ro",
+  "headword": "baragladină",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Gypsy, Roma.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: baragladină (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/baragladin%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "baroi-ro",
+  "headword": "baroi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a Roma person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: baroi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/baroi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "bazdac-ro",
   "headword": "bâzdâc",
   "romanization": "",
@@ -565,6 +1131,53 @@
     "title": "Wiktionary: bâzdâc (Romanian)",
     "url": "https://en.wiktionary.org/wiki/b%C3%A2zd%C3%A2c#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "beizadea-ro",
+  "headword": "beizadea",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "son of a politician or businessman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: beizadea (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/beizadea#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -663,6 +1276,54 @@
   ]
  },
  {
+  "id": "betivan-ro",
+  "headword": "bețivan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "inclined to drinking heavily; a major drunkard.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bețivan (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/be%C8%9Bivan#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "boanghina-ro",
   "headword": "boanghină",
   "romanization": "",
@@ -706,6 +1367,288 @@
     "title": "Wiktionary: boanghină (Romanian)",
     "url": "https://en.wiktionary.org/wiki/boanghin%C4%83#Romanian",
     "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bogatan-ro",
+  "headword": "bogătan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "rich person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bogătan (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/bog%C4%83tan#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bogatar-ro",
+  "headword": "bogătar",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "rich person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bogătar (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/bog%C4%83tar#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "boi-ro",
+  "headword": "boi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to put on make-up.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: boi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/boi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bombardier-ro",
+  "headword": "bombardier",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "cocalar, chav.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bombardier (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/bombardier#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "borat-ro",
+  "headword": "borât",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "disgusting, detestable.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: borât (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/bor%C3%A2t#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bosorog-ro",
+  "headword": "boșorog",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "old, aged, decrepit.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: boșorog (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/bo%C8%99orog#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -773,11 +1716,12 @@
   "literal": "a Hungarian, Magyar.",
   "types": [
    "Slur",
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and a slur.",
+  "usage": "The cited dictionary lists this word as vulgar, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -800,7 +1744,7 @@
    {
     "title": "Wiktionary: bozgor (Romanian)",
     "url": "https://en.wiktionary.org/wiki/bozgor#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -820,11 +1764,12 @@
   "period": "Some information unavailable",
   "literal": "wop; a person of Italian descent.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -847,7 +1792,54 @@
    {
     "title": "Wiktionary: broscar (Romanian)",
     "url": "https://en.wiktionary.org/wiki/broscar#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bulangiu-ro",
+  "headword": "bulangiu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "faggot; jackass.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bulangiu (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/bulangiu#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1245,11 +2237,12 @@
   "period": "Some information unavailable",
   "literal": "shithead, piece of shit.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1272,7 +2265,7 @@
    {
     "title": "Wiktionary: căcat cu ochi (Romanian)",
     "url": "https://en.wiktionary.org/wiki/c%C4%83cat_cu_ochi#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1465,6 +2458,100 @@
   ]
  },
  {
+  "id": "catadicsi-ro",
+  "headword": "catadicsi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to deign.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: catadicsi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/catadicsi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "catea-ro",
+  "headword": "cățea",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bitch.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: cățea (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/c%C4%83%C8%9Bea#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "ce-pizda-ma-sii-ro",
   "headword": "ce pizda mă-sii",
   "romanization": "",
@@ -1608,6 +2695,53 @@
   ]
  },
  {
+  "id": "chilipirgiu-ro",
+  "headword": "chilipirgiu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bargain hunter.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: chilipirgiu (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/chilipirgiu#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "chinezoi-ro",
   "headword": "chinezoi",
   "romanization": "",
@@ -1623,11 +2757,12 @@
   "period": "Some information unavailable",
   "literal": "a Chinese man; chink.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1650,7 +2785,7 @@
    {
     "title": "Wiktionary: chinezoi (Romanian)",
     "url": "https://en.wiktionary.org/wiki/chinezoi#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1717,11 +2852,12 @@
   "period": "Some information unavailable",
   "literal": "slur for a dark-skinned person, especially a Roma/Gypsy. Less usual, a slur for a black person.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1744,7 +2880,195 @@
    {
     "title": "Wiktionary: cioară (Romanian)",
     "url": "https://en.wiktionary.org/wiki/cioar%C4%83#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "cioclu-ro",
+  "headword": "cioclu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "undertaker.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: cioclu (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/cioclu#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ciocofleandura-ro",
+  "headword": "ciocofleandură",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "boyar.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ciocofleandură (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/ciocofleandur%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ciocoi-ro",
+  "headword": "ciocoi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "boyar.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ciocoi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/ciocoi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "cioflanc-ro",
+  "headword": "cioflânc",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hillbilly, country bumpkin, uneducated peasant.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: cioflânc (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/ciofl%C3%A2nc#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1764,11 +3088,12 @@
   "period": "Some information unavailable",
   "literal": "Gypsy, Roma.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1791,7 +3116,7 @@
    {
     "title": "Wiktionary: cioroi (Romanian)",
     "url": "https://en.wiktionary.org/wiki/cioroi#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1811,11 +3136,12 @@
   "period": "Some information unavailable",
   "literal": "gypsy.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1838,7 +3164,101 @@
    {
     "title": "Wiktionary: cioropină (Romanian)",
     "url": "https://en.wiktionary.org/wiki/cioropin%C4%83#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "cirac-ro",
+  "headword": "cirac",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a person who automatically and fawningly agrees with the opinions of another.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: cirac (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/cirac#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ciufut-ro",
+  "headword": "ciufut",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "miserly, stingy, penny-pinching.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ciufut (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/ciufut#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1905,11 +3325,12 @@
   "period": "Some information unavailable",
   "literal": "poorly educated young person, chav.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1932,7 +3353,7 @@
    {
     "title": "Wiktionary: cocalar (Romanian)",
     "url": "https://en.wiktionary.org/wiki/cocalar#Romanian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1980,6 +3401,53 @@
     "title": "Wiktionary: cocoșel (Romanian)",
     "url": "https://en.wiktionary.org/wiki/coco%C8%99el#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "codoi-ro",
+  "headword": "Codoi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "nickname for Elena Ceaușescu (1919–1989), Romanian politician.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Codoi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/Codoi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2078,6 +3546,100 @@
   ]
  },
  {
+  "id": "combinagiu-ro",
+  "headword": "combinagiu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "schemer, person who does illegal schemes.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: combinagiu (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/combinagiu#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "corcitura-ro",
+  "headword": "corcitură",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a person of mixed background.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: corcitură (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/corcitur%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "cordi-ro",
   "headword": "cordi",
   "romanization": "",
@@ -2168,6 +3730,53 @@
     "title": "Wiktionary: cotofleanț (Romanian)",
     "url": "https://en.wiktionary.org/wiki/cotoflean%C8%9B#Romanian",
     "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "cotoroanta-ro",
+  "headword": "cotoroanță",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hag.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: cotoroanță (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/cotoroan%C8%9B%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2267,6 +3876,147 @@
   ]
  },
  {
+  "id": "curata-ro",
+  "headword": "curăța",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to kill; to die, snuff it.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: curăța (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/cur%C4%83%C8%9Ba#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "curcan-ro",
+  "headword": "curcan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "policeman, cop, peeler, copper.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: curcan (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/curcan#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "curist-ro",
+  "headword": "curist",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "gay, faggot.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: curist (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/curist#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "curva-ro",
   "headword": "curvă",
   "romanization": "",
@@ -2357,6 +4107,53 @@
     "title": "Wiktionary: curviștină (Romanian)",
     "url": "https://en.wiktionary.org/wiki/curvi%C8%99tin%C4%83#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "da-apa-la-moara-ro",
+  "headword": "da apă la moară",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to encourage or embolden.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: da apă la moară (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/da_ap%C4%83_la_moar%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2974,6 +4771,53 @@
     "title": "Wiktionary: dracului (Romanian)",
     "url": "https://en.wiktionary.org/wiki/dracului#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "drogalau-ro",
+  "headword": "drogălău",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "drug addict.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: drogălău (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/drog%C4%83l%C4%83u#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3620,11 +5464,12 @@
   "period": "Some information unavailable",
   "literal": "Gypsy, Roma.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3647,7 +5492,195 @@
    {
     "title": "Wiktionary: faraon (Romanian)",
     "url": "https://en.wiktionary.org/wiki/faraon#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "farfara-ro",
+  "headword": "farfara",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "windbag.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: farfara (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/farfara#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "felcer-ro",
+  "headword": "felcer",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "quack doctor.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: felcer (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/felcer#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "fituica-ro",
+  "headword": "fițuică",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an insignificant newspaper.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: fițuică (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/fi%C8%9Buic%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "fleanca-ro",
+  "headword": "fleancă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "mouth.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: fleancă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/fleanc%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3793,6 +5826,100 @@
   ]
  },
  {
+  "id": "freca-ro",
+  "headword": "freca",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "short for îl freca grija (“to be unduly concerned in somebody’s business”).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: freca (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/freca#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "fripturist-ro",
+  "headword": "fripturist",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "political opportunist.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: fripturist (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/fripturist#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "fuck-ro",
   "headword": "fuck",
   "romanization": "",
@@ -3885,6 +6012,53 @@
     "title": "Wiktionary: fucking (Romanian)",
     "url": "https://en.wiktionary.org/wiki/fucking#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "fundas-ro",
+  "headword": "fundaș",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "faggot.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: fundaș (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/funda%C8%99#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4431,11 +6605,12 @@
   "period": "Some information unavailable",
   "literal": "an Asian.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4458,7 +6633,7 @@
    {
     "title": "Wiktionary: gălbejit (Romanian)",
     "url": "https://en.wiktionary.org/wiki/g%C4%83lbejit#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4525,11 +6700,12 @@
   "period": "Some information unavailable",
   "literal": "faggot, homosexual, queer; asshole (US), arsehole (UK).",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4552,7 +6728,7 @@
    {
     "title": "Wiktionary: găozar (Romanian)",
     "url": "https://en.wiktionary.org/wiki/g%C4%83ozar#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4604,6 +6780,147 @@
   ]
  },
  {
+  "id": "gasca-ro",
+  "headword": "gâscă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "goose (stupid person, especially a woman).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: gâscă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/g%C3%A2sc%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "gealat-ro",
+  "headword": "gealat",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "violent sturdy man, bully.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: gealat (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/gealat#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "gheseftar-ro",
+  "headword": "gheșeftar",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "businessman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: gheșeftar (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/ghe%C8%99eftar#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "ghiaur-ro",
   "headword": "ghiaur",
   "romanization": "",
@@ -4619,11 +6936,12 @@
   "period": "Some information unavailable",
   "literal": "a giaour; a non-Muslim, especially a Christian, an infidel.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4646,7 +6964,101 @@
    {
     "title": "Wiktionary: ghiaur (Romanian)",
     "url": "https://en.wiktionary.org/wiki/ghiaur#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ghiuj-ro",
+  "headword": "ghiuj",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "old man, gaffer, old fogey, buzzard.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ghiuj (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/ghiuj#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "golan-ro",
+  "headword": "golan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a (usually young) person without a job, hooligan, rascal, knave, tramp, loafer, vagabond.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: golan (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/golan#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4666,11 +7078,12 @@
   "period": "Some information unavailable",
   "literal": "Greek.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4693,7 +7106,7 @@
    {
     "title": "Wiktionary: grecotei (Romanian)",
     "url": "https://en.wiktionary.org/wiki/grecotei#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4713,11 +7126,12 @@
   "period": "Some information unavailable",
   "literal": "Greek.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4740,7 +7154,7 @@
    {
     "title": "Wiktionary: grecoteiesc (Romanian)",
     "url": "https://en.wiktionary.org/wiki/grecoteiesc#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4843,6 +7257,53 @@
   ]
  },
  {
+  "id": "gulerat-ro",
+  "headword": "gulerat",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "person wearing a uniform.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: gulerat (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/gulerat#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "gura-bate-curul-ro",
   "headword": "gura bate curul",
   "romanization": "",
@@ -4905,11 +7366,12 @@
   "period": "Some information unavailable",
   "literal": "a Ukrainian.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4932,7 +7394,101 @@
    {
     "title": "Wiktionary: hahol (Romanian)",
     "url": "https://en.wiktionary.org/wiki/hahol#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "harca-ro",
+  "headword": "hârcă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "old woman, hag.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: hârcă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/h%C3%A2rc%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "hartoaga-ro",
+  "headword": "hârțoagă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bumf / bumph (useless or worthless old papers; now especially official documents, standardized forms, sales and marketing print material, etc.).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: hârțoagă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/h%C3%A2r%C8%9Boag%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -5079,6 +7635,53 @@
   ]
  },
  {
+  "id": "il-freca-grija-ro",
+  "headword": "îl freca grija",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "synonym of îl fute grija (“to be unduly concerned in someone’s affairs”).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: îl freca grija (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C3%AEl_freca_grija#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "il-fute-grija-ro",
   "headword": "îl fute grija",
   "romanization": "",
@@ -5094,11 +7697,12 @@
   "period": "Some information unavailable",
   "literal": "to be unduly concerned in someone’s affairs.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5121,7 +7725,7 @@
    {
     "title": "Wiktionary: îl fute grija (Romanian)",
     "url": "https://en.wiktionary.org/wiki/%C3%AEl_fute_grija#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -5749,6 +8353,100 @@
   ]
  },
  {
+  "id": "javra-ro",
+  "headword": "javră",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "cur, mutt, pooch (dog).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: javră (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/javr%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "jevroaica-ro",
+  "headword": "jevroaică",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "bitch.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: jevroaică (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/jevroaic%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "jidan-ro",
   "headword": "jidan",
   "romanization": "",
@@ -5764,11 +8462,12 @@
   "period": "Some information unavailable",
   "literal": "Jew, yid, kike.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5791,7 +8490,7 @@
    {
     "title": "Wiktionary: jidan (Romanian)",
     "url": "https://en.wiktionary.org/wiki/jidan#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -5811,11 +8510,12 @@
   "period": "Some information unavailable",
   "literal": "Jewess.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5838,7 +8538,7 @@
    {
     "title": "Wiktionary: jidancă (Romanian)",
     "url": "https://en.wiktionary.org/wiki/jidanc%C4%83#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -5906,11 +8606,12 @@
   "period": "Some information unavailable",
   "literal": "Jewdom, Jewry.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5933,7 +8634,7 @@
    {
     "title": "Wiktionary: jidănime (Romanian)",
     "url": "https://en.wiktionary.org/wiki/jid%C4%83nime#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -5953,11 +8654,12 @@
   "period": "Some information unavailable",
   "literal": "Jewess.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5980,7 +8682,7 @@
    {
     "title": "Wiktionary: jidoaică (Romanian)",
     "url": "https://en.wiktionary.org/wiki/jidoaic%C4%83#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -6000,11 +8702,12 @@
   "period": "Some information unavailable",
   "literal": "Jewess.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6027,7 +8730,7 @@
    {
     "title": "Wiktionary: jidoavcă (Romanian)",
     "url": "https://en.wiktionary.org/wiki/jidoavc%C4%83#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -6047,11 +8750,12 @@
   "period": "Some information unavailable",
   "literal": "yid, kike.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6074,7 +8778,54 @@
    {
     "title": "Wiktionary: jidov (Romanian)",
     "url": "https://en.wiktionary.org/wiki/jidov#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "jidovime-ro",
+  "headword": "jidovime",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Jews (collectively).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: jidovime (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/jidovime#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -6126,6 +8877,100 @@
   ]
  },
  {
+  "id": "jitca-ro",
+  "headword": "jitcă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a Jew.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: jitcă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/jitc%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "jumara-ro",
+  "headword": "jumară",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "weak man.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: jumară (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/jumar%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "lifta-ro",
   "headword": "liftă",
   "romanization": "",
@@ -6139,13 +8984,14 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "a person that is not an Orthodox Christian.",
+  "literal": "a person that is not an Orthodox Christian; an evil man.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6168,7 +9014,7 @@
    {
     "title": "Wiktionary: liftă (Romanian)",
     "url": "https://en.wiktionary.org/wiki/lift%C4%83#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -6329,11 +9175,12 @@
   "period": "Some information unavailable",
   "literal": "wop; a person of Italian descent.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6356,7 +9203,101 @@
    {
     "title": "Wiktionary: macaronar (Romanian)",
     "url": "https://en.wiktionary.org/wiki/macaronar#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "mahalagiu-ro",
+  "headword": "mahalagiu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "suburbanite.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: mahalagiu (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/mahalagiu#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "maimutoi-ro",
+  "headword": "maimuțoi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a very ugly man.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: maimuțoi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/maimu%C8%9Boi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -6806,11 +9747,12 @@
   "period": "Some information unavailable",
   "literal": "cocksucker, faggot; asshole, jerk, dick, bastard.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6833,7 +9775,101 @@
    {
     "title": "Wiktionary: muist (Romanian)",
     "url": "https://en.wiktionary.org/wiki/muist#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "muista-ro",
+  "headword": "muistă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a raunchy woman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: muistă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/muist%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "natarau-ro",
+  "headword": "nătărău",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "fool.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: nătărău (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/n%C4%83t%C4%83r%C4%83u#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -6900,11 +9936,12 @@
   "period": "Some information unavailable",
   "literal": "nigger, black person, African.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -6927,7 +9964,54 @@
    {
     "title": "Wiktionary: negrotei (Romanian)",
     "url": "https://en.wiktionary.org/wiki/negrotei#Romanian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "neispravit-ro",
+  "headword": "neisprăvit",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "incapable person, good-for-nothing.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: neisprăvit (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/neispr%C4%83vit#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -6994,11 +10078,12 @@
   "period": "Some information unavailable",
   "literal": "bastard.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7021,7 +10106,7 @@
    {
     "title": "Wiktionary: nenorocit (Romanian)",
     "url": "https://en.wiktionary.org/wiki/nenorocit#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -7261,6 +10346,100 @@
   ]
  },
  {
+  "id": "padlet-ro",
+  "headword": "padleț",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "wretch, scoundrel, rascal (having a dishonest and low character).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: padleț (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/padle%C8%9B#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "pampalau-ro",
+  "headword": "pămpălău",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "someone who is unskilled, unrefined, coarse, plain and simple; someone who lacks personality, vigor, spirit, etc; dork; wimp.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pămpălău (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/p%C4%83mp%C4%83l%C4%83u#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "panarama-ro",
   "headword": "panaramă",
   "romanization": "",
@@ -7351,6 +10530,147 @@
     "title": "Wiktionary: papistaș (Romanian)",
     "url": "https://en.wiktionary.org/wiki/papista%C8%99#Romanian",
     "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "parvenit-ro",
+  "headword": "parvenit",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "upstart, nouveau riche.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: parvenit (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/parvenit#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "patalama-ro",
+  "headword": "patalama",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "diploma.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: patalama (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/patalama#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "pedestru-ro",
+  "headword": "pedestru",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "stupid, dumb, lacking intelligence; simple, prosaic, dull.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pedestru (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/pedestru#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -7747,11 +11067,12 @@
   "period": "Some information unavailable",
   "literal": "cunt, pussy (the vulva); cunt, bitch (an extremely unpleasant woman); pussy (a cowardly or effeminate man); woman, bitch; extraordinary, super, excellent.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun or adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -7775,7 +11096,7 @@
    {
     "title": "Wiktionary: pizdă (Romanian)",
     "url": "https://en.wiktionary.org/wiki/pizd%C4%83#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -8067,6 +11388,53 @@
   ]
  },
  {
+  "id": "plisc-ro",
+  "headword": "plisc",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "mouth, gob, gab.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: plisc (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/plisc#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "plm-ro",
   "headword": "PLM",
   "romanization": "",
@@ -8110,6 +11478,53 @@
     "title": "Wiktionary: PLM (Romanian)",
     "url": "https://en.wiktionary.org/wiki/PLM#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "plod-ro",
+  "headword": "plod",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "small child.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: plod (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/plod#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -8161,6 +11576,53 @@
   ]
  },
  {
+  "id": "politicard-ro",
+  "headword": "politicard",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "politico.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: politicard (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/politicard#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "poponar-ro",
   "headword": "poponar",
   "romanization": "",
@@ -8176,11 +11638,12 @@
   "period": "Some information unavailable",
   "literal": "faggot, homosexual, tonic.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -8203,7 +11666,7 @@
    {
     "title": "Wiktionary: poponar (Romanian)",
     "url": "https://en.wiktionary.org/wiki/poponar#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -8252,6 +11715,53 @@
     "title": "Wiktionary: poponaut (Romanian)",
     "url": "https://en.wiktionary.org/wiki/poponaut#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "potaie-ro",
+  "headword": "potaie",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "cur, mutt, pooch (dog).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: potaie (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/potaie#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -8320,11 +11830,12 @@
   "period": "Some information unavailable",
   "literal": "dick, cock (the penis); dick, dickhead; nobody; badass, tough.",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun or adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -8348,7 +11859,7 @@
    {
     "title": "Wiktionary: pulă (Romanian)",
     "url": "https://en.wiktionary.org/wiki/pul%C4%83#Romanian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -8872,6 +12383,53 @@
   ]
  },
  {
+  "id": "putoi-ro",
+  "headword": "puțoi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an immature male.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: puțoi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/pu%C8%9Boi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "pzd-ro",
   "headword": "pzd",
   "romanization": "",
@@ -8915,6 +12473,100 @@
     "title": "Wiktionary: pzd (Romanian)",
     "url": "https://en.wiktionary.org/wiki/pzd#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "razgandac-ro",
+  "headword": "răzgândac",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "flip-flopper.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: răzgândac (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/r%C4%83zg%C3%A2ndac#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ruscism-ro",
+  "headword": "ruscism",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Ruscism (ideology, militarist Russian nationalism).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ruscism (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/ruscism#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -9301,6 +12953,53 @@
   ]
  },
  {
+  "id": "senatorlac-ro",
+  "headword": "senatorlâc",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "senatorship.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: senatorlâc (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/senatorl%C3%A2c#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "sictir-ro",
   "headword": "sictir",
   "romanization": "",
@@ -9345,6 +13044,53 @@
     "title": "Wiktionary: sictir (Romanian)",
     "url": "https://en.wiktionary.org/wiki/sictir#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "sleahta-ro",
+  "headword": "șleahtă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "crowd, clique.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: șleahtă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C8%99leaht%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -9492,6 +13238,147 @@
   ]
  },
  {
+  "id": "soacat-ro",
+  "headword": "șoacăț",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "foreigner, German.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: șoacăț (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C8%99oac%C4%83%C8%9B#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "socateste-ro",
+  "headword": "șocățește",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "in the German way, in German language.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adverb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adverb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: șocățește (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C8%99oc%C4%83%C8%9Be%C8%99te#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "socatie-ro",
+  "headword": "șocăție",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Germanness.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: șocăție (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C8%99oc%C4%83%C8%9Bie#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "stf-ro",
   "headword": "STF",
   "romanization": "",
@@ -9535,6 +13422,54 @@
     "title": "Wiktionary: STF (Romanian)",
     "url": "https://en.wiktionary.org/wiki/STF#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "sugeranist-ro",
+  "headword": "sugeranist",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a supporter of the far-right and anti-establishment movement in Romania, particularly an ignorant and prejudiced person; a dumb sovereignist; the movement or person in question.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sugeranist (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/sugeranist#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -9634,6 +13569,147 @@
   ]
  },
  {
+  "id": "supi-ro",
+  "headword": "supi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "upset, angry.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: supi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/supi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "taran-ro",
+  "headword": "țăran",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "an uneducated or brutish person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: țăran (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C8%9B%C4%83ran#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "taranoi-ro",
+  "headword": "țărănoi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "yokel, rube.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: țărănoi (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C8%9B%C4%83r%C4%83noi#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "tarfa-ro",
   "headword": "târfă",
   "romanization": "",
@@ -9724,6 +13800,53 @@
     "title": "Wiktionary: târtan (Romanian)",
     "url": "https://en.wiktionary.org/wiki/t%C3%A2rtan#Romanian",
     "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "tata-ro",
+  "headword": "țață",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "woman who likes gossiping.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: țață (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C8%9Ba%C8%9B%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -9866,6 +13989,53 @@
     "title": "Wiktionary: termina (Romanian)",
     "url": "https://en.wiktionary.org/wiki/termina#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "terminat-ro",
+  "headword": "terminat",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "lowlife.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: terminat (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/terminat#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -10061,6 +14231,382 @@
   ]
  },
  {
+  "id": "tocilar-ro",
+  "headword": "tocilar",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "crammer (student who learns mechanically and without understanding); crammer (student who learns mechanically and without understanding); nerd (one more involved in studying than in social activities).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: tocilar (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/tocilar#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "tucalar-ro",
+  "headword": "țucălar",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "sycophant, toady, ass-kisser, bootlicker, suck-up.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: țucălar (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/%C8%9Buc%C4%83lar#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "uima-ro",
+  "headword": "uimă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hated person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: uimă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/uim%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "unguroanca-ro",
+  "headword": "unguroancă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a Hungarian woman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: unguroancă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/unguroanc%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "vaca-ro",
+  "headword": "vacă",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a fat, lazy, and/or stupid woman.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: vacă (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/vac%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "vinitura-ro",
+  "headword": "vinitură",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "newcomer.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: vinitură (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/vinitur%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "vulg-ro",
+  "headword": "vulg",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "peasantry, commoners, the common people, plebians.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: vulg (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/vulg#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "zana-ro",
+  "headword": "zână",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "A faggot, an especially effeminate homosexual.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: zână (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/z%C3%A2n%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "zat-ro",
   "headword": "zât",
   "romanization": "",
@@ -10105,6 +14651,53 @@
     "title": "Wiktionary: zât (Romanian)",
     "url": "https://en.wiktionary.org/wiki/z%C3%A2t#Romanian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "zaveaza-ro",
+  "headword": "zăvează",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Romanian",
+  "family": "Indo-European",
+  "branch": "Romance",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "curtain.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: zăvează (Romanian)",
+    "url": "https://en.wiktionary.org/wiki/z%C4%83veaz%C4%83#Romanian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },

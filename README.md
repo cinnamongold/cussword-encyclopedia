@@ -14,14 +14,14 @@ The `main` branch holds the source: data, scripts, assets and docs. The built si
 ## Current corpus
 
 <!-- stats:start -->
-- **15069 entries** in **79 languages** and **16 language families**
-- **192 categories** across **13 filter fields**
-- **15276 sources**
-- **173 documented**, **14896 limited**, **0 folklore**
-- **1572 slur entries**, each with a target and harm note
+- **30067 entries** in **97 languages** and **28 language families**
+- **224 categories** across **13 filter fields**
+- **30335 sources**
+- **200 documented**, **29867 limited**, **0 folklore**
+- **1593 slur entries**, each with a target and harm note
 - **21 archaic entries**
-- **14889 entries** with at least one "Some information unavailable" field
-- **14889 entries** with no strength rating yet
+- **29876 entries** with at least one "Some information unavailable" field
+- **29865 entries** with no strength rating yet
 <!-- stats:end -->
 
 The counts come from the data. Run `npm run check` to print them without building.
@@ -79,7 +79,7 @@ python3 -m http.server 8000 -d dist
 # then visit http://localhost:8000/
 ```
 
-The build deletes `dist/` first, so removed entries cannot leave stale pages behind. It copies `assets/` into `dist/assets/`, writes `dist/assets/browse-data.js`, `dist/build-info.json` and an empty `.nojekyll` file, and updates the count block near the top of this README.
+The build deletes `dist/` first, so removed entries cannot leave stale pages behind. It copies `assets/` into `dist/assets/`, writes the Browse index and lazy chunks under `dist/assets/`, writes `dist/build-info.json` and an empty `.nojekyll` file, and updates the count block near the top of this README.
 
 The site works from the local filesystem too, because every link is relative.
 
@@ -92,7 +92,7 @@ node scripts/expand.js --only=en,fr    # rebuild only chosen language codes
 node scripts/expand.js --list          # show configured languages and tags
 ```
 
-Source pages are cached in `.cache/kaikki/` (ignored by git). Writes one file per language into `data/lexicon/` plus `data/lexicon-summary.json`. To add a language, add an object to `data/languages.json` with its Kaikki dictionary name, display name, code, family, branch, script and Wiktionary section. To widen the scope later, add `"derogatory"` to the `tags` array. It is left out for now to keep the corpus and the build lighter.
+Source pages are cached in `.cache/kaikki/` (ignored by git). Writes one file per language into `data/lexicon/` plus `data/lexicon-summary.json`. To add a language, add an object to `data/languages.json` with its Kaikki dictionary name, display name, code, family, branch, script and Wiktionary section. The `tags` array currently includes `vulgar`, `offensive`, `slur`, `taboo` and `derogatory`. Change that array to widen or narrow the bulk pass. Reviewed entries in `data/entries.json` take priority: when a reviewed entry has the same language and headword, the bulk pass skips the duplicate.
 
 ## Project layout
 
@@ -131,13 +131,15 @@ Source pages are cached in `.cache/kaikki/` (ignored by git). Writes one file pe
 | File | What it holds |
 | --- | --- |
 | `dist/index.html` | Front page: short intro, live counts, sample entries, links |
-| `dist/browse.html` | Search, filters and sort controls. Entry data loads from `dist/assets/browse-data.js`; the page shows 48 results at a time |
+| `dist/browse.html` | Search, filters and sort controls. Entry metadata loads from `dist/assets/browse-index.js`; word cards load per language from `dist/assets/browse-chunks/` and search bodies per family from `dist/assets/browse-search/`. The page shows 48 results at a time |
 | `dist/categories.html` | Every category value grouped by filter field |
 | `dist/categories/<id>.html`, `<id>-p2.html`, ... | One category value, 80 entries per page |
 | `dist/words/<id>.html` | One page per word or phrase |
 | `dist/method.html` | Scope, labels, strength scale, type definitions, slur policy, expansion steps |
 | `dist/sources.html`, `dist/sources-p2.html`, ... | Every cited source, 150 per page |
-| `dist/assets/browse-data.js` | Compact entry records for Browse |
+| `dist/assets/browse-index.js` | Slim index of every entry for filtering, sorting and counts |
+| `dist/assets/browse-chunks/<language>.js` | Display fields for entries in one language, loaded when that language appears on the visible page |
+| `dist/assets/browse-search/<family>.js` | Search text for entries in one language family, loaded when the search box is focused or used |
 | `dist/build-info.json` | Machine-readable build report |
 | `dist/.nojekyll` | Tells GitHub Pages to serve files without Jekyll |
 
@@ -227,7 +229,7 @@ Copyable template:
 - Retro 90s / vaporwave look: black space with a tiling pixel-star background, neon cyan, blue, violet and magenta accents, block display lettering, beveled buttons and dark high-contrast reading panels.
 - System fonts only. No external images, web fonts, trackers or scripts.
 - Responsive layout, checked at desktop width and at 375 px with no horizontal overflow. The top navigation scrolls sideways on small screens. The Browse filter panel collapses behind a Filters button on narrow screens.
-- Page weight: Browse loads entries from a separate `assets/browse-data.js` file and draws 48 results per page. Category pages split at 80 entries per file; Sources splits at 150 per file. Word pages stay static HTML.
+- Page weight: Browse loads a slim index of every entry first, then per-language display chunks for the visible page and per-family search chunks on demand (or when the search box gets focus). Filters, all 10 sorts, search and the pager cover every entry. Category pages split at 80 entries per file; Sources splits at 150 per file. Word pages stay static HTML.
 - Button labels include inline SVG icons. Counts appear on home stats, category tiles, category headers, related-category chips, word-page chips, active filter chips, filter groups and filter options.
 - Semantic landmarks, skip link, visible focus styles, labelled controls, `aria-current` for navigation, `aria-expanded` for the filter toggle and live regions for result counts.
 - Colour is not the only signal: strength has a number and label as well as bars, evidence has text and an icon, slurs carry the word "Slur" and a harm note.

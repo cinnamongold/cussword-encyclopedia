@@ -55,8 +55,8 @@ const POS_MAP = {
   'Symbol': 'Symbol', 'Character': 'Character'
 };
 
-const TAG_LABELS = { vulgar: 'vulgar', offensive: 'offensive', slur: 'a slur', taboo: 'taboo' };
-const TAG_TYPE = { vulgar: 'Vulgar', offensive: 'Offensive', slur: 'Slur', taboo: 'Taboo' };
+const TAG_LABELS = { vulgar: 'vulgar', offensive: 'offensive', slur: 'a slur', taboo: 'taboo', derogatory: 'derogatory' };
+const TAG_TYPE = { vulgar: 'Vulgar', offensive: 'Offensive', slur: 'Slur', taboo: 'Taboo', derogatory: 'Derogatory' };
 
 // ---------------------------------------------------------------------------
 // Small helpers

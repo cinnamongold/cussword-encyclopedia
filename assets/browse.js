@@ -3,18 +3,71 @@
 (function () {
   'use strict';
 
-  var DATA = window.__CUSS_DATA__;
+  var INDEX = window.__CUSS_INDEX__;
   var dataEl = document.getElementById('results');
-  if (!DATA || !dataEl) {
+  if (!INDEX || !dataEl) {
     if (dataEl) dataEl.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Reload the page. If the problem stays, open the category index instead.</p></div>';
     return;
   }
 
-  var entries = DATA.entries || [];
-  var dims = DATA.dims || [];
+  var dims = INDEX.dims || [];
   var dimMap = {};
   dims.forEach(function (d) { dimMap[d.key] = d; });
   var PAGE_SIZE = 48;
+
+  function optionValue(dimKey, i) {
+    var d = dimMap[dimKey];
+    return d && d.options && d.options[i] ? d.options[i].value : '';
+  }
+  function optionValues(dimKey, arr) {
+    return (arr || []).map(function (i) { return optionValue(dimKey, i); });
+  }
+  function strengthLabel(n) {
+    if (n == null) return 'Some information unavailable';
+    var labels = INDEX.strengthLabels || {};
+    return labels[n] || labels[String(n)] || String(n);
+  }
+
+  // The index stores short codes. Build the entry objects Browse uses here.
+  var entries = (INDEX.entries || []).map(function (r) {
+    var language = optionValue('language', r[2]);
+    var family = optionValue('family', r[3]);
+    var regions = optionValues('region', r[4]);
+    var era = optionValue('era', r[5]);
+    var strength = r[6] == null ? null : r[6];
+    var types = optionValues('type', r[7]);
+    var pos = optionValues('pos', r[8]);
+    var origins = optionValues('origin', r[9]);
+    var script = optionValue('script', r[10]);
+    var evidence = optionValue('evidence', r[11]);
+    var archaic = !!r[12];
+    var slur = !!r[13];
+    var lengthBucket = optionValue('length', r[14]);
+    var tagParts = [].concat(types, pos, origins, [script], [strength == null ? 'not rated' : String(strength)], archaic ? ['archaic'] : [], slur ? ['slur'] : []).join(' ');
+    return {
+      id: r[0], headword: r[1], romanization: '', language: language, family: family, regions: regions,
+      era: era, eraIndex: INDEX.eraOrder ? INDEX.eraOrder.indexOf(era) : -1, strength: strength,
+      strengthLabel: strengthLabel(strength), types: types, pos: pos, origins: origins, script: script,
+      evidence: evidence, evidenceLabel: INDEX.evidenceLabels ? (INDEX.evidenceLabels[evidence] || evidence) : evidence,
+      archaic: archaic, slur: slur, lengthBucket: lengthBucket, length: r[15], literal: '', usage: '',
+      search: { head: normalize(r[1]), rom: '', lang: normalize(language), lit: '', tags: normalize(tagParts), body: '' }
+    };
+  });
+
+  // Entries grouped in the same order the build used for its chunks.
+  var entriesByLanguage = Object.create(null);
+  var entriesByFamily = Object.create(null);
+  entries.forEach(function (e) {
+    (entriesByLanguage[e.language] || (entriesByLanguage[e.language] = [])).push(e);
+    (entriesByFamily[e.family] || (entriesByFamily[e.family] = [])).push(e);
+  });
+
+  var displaySlug = INDEX.display || {};
+  var searchSlug = INDEX.search || {};
+  var displayPromises = Object.create(null);
+  var searchPromises = Object.create(null);
+  var searchReady = false;
+  var searchAllPromise = null;
 
   var el = {
     q: document.getElementById('q'),
@@ -392,12 +445,128 @@
   }
 
   // ---------------------------------------------------------------------
+  // Lazy chunks
+  // ---------------------------------------------------------------------
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.async = true;
+      s.onload = function () { resolve(); };
+      s.onerror = function () { reject(new Error('Could not load ' + src)); };
+      document.head.appendChild(s);
+    });
+  }
+
+  function hydrateDisplay(language, rows) {
+    var list = entriesByLanguage[language] || [];
+    for (var i = 0; i < list.length && i < rows.length; i++) {
+      var e = list[i], row = rows[i];
+      if (!row) continue;
+      e.literal = row[0] || '';
+      e.usage = row[1] || '';
+      e.romanization = row[2] || '';
+      e.search.lit = normalize(e.literal);
+      e.search.rom = normalize(e.romanization);
+    }
+  }
+
+  function ensureDisplay(language) {
+    if (!displaySlug[language]) return Promise.resolve();
+    if (displayPromises[language]) return displayPromises[language];
+    var slug = displaySlug[language];
+    var cached = window.__CUSS_DISPLAY__ && window.__CUSS_DISPLAY__[slug];
+    if (cached) {
+      hydrateDisplay(language, cached);
+      displayPromises[language] = Promise.resolve();
+      return displayPromises[language];
+    }
+    displayPromises[language] = loadScript(INDEX.baseDisplay + slug + '.js').then(function () {
+      var rows = window.__CUSS_DISPLAY__ && window.__CUSS_DISPLAY__[slug];
+      if (!rows) throw new Error('Missing display chunk ' + slug);
+      hydrateDisplay(language, rows);
+    }).catch(function (err) {
+      delete displayPromises[language];
+      throw err;
+    });
+    return displayPromises[language];
+  }
+
+  function hydrateSearch(family, rows) {
+    var list = entriesByFamily[family] || [];
+    for (var i = 0; i < list.length && i < rows.length; i++) {
+      var row = rows[i];
+      if (!row) continue;
+      list[i].search.lit = row[0] || '';
+      list[i].search.body = row[1] || '';
+    }
+  }
+
+  function ensureSearch(family) {
+    if (!searchSlug[family]) return Promise.resolve();
+    if (searchPromises[family]) return searchPromises[family];
+    var slug = searchSlug[family];
+    var cached = window.__CUSS_SEARCH__ && window.__CUSS_SEARCH__[slug];
+    if (cached) {
+      hydrateSearch(family, cached);
+      searchPromises[family] = Promise.resolve();
+      return searchPromises[family];
+    }
+    searchPromises[family] = loadScript(INDEX.baseSearch + slug + '.js').then(function () {
+      var rows = window.__CUSS_SEARCH__ && window.__CUSS_SEARCH__[slug];
+      if (!rows) throw new Error('Missing search chunk ' + slug);
+      hydrateSearch(family, rows);
+    }).catch(function (err) {
+      delete searchPromises[family];
+      throw err;
+    });
+    return searchPromises[family];
+  }
+
+  function ensureAllSearch() {
+    if (searchReady) return Promise.resolve();
+    if (searchAllPromise) return searchAllPromise;
+    searchAllPromise = Promise.all(Object.keys(searchSlug).map(ensureSearch)).then(function () {
+      searchReady = true;
+    }).catch(function (err) {
+      searchAllPromise = null;
+      throw err;
+    });
+    return searchAllPromise;
+  }
+
+  // ---------------------------------------------------------------------
   // Main update
   // ---------------------------------------------------------------------
+  var updateSeq = 0;
+
   function updateUI() {
+    var seq = ++updateSeq;
     state.tokens = tokenize(state.q);
     var tokens = state.tokens;
     el.clearQ.hidden = !state.q;
+    if (tokens.length && !searchReady) {
+      if (el.summary) el.summary.innerHTML = '<p>Loading search data for all entries...</p>';
+      if (el.pager) { el.pager.innerHTML = ''; el.pager.hidden = true; }
+      if (el.results.getAttribute('data-loading') !== 'search') {
+        el.results.setAttribute('data-loading', 'search');
+        el.results.innerHTML = '<div class="empty-state"><h2>Loading search data</h2><p>Search looks through every entry. The data loads once, then search runs on this device.</p></div>';
+      }
+      ensureAllSearch().then(function () {
+        if (seq !== updateSeq) return;
+        el.results.removeAttribute('data-loading');
+        runUpdate(seq, tokens);
+      }).catch(function () {
+        if (seq !== updateSeq) return;
+        el.results.removeAttribute('data-loading');
+        el.results.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Check your connection and type again.</p></div>';
+      });
+      return;
+    }
+    runUpdate(seq, tokens);
+  }
+
+  function runUpdate(seq, tokens) {
     var filtered = entries.filter(function (e) { return matchesFilters(e, state.filters, tokens); });
     var sorted = sortList(filtered, state.sort, tokens);
     if (tokens.length && state.sort === 'relevance') {
@@ -411,14 +580,28 @@
     var totalPages = Math.max(1, Math.ceil(sorted.length / PAGE_SIZE));
     if (state.page > totalPages) state.page = totalPages;
     if (state.page < 1) state.page = 1;
-    // The base count for chips and group headers is the real, fully filtered result count.
     updateFilterCounts(tokens);
     syncFilterControls();
     activeChips();
     renderSummary(sorted, tokens, totalPages);
-    renderResults(sorted, tokens);
     renderPager(sorted.length, totalPages);
     syncURL();
+    var start = (state.page - 1) * PAGE_SIZE;
+    var pageList = sorted.slice(start, start + PAGE_SIZE);
+    var langs = Object.create(null);
+    pageList.forEach(function (e) { langs[e.language] = true; });
+    var needed = Object.keys(langs);
+    if (!needed.length) {
+      renderResults(sorted, tokens);
+      return;
+    }
+    Promise.all(needed.map(ensureDisplay)).then(function () {
+      if (seq !== updateSeq) return;
+      renderResults(sorted, tokens);
+    }).catch(function () {
+      if (seq !== updateSeq) return;
+      el.results.innerHTML = '<div class="empty-state"><h2>Entries did not load</h2><p>Check your connection and reload the page.</p></div>';
+    });
   }
 
   function clearAll() {
@@ -449,6 +632,13 @@
   // Events
   // ---------------------------------------------------------------------
   var qTimer = null;
+  function primeSearch() {
+    if (searchReady || searchAllPromise) return;
+    ensureAllSearch().catch(function () {});
+  }
+  el.q.addEventListener('focus', primeSearch);
+  el.q.addEventListener('pointerdown', primeSearch, { passive: true });
+
   el.q.addEventListener('input', function () {
     window.clearTimeout(qTimer);
     qTimer = window.setTimeout(function () { state.q = el.q.value; state.page = 1; updateUI(); }, 90);

@@ -14,7 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 const { ROOT, OUT_DIR, ASSETS_DIR, loadEntries, buildModel, byAlpha } = require('./lib/common');
-const { renderHome, renderBrowse, buildBrowseData, renderCategories, renderCategory, CATEGORY_PAGE_SIZE } = require('./lib/pages');
+const { renderHome, renderBrowse, buildBrowseFiles, renderCategories, renderCategory, CATEGORY_PAGE_SIZE } = require('./lib/pages');
 const { renderWordPage } = require('./lib/word-page');
 const { renderMethod, renderSources, SOURCE_PAGE_SIZE } = require('./lib/info-pages');
 
@@ -96,8 +96,16 @@ function main() {
   write(path.join(OUT_DIR, 'categories.html'), renderCategories(model));
   write(path.join(OUT_DIR, 'method.html'), renderMethod(model));
 
-  // Browse data loads as its own file so browse.html stays small.
-  write(path.join(OUT_DIR, 'assets', 'browse-data.js'), 'window.__CUSS_DATA__ = ' + JSON.stringify(buildBrowseData(model)).replace(/</g, '\\u003c') + ';\n');
+  // Browse loads a small index first. Display chunks load for the languages on
+  // the current page, and search chunks load once on the first search.
+  const browse = buildBrowseFiles(model);
+  write(path.join(OUT_DIR, 'assets', 'browse-index.js'), browse.indexJs);
+  for (const chunk of browse.displayChunks) {
+    write(path.join(OUT_DIR, 'assets', 'browse-chunks', `${chunk.slug}.js`), chunk.js);
+  }
+  for (const chunk of browse.searchChunks) {
+    write(path.join(OUT_DIR, 'assets', 'browse-search', `${chunk.slug}.js`), chunk.js);
+  }
 
   // One page per word or phrase.
   entries.forEach((e, i) => {
@@ -133,6 +141,11 @@ function main() {
     categories: stats.categories,
     categoryPageFiles,
     categoryPageSize: CATEGORY_PAGE_SIZE,
+    browseIndexBytes: browse.stats.indexBytes,
+    browseDisplayChunkFiles: browse.stats.displayChunkFiles,
+    browseSearchChunkFiles: browse.stats.searchChunkFiles,
+    browseDisplayChunkBytes: browse.stats.displayChunkBytes,
+    browseSearchChunkBytes: browse.stats.searchChunkBytes,
     sourcePages,
     sourcePageSize: SOURCE_PAGE_SIZE,
     languages: stats.languages,

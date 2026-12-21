@@ -110,11 +110,12 @@
   "period": "Some information unavailable",
   "literal": "motherfucker. Literally \"son of a whore\".",
   "types": [
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -137,7 +138,7 @@
    {
     "title": "Wiktionary: anak sundal (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/anak_sundal#Indonesian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -348,11 +349,12 @@
   "literal": "Non-Indonesian people, especially Chinese people.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -375,7 +377,7 @@
    {
     "title": "Wiktionary: Aseng (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Aseng#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -426,6 +428,53 @@
     "title": "Wiktionary: asu (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/asu#Indonesian",
     "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "ayam-id",
+  "headword": "ayam",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "slut, prostitute.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ayam (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/ayam#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -525,6 +574,100 @@
   ]
  },
  {
+  "id": "babon-id",
+  "headword": "babon",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "giant; large (body or built of a person).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: babon (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/babon#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "babu-id",
+  "headword": "babu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "housemaid; servant.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: babu (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/babu#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "bacot-id",
   "headword": "bacot",
   "romanization": "",
@@ -574,6 +717,53 @@
   ]
  },
  {
+  "id": "bahasa-kentut-id",
+  "headword": "bahasa kentut",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Indonesian-English code-switching, prominently in South Jakarta.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bahasa kentut (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/bahasa_kentut#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "bajingan-id",
   "headword": "bajingan",
   "romanization": "",
@@ -587,13 +777,14 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "a generally despicable person; PRC communist supporter.",
+  "literal": "a generally despicable person; PRC communist supporter; criminal.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -616,7 +807,102 @@
    {
     "title": "Wiktionary: bajingan (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/bajingan#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bancakan-id",
+  "headword": "bancakan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "something, such as money, distributed with corruptive nature, referring to previous definition and Sekaten tradition of tumpeng distribution.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bancakan (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/bancakan#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "banci-id",
+  "headword": "banci",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "waria: a member of Indonesia's traditional transfeminine category; trans woman; gay or effeminate man; sissy, effeminate; pussy, coward.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: banci (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/banci#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -636,11 +922,12 @@
   "period": "Some information unavailable",
   "literal": "Malaysia with regards to presence of South Asians there including Bengalis and Tamils.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -663,7 +950,7 @@
    {
     "title": "Wiktionary: Banglasia (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Banglasia#Indonesian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -728,19 +1015,21 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "fuck it! (expression of anger, contempt, etc.).",
+  "literal": "fuck it! (expression of anger, contempt, etc.); damned; infernal.",
   "types": [
    "Interjection",
    "Vulgar",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and offensive.",
-  "grammar": "Used as an interjection.",
+  "usage": "The cited dictionary lists this word as vulgar, offensive and derogatory.",
+  "grammar": "Used as an adjective or interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
+   "Adjective",
    "Interjection"
   ],
   "origins": [
@@ -759,7 +1048,7 @@
    {
     "title": "Wiktionary: bedebah (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/bedebah#Indonesian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -858,6 +1147,53 @@
   ]
  },
  {
+  "id": "bencong-id",
+  "headword": "bencong",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "effeminacy.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bencong (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/bencong#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "bermulut-id",
   "headword": "bermulut",
   "romanization": "",
@@ -952,6 +1288,100 @@
   ]
  },
  {
+  "id": "bibi-id",
+  "headword": "bibi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "female servant; maid.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bibi (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/bibi#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bohir-id",
+  "headword": "bohir",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a political donor or financier, typically exerting large swathes of influence over a preferred candidacy; kingmaker, oligarch.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bohir (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/bohir#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "boneka-id",
   "headword": "boneka",
   "romanization": "",
@@ -999,6 +1429,53 @@
   ]
  },
  {
+  "id": "boti-id",
+  "headword": "boti",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "homosexual or effeminate man; any member of the LGBT community.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: boti (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/boti#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "brengsek-id",
   "headword": "brengsek",
   "romanization": "",
@@ -1012,15 +1489,16 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "a douchebag (bad person); fucking; fuck!",
+  "literal": "a douchebag (bad person); fucking; fuck!; useless.",
   "types": [
    "Interjection",
    "Vulgar",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and offensive.",
+  "usage": "The cited dictionary lists this word as vulgar, offensive and derogatory.",
   "grammar": "Used as an adjective or interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1044,7 +1522,7 @@
    {
     "title": "Wiktionary: brengsek (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/brengsek#Indonesian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1092,6 +1570,53 @@
     "title": "Wiktionary: buka-bukaan (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/buka-bukaan#Indonesian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "bule-id",
+  "headword": "bule",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a foreigner, usually a Westerner or a Caucasian.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: bule (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/bule#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1474,6 +1999,100 @@
   ]
  },
  {
+  "id": "cebong-id",
+  "headword": "cebong",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "political supporter of Joko Widodo, president of Indonesia.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: cebong (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/cebong#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "cenblu-id",
+  "headword": "cenblu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "blue check.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: cenblu (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/cenblu#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "cina-id",
   "headword": "Cina",
   "romanization": "",
@@ -1487,18 +2106,20 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "Chinese (of or related to China).",
+  "literal": "Chinese (of or related to China); China (a cultural region and civilization in East Asia, occupying the region around the Yellow, Yangtze, and Pearl Rivers, taken as a whole under its various dynasties); China (a large country in East Asia, occupying the region around the Yellow, Yangtze, and Pearl Rivers; the People's Republic of China, since 1949); Chinese (the language or the people of the region).",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as an adjective.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
+  "grammar": "Used as an adjective or proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
-   "Adjective"
+   "Adjective",
+   "Proper noun"
   ],
   "origins": [
    "Unknown / disputed"
@@ -1516,7 +2137,7 @@
    {
     "title": "Wiktionary: Cina (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Cina#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1566,6 +2187,53 @@
     "title": "Wiktionary: cincong (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/cincong#Indonesian",
     "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "cocoklogi-id",
+  "headword": "cocoklogi",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Apophenia or patternicity, as a result of confirmation bias; cherry-picking for minor, unrelated or false evidence to support a claim or narrative.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: cocoklogi (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/cocoklogi#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -1905,6 +2573,53 @@
   ]
  },
  {
+  "id": "dhuafaslop-id",
+  "headword": "dhuafaslop",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Poverty porn-themed movies, seen as overused, mass-produced, and lacking artistic value besides appealing for sympathy.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: dhuafaslop (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/dhuafaslop#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "entot-id",
   "headword": "entot",
   "romanization": "",
@@ -1953,6 +2668,53 @@
   ]
  },
  {
+  "id": "ex-cathedra-id",
+  "headword": "ex cathedra",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "ex cathedra:; with authority, especially one that accepts no objection.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: ex cathedra (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/ex_cathedra#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "fankui-id",
   "headword": "fankui",
   "romanization": "",
@@ -1969,11 +2731,12 @@
   "literal": "Indonesian person of native origin; pribumi.",
   "types": [
    "Slur",
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and a slur.",
+  "usage": "The cited dictionary lists this word as vulgar, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -1996,7 +2759,7 @@
    {
     "title": "Wiktionary: fankui (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/fankui#Indonesian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2063,11 +2826,12 @@
   "period": "Some information unavailable",
   "literal": "promiscuous, immoral and untamed; harlot.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2090,7 +2854,54 @@
    {
     "title": "Wiktionary: geladak (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/geladak#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "gundik-id",
+  "headword": "gundik",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "concubine, a woman who lives with a man, but who is not a wife; mistress, the other woman in an extramarital relationship, generally including sexual relations.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: gundik (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/gundik#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2111,11 +2922,12 @@
   "literal": "bastard; illegitimate child; son of a bitch.",
   "types": [
    "Interjection",
-   "Vulgar"
+   "Vulgar",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
+  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
   "grammar": "Used as a noun or interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2139,7 +2951,7 @@
    {
     "title": "Wiktionary: haram jadah (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/haram_jadah#Indonesian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2187,6 +2999,194 @@
     "title": "Wiktionary: homo (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/homo#Indonesian",
     "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "inlander-id",
+  "headword": "inlander",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "native, a person of aboriginal stock, as distinguished from a person who was or whose ancestors were foreigners or settlers/colonizers.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: inlander (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/inlander#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "isilop-id",
+  "headword": "isilop",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "police.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: isilop (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/isilop#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "islam-ktp-id",
+  "headword": "Islam KTP",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Non-practicing Muslim, cultural Muslim.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Islam KTP (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Islam_KTP#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "isriwil-id",
+  "headword": "Isriwil",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Israel.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Isriwil (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Isriwil#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2335,6 +3335,100 @@
   ]
  },
  {
+  "id": "jantan-id",
+  "headword": "jantan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "male (of human).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: jantan (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/jantan#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "jawakarta-id",
+  "headword": "Jawakarta",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "the state or the government of Indonesia, when perceived as Java-centric and Jakarta-centric.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Jawakarta (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Jawakarta#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "jawir-id",
   "headword": "Jawir",
   "romanization": "",
@@ -2350,11 +3444,12 @@
   "period": "Some information unavailable",
   "literal": "Javanese person or people.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2377,7 +3472,7 @@
    {
     "title": "Wiktionary: Jawir (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Jawir#Indonesian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2477,6 +3572,101 @@
   ]
  },
  {
+  "id": "jomok-id",
+  "headword": "jomok",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a homosexual; homosexual; gay.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: jomok (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/jomok#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kadal-gurun-id",
+  "headword": "kadal gurun",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a term mostly used to refer Indonesian opposition groups, also including narrow-minded people and those influenced by Middle East fundamentalist groups.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kadal gurun (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/kadal_gurun#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "kadrun-id",
   "headword": "kadrun",
   "romanization": "",
@@ -2492,11 +3682,12 @@
   "period": "Some information unavailable",
   "literal": "syllabic abbreviation of kadal gurun: a term mostly used for Indonesian opposition groups, also including narrow-minded people and those influenced by Islamic fundamentalist groups.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2519,7 +3710,54 @@
    {
     "title": "Wiktionary: kadrun (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/kadrun#Indonesian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kakerlak-id",
+  "headword": "kakerlak",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "European: person living or originating from Europe.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kakerlak (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/kakerlak#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2619,6 +3857,147 @@
   ]
  },
  {
+  "id": "kampung-id",
+  "headword": "kampung",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "low, vulgar, old-fashioned, unsophisticated; rural.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kampung (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/kampung#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kaum-belok-id",
+  "headword": "kaum belok",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "LGBT people.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kaum belok (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/kaum_belok#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "kawanan-id",
+  "headword": "kawanan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "group (of human).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: kawanan (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/kawanan#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "keling-id",
   "headword": "keling",
   "romanization": "",
@@ -2634,11 +4013,12 @@
   "period": "Some information unavailable",
   "literal": "Keling, an individual of Indian descent.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2661,7 +4041,54 @@
    {
     "title": "Wiktionary: keling (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/keling#Indonesian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "keminggris-id",
+  "headword": "keminggris",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "anglicised, especially of a manner of speech; teaboo.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: keminggris (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/keminggris#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2726,15 +4153,16 @@
   "area": "Some information unavailable",
   "era": "Not dated",
   "period": "Some information unavailable",
-  "literal": "goddamn it! (expression of anger, contempt, etc.); damn (generic intensifier); a common term of abuse for a man, analogous to bastard; motherfucker.",
+  "literal": "goddamn it! (expression of anger, contempt, etc.); damn (generic intensifier); a common term of abuse for a man, analogous to bastard; motherfucker; impious, godless; infidel.",
   "types": [
    "Interjection",
    "Vulgar",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and offensive.",
+  "usage": "The cited dictionary lists this word as vulgar, offensive and derogatory.",
   "grammar": "Used as a noun, adjective or interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -2759,7 +4187,7 @@
    {
     "title": "Wiktionary: keparat (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/keparat#Indonesian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -2999,6 +4427,53 @@
   ]
  },
  {
+  "id": "konoha-id",
+  "headword": "Konoha",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "nickname for Indonesia: a country and archipelago in maritime Southeast Asia.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Konoha (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Konoha#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "kristod-id",
   "headword": "Kristod",
   "romanization": "",
@@ -3062,11 +4537,12 @@
   "period": "Some information unavailable",
   "literal": "LGBT; a queer.",
   "types": [
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
+  "usage": "The cited dictionary lists this word as offensive and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3089,7 +4565,7 @@
    {
     "title": "Wiktionary: lagibatuk (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/lagibatuk#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3137,6 +4613,100 @@
     "title": "Wiktionary: laki (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/laki#Indonesian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "lanji-id",
+  "headword": "lanji",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "pervert.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: lanji (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/lanji#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "libtolol-id",
+  "headword": "libtolol",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "libtard.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: libtolol (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/libtolol#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3283,6 +4853,100 @@
   ]
  },
  {
+  "id": "lucknut-id",
+  "headword": "lucknut",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "alternative form of laknat (“cursed, damned”).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: lucknut (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/lucknut#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "mahasewa-id",
+  "headword": "mahasewa",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "a (group of) university student(s), especially those allegedly paid by political actors to organise demonstrations.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: mahasewa (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/mahasewa#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "malaydesh-id",
   "headword": "Malaydesh",
   "romanization": "",
@@ -3298,11 +4962,12 @@
   "period": "Some information unavailable",
   "literal": "Malaysia with regards to presence of South Asians there including Bengalis and Tamils.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3325,7 +4990,7 @@
    {
     "title": "Wiktionary: Malaydesh (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Malaydesh#Indonesian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3346,11 +5011,12 @@
   "literal": "Malaysia; A Malaysian.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3373,7 +5039,7 @@
    {
     "title": "Wiktionary: Malingsia (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Malingsia#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3394,11 +5060,12 @@
   "literal": "Malaysia; a Malaysian, a native of Malaysia.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3421,7 +5088,7 @@
    {
     "title": "Wiktionary: Malingsial (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Malingsial#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3442,11 +5109,12 @@
   "literal": "a Malaysian person, citizen or descent.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3469,7 +5137,54 @@
    {
     "title": "Wiktionary: Malon (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Malon#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "mamarika-id",
+  "headword": "Mamarika",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "America, the United States.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Mamarika (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Mamarika#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3519,6 +5234,53 @@
     "title": "Wiktionary: mampus (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/mampus#Indonesian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "matre-id",
+  "headword": "matre",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Gold-digging; occupying oneself as a gold digger, usually referring to women, cultivating a personal relationship to attain wealth.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: matre (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/matre#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3617,6 +5379,53 @@
   ]
  },
  {
+  "id": "mesum-id",
+  "headword": "mesum",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "sexual; dirty, filthy, pervert.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: mesum (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/mesum#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "mintol-id",
   "headword": "mintol",
   "romanization": "",
@@ -3707,6 +5516,53 @@
     "title": "Wiktionary: modar (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/modar#Indonesian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "mulutmu-harimaumu-id",
+  "headword": "mulutmu harimaumu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "words cut deep.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proverb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proverb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: mulutmu harimaumu (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/mulutmu_harimaumu#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -3854,6 +5710,53 @@
   ]
  },
  {
+  "id": "nolep-id",
+  "headword": "nolep",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "no-life; one who does not have a social life; no-life; someone who wants nothing to do.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: nolep (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/nolep#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "nonok-id",
   "headword": "nonok",
   "romanization": "",
@@ -3948,6 +5851,54 @@
   ]
  },
  {
+  "id": "oknum-id",
+  "headword": "oknum",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "infamous, notorious (of a person); infamous party, individual, elements, person.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun or adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun",
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: oknum (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/oknum#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "oten-id",
   "headword": "oten",
   "romanization": "",
@@ -3963,11 +5914,12 @@
   "period": "Some information unavailable",
   "literal": "Christian.",
   "types": [
-   "Slur"
+   "Slur",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
+  "usage": "The cited dictionary lists this word as a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -3990,7 +5942,7 @@
    {
     "title": "Wiktionary: oten (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/oten#Indonesian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4090,6 +6042,53 @@
   ]
  },
  {
+  "id": "pecun-id",
+  "headword": "pecun",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "prostitute, whore.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pecun (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/pecun#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "pelacur-id",
   "headword": "pelacur",
   "romanization": "",
@@ -4133,6 +6132,100 @@
     "title": "Wiktionary: pelacur (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/pelacur#Indonesian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "pembobok-id",
+  "headword": "pembobok",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "gay man.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pembobok (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/pembobok#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "pencitraan-id",
+  "headword": "pencitraan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Politically motivated actions taken by politicians or bureaucrats with the main intent of boosting their public image, usually done through pretentious or attention-seeking means.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: pencitraan (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/pencitraan#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4422,6 +6515,100 @@
   ]
  },
  {
+  "id": "politikus-id",
+  "headword": "politikus",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "corrupt politician.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: politikus (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/politikus#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "prabodoh-id",
+  "headword": "Prabodoh",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Nickname for Prabowo Subianto, Indonesia's 8th president.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Prabodoh (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Prabodoh#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "prindapan-id",
   "headword": "Prindapan",
   "romanization": "",
@@ -4438,11 +6625,12 @@
   "literal": "An Indian; a person from India; Indian; related to India.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as an adjective or proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -4466,7 +6654,7 @@
    {
     "title": "Wiktionary: Prindapan (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/Prindapan#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4568,6 +6756,100 @@
   ]
  },
  {
+  "id": "rendahan-id",
+  "headword": "rendahan",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "inferior (of low rank, standard or quality).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: rendahan (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/rendahan#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "republik-pisang-id",
+  "headword": "republik pisang",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "banana republic: a small country, especially one in Central America or the West Indies, that is dependent on a single export commodity (traditionally bananas) and that has a corrupt, dictatorial government.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: republik pisang (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/republik_pisang#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "sembarangan-id",
   "headword": "sembarangan",
   "romanization": "",
@@ -4612,6 +6894,100 @@
     "title": "Wiktionary: sembarangan (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/sembarangan#Indonesian",
     "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "sendeng-id",
+  "headword": "sendeng",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "(half) crazy.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sendeng (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/sendeng#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "sepilis-id",
+  "headword": "sepilis",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "syllabic abbreviation of sekularisme (“secularism”), pluralisme (“pluralism”) and liberalisme (“liberalism”).",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sepilis (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/sepilis#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4754,6 +7130,53 @@
     "title": "Wiktionary: setan (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/setan#Indonesian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "setanyahu-id",
+  "headword": "Setanyahu",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "nickname for Benjamin Netanyahu; Satanyahu.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Setanyahu (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Setanyahu#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -4998,6 +7421,53 @@
   ]
  },
  {
+  "id": "sirewel-id",
+  "headword": "Sirewel",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "Israel.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Sirewel (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Sirewel#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "skidipapap-id",
   "headword": "skidipapap",
   "romanization": "",
@@ -5041,6 +7511,100 @@
     "title": "Wiktionary: skidipapap (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/skidipapap#Indonesian",
     "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "sok-suci-id",
+  "headword": "sok suci",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "self-righteously or pretentiously pious; sanctimonious; holier-than-thou.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sok suci (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/sok_suci#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "sokap-id",
+  "headword": "sokap",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "overly friendly (as if with someone familiar); buddy-buddy.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as an adjective.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Adjective"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: sokap (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/sokap#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -5280,6 +7844,53 @@
   ]
  },
  {
+  "id": "termul-id",
+  "headword": "Termul",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "abbreviation of ternak Mulyono: an internet troll (see also buzzer) or any public figure who supports the government of Joko Widodo.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Termul (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Termul#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "tetek-id",
   "headword": "tetek",
   "romanization": "",
@@ -5343,11 +7954,12 @@
   "literal": "an Indonesian person of native origin; pribumi.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5370,7 +7982,7 @@
    {
     "title": "Wiktionary: tiko (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/tiko#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -5518,6 +8130,53 @@
   ]
  },
  {
+  "id": "tukang-id",
+  "headword": "tukang",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "expert.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: tukang (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/tukang#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "tusbol-id",
   "headword": "tusbol",
   "romanization": "",
@@ -5582,11 +8241,12 @@
   "literal": "Arab (Semitic person).",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -5609,7 +8269,54 @@
    {
     "title": "Wiktionary: unta (Indonesian)",
     "url": "https://en.wiktionary.org/wiki/unta#Indonesian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "wakanda-id",
+  "headword": "Wakanda",
+  "romanization": "",
+  "script": "Latin",
+  "language": "Indonesian",
+  "family": "Austronesian",
+  "branch": "Malayo-Polynesian",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "nickname for Indonesia: a country and archipelago in maritime Southeast Asia.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a proper noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Proper noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: Wakanda (Indonesian)",
+    "url": "https://en.wiktionary.org/wiki/Wakanda#Indonesian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  },

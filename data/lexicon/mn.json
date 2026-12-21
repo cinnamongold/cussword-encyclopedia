@@ -16,11 +16,12 @@
   "literal": "Chinese.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -43,7 +44,7 @@
    {
     "title": "Wiktionary: жунгаа (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D0%B6%D1%83%D0%BD%D0%B3%D0%B0%D0%B0#Mongolian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
    }
   ]
  },
@@ -241,6 +242,100 @@
   ]
  },
  {
+  "id": "mn-c641d4a568",
+  "headword": "савар",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Mongolian",
+  "family": "Mongolic",
+  "branch": "Central Mongolic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "hand.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: савар (Mongolian)",
+    "url": "https://en.wiktionary.org/wiki/%D1%81%D0%B0%D0%B2%D0%B0%D1%80#Mongolian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "mn-a0f73a1703",
+  "headword": "тархи",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Mongolian",
+  "family": "Mongolic",
+  "branch": "Central Mongolic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "idiot.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a noun.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Noun"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: тархи (Mongolian)",
+    "url": "https://en.wiktionary.org/wiki/%D1%82%D0%B0%D1%80%D1%85%D0%B8#Mongolian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
   "id": "mn-e429af9036",
   "headword": "хужаа",
   "romanization": "Some information unavailable",
@@ -257,11 +352,12 @@
   "literal": "Chink, Chinese.",
   "types": [
    "Slur",
-   "Offensive"
+   "Offensive",
+   "Derogatory"
   ],
   "strength": null,
   "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
+  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
   "grammar": "Used as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
@@ -284,7 +380,54 @@
    {
     "title": "Wiktionary: хужаа (Mongolian)",
     "url": "https://en.wiktionary.org/wiki/%D1%85%D1%83%D0%B6%D0%B0%D0%B0#Mongolian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+   }
+  ]
+ },
+ {
+  "id": "mn-9ff5d73511",
+  "headword": "хуцах",
+  "romanization": "Some information unavailable",
+  "script": "Cyrillic",
+  "language": "Mongolian",
+  "family": "Mongolic",
+  "branch": "Central Mongolic",
+  "regions": [
+   "Not recorded"
+  ],
+  "area": "Some information unavailable",
+  "era": "Not dated",
+  "period": "Some information unavailable",
+  "literal": "to babble.",
+  "types": [
+   "Derogatory"
+  ],
+  "strength": null,
+  "strength_note": "Some information unavailable",
+  "usage": "The cited dictionary lists this word as derogatory.",
+  "grammar": "Used as a verb.",
+  "etymology": "Some information unavailable",
+  "first_attested": "Some information unavailable",
+  "pos": [
+   "Verb"
+  ],
+  "origins": [
+   "Unknown / disputed"
+  ],
+  "evidence": "limited",
+  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "slur": false,
+  "slur_target": "",
+  "archaic": false,
+  "related": [],
+  "example": "Some information unavailable",
+  "example_romanization": "",
+  "example_translation": "Some information unavailable",
+  "sources": [
+   {
+    "title": "Wiktionary: хуцах (Mongolian)",
+    "url": "https://en.wiktionary.org/wiki/%D1%85%D1%83%D1%86%D0%B0%D1%85#Mongolian",
+    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
    }
   ]
  }

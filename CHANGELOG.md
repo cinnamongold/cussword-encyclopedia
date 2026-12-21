@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-21: Lazy Browse chunks, a 30,067-entry corpus and reviewed dialect entries
+
+- Split Browse data into lazy files. `assets/browse-index.js` holds the slim index of every entry (2.27 MB raw, 404 KB gzip). `assets/browse-chunks/<language>.js` holds the display fields for one language (97 files, 3.3 MB raw). `assets/browse-search/<family>.js` holds the search text for one language family (28 files, 16.9 MB raw, 1.16 MB gzip in total). Browse loads the index first, then only the display chunks for the languages on the visible page. Focus on the search box starts loading the search chunks, and search waits for all of them so it covers every entry.
+- Old `assets/browse-data.js` is no longer written. README layout, file table and page-weight notes now describe the chunk files.
+- Measured on the throttled phone profile: 390x844, 4x CPU slowdown, 1.6 Mbps download, 150 ms latency, cache disabled. Before chunking (15,069 entries): load event about 7.4 s, cards about 8.2 s, 1,231,994 bytes transferred on first load, first search 842 ms. After chunking (30,067 entries): load event 5,755 ms, cards 6,573 ms, 855,677 bytes on first load, index chunk 403,937 bytes, 15 display chunks, 0 search chunks. First search for `cocksucker` took 7,810 ms while 28 search chunks loaded and found 45 results. Total transfer after that search was 2,162,530 bytes.
+- Re-ran expansion with the `derogatory` tag and four more configured languages (Serbo-Croatian, Slovene, Sanskrit, Bashkir). The corpus is now 30,067 entries in 97 languages and 28 language families, with 30,335 sources. Bulk entries: 29,848 in 71 language files. Missing-info entries: 29,876. Slur entries: 1,593. Unrated entries: 29,865.
+- Added nine language families to the controlled list and the corpus: Mayan, Tupian, Aymaran, Siouan, Algonquian, Iroquoian, Eskimo-Aleut, Nilo-Saharan and Pama-Nyungan. Populated Quechuan, Uto-Aztecan and Na-Dene. All 28 families now have at least one entry.
+- Added or promoted 39 reviewed entries, bringing `data/entries.json` to 219. Sixteen promoted bulk entries keep their original IDs and URLs. Twenty-three new entries cover regional and dialect forms: feck and eejit (Irish English), galah (Australian English), güey (Mexican Spanish), 屌你老母 (Cantonese), あほ (Kansai Japanese), ابن الشرموطة (Egyptian Arabic), ابن القحبة (Levantine Arabic), raka and ullu (Quechua), cuitlatl and tzopīlōcuitlatl (Nahuatl), chąąʼ (Navajo), tembo (Guaraní), jamarara (Aymara), joykep and box-it (Yucatec Maya), šą (Lakota), takay (Plains Cree), ᎠᏍᎦᏏᏘ (Cherokee), qanerluni (Alutiiq), kuna (Warlpiri) and ther meru (Dholuo).
+- Filled cited details such as region, strength, era, etymology and examples where sources state them. Kept "Some information unavailable" where a source is silent, and added the checked URLs to `data/verification.md`.
+- Removed inline SVG icons from the fact list on word pages to save about 4.5 KB per page. The built site is 801.7 MiB (840,649,024 bytes), under the GitHub Pages 1 GB limit.
+
 ## 2026-12-21: Plain copy and a much larger corpus
 
 - Rewrote every page, card, button, filter label, sort label, Method page, footer, README and doc in plain active English. Removed em dashes from the site, scripts, data and docs.

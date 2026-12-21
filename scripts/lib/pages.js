@@ -2,7 +2,7 @@
 
 const {
   esc, icon, normalize, ERAS, EVIDENCE_LABELS, STRENGTH_LABELS, STRENGTH_DESCRIPTIONS,
-  DIMENSIONS, dimensionByKey, catValueSlug, catValueDisplay, MISSING
+  DIMENSIONS, dimensionByKey, catValueSlug, catValueDisplay, MISSING, slugify
 } = require('./common');
 
 const CATEGORY_PAGE_SIZE = 80;
@@ -177,38 +177,117 @@ function renderHome(model) {
 // Browse and search
 // ---------------------------------------------------------------------------
 
-function browseRecord(e) {
-  const head = normalize(e.headword);
-  const rom = normalize(e.romanization);
-  const lang = normalize(e.language);
-  const lit = normalize(e.literal);
-  const tags = normalize([e.types, e.pos, e.origins, e.script, e.strength == null ? 'not rated' : String(e.strength), e.archaic ? 'archaic' : '', e.slur ? 'slur' : ''].flat().join(' '));
-  const body = normalize([
+function firstSentenceText(text) {
+  const m = String(text == null ? '' : text).match(/^(.+?[.!?])(?:\s|$)/);
+  return m ? m[1] : String(text == null ? '' : text);
+}
+
+function searchBodyFor(e) {
+  return normalize([
     e.family, e.branch, e.regions, e.era, e.period, e.area, e.usage, e.grammar, e.etymology, e.first_attested,
     e.evidence_note, e.slur_target, e.related, e.example, e.example_romanization, e.example_translation,
     e.sources.map(s => s.title)
   ].flat().join(' '));
-  return {
-    id: e.id, headword: e.headword, romanization: e.romanization === MISSING ? '' : e.romanization, script: e.script,
-    language: e.language, family: e.family, branch: e.branch, regions: e.regions, area: e.area,
-    era: e.era, eraIndex: ERAS.indexOf(e.era), period: e.period, literal: e.literal, types: e.types,
-    strength: e.strength, strengthLabel: e.strength == null ? 'Some information unavailable' : STRENGTH_LABELS[e.strength],
-    pos: e.pos, origins: e.origins, evidence: e.evidence, evidenceLabel: EVIDENCE_LABELS[e.evidence],
-    slur: e.slur, archaic: e.archaic, related: e.related, length: e._length, lengthBucket: e._lengthBucket,
-    usage: e.usage, firstAttested: e.first_attested, exampleTranslation: e.example_translation,
-    evidenceNote: e.evidence_note, slurTarget: e.slur_target, search: { head, rom, lang, lit, tags, body }
-  };
 }
 
 function browseDims(model) {
   return model.dimensions.map(d => ({
     key: d.key, label: d.label, short: d.shortLabel || d.label, icon: d.icon,
-    options: d.categories.map(c => ({ value: String(c.value), display: c.display, id: c.id }))
+    options: d.categories.map(c => ({ value: String(c.value), display: c.display }))
   }));
 }
 
-function buildBrowseData(model) {
-  return { dims: browseDims(model), entries: model.entries.map(browseRecord) };
+// Browse data is split into three parts:
+//   1. a small global index with facet codes, sort keys and ids for every entry
+//   2. one display chunk per language (definition and first usage sentence)
+//   3. one search chunk per language family (normalised literal and full text)
+// The page loads the index first. Display chunks load for the languages on the
+// current page. Search chunks load once, on the first search.
+function buildBrowseFiles(model) {
+  const dims = browseDims(model);
+  const optIndex = {};
+  model.dimensions.forEach(d => {
+    optIndex[d.key] = new Map(d.categories.map((c, i) => [String(c.value), i]));
+  });
+  const idx = (key, value) => {
+    const map = optIndex[key];
+    const i = map ? map.get(String(value)) : undefined;
+    if (i === undefined) throw new Error(`Browse index: no option ${key}=${value}`);
+    return i;
+  };
+
+  const records = model.entries.map(e => [
+    e.id, e.headword,
+    idx('language', e.language), idx('family', e.family),
+    e.regions.map(r => idx('region', r)),
+    idx('era', e.era), e.strength,
+    e.types.map(t => idx('type', t)),
+    e.pos.map(p => idx('pos', p)),
+    e.origins.map(o => idx('origin', o)),
+    idx('script', e.script), idx('evidence', e.evidence),
+    e.archaic ? 1 : 0, e.slur ? 1 : 0,
+    idx('length', e._lengthBucket), e._length
+  ]);
+
+  const displaySlugs = {};
+  const searchSlugs = {};
+  const displayChunks = [];
+  const searchChunks = [];
+
+  const byLanguage = new Map();
+  const byFamily = new Map();
+  model.entries.forEach(e => {
+    if (!byLanguage.has(e.language)) byLanguage.set(e.language, []);
+    byLanguage.get(e.language).push(e);
+    if (!byFamily.has(e.family)) byFamily.set(e.family, []);
+    byFamily.get(e.family).push(e);
+  });
+
+  for (const [language, list] of byLanguage) {
+    const slug = slugify(language);
+    displaySlugs[language] = slug;
+    const rows = list.map(e => {
+      const row = [e.literal, firstSentenceText(e.usage)];
+      const rom = e.romanization === MISSING ? '' : e.romanization;
+      if (rom) row.push(rom);
+      return row;
+    });
+    const js = `window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__[${JSON.stringify(slug)}]=${JSON.stringify(rows).replace(/</g, '\\u003c')};\n`;
+    displayChunks.push({ slug, language, count: rows.length, js, bytes: Buffer.byteLength(js) });
+  }
+
+  for (const [family, list] of byFamily) {
+    const slug = slugify(family);
+    searchSlugs[family] = slug;
+    const rows = list.map(e => [normalize(e.literal), searchBodyFor(e)]);
+    const js = `window.__CUSS_SEARCH__=window.__CUSS_SEARCH__||{};window.__CUSS_SEARCH__[${JSON.stringify(slug)}]=${JSON.stringify(rows).replace(/</g, '\\u003c')};\n`;
+    searchChunks.push({ slug, family, count: rows.length, js, bytes: Buffer.byteLength(js) });
+  }
+
+  const index = {
+    v: 1,
+    total: records.length,
+    baseDisplay: 'assets/browse-chunks/',
+    baseSearch: 'assets/browse-search/',
+    display: displaySlugs,
+    search: searchSlugs,
+    eraOrder: ERAS,
+    strengthLabels: STRENGTH_LABELS,
+    evidenceLabels: EVIDENCE_LABELS,
+    dims,
+    entries: records
+  };
+  const indexJs = `window.__CUSS_INDEX__=${JSON.stringify(index).replace(/</g, '\\u003c')};\n`;
+  return {
+    indexJs, displayChunks, searchChunks,
+    stats: {
+      indexBytes: Buffer.byteLength(indexJs),
+      displayChunkFiles: displayChunks.length,
+      searchChunkFiles: searchChunks.length,
+      displayChunkBytes: displayChunks.reduce((s, c) => s + c.bytes, 0),
+      searchChunkBytes: searchChunks.reduce((s, c) => s + c.bytes, 0)
+    }
+  };
 }
 
 function renderBrowse(model) {
@@ -270,7 +349,7 @@ function renderBrowse(model) {
     <div class="wrap"><div class="callout callout-info"><div class="callout-icon">${icon('info', 22)}</div><div><h2>Search and filters need JavaScript</h2><p>You can still read every entry from <a href="categories.html">the category index</a> or open a category such as <a href="categories/type-slur.html">Slur</a>.</p></div></div></div>
   </noscript>`;
 
-  const extraScript = `<script src="assets/browse-data.js" defer></script>\n  <script src="assets/browse.js" defer></script>`;
+  const extraScript = `<script src="assets/browse-index.js" defer></script>\n  <script src="assets/browse.js" defer></script>`;
   return layout({
     title: 'Browse and search',
     description: `Search and filter all ${stats.entries} entries by language, family, region, era, type, strength, part of speech, origin, script, slur status, archaic status and length.`,
@@ -389,6 +468,6 @@ function renderCategory(model, cat, { page = 1, pageSize = CATEGORY_PAGE_SIZE } 
 }
 
 module.exports = {
-  renderHome, renderBrowse, buildBrowseData, renderCategories, renderCategory,
+  renderHome, renderBrowse, buildBrowseFiles, renderCategories, renderCategory,
   pagerHtml, pageNumbers, CATEGORY_PAGE_SIZE
 };

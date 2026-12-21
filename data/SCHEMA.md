@@ -66,7 +66,7 @@ Strength depends on context. Rate the usual modern use in the main speech commun
 
 ## Controlled lists
 
-**Families:** Indo-European, Afro-Asiatic, Sino-Tibetan, Niger-Congo, Austronesian, Austroasiatic, Kra-Dai, Japonic, Koreanic, Turkic, Uralic, Dravidian, Mongolic, Kartvelian, Constructed, Quechuan, Uto-Aztecan, Na-Dene, Language isolate
+**Families:** Indo-European, Afro-Asiatic, Sino-Tibetan, Niger-Congo, Austronesian, Austroasiatic, Kra-Dai, Japonic, Koreanic, Turkic, Uralic, Dravidian, Mongolic, Kartvelian, Quechuan, Uto-Aztecan, Na-Dene, Mayan, Tupian, Aymaran, Siouan, Algonquian, Iroquoian, Eskimo-Aleut, Nilo-Saharan, Pama-Nyungan, Constructed, Language isolate
 
 **Regions:** Global, Europe, Middle East & North Africa, South Asia, East Asia, Southeast Asia, Central Asia, Sub-Saharan Africa, North America, South America, Caribbean, Oceania, Not recorded
 
@@ -83,7 +83,7 @@ Strength depends on context. Rate the usual modern use in the main speech commun
 10. Contemporary (2000–present)
 11. Not dated (shown as **Date not recorded**)
 
-**Types:** Insult, Sexual, Scatological, Blasphemy, Slur, Oath, Intensifier, Interjection, Anatomical, Vulgar, Offensive, Taboo
+**Types:** Insult, Sexual, Scatological, Blasphemy, Slur, Oath, Intensifier, Interjection, Anatomical, Vulgar, Offensive, Taboo, Derogatory
 
 **Parts of speech:** Noun, Verb, Adjective, Adverb, Interjection, Pronoun, Determiner, Particle, Phrase, Preposition, Postposition, Conjunction, Numeral, Article, Suffix, Prefix, Infix, Interfix, Circumfix, Contraction, Proverb, Proper noun, Prepositional phrase, Letter, Symbol, Character
 
