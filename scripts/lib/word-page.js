@@ -8,7 +8,7 @@ const {
 const { layout, strengthMeter, typePills, flagBadges, catHref, breadcrumbs } = require('./ui');
 
 function linkTo(base, dimKey, value, label) {
-  return `<a href="${base}categories/${categoryId(dimKey, value)}.html">${esc(label)}</a>`;
+  return `<a href="${catHref(base, dimKey, value)}">${esc(label)}</a>`;
 }
 
 function fact(label, valueHtml, iconName) {
@@ -32,8 +32,8 @@ function renderWordPage(model, e, index) {
   const familyHref = catHref(base, 'family', e.family);
   const scriptHref = catHref(base, 'script', e.script);
   const slurLabel = e.slur ? 'Yes (see the note below)' : 'No';
-  const rated = e.strength != null;
-  const strengthHref = catHref(base, 'strength', rated ? String(e.strength) : 'unknown');
+  const strengthHref = catHref(base, 'strength', String(e.strength));
+  const ratingBasis = e.strength_estimated ? 'Estimated' : 'From the cited sources';
   const evidenceHref = catHref(base, 'evidence', e.evidence);
   const lengthHref = catHref(base, 'length', e._lengthBucket);
   const romanizedHtml = e.romanization
@@ -63,7 +63,7 @@ function renderWordPage(model, e, index) {
         <p class="slur-kicker">Slur: target and harm</p>
         <h2 id="slur-note-title">This entry is a slur</h2>
         <p>${esc(e.slur_target)}</p>
-        <p class="slur-caveat">We record this term to document its history and harm. We do not endorse it. When we give an example, it shows abuse or a reported context, not a slogan or a joke.</p>
+        <p class="slur-caveat">The entry explains the term and its harm, and any example shows abuse or a reported use rather than a slogan or a joke.</p>
       </div>
     </aside>` : '';
 
@@ -74,7 +74,7 @@ function renderWordPage(model, e, index) {
         return `<li><span class="rel-term">${esc(item.term)}</span>${links ? `<span class="rel-arrow" aria-hidden="true">${icon('arrow-right', 15)}</span><span class="rel-links">${links}</span>` : ''}</li>`;
       }).join('')}
     </ul>
-    <p class="fine-print">Some terms here link to other entries in the list. Others are related words that do not have a page yet.</p>` : `<p class="muted">No related words are listed yet.</p>`;
+    <p class="fine-print">Linked terms have their own entries, while plain text terms don't have a page yet.</p>` : `<p class="muted">No related words are listed yet.</p>`;
 
   const seeAlsoHtml = e._seeAlso.length ? `
     <ul class="see-also-list">
@@ -84,7 +84,7 @@ function renderWordPage(model, e, index) {
   const categoryChips = e._categories.map(cid => {
     const cat = model.catById.get(cid);
     if (!cat) return '';
-    return `<a class="cat-link" href="${base}categories/${cat.id}.html"><span class="cat-link-label">${esc(cat.dimShort)}: ${esc(cat.display)}</span><span class="count">${cat.count}</span></a>`;
+    return `<a class="cat-link" href="${catHref(base, cat.dimKey, cat.value)}"><span class="cat-link-label">${esc(cat.dimShort)}: ${esc(cat.display)}</span><span class="count">${cat.count}</span></a>`;
   }).join('');
 
   const sourcesHtml = e.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ${icon('external', 14)}</a><p>${esc(s.note)}</p></li>`).join('');
@@ -95,7 +95,7 @@ function renderWordPage(model, e, index) {
 
   const crumbs = breadcrumbs([
     { label: 'Home', href: `${base}index.html` },
-    { label: 'Categories', href: `${base}categories.html` },
+    { label: 'Browse', href: `${base}browse.html` },
     { label: `Language: ${e.language}`, href: langHref },
     { label: e.headword }
   ]);
@@ -113,8 +113,8 @@ function renderWordPage(model, e, index) {
         </div>
         <aside class="strength-box" aria-label="Strength rating">
           <p class="panel-label">Strength</p>
-          <a class="strength-box-link" href="${strengthHref}">${rated ? strengthMeter(e.strength) : missingSpan()}</a>
-          <p class="strength-short">${rated ? esc(STRENGTH_DESCRIPTIONS[e.strength]) : 'No strength rating yet.'}</p>
+          <a class="strength-box-link" href="${strengthHref}">${strengthMeter(e.strength)}</a>
+          <p class="strength-short">${ratingBasis} · <a href="${base}method.html#strength">${esc(e._strengthSystem.label)}</a></p>
         </aside>
       </div>
     </div></header>
@@ -129,7 +129,7 @@ function renderWordPage(model, e, index) {
           ${fact('Region and dialect', `${regionsHtml}${areaHtml}`, 'map')}
           ${fact('Era', eraHtml, 'clock')}
           ${fact('Type of profanity', typesHtml, 'tag')}
-          ${fact('Strength', rated ? `<a href="${strengthHref}">${e.strength}/5 · ${esc(STRENGTH_LABELS[e.strength])}</a>` : `<a href="${strengthHref}">${missingSpan()}</a><span class="fact-sub">No strength rating yet</span>`, 'meter')}
+          ${fact('Strength', `<a href="${strengthHref}">${e.strength}/5 · ${esc(STRENGTH_LABELS[e.strength])}</a><span class="fact-sub">${esc(e._strengthSystem.label)}</span>`, 'meter')}
           ${fact('Part of speech', posHtml, 'message')}
           ${fact('Origin type', originsHtml, 'root')}
           ${fact('Script and reading', `${linkTo(base, 'script', e.script, e.script)}<span class="fact-sub">${romanizedHtml}</span>`, 'pen')}
@@ -166,7 +166,7 @@ function renderWordPage(model, e, index) {
 
       <section class="prose-section" id="strength-use" aria-labelledby="strength-use-title">
         <h2 id="strength-use-title">Strength</h2>
-        <p>${prose(e.strength_note)}</p>
+        <p>${prose(e.strength_note)} <span class="strength-meta">Scale: <a href="${base}method.html#strength">${esc(e._strengthSystem.label)}</a>.</span></p>
       </section>
 
       <section class="prose-section" id="grammar" aria-labelledby="grammar-title">
@@ -185,7 +185,7 @@ function renderWordPage(model, e, index) {
           <blockquote><p class="example-text">${prose(e.example)}</p>${e.example_romanization ? `<p class="example-roman">${esc(e.example_romanization)}</p>` : ''}</blockquote>
           <figcaption><span class="label">Translation</span> ${prose(e.example_translation)}</figcaption>
         </figure>
-        ${e.slur ? '<p class="fine-print">This example shows abuse or a reported use. It is not an endorsement.</p>' : ''}
+        ${e.slur && e.example !== MISSING ? '<p class="fine-print">The example shows abuse or a reported use, because this entry is a slur.</p>' : ''}
       </section>
 
       <section class="prose-section" id="related" aria-labelledby="related-title">
@@ -195,19 +195,19 @@ function renderWordPage(model, e, index) {
 
       <section class="prose-section" id="see-also" aria-labelledby="see-also-title">
         <h2 id="see-also-title">See also</h2>
-        <p class="section-note">Other entries that share a language, family, type, origin, region or era with this one. The list comes from the data.</p>
+        <p class="section-note">Other entries that share a language, type, origin, region or era with this one.</p>
         ${seeAlsoHtml}
       </section>
 
       <section class="prose-section" id="categories" aria-labelledby="categories-title">
         <h2 id="categories-title">Categories</h2>
-        <p class="section-note">Every category this entry belongs to. The number shows how many entries the category has.</p>
+        <p class="section-note">Filter links for this entry. The number shows how many entries share that value.</p>
         <div class="related-cats">${categoryChips}</div>
       </section>
 
       <section class="prose-section" id="sources" aria-labelledby="sources-title">
         <h2 id="sources-title">Sources</h2>
-        <p class="section-note">Use these links to check the entry. They open in a new tab.</p>
+        <p class="section-note">Open a source to check the entry; links open in a new tab.</p>
         <ol class="source-list">${sourcesHtml}</ol>
       </section>
 

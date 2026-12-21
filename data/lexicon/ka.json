@@ -17,10 +17,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -30,7 +32,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -42,7 +44,7 @@
    {
     "title": "Wiktionary: აბსურდისტანი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%90%E1%83%91%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%93%E1%83%98%E1%83%A1%E1%83%A2%E1%83%90%E1%83%9C%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -64,10 +66,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -77,7 +81,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -89,7 +93,7 @@
    {
     "title": "Wiktionary: ათესვა (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%90%E1%83%97%E1%83%94%E1%83%A1%E1%83%95%E1%83%90#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -111,10 +115,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -124,7 +130,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -136,7 +142,7 @@
    {
     "title": "Wiktionary: აკლია (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%90%E1%83%99%E1%83%9A%E1%83%98%E1%83%90#Georgian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -158,10 +164,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -171,7 +179,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -183,7 +191,7 @@
    {
     "title": "Wiktionary: ანძრევს (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%90%E1%83%9C%E1%83%AB%E1%83%A0%E1%83%94%E1%83%95%E1%83%A1#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -205,10 +213,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -218,7 +228,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -230,7 +240,7 @@
    {
     "title": "Wiktionary: ახვარი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%90%E1%83%AE%E1%83%95%E1%83%90%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -252,10 +262,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -265,7 +277,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -277,7 +289,7 @@
    {
     "title": "Wiktionary: ბებრუხანა (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%91%E1%83%94%E1%83%91%E1%83%A0%E1%83%A3%E1%83%AE%E1%83%90%E1%83%9C%E1%83%90#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -299,10 +311,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -312,7 +326,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -324,7 +338,7 @@
    {
     "title": "Wiktionary: გამოტვინებული (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A2%E1%83%95%E1%83%98%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -346,10 +360,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -359,7 +375,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -371,7 +387,7 @@
    {
     "title": "Wiktionary: განდონი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%92%E1%83%90%E1%83%9C%E1%83%93%E1%83%9D%E1%83%9C%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -393,10 +409,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -406,7 +424,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -418,7 +436,7 @@
    {
     "title": "Wiktionary: გველის წიწილი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%92%E1%83%95%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%AC%E1%83%98%E1%83%AC%E1%83%98%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -440,10 +458,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -453,7 +473,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -465,7 +485,7 @@
    {
     "title": "Wiktionary: გოთვერანი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%92%E1%83%9D%E1%83%97%E1%83%95%E1%83%94%E1%83%A0%E1%83%90%E1%83%9C%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -487,10 +507,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -500,7 +522,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -512,7 +534,7 @@
    {
     "title": "Wiktionary: გოიმი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%92%E1%83%9D%E1%83%98%E1%83%9B%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -534,10 +556,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -547,7 +571,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -559,7 +583,7 @@
    {
     "title": "Wiktionary: დედამოტყნული (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%93%E1%83%94%E1%83%93%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A2%E1%83%A7%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -581,10 +605,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -594,7 +620,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -606,7 +632,7 @@
    {
     "title": "Wiktionary: ზანგი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%96%E1%83%90%E1%83%9C%E1%83%92%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -628,10 +654,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -641,7 +669,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -653,7 +681,7 @@
    {
     "title": "Wiktionary: თახსირი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%97%E1%83%90%E1%83%AE%E1%83%A1%E1%83%98%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -675,10 +703,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -688,7 +718,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -700,7 +730,7 @@
    {
     "title": "Wiktionary: იაფფასიანი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%98%E1%83%90%E1%83%A4%E1%83%A4%E1%83%90%E1%83%A1%E1%83%98%E1%83%90%E1%83%9C%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -722,10 +752,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -735,7 +767,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -747,7 +779,7 @@
    {
     "title": "Wiktionary: იდიოტი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%98%E1%83%93%E1%83%98%E1%83%9D%E1%83%A2%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -769,10 +801,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -782,7 +816,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -794,7 +828,7 @@
    {
     "title": "Wiktionary: იმნაირი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%98%E1%83%9B%E1%83%9C%E1%83%90%E1%83%98%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -816,10 +850,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -829,7 +865,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -841,7 +877,7 @@
    {
     "title": "Wiktionary: კაკალი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%99%E1%83%90%E1%83%99%E1%83%90%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -863,10 +899,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -876,7 +914,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -888,7 +926,7 @@
    {
     "title": "Wiktionary: კვერცხი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%99%E1%83%95%E1%83%94%E1%83%A0%E1%83%AA%E1%83%AE%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -910,10 +948,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -923,7 +963,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -935,7 +975,7 @@
    {
     "title": "Wiktionary: კრეტინი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%99%E1%83%A0%E1%83%94%E1%83%A2%E1%83%98%E1%83%9C%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -957,10 +997,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -970,7 +1012,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -982,7 +1024,7 @@
    {
     "title": "Wiktionary: ლენჩი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9A%E1%83%94%E1%83%9C%E1%83%A9%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1004,10 +1046,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1017,7 +1061,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1029,7 +1073,7 @@
    {
     "title": "Wiktionary: ლოთი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9A%E1%83%9D%E1%83%97%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1051,10 +1095,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1064,7 +1110,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1076,7 +1122,7 @@
    {
     "title": "Wiktionary: ლოთი-ფოთი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9A%E1%83%9D%E1%83%97%E1%83%98-%E1%83%A4%E1%83%9D%E1%83%97%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1098,10 +1144,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1111,7 +1159,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1123,7 +1171,7 @@
    {
     "title": "Wiktionary: მეტრაკე (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%90%E1%83%99%E1%83%94#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1145,10 +1193,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1158,7 +1208,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1170,7 +1220,7 @@
    {
     "title": "Wiktionary: მინეტი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9B%E1%83%98%E1%83%9C%E1%83%94%E1%83%A2%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1192,10 +1242,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1205,7 +1257,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1217,7 +1269,7 @@
    {
     "title": "Wiktionary: მოტყნული (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9B%E1%83%9D%E1%83%A2%E1%83%A7%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1239,10 +1291,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a phrase.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1252,7 +1306,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1264,7 +1318,7 @@
    {
     "title": "Wiktionary: მტყუანს შევეცი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9B%E1%83%A2%E1%83%A7%E1%83%A3%E1%83%90%E1%83%9C%E1%83%A1_%E1%83%A8%E1%83%94%E1%83%95%E1%83%94%E1%83%AA%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1286,10 +1340,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1299,7 +1355,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1311,7 +1367,7 @@
    {
     "title": "Wiktionary: მუდრეგი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9B%E1%83%A3%E1%83%93%E1%83%A0%E1%83%94%E1%83%92%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1333,10 +1389,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1346,7 +1404,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1358,7 +1416,7 @@
    {
     "title": "Wiktionary: მუტელი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9B%E1%83%A3%E1%83%A2%E1%83%94%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1380,10 +1438,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1393,7 +1453,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1405,7 +1465,7 @@
    {
     "title": "Wiktionary: მძღნერი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%9C%E1%83%94%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1428,10 +1488,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1441,7 +1503,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1453,7 +1515,7 @@
    {
     "title": "Wiktionary: ნაბიჭვარი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9C%E1%83%90%E1%83%91%E1%83%98%E1%83%AD%E1%83%95%E1%83%90%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -1475,10 +1537,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1488,7 +1552,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1500,7 +1564,7 @@
    {
     "title": "Wiktionary: ნაბოზარა (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9C%E1%83%90%E1%83%91%E1%83%9D%E1%83%96%E1%83%90%E1%83%A0%E1%83%90#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1523,10 +1587,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1536,7 +1602,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1548,7 +1614,7 @@
    {
     "title": "Wiktionary: ნაბოზარი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9C%E1%83%90%E1%83%91%E1%83%9D%E1%83%96%E1%83%90%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -1570,10 +1636,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1583,7 +1651,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1595,7 +1663,7 @@
    {
     "title": "Wiktionary: ნახმარი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9C%E1%83%90%E1%83%AE%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1618,10 +1686,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1631,7 +1701,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1643,7 +1713,7 @@
    {
     "title": "Wiktionary: პედერასტი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9E%E1%83%94%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%A1%E1%83%A2%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"derogatory\"."
    }
   ]
  },
@@ -1665,10 +1735,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1678,7 +1750,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1690,7 +1762,7 @@
    {
     "title": "Wiktionary: პირუტყვი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9E%E1%83%98%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%A7%E1%83%95%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1713,10 +1785,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1726,7 +1800,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1738,7 +1812,7 @@
    {
     "title": "Wiktionary: პროჭი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%AD%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -1760,10 +1834,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a proper noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "name",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1773,7 +1849,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1785,7 +1861,7 @@
    {
     "title": "Wiktionary: პუტლერი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%9E%E1%83%A3%E1%83%A2%E1%83%9A%E1%83%94%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1807,10 +1883,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1820,7 +1898,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1832,7 +1910,7 @@
    {
     "title": "Wiktionary: სასარგებლო იდიოტი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%90%E1%83%A1%E1%83%90%E1%83%A0%E1%83%92%E1%83%94%E1%83%91%E1%83%9A%E1%83%9D_%E1%83%98%E1%83%93%E1%83%98%E1%83%9D%E1%83%A2%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1854,10 +1932,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1867,7 +1947,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1879,7 +1959,7 @@
    {
     "title": "Wiktionary: სირი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%98%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1901,10 +1981,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1914,7 +1996,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1926,7 +2008,7 @@
    {
     "title": "Wiktionary: სიფათი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%98%E1%83%A4%E1%83%90%E1%83%97%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1948,10 +2030,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1961,7 +2045,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1973,7 +2057,7 @@
    {
     "title": "Wiktionary: სულელი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%94%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1995,10 +2079,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2008,7 +2094,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2020,7 +2106,7 @@
    {
     "title": "Wiktionary: სძმარავს (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A1%E1%83%AB%E1%83%9B%E1%83%90%E1%83%A0%E1%83%90%E1%83%95%E1%83%A1#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2042,10 +2128,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2055,7 +2143,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2067,7 +2155,7 @@
    {
     "title": "Wiktionary: ტრაკი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A2%E1%83%A0%E1%83%90%E1%83%99%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2089,10 +2177,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2102,7 +2192,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2114,7 +2204,7 @@
    {
     "title": "Wiktionary: ტყნავს (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A2%E1%83%A7%E1%83%9C%E1%83%90%E1%83%95%E1%83%A1#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2136,10 +2226,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2149,7 +2241,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2161,7 +2253,7 @@
    {
     "title": "Wiktionary: ფარჩაკი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A4%E1%83%90%E1%83%A0%E1%83%A9%E1%83%90%E1%83%99%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2183,10 +2275,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2196,7 +2290,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2208,7 +2302,7 @@
    {
     "title": "Wiktionary: ფუჩური (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A4%E1%83%A3%E1%83%A9%E1%83%A3%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2230,10 +2324,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2243,7 +2339,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2255,7 +2351,7 @@
    {
     "title": "Wiktionary: ყვერი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A7%E1%83%95%E1%83%94%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2278,10 +2374,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2291,7 +2389,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2303,7 +2401,7 @@
    {
     "title": "Wiktionary: ყლე (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A7%E1%83%9A%E1%83%94#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -2325,10 +2423,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2338,7 +2438,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2350,7 +2450,7 @@
    {
     "title": "Wiktionary: ყლეზე მკიდია (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A7%E1%83%9A%E1%83%94%E1%83%96%E1%83%94_%E1%83%9B%E1%83%99%E1%83%98%E1%83%93%E1%83%98%E1%83%90#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2372,10 +2472,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2385,7 +2487,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2397,7 +2499,7 @@
    {
     "title": "Wiktionary: ყლეობა (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A7%E1%83%9A%E1%83%94%E1%83%9D%E1%83%91%E1%83%90#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2419,10 +2521,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2432,7 +2536,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2444,7 +2548,7 @@
    {
     "title": "Wiktionary: ყლისთავი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A7%E1%83%9A%E1%83%98%E1%83%A1%E1%83%97%E1%83%90%E1%83%95%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2468,10 +2572,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar, offensive and derogatory.",
-  "grammar": "Used as a verb.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2481,7 +2587,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2493,7 +2599,7 @@
    {
     "title": "Wiktionary: შიგ აქვს (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A8%E1%83%98%E1%83%92_%E1%83%90%E1%83%A5%E1%83%95%E1%83%A1#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
    }
   ]
  },
@@ -2516,10 +2622,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2529,7 +2637,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2541,7 +2649,7 @@
    {
     "title": "Wiktionary: ჩათლახი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A9%E1%83%90%E1%83%97%E1%83%9A%E1%83%90%E1%83%AE%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -2563,10 +2671,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2576,7 +2686,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2588,7 +2698,7 @@
    {
     "title": "Wiktionary: ჩამოეთრევა (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A9%E1%83%90%E1%83%9B%E1%83%9D%E1%83%94%E1%83%97%E1%83%A0%E1%83%94%E1%83%95%E1%83%90#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2611,10 +2721,12 @@
    "Vulgar",
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and offensive.",
-  "grammar": "Used as a phrase.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar and offensive.",
+  "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2624,7 +2736,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2636,7 +2748,7 @@
    {
     "title": "Wiktionary: ჩემი ყლე (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A9%E1%83%94%E1%83%9B%E1%83%98_%E1%83%A7%E1%83%9A%E1%83%94#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\"."
    }
   ]
  },
@@ -2658,10 +2770,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2672,7 +2786,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2684,7 +2798,7 @@
    {
     "title": "Wiktionary: ჩმორი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%A9%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -2706,10 +2820,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2719,7 +2835,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2731,7 +2847,7 @@
    {
     "title": "Wiktionary: ძაღლი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%AB%E1%83%90%E1%83%A6%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2754,10 +2870,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2767,7 +2885,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2779,7 +2897,7 @@
    {
     "title": "Wiktionary: ძაღლიშვილი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%AB%E1%83%90%E1%83%A6%E1%83%9A%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -2801,10 +2919,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2814,7 +2934,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2826,7 +2946,7 @@
    {
     "title": "Wiktionary: ძუკნა (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%AB%E1%83%A3%E1%83%99%E1%83%9C%E1%83%90#Georgian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2848,10 +2968,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2861,7 +2983,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2873,7 +2995,7 @@
    {
     "title": "Wiktionary: ძუნწი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%AB%E1%83%A3%E1%83%9C%E1%83%AC%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2896,10 +3018,12 @@
    "Slur",
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2909,9 +3033,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: a person belonging to Native Americans, American Indians, Aboriginal Americans, First Nations. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a person belonging to Native Americans, American Indians, Aboriginal Americans, First Nations. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -2921,7 +3045,7 @@
    {
     "title": "Wiktionary: წითელკანიანი (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%AC%E1%83%98%E1%83%97%E1%83%94%E1%83%9A%E1%83%99%E1%83%90%E1%83%9C%E1%83%98%E1%83%90%E1%83%9C%E1%83%98#Georgian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\"."
    }
   ]
  },
@@ -2943,10 +3067,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2956,7 +3082,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2968,7 +3094,7 @@
    {
     "title": "Wiktionary: ჭუჭუ (Georgian)",
     "url": "https://en.wiktionary.org/wiki/%E1%83%AD%E1%83%A3%E1%83%AD%E1%83%A3#Georgian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  }

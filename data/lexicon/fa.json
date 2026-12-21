@@ -17,10 +17,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -30,7 +32,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -42,7 +44,7 @@
    {
     "title": "Wiktionary: آب کیر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%A8_%DA%A9%DB%8C%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -64,10 +66,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -77,7 +81,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -89,7 +93,7 @@
    {
     "title": "Wiktionary: آخوند (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A2%D8%AE%D9%88%D9%86%D8%AF#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -111,10 +115,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -124,7 +130,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -136,7 +142,7 @@
    {
     "title": "Wiktionary: ابی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%A8%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -158,10 +164,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -171,7 +179,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -183,7 +191,7 @@
    {
     "title": "Wiktionary: ارزشی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%B2%D8%B4%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -206,10 +214,12 @@
    "Slur",
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -219,9 +229,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: Afghan (someone from Afghanistan). It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Afghan (someone from Afghanistan). The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -231,7 +241,7 @@
    {
     "title": "Wiktionary: افکونی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%81%DA%A9%D9%88%D9%86%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\"."
    }
   ]
  },
@@ -253,10 +263,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -266,7 +278,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -278,7 +290,7 @@
    {
     "title": "Wiktionary: ان (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -300,10 +312,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -313,7 +327,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -325,7 +339,7 @@
    {
     "title": "Wiktionary: اندازه گاو فهمیدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%D9%87_%DA%AF%D8%A7%D9%88_%D9%81%D9%87%D9%85%DB%8C%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -347,10 +361,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a phrase.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -360,7 +376,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -372,7 +388,7 @@
    {
     "title": "Wiktionary: اون ممه رو لولو برد (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D9%86_%D9%85%D9%85%D9%87_%D8%B1%D9%88_%D9%84%D9%88%D9%84%D9%88_%D8%A8%D8%B1%D8%AF#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -394,10 +410,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -407,7 +425,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -419,7 +437,7 @@
    {
     "title": "Wiktionary: ببو (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%A8%D9%88#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -441,10 +459,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -454,7 +474,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -466,7 +486,7 @@
    {
     "title": "Wiktionary: بچه‌کونی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%86%D9%87%E2%80%8C%DA%A9%D9%88%D9%86%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -488,10 +508,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -501,7 +523,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -513,7 +535,7 @@
    {
     "title": "Wiktionary: بربری (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A8%D8%B1%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -535,10 +557,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -548,7 +572,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -560,7 +584,7 @@
    {
     "title": "Wiktionary: بکن‌بکن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%DA%A9%D9%86%E2%80%8C%D8%A8%DA%A9%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -582,10 +606,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -595,7 +621,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -607,7 +633,7 @@
    {
     "title": "Wiktionary: بوقلمون (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D9%82%D9%84%D9%85%D9%88%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -629,10 +655,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -642,7 +670,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -654,7 +682,7 @@
    {
     "title": "Wiktionary: بیکار (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%DA%A9%D8%A7%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -676,10 +704,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -689,7 +719,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -701,7 +731,7 @@
    {
     "title": "Wiktionary: پابرهنه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%A8%D8%B1%D9%87%D9%86%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -723,10 +753,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -736,7 +768,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -748,7 +780,7 @@
    {
     "title": "Wiktionary: پس انداختن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%BE%D8%B3_%D8%A7%D9%86%D8%AF%D8%A7%D8%AE%D8%AA%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -771,10 +803,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -784,7 +818,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -796,7 +830,7 @@
    {
     "title": "Wiktionary: پفیوز (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%BE%D9%81%DB%8C%D9%88%D8%B2#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -820,10 +854,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -834,9 +870,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: Arab. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Arab. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -846,7 +882,7 @@
    {
     "title": "Wiktionary: تازی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%B2%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -870,10 +906,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -883,9 +921,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: a person deemed to have Arab ancestry. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a person deemed to have Arab ancestry. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -895,7 +933,7 @@
    {
     "title": "Wiktionary: تازی‌زاده (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%B2%DB%8C%E2%80%8C%D8%B2%D8%A7%D8%AF%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -917,10 +955,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -931,7 +971,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -943,7 +983,7 @@
    {
     "title": "Wiktionary: تخم جن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%AE%D9%85_%D8%AC%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -965,10 +1005,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -978,7 +1020,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -990,7 +1032,7 @@
    {
     "title": "Wiktionary: تمرگیدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AA%D9%85%D8%B1%DA%AF%DB%8C%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1012,10 +1054,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1025,7 +1069,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1037,7 +1081,7 @@
    {
     "title": "Wiktionary: جاکش (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%DA%A9%D8%B4#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1059,10 +1103,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1072,7 +1118,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1084,7 +1130,7 @@
    {
     "title": "Wiktionary: جق (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%82#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1106,10 +1152,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1119,7 +1167,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1131,7 +1179,7 @@
    {
     "title": "Wiktionary: جق زدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%82_%D8%B2%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1154,10 +1202,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1168,7 +1218,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1180,7 +1230,7 @@
    {
     "title": "Wiktionary: جقی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%82%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -1202,10 +1252,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1215,7 +1267,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1227,7 +1279,7 @@
    {
     "title": "Wiktionary: جلب (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%84%D8%A8#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1249,10 +1301,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1262,7 +1316,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1274,7 +1328,7 @@
    {
     "title": "Wiktionary: جلق زدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%84%D9%82_%D8%B2%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1296,10 +1350,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1309,7 +1365,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1321,7 +1377,7 @@
    {
     "title": "Wiktionary: جنده (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D8%AF%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1343,10 +1399,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1356,7 +1414,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1368,7 +1426,7 @@
    {
     "title": "Wiktionary: جنده‌خانه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D8%AF%D9%87%E2%80%8C%D8%AE%D8%A7%D9%86%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1390,10 +1448,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1403,7 +1463,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1415,7 +1475,7 @@
    {
     "title": "Wiktionary: جهانخوار (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%87%D8%A7%D9%86%D8%AE%D9%88%D8%A7%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1438,10 +1498,12 @@
    "Slur",
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and a slur.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive and a slur.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1452,9 +1514,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: Jew; (as a slur) yid, kike. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Jew. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -1464,7 +1526,7 @@
    {
     "title": "Wiktionary: جهود (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AC%D9%87%D9%88%D8%AF#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\"."
    }
   ]
  },
@@ -1486,10 +1548,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1499,7 +1563,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1511,7 +1575,7 @@
    {
     "title": "Wiktionary: چپول (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%86%D9%BE%D9%88%D9%84#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1533,10 +1597,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1546,7 +1612,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1558,7 +1624,7 @@
    {
     "title": "Wiktionary: چس (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%86%D8%B3#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1581,10 +1647,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1594,7 +1662,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1606,7 +1674,7 @@
    {
     "title": "Wiktionary: حرام‌زاده (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%B1%D8%A7%D9%85%E2%80%8C%D8%B2%D8%A7%D8%AF%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -1628,10 +1696,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1641,7 +1711,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1653,7 +1723,7 @@
    {
     "title": "Wiktionary: حشری شدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AD%D8%B4%D8%B1%DB%8C_%D8%B4%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1675,10 +1745,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1688,7 +1760,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1700,7 +1772,7 @@
    {
     "title": "Wiktionary: حیوان (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AD%DB%8C%D9%88%D8%A7%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -1724,10 +1796,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar, offensive and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1737,7 +1811,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1749,7 +1823,7 @@
    {
     "title": "Wiktionary: خارکسه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%D8%B1%DA%A9%D8%B3%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
    }
   ]
  },
@@ -1771,10 +1845,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1784,7 +1860,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1796,7 +1872,7 @@
    {
     "title": "Wiktionary: خاک بر سر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%DA%A9_%D8%A8%D8%B1_%D8%B3%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -1818,10 +1894,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1831,7 +1909,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1843,7 +1921,7 @@
    {
     "title": "Wiktionary: خایه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%A7%DB%8C%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1867,10 +1945,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1880,9 +1960,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: someone of Turkic origin, such as an Azerbaijani. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: someone of Turkic origin, such as an Azerbaijani. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -1892,7 +1972,7 @@
    {
     "title": "Wiktionary: خر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -1914,10 +1994,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1927,7 +2009,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1939,7 +2021,7 @@
    {
     "title": "Wiktionary: خرمذهبی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D9%85%D8%B0%D9%87%D8%A8%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1961,10 +2043,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1974,7 +2058,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1986,7 +2070,7 @@
    {
     "title": "Wiktionary: دادن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2008,10 +2092,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2021,7 +2107,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2033,7 +2119,7 @@
    {
     "title": "Wiktionary: دهاتی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AF%D9%87%D8%A7%D8%AA%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2055,10 +2141,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2068,7 +2156,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2080,7 +2168,7 @@
    {
     "title": "Wiktionary: دیوث (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%AF%DB%8C%D9%88%D8%AB#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2102,10 +2190,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2115,7 +2205,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2127,7 +2217,7 @@
    {
     "title": "Wiktionary: رژیم (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B1%DA%98%DB%8C%D9%85#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2149,10 +2239,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2162,7 +2254,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2174,7 +2266,7 @@
    {
     "title": "Wiktionary: روباه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%A8%D8%A7%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2197,10 +2289,12 @@
    "Interjection",
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an interjection.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2210,7 +2304,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2222,7 +2316,7 @@
    {
     "title": "Wiktionary: ریدم (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B1%DB%8C%D8%AF%D9%85#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2244,10 +2338,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2257,7 +2353,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2269,7 +2365,7 @@
    {
     "title": "Wiktionary: ریدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B1%DB%8C%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2291,10 +2387,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2304,7 +2402,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2316,7 +2414,7 @@
    {
     "title": "Wiktionary: ساک زدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%DA%A9_%D8%B2%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2338,10 +2436,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2351,7 +2451,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2363,7 +2463,7 @@
    {
     "title": "Wiktionary: ساندیس‌خور (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%86%D8%AF%DB%8C%D8%B3%E2%80%8C%D8%AE%D9%88%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2385,10 +2485,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2398,7 +2500,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2410,7 +2512,7 @@
    {
     "title": "Wiktionary: سر کیر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1_%DA%A9%DB%8C%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2432,10 +2534,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2445,7 +2549,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2457,7 +2561,7 @@
    {
     "title": "Wiktionary: سس خرسی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D8%B3_%D8%AE%D8%B1%D8%B3%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2479,10 +2583,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2492,7 +2598,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2504,7 +2610,7 @@
    {
     "title": "Wiktionary: سگ (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%DA%AF#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2526,10 +2632,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2539,7 +2647,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2551,7 +2659,7 @@
    {
     "title": "Wiktionary: سوراخ کس (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B1%D8%A7%D8%AE_%DA%A9%D8%B3#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2573,10 +2681,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2586,7 +2696,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2598,7 +2708,7 @@
    {
     "title": "Wiktionary: سوراخ کون (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B1%D8%A7%D8%AE_%DA%A9%D9%88%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2620,10 +2730,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2633,7 +2745,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2645,7 +2757,7 @@
    {
     "title": "Wiktionary: سوسمار (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B3%D9%85%D8%A7%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2669,10 +2781,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2682,9 +2796,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: Arab. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Arab. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -2694,7 +2808,7 @@
    {
     "title": "Wiktionary: سوسمارخور (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%B3%D9%85%D8%A7%D8%B1%D8%AE%D9%88%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -2716,10 +2830,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2729,7 +2845,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2741,7 +2857,7 @@
    {
     "title": "Wiktionary: سیاه سوخته (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%DB%8C%D8%A7%D9%87_%D8%B3%D9%88%D8%AE%D8%AA%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2763,10 +2879,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2776,7 +2894,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2788,7 +2906,7 @@
    {
     "title": "Wiktionary: سیخ خوردن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%DB%8C%D8%AE_%D8%AE%D9%88%D8%B1%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2811,10 +2929,12 @@
    "Interjection",
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an interjection.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2824,7 +2944,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2836,7 +2956,7 @@
    {
     "title": "Wiktionary: سیکتیر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B3%DB%8C%DA%A9%D8%AA%DB%8C%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2858,10 +2978,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2871,7 +2993,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2883,7 +3005,7 @@
    {
     "title": "Wiktionary: شق (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%82#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2905,10 +3027,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2918,7 +3042,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2930,7 +3054,7 @@
    {
     "title": "Wiktionary: شق کردن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%82_%DA%A9%D8%B1%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2952,10 +3076,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2965,7 +3091,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2977,7 +3103,7 @@
    {
     "title": "Wiktionary: شلف (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%84%D9%81#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2999,10 +3125,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3012,7 +3140,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3024,7 +3152,7 @@
    {
     "title": "Wiktionary: شهوتی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B4%D9%87%D9%88%D8%AA%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3046,10 +3174,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3059,7 +3189,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3071,7 +3201,7 @@
    {
     "title": "Wiktionary: شیطان بزرگ (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B4%DB%8C%D8%B7%D8%A7%D9%86_%D8%A8%D8%B2%D8%B1%DA%AF#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3093,10 +3223,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3106,7 +3238,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3118,7 +3250,7 @@
    {
     "title": "Wiktionary: صهیونیست (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3141,10 +3273,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3154,7 +3288,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3166,7 +3300,7 @@
    {
     "title": "Wiktionary: عرب‌پرست (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D8%A8%E2%80%8C%D9%BE%D8%B1%D8%B3%D8%AA#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"derogatory\"."
    }
   ]
  },
@@ -3188,10 +3322,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3201,7 +3337,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3213,7 +3349,7 @@
    {
     "title": "Wiktionary: عرزشی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D8%B2%D8%B4%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3235,10 +3371,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3248,7 +3386,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3260,7 +3398,7 @@
    {
     "title": "Wiktionary: عقب‌افتاده (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B9%D9%82%D8%A8%E2%80%8C%D8%A7%D9%81%D8%AA%D8%A7%D8%AF%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -3282,10 +3420,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3295,7 +3435,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3307,7 +3447,7 @@
    {
     "title": "Wiktionary: عن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B9%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3329,10 +3469,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3342,7 +3484,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3354,7 +3496,7 @@
    {
     "title": "Wiktionary: عوضی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D8%B9%D9%88%D8%B6%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -3376,10 +3518,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3389,7 +3533,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3401,7 +3545,7 @@
    {
     "title": "Wiktionary: فاحشه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%81%D8%A7%D8%AD%D8%B4%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3423,10 +3567,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3436,7 +3582,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3448,7 +3594,7 @@
    {
     "title": "Wiktionary: قس (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%82%D8%B3#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3470,10 +3616,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a phrase.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3483,7 +3631,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3495,7 +3643,7 @@
    {
     "title": "Wiktionary: ک م خ (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9_%D9%85_%D8%AE#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3518,10 +3666,12 @@
    "Slur",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3531,9 +3681,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: infidel. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: infidel. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -3543,7 +3693,7 @@
    {
     "title": "Wiktionary: کافر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%81%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -3565,10 +3715,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3578,7 +3730,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3590,7 +3742,7 @@
    {
     "title": "Wiktionary: کاکا سیاه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%DA%A9%D8%A7_%D8%B3%DB%8C%D8%A7%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3612,10 +3764,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3625,7 +3779,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3637,7 +3791,7 @@
    {
     "title": "Wiktionary: کتلت (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%AA%D9%84%D8%AA#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3659,10 +3813,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3672,7 +3828,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3684,7 +3840,7 @@
    {
     "title": "Wiktionary: کردن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3706,10 +3862,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3719,7 +3877,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3731,7 +3889,7 @@
    {
     "title": "Wiktionary: کردنی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D8%AF%D9%86%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3753,10 +3911,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3766,7 +3926,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3778,7 +3938,7 @@
    {
     "title": "Wiktionary: کس (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3800,10 +3960,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3813,7 +3975,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3825,7 +3987,7 @@
    {
     "title": "Wiktionary: کس دادن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3_%D8%AF%D8%A7%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3847,10 +4009,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3860,7 +4024,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3872,7 +4036,7 @@
    {
     "title": "Wiktionary: کس کردن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3_%DA%A9%D8%B1%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3894,10 +4058,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3907,7 +4073,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3919,7 +4085,7 @@
    {
     "title": "Wiktionary: کس لیسیدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3_%D9%84%DB%8C%D8%B3%DB%8C%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3941,10 +4107,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3955,7 +4123,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3967,7 +4135,7 @@
    {
     "title": "Wiktionary: کسشعر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3%D8%B4%D8%B9%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3989,10 +4157,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4002,7 +4172,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4014,7 +4184,7 @@
    {
     "title": "Wiktionary: کس‌کش (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3%E2%80%8C%DA%A9%D8%B4#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4038,10 +4208,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4051,9 +4223,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: muzzie, chuslim. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: muzzie, chuslim. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -4063,7 +4235,7 @@
    {
     "title": "Wiktionary: کسلمون (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B3%D9%84%D9%85%D9%88%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -4085,10 +4257,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4098,7 +4272,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4110,7 +4284,7 @@
    {
     "title": "Wiktionary: کصخل (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D8%B5%D8%AE%D9%84#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4132,10 +4306,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4145,7 +4321,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4157,7 +4333,7 @@
    {
     "title": "Wiktionary: کله کیر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D9%87_%DA%A9%DB%8C%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4181,10 +4357,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar, offensive and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4194,7 +4372,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4206,7 +4384,7 @@
    {
     "title": "Wiktionary: کله کیری (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D9%87_%DA%A9%DB%8C%D8%B1%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
    }
   ]
  },
@@ -4229,10 +4407,12 @@
    "Slur",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4242,9 +4422,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: a Middle Easterner as opposed to a European. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Middle Easterner as opposed to a European. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -4254,7 +4434,7 @@
    {
     "title": "Wiktionary: کله‌سیاه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D9%87%E2%80%8C%D8%B3%DB%8C%D8%A7%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -4277,10 +4457,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4290,7 +4472,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4302,7 +4484,7 @@
    {
     "title": "Wiktionary: کنگ (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%86%DA%AF#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -4324,10 +4506,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4337,7 +4521,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4349,7 +4533,7 @@
    {
     "title": "Wiktionary: کوس (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B3#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4371,10 +4555,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4384,7 +4570,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4396,7 +4582,7 @@
    {
     "title": "Wiktionary: کون دادن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%86_%D8%AF%D8%A7%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4418,10 +4604,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4431,7 +4619,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4443,7 +4631,7 @@
    {
     "title": "Wiktionary: کون کردن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%86_%DA%A9%D8%B1%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4465,10 +4653,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4479,7 +4669,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4491,7 +4681,7 @@
    {
     "title": "Wiktionary: کون‌گشاد (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%86%E2%80%8C%DA%AF%D8%B4%D8%A7%D8%AF#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4514,10 +4704,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4527,7 +4719,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4539,7 +4731,7 @@
    {
     "title": "Wiktionary: کونی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%86%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -4561,10 +4753,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4574,7 +4768,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4586,7 +4780,7 @@
    {
     "title": "Wiktionary: کیر خوردن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D8%B1_%D8%AE%D9%88%D8%B1%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4608,10 +4802,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4621,7 +4817,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4633,7 +4829,7 @@
    {
     "title": "Wiktionary: کیر مکیدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D8%B1_%D9%85%DA%A9%DB%8C%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4655,10 +4851,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a phrase.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4668,7 +4866,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4680,7 +4878,7 @@
    {
     "title": "Wiktionary: کیرم دهنت (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D8%B1%D9%85_%D8%AF%D9%87%D9%86%D8%AA#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4703,10 +4901,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4716,7 +4916,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4728,7 +4928,7 @@
    {
     "title": "Wiktionary: کیری (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D8%B1%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -4750,10 +4950,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4763,7 +4965,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4775,7 +4977,7 @@
    {
     "title": "Wiktionary: گائیدن (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D8%A7%D8%A6%DB%8C%D8%AF%D9%86#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4797,10 +4999,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4810,7 +5014,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4822,7 +5026,7 @@
    {
     "title": "Wiktionary: گاییدنی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D8%A7%DB%8C%DB%8C%D8%AF%D9%86%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4844,10 +5048,12 @@
   "types": [
    "Slur"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4857,9 +5063,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: Zoroastrian. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Zoroastrian. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -4869,7 +5075,7 @@
    {
     "title": "Wiktionary: گبر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D8%A8%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"slur\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"slur\"."
    }
   ]
  },
@@ -4891,10 +5097,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4904,7 +5112,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4916,7 +5124,7 @@
    {
     "title": "Wiktionary: گنده گوزی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D9%86%D8%AF%D9%87_%DA%AF%D9%88%D8%B2%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4938,10 +5146,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4951,7 +5161,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4963,7 +5173,7 @@
    {
     "title": "Wiktionary: گه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4985,10 +5195,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a phrase.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a phrase.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4998,7 +5210,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5010,7 +5222,7 @@
    {
     "title": "Wiktionary: گور بابات (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D9%88%D8%B1_%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5032,10 +5244,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5045,7 +5259,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5057,7 +5271,7 @@
    {
     "title": "Wiktionary: گوز (Persian)",
     "url": "https://en.wiktionary.org/wiki/%DA%AF%D9%88%D8%B2#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5079,10 +5293,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5092,7 +5308,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5104,7 +5320,7 @@
    {
     "title": "Wiktionary: لعنت (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%84%D8%B9%D9%86%D8%AA#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5126,10 +5342,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5139,7 +5357,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5151,7 +5369,7 @@
    {
     "title": "Wiktionary: لواط (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%A7%D8%B7#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -5175,10 +5393,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar, offensive and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, vulgar and offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5188,7 +5408,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5200,7 +5420,7 @@
    {
     "title": "Wiktionary: مادر جنده (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AF%D8%B1_%D8%AC%D9%86%D8%AF%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"offensive\", \"derogatory\"."
    }
   ]
  },
@@ -5222,10 +5442,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5235,7 +5457,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5247,7 +5469,7 @@
    {
     "title": "Wiktionary: مادر کسده (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AF%D8%B1_%DA%A9%D8%B3%D8%AF%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5271,10 +5493,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5284,9 +5508,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: a Zoroastrian. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: a Zoroastrian. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -5296,7 +5520,7 @@
    {
     "title": "Wiktionary: مجوسی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D9%88%D8%B3%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -5318,10 +5542,12 @@
   "types": [
    "Offensive"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word offensive.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5331,7 +5557,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5343,7 +5569,7 @@
    {
     "title": "Wiktionary: مفت (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D9%81%D8%AA#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\"."
    }
   ]
  },
@@ -5367,10 +5593,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5380,9 +5608,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: Arab. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Arab. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -5392,7 +5620,7 @@
    {
     "title": "Wiktionary: ملخ‌خور (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%D8%AE%E2%80%8C%D8%AE%D9%88%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -5414,10 +5642,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5427,7 +5657,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5439,7 +5669,7 @@
    {
     "title": "Wiktionary: ممه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D9%85%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5461,10 +5691,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5474,7 +5706,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5486,7 +5718,7 @@
    {
     "title": "Wiktionary: موش‌علی (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B4%E2%80%8C%D8%B9%D9%84%DB%8C#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5509,10 +5741,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and offensive.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5522,7 +5756,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5534,7 +5768,7 @@
    {
     "title": "Wiktionary: نازیچه (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B2%DB%8C%DA%86%D9%87#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"derogatory\"."
    }
   ]
  },
@@ -5556,10 +5790,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5569,7 +5805,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5581,7 +5817,7 @@
    {
     "title": "Wiktionary: نفر (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%86%D9%81%D8%B1#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5603,10 +5839,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5617,7 +5855,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5629,7 +5867,7 @@
    {
     "title": "Wiktionary: همجنس‌باز (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%87%D9%85%D8%AC%D9%86%D8%B3%E2%80%8C%D8%A8%D8%A7%D8%B2#Persian",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5653,10 +5891,12 @@
    "Offensive",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as offensive, a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur, offensive and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory, offensive and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5666,9 +5906,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: infidel. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: infidel. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -5678,7 +5918,7 @@
    {
     "title": "Wiktionary: هندو (Persian)",
     "url": "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%AF%D9%88#Persian",
-    "note": "Dictionary entry. Tagged \"offensive\", \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"offensive\", \"slur\", \"derogatory\"."
    }
   ]
  }

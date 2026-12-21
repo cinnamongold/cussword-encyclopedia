@@ -17,10 +17,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a suffix.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word part derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "word-part",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a suffix.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -30,7 +32,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -42,7 +44,7 @@
    {
     "title": "Wiktionary: -trix (Latin)",
     "url": "https://en.wiktionary.org/wiki/-trix#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -64,10 +66,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -77,7 +81,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -89,7 +93,7 @@
    {
     "title": "Wiktionary: abductio (Latin)",
     "url": "https://en.wiktionary.org/wiki/abductio#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -111,10 +115,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -124,7 +130,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -136,7 +142,7 @@
    {
     "title": "Wiktionary: alveus (Latin)",
     "url": "https://en.wiktionary.org/wiki/alveus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -158,10 +164,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -171,7 +179,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -183,7 +191,7 @@
    {
     "title": "Wiktionary: amasiunculus (Latin)",
     "url": "https://en.wiktionary.org/wiki/amasiunculus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -205,10 +213,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -218,7 +228,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -230,7 +240,7 @@
    {
     "title": "Wiktionary: anilis (Latin)",
     "url": "https://en.wiktionary.org/wiki/anilis#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -252,10 +262,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -265,7 +277,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -277,7 +289,7 @@
    {
     "title": "Wiktionary: aquariolus (Latin)",
     "url": "https://en.wiktionary.org/wiki/aquariolus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -299,10 +311,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -312,7 +326,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -324,7 +338,7 @@
    {
     "title": "Wiktionary: arredo (Latin)",
     "url": "https://en.wiktionary.org/wiki/arredo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -346,10 +360,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -359,7 +375,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -371,7 +387,7 @@
    {
     "title": "Wiktionary: arrigo (Latin)",
     "url": "https://en.wiktionary.org/wiki/arrigo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -393,10 +409,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -406,7 +424,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -418,7 +436,7 @@
    {
     "title": "Wiktionary: arrogo (Latin)",
     "url": "https://en.wiktionary.org/wiki/arrogo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -440,10 +458,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -453,7 +473,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -465,7 +485,7 @@
    {
     "title": "Wiktionary: asinus (Latin)",
     "url": "https://en.wiktionary.org/wiki/asinus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -487,10 +507,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -500,7 +522,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -512,7 +534,7 @@
    {
     "title": "Wiktionary: auceps syllabarum (Latin)",
     "url": "https://en.wiktionary.org/wiki/auceps_syllabarum#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -534,10 +556,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -547,7 +571,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -559,7 +583,7 @@
    {
     "title": "Wiktionary: avunculus (Latin)",
     "url": "https://en.wiktionary.org/wiki/avunculus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -581,10 +605,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -594,7 +620,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -606,7 +632,7 @@
    {
     "title": "Wiktionary: barba tenus sapiens (Latin)",
     "url": "https://en.wiktionary.org/wiki/barba_tenus_sapiens#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -628,10 +654,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -641,7 +669,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -653,7 +681,7 @@
    {
     "title": "Wiktionary: barbarizo (Latin)",
     "url": "https://en.wiktionary.org/wiki/barbarizo#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -675,10 +703,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -688,7 +718,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -700,7 +730,7 @@
    {
     "title": "Wiktionary: baro (Latin)",
     "url": "https://en.wiktionary.org/wiki/baro#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -723,10 +753,12 @@
    "Interjection",
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an interjection.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -736,7 +768,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -748,7 +780,7 @@
    {
     "title": "Wiktionary: basia mihi culum (Latin)",
     "url": "https://en.wiktionary.org/wiki/basia_mihi_culum#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -770,10 +802,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a proper noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "name",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -783,7 +817,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -795,7 +829,7 @@
    {
     "title": "Wiktionary: Beelzebub (Latin)",
     "url": "https://en.wiktionary.org/wiki/Beelzebub#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -817,10 +851,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -830,7 +866,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -842,7 +878,7 @@
    {
     "title": "Wiktionary: berbex (Latin)",
     "url": "https://en.wiktionary.org/wiki/berbex#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -864,10 +900,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -878,7 +916,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -890,7 +928,7 @@
    {
     "title": "Wiktionary: blennus (Latin)",
     "url": "https://en.wiktionary.org/wiki/blennus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -912,10 +950,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -925,7 +965,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -937,7 +977,7 @@
    {
     "title": "Wiktionary: bucco (Latin)",
     "url": "https://en.wiktionary.org/wiki/bucco#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -959,10 +999,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -972,7 +1014,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -984,7 +1026,7 @@
    {
     "title": "Wiktionary: bustirapus (Latin)",
     "url": "https://en.wiktionary.org/wiki/bustirapus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1007,10 +1049,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1020,7 +1064,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1032,7 +1076,7 @@
    {
     "title": "Wiktionary: cacator (Latin)",
     "url": "https://en.wiktionary.org/wiki/cacator#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -1054,10 +1098,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1067,7 +1113,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1079,7 +1125,7 @@
    {
     "title": "Wiktionary: caco (Latin)",
     "url": "https://en.wiktionary.org/wiki/caco#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1101,10 +1147,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1114,7 +1162,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1126,7 +1174,7 @@
    {
     "title": "Wiktionary: caesius (Latin)",
     "url": "https://en.wiktionary.org/wiki/caesius#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1148,10 +1196,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1161,7 +1211,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1173,7 +1223,7 @@
    {
     "title": "Wiktionary: castaneus (Latin)",
     "url": "https://en.wiktionary.org/wiki/castaneus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1195,10 +1245,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1208,7 +1260,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1220,7 +1272,7 @@
    {
     "title": "Wiktionary: caudex (Latin)",
     "url": "https://en.wiktionary.org/wiki/caudex#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1242,10 +1294,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1255,7 +1309,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1267,7 +1321,7 @@
    {
     "title": "Wiktionary: caverna (Latin)",
     "url": "https://en.wiktionary.org/wiki/caverna#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1289,10 +1343,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1302,7 +1358,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1314,7 +1370,7 @@
    {
     "title": "Wiktionary: ceveo (Latin)",
     "url": "https://en.wiktionary.org/wiki/ceveo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1336,10 +1392,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1349,7 +1407,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1361,7 +1419,7 @@
    {
     "title": "Wiktionary: cinaedus (Latin)",
     "url": "https://en.wiktionary.org/wiki/cinaedus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1383,10 +1441,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1396,7 +1456,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1408,7 +1468,7 @@
    {
     "title": "Wiktionary: coleatus (Latin)",
     "url": "https://en.wiktionary.org/wiki/coleatus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1430,10 +1490,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1443,7 +1505,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1455,7 +1517,7 @@
    {
     "title": "Wiktionary: coleus (Latin)",
     "url": "https://en.wiktionary.org/wiki/coleus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1477,10 +1539,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1490,7 +1554,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1502,7 +1566,7 @@
    {
     "title": "Wiktionary: conforio (Latin)",
     "url": "https://en.wiktionary.org/wiki/conforio#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1524,10 +1588,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1537,7 +1603,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1549,7 +1615,7 @@
    {
     "title": "Wiktionary: confutuo (Latin)",
     "url": "https://en.wiktionary.org/wiki/confutuo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1571,10 +1637,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1584,7 +1652,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1596,7 +1664,7 @@
    {
     "title": "Wiktionary: convivo (Latin)",
     "url": "https://en.wiktionary.org/wiki/convivo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1618,10 +1686,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1631,7 +1701,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1643,7 +1713,7 @@
    {
     "title": "Wiktionary: corium (Latin)",
     "url": "https://en.wiktionary.org/wiki/corium#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1665,10 +1735,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1678,7 +1750,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1690,7 +1762,7 @@
    {
     "title": "Wiktionary: criso (Latin)",
     "url": "https://en.wiktionary.org/wiki/criso#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1712,10 +1784,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1725,7 +1799,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1737,7 +1811,7 @@
    {
     "title": "Wiktionary: cruciarius (Latin)",
     "url": "https://en.wiktionary.org/wiki/cruciarius#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1759,10 +1833,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1772,7 +1848,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1784,7 +1860,7 @@
    {
     "title": "Wiktionary: crux (Latin)",
     "url": "https://en.wiktionary.org/wiki/crux#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1806,10 +1882,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1819,7 +1897,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1831,7 +1909,7 @@
    {
     "title": "Wiktionary: cucurbita (Latin)",
     "url": "https://en.wiktionary.org/wiki/cucurbita#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1853,10 +1931,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1866,7 +1946,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1878,7 +1958,7 @@
    {
     "title": "Wiktionary: culibonius (Latin)",
     "url": "https://en.wiktionary.org/wiki/culibonius#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1900,10 +1980,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1913,7 +1995,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1925,7 +2007,7 @@
    {
     "title": "Wiktionary: cunnilingus (Latin)",
     "url": "https://en.wiktionary.org/wiki/cunnilingus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1947,10 +2029,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1960,7 +2044,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1972,7 +2056,7 @@
    {
     "title": "Wiktionary: cuppa (Latin)",
     "url": "https://en.wiktionary.org/wiki/cuppa#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1994,10 +2078,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2007,7 +2093,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2019,7 +2105,7 @@
    {
     "title": "Wiktionary: defututus (Latin)",
     "url": "https://en.wiktionary.org/wiki/defututus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2041,10 +2127,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2054,7 +2142,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2066,7 +2154,7 @@
    {
     "title": "Wiktionary: deglubo (Latin)",
     "url": "https://en.wiktionary.org/wiki/deglubo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2088,10 +2176,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2101,7 +2191,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2113,7 +2203,7 @@
    {
     "title": "Wiktionary: dierectus (Latin)",
     "url": "https://en.wiktionary.org/wiki/dierectus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2135,10 +2225,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2148,7 +2240,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2160,7 +2252,7 @@
    {
     "title": "Wiktionary: diffutuo (Latin)",
     "url": "https://en.wiktionary.org/wiki/diffutuo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2182,10 +2274,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2195,7 +2289,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2207,7 +2301,7 @@
    {
     "title": "Wiktionary: diffututus (Latin)",
     "url": "https://en.wiktionary.org/wiki/diffututus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2229,10 +2323,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2242,7 +2338,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2254,7 +2350,7 @@
    {
     "title": "Wiktionary: domnus (Latin)",
     "url": "https://en.wiktionary.org/wiki/domnus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2276,10 +2372,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2289,7 +2387,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2301,7 +2399,7 @@
    {
     "title": "Wiktionary: duco (Latin)",
     "url": "https://en.wiktionary.org/wiki/duco#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2323,10 +2421,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2336,7 +2436,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2348,7 +2448,7 @@
    {
     "title": "Wiktionary: effutuo (Latin)",
     "url": "https://en.wiktionary.org/wiki/effutuo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2370,10 +2470,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2383,7 +2485,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2395,7 +2497,7 @@
    {
     "title": "Wiktionary: extaliosus (Latin)",
     "url": "https://en.wiktionary.org/wiki/extaliosus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2417,10 +2519,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2430,7 +2534,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2442,7 +2546,7 @@
    {
     "title": "Wiktionary: fascinosus (Latin)",
     "url": "https://en.wiktionary.org/wiki/fascinosus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2464,10 +2568,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2477,7 +2583,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2489,7 +2595,7 @@
    {
     "title": "Wiktionary: fatuus (Latin)",
     "url": "https://en.wiktionary.org/wiki/fatuus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2511,10 +2617,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2524,7 +2632,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2536,7 +2644,7 @@
    {
     "title": "Wiktionary: fello (Latin)",
     "url": "https://en.wiktionary.org/wiki/fello#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2558,10 +2666,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2571,7 +2681,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2583,7 +2693,7 @@
    {
     "title": "Wiktionary: flexibilis (Latin)",
     "url": "https://en.wiktionary.org/wiki/flexibilis#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2605,10 +2715,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2618,7 +2730,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2630,7 +2742,7 @@
    {
     "title": "Wiktionary: frutex (Latin)",
     "url": "https://en.wiktionary.org/wiki/frutex#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2652,10 +2764,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2665,7 +2779,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2677,7 +2791,7 @@
    {
     "title": "Wiktionary: fungus (Latin)",
     "url": "https://en.wiktionary.org/wiki/fungus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2699,10 +2813,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2712,7 +2828,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2724,7 +2840,7 @@
    {
     "title": "Wiktionary: fur (Latin)",
     "url": "https://en.wiktionary.org/wiki/fur#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2746,10 +2862,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2759,7 +2877,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2771,7 +2889,7 @@
    {
     "title": "Wiktionary: furcifer (Latin)",
     "url": "https://en.wiktionary.org/wiki/furcifer#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2793,10 +2911,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2806,7 +2926,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2818,7 +2938,7 @@
    {
     "title": "Wiktionary: furia (Latin)",
     "url": "https://en.wiktionary.org/wiki/furia#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -2841,10 +2961,12 @@
    "Interjection",
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an interjection.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2854,7 +2976,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2866,7 +2988,7 @@
    {
     "title": "Wiktionary: futue te (Latin)",
     "url": "https://en.wiktionary.org/wiki/futue_te#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2889,10 +3011,12 @@
    "Interjection",
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an interjection.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2902,7 +3026,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2914,7 +3038,7 @@
    {
     "title": "Wiktionary: futue te ipsum (Latin)",
     "url": "https://en.wiktionary.org/wiki/futue_te_ipsum#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2936,10 +3060,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2949,7 +3075,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -2961,7 +3087,7 @@
    {
     "title": "Wiktionary: fututio (Latin)",
     "url": "https://en.wiktionary.org/wiki/fututio#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -2983,10 +3109,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -2996,7 +3124,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3008,7 +3136,7 @@
    {
     "title": "Wiktionary: fututor (Latin)",
     "url": "https://en.wiktionary.org/wiki/fututor#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3030,10 +3158,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3043,7 +3173,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3055,7 +3185,7 @@
    {
     "title": "Wiktionary: fututrix (Latin)",
     "url": "https://en.wiktionary.org/wiki/fututrix#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3077,10 +3207,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3090,7 +3222,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3102,7 +3234,7 @@
    {
     "title": "Wiktionary: glubo (Latin)",
     "url": "https://en.wiktionary.org/wiki/glubo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3124,10 +3256,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3137,7 +3271,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3149,7 +3283,7 @@
    {
     "title": "Wiktionary: gurdus (Latin)",
     "url": "https://en.wiktionary.org/wiki/gurdus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3172,10 +3306,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3185,7 +3321,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3197,7 +3333,7 @@
    {
     "title": "Wiktionary: hircosus (Latin)",
     "url": "https://en.wiktionary.org/wiki/hircosus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -3219,10 +3355,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adverb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adverb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3232,7 +3370,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3244,7 +3382,7 @@
    {
     "title": "Wiktionary: hoze (Latin)",
     "url": "https://en.wiktionary.org/wiki/hoze#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3266,10 +3404,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3279,7 +3419,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3291,7 +3431,7 @@
    {
     "title": "Wiktionary: idiota (Latin)",
     "url": "https://en.wiktionary.org/wiki/idiota#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3314,10 +3454,12 @@
    "Interjection",
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an interjection.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3327,7 +3469,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3339,7 +3481,7 @@
    {
     "title": "Wiktionary: in culum tuum trude (Latin)",
     "url": "https://en.wiktionary.org/wiki/in_culum_tuum_trude#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3361,10 +3503,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3374,7 +3518,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3386,7 +3530,7 @@
    {
     "title": "Wiktionary: inquilinus (Latin)",
     "url": "https://en.wiktionary.org/wiki/inquilinus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3408,10 +3552,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3421,7 +3567,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3433,7 +3579,7 @@
    {
     "title": "Wiktionary: interpedio (Latin)",
     "url": "https://en.wiktionary.org/wiki/interpedio#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3456,10 +3602,12 @@
    "Vulgar",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3469,7 +3617,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3481,7 +3629,7 @@
    {
     "title": "Wiktionary: irrumator (Latin)",
     "url": "https://en.wiktionary.org/wiki/irrumator#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\", \"derogatory\"."
    }
   ]
  },
@@ -3503,10 +3651,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3516,7 +3666,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3528,7 +3678,7 @@
    {
     "title": "Wiktionary: irrumo (Latin)",
     "url": "https://en.wiktionary.org/wiki/irrumo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3550,10 +3700,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3563,7 +3715,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3575,7 +3727,7 @@
    {
     "title": "Wiktionary: landica (Latin)",
     "url": "https://en.wiktionary.org/wiki/landica#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3597,10 +3749,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3610,7 +3764,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3622,7 +3776,7 @@
    {
     "title": "Wiktionary: landicosus (Latin)",
     "url": "https://en.wiktionary.org/wiki/landicosus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3644,10 +3798,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3657,7 +3813,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3669,7 +3825,7 @@
    {
     "title": "Wiktionary: latrocinium (Latin)",
     "url": "https://en.wiktionary.org/wiki/latrocinium#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3691,10 +3847,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3704,7 +3862,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3716,7 +3874,7 @@
    {
     "title": "Wiktionary: leguleius (Latin)",
     "url": "https://en.wiktionary.org/wiki/leguleius#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3738,10 +3896,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3751,7 +3911,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3763,7 +3923,7 @@
    {
     "title": "Wiktionary: ligatura (Latin)",
     "url": "https://en.wiktionary.org/wiki/ligatura#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -3785,10 +3945,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3798,7 +3960,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3810,7 +3972,7 @@
    {
     "title": "Wiktionary: loripes (Latin)",
     "url": "https://en.wiktionary.org/wiki/loripes#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3832,10 +3994,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3845,7 +4009,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3857,7 +4021,7 @@
    {
     "title": "Wiktionary: maccus (Latin)",
     "url": "https://en.wiktionary.org/wiki/maccus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3879,10 +4043,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3892,7 +4058,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3904,7 +4070,7 @@
    {
     "title": "Wiktionary: mastigia (Latin)",
     "url": "https://en.wiktionary.org/wiki/mastigia#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3926,10 +4092,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3939,7 +4107,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3951,7 +4119,7 @@
    {
     "title": "Wiktionary: matula (Latin)",
     "url": "https://en.wiktionary.org/wiki/matula#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -3973,10 +4141,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -3986,7 +4156,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -3998,7 +4168,7 @@
    {
     "title": "Wiktionary: mentulatus (Latin)",
     "url": "https://en.wiktionary.org/wiki/mentulatus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4020,10 +4190,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a proper noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this name vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "name",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a proper noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4033,7 +4205,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4045,7 +4217,7 @@
    {
     "title": "Wiktionary: Morbovia (Latin)",
     "url": "https://en.wiktionary.org/wiki/Morbovia#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4067,10 +4239,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun or verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun and a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4081,7 +4255,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4093,7 +4267,7 @@
    {
     "title": "Wiktionary: morio (Latin)",
     "url": "https://en.wiktionary.org/wiki/morio#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4115,10 +4289,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4128,7 +4304,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4140,7 +4316,7 @@
    {
     "title": "Wiktionary: muliebris (Latin)",
     "url": "https://en.wiktionary.org/wiki/muliebris#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4162,10 +4338,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4175,7 +4353,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4187,7 +4365,7 @@
    {
     "title": "Wiktionary: mulus (Latin)",
     "url": "https://en.wiktionary.org/wiki/mulus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4209,10 +4387,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4222,7 +4402,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4234,7 +4414,7 @@
    {
     "title": "Wiktionary: mus (Latin)",
     "url": "https://en.wiktionary.org/wiki/mus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4256,10 +4436,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4269,7 +4451,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4281,7 +4463,7 @@
    {
     "title": "Wiktionary: muto (Latin)",
     "url": "https://en.wiktionary.org/wiki/muto#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4303,10 +4485,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4316,7 +4500,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4328,7 +4512,7 @@
    {
     "title": "Wiktionary: mutuniatus (Latin)",
     "url": "https://en.wiktionary.org/wiki/mutuniatus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4350,10 +4534,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4363,7 +4549,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4375,7 +4561,7 @@
    {
     "title": "Wiktionary: mutunium (Latin)",
     "url": "https://en.wiktionary.org/wiki/mutunium#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4397,10 +4583,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4410,7 +4598,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4422,7 +4610,7 @@
    {
     "title": "Wiktionary: offula (Latin)",
     "url": "https://en.wiktionary.org/wiki/offula#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4444,10 +4632,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4457,7 +4647,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4469,7 +4659,7 @@
    {
     "title": "Wiktionary: opera (Latin)",
     "url": "https://en.wiktionary.org/wiki/opera#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4491,10 +4681,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4504,7 +4696,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4516,7 +4708,7 @@
    {
     "title": "Wiktionary: opicus (Latin)",
     "url": "https://en.wiktionary.org/wiki/opicus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4538,10 +4730,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4551,7 +4745,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4563,7 +4757,7 @@
    {
     "title": "Wiktionary: pathicus (Latin)",
     "url": "https://en.wiktionary.org/wiki/pathicus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4585,10 +4779,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4598,7 +4794,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4610,7 +4806,7 @@
    {
     "title": "Wiktionary: pecus (Latin)",
     "url": "https://en.wiktionary.org/wiki/pecus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4632,10 +4828,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4645,7 +4843,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4657,7 +4855,7 @@
    {
     "title": "Wiktionary: pedico (Latin)",
     "url": "https://en.wiktionary.org/wiki/pedico#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4679,10 +4877,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4692,7 +4892,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4704,7 +4904,7 @@
    {
     "title": "Wiktionary: peditastellus (Latin)",
     "url": "https://en.wiktionary.org/wiki/peditastellus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4726,10 +4926,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4739,7 +4941,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4751,7 +4953,7 @@
    {
     "title": "Wiktionary: pedo (Latin)",
     "url": "https://en.wiktionary.org/wiki/pedo#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4773,10 +4975,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4786,7 +4990,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4798,7 +5002,7 @@
    {
     "title": "Wiktionary: percido (Latin)",
     "url": "https://en.wiktionary.org/wiki/percido#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4820,10 +5024,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4833,7 +5039,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4845,7 +5051,7 @@
    {
     "title": "Wiktionary: perficio (Latin)",
     "url": "https://en.wiktionary.org/wiki/perficio#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -4867,10 +5073,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4880,7 +5088,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4892,7 +5100,7 @@
    {
     "title": "Wiktionary: permities (Latin)",
     "url": "https://en.wiktionary.org/wiki/permities#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4914,10 +5122,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4927,7 +5137,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4939,7 +5149,7 @@
    {
     "title": "Wiktionary: pharmacopola (Latin)",
     "url": "https://en.wiktionary.org/wiki/pharmacopola#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -4961,10 +5171,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -4974,7 +5186,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -4986,7 +5198,7 @@
    {
     "title": "Wiktionary: pissintunicus (Latin)",
     "url": "https://en.wiktionary.org/wiki/pissintunicus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5008,10 +5220,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5021,7 +5235,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5033,7 +5247,7 @@
    {
     "title": "Wiktionary: popellus (Latin)",
     "url": "https://en.wiktionary.org/wiki/popellus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5055,10 +5269,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5068,7 +5284,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5080,7 +5296,7 @@
    {
     "title": "Wiktionary: porcella (Latin)",
     "url": "https://en.wiktionary.org/wiki/porcella#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5102,10 +5318,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5115,7 +5333,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5127,7 +5345,7 @@
    {
     "title": "Wiktionary: porcus (Latin)",
     "url": "https://en.wiktionary.org/wiki/porcus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5149,10 +5367,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5162,7 +5382,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5174,7 +5394,7 @@
    {
     "title": "Wiktionary: putidus (Latin)",
     "url": "https://en.wiktionary.org/wiki/putidus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5196,10 +5416,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5209,7 +5431,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5221,7 +5443,7 @@
    {
     "title": "Wiktionary: putta (Latin)",
     "url": "https://en.wiktionary.org/wiki/putta#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5243,10 +5465,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5256,7 +5480,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5268,7 +5492,7 @@
    {
     "title": "Wiktionary: putus (Latin)",
     "url": "https://en.wiktionary.org/wiki/putus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5290,10 +5514,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5303,7 +5529,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5315,7 +5541,7 @@
    {
     "title": "Wiktionary: resupino (Latin)",
     "url": "https://en.wiktionary.org/wiki/resupino#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5337,10 +5563,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5350,7 +5578,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5362,7 +5590,7 @@
    {
     "title": "Wiktionary: rex (Latin)",
     "url": "https://en.wiktionary.org/wiki/rex#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5384,10 +5612,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5397,7 +5627,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5409,7 +5639,7 @@
    {
     "title": "Wiktionary: rhetor (Latin)",
     "url": "https://en.wiktionary.org/wiki/rhetor#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5431,10 +5661,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5444,7 +5676,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5456,7 +5688,7 @@
    {
     "title": "Wiktionary: rima (Latin)",
     "url": "https://en.wiktionary.org/wiki/rima#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5478,10 +5710,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5491,7 +5725,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5503,7 +5737,7 @@
    {
     "title": "Wiktionary: simia (Latin)",
     "url": "https://en.wiktionary.org/wiki/simia#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5525,10 +5759,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5538,7 +5774,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5550,7 +5786,7 @@
    {
     "title": "Wiktionary: sociofraudus (Latin)",
     "url": "https://en.wiktionary.org/wiki/sociofraudus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5572,10 +5808,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5585,7 +5823,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5597,7 +5835,7 @@
    {
     "title": "Wiktionary: sterculinum (Latin)",
     "url": "https://en.wiktionary.org/wiki/sterculinum#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5619,10 +5857,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5632,7 +5872,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5644,7 +5884,7 @@
    {
     "title": "Wiktionary: stipes (Latin)",
     "url": "https://en.wiktionary.org/wiki/stipes#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5666,10 +5906,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5679,7 +5921,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5691,7 +5933,7 @@
    {
     "title": "Wiktionary: supellex (Latin)",
     "url": "https://en.wiktionary.org/wiki/supellex#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5713,10 +5955,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5726,7 +5970,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5738,7 +5982,7 @@
    {
     "title": "Wiktionary: truncus (Latin)",
     "url": "https://en.wiktionary.org/wiki/truncus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5760,10 +6004,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5773,7 +6019,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5785,7 +6031,7 @@
    {
     "title": "Wiktionary: vacerra (Latin)",
     "url": "https://en.wiktionary.org/wiki/vacerra#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5807,10 +6053,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5820,7 +6068,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5832,7 +6080,7 @@
    {
     "title": "Wiktionary: vappa (Latin)",
     "url": "https://en.wiktionary.org/wiki/vappa#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5854,10 +6102,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5867,7 +6117,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5879,7 +6129,7 @@
    {
     "title": "Wiktionary: vapulo (Latin)",
     "url": "https://en.wiktionary.org/wiki/vapulo#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5901,10 +6151,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5914,7 +6166,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5926,7 +6178,7 @@
    {
     "title": "Wiktionary: verbero (Latin)",
     "url": "https://en.wiktionary.org/wiki/verbero#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -5948,10 +6200,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -5961,7 +6215,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -5973,7 +6227,7 @@
    {
     "title": "Wiktionary: verpa (Latin)",
     "url": "https://en.wiktionary.org/wiki/verpa#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -5995,10 +6249,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this gesture name vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "gesture",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -6009,7 +6265,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -6021,7 +6277,7 @@
    {
     "title": "Wiktionary: verpus (Latin)",
     "url": "https://en.wiktionary.org/wiki/verpus#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -6043,10 +6299,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -6056,7 +6314,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -6068,7 +6326,7 @@
    {
     "title": "Wiktionary: vervex (Latin)",
     "url": "https://en.wiktionary.org/wiki/vervex#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -6090,10 +6348,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -6103,7 +6363,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -6115,7 +6375,7 @@
    {
     "title": "Wiktionary: voro (Latin)",
     "url": "https://en.wiktionary.org/wiki/voro#Latin",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -6137,10 +6397,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as an adjective.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -6150,7 +6412,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -6162,7 +6424,7 @@
    {
     "title": "Wiktionary: vulgatus (Latin)",
     "url": "https://en.wiktionary.org/wiki/vulgatus#Latin",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  }

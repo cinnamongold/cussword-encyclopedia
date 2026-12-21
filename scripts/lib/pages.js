@@ -8,19 +8,19 @@ const {
 const CATEGORY_PAGE_SIZE = 80;
 
 const DIM_INTROS = {
-  language: 'Languages in the list, including historical stages such as Latin and Old English.',
-  family: 'Languages grouped by the family they belong to.',
-  region: 'Parts of the world where the words are used. An entry can have more than one region.',
-  era: 'The period when the word was first recorded, where a date is known.',
-  type: 'The kind of profanity: insult, sexual, scatological, blasphemy, slur, oath, intensifier, interjection, anatomical or a dictionary tag such as vulgar or offensive.',
-  strength: 'A rating from 1 to 5 for how strong the word is in its main speech community. Context can change it.',
-  pos: 'How the word works in a sentence. An entry can have more than one part of speech.',
+  language: 'Entries in each language, including historical stages like Latin and Old English.',
+  family: 'Languages grouped by family.',
+  region: 'Where the words are used.',
+  era: 'The earliest recorded period, where a date is known.',
+  type: 'The kind of profanity, from insults and slurs to dictionary labels like vulgar.',
+  strength: 'A 1 to 5 rating for how strong a word feels in its main speech community.',
+  pos: 'How the word works in a sentence.',
   origin: 'How the word entered the language or was formed.',
-  script: 'The writing system used for the headword and example.',
-  slur: 'Whether the word targets a group of people. Slur pages explain who is targeted and why it harms.',
+  script: 'The writing system used for the headword.',
+  slur: 'Whether the word targets a group of people.',
   archaic: 'Whether the word is out of everyday use or belongs to an older stage of the language.',
-  length: 'How many letters and digits the headword has. Short is 1 to 4, Medium is 5 to 8 and Long is 9 or more.',
-  evidence: 'How much documentation exists for the entry: documented, limited or folklore.'
+  length: 'How many letters and digits the headword has.',
+  evidence: 'How much documentation supports the entry.'
 };
 
 const {
@@ -83,8 +83,8 @@ function renderHome(model) {
       </div>
       <div class="hero-intro">
         <div class="hero-copy">
-          <p class="kicker">${icon('spark', 16)} Swear words, insults, oaths and slurs, with sources</p>
-          <p class="hero-lead">A growing list of swear words, insults and slurs from many languages and eras. Every entry shows what the word means, where it is used and where the information comes from.</p>
+          <p class="kicker">${icon('spark', 16)} Swear words, insults, oaths and slurs</p>
+          <p class="hero-lead">A list of swear words, insults, oaths and slurs from many languages and eras. Each entry explains the meaning and usage, and cites the sources behind the facts.</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="browse.html">${icon('search', 19)} Browse and search</a>
             <a class="btn btn-secondary btn-lg" href="categories.html">${icon('grid', 19)} Browse categories</a>
@@ -109,66 +109,17 @@ function renderHome(model) {
     </div>
   </section>
 
-  <section class="wrap home-honesty" aria-labelledby="scope-title">
-    <div class="honesty-card">
-      <div class="honesty-icon">${icon('info', 24)}</div>
-      <div>
-        <h2 id="scope-title">What is in this list</h2>
-        <p>No list can hold every swear word ever spoken. This one has <strong>${stats.entries} entries in ${stats.languages} languages</strong> so far. We add a word only when a dictionary or other reference records it. If a detail is missing, the entry says &ldquo;Some information unavailable&rdquo;.</p>
-        <p><a class="text-link" href="method.html">How we build the list ${icon('arrow-right', 16)}</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap home-how" aria-labelledby="how-title">
-    <div class="section-title"><p class="kicker">Start here</p><h2 id="how-title">Ways to browse</h2></div>
-    <div class="how-grid">
-      <article class="how-card">
-        <span class="how-icon">${icon('search', 24)}</span>
-        <h3>Search and filter</h3>
-        <p>Search the text of every entry. Then narrow the list by language, region, era, strength, type or any other filter.</p>
-        <a class="text-link" href="browse.html">Open Browse ${icon('arrow-right', 16)}</a>
-      </article>
-      <article class="how-card">
-        <span class="how-icon">${icon('grid', 24)}</span>
-        <h3>Start from a category</h3>
-        <p>Every filter value has its own page. Open one to see the matching words and links to nearby categories.</p>
-        <a class="text-link" href="categories.html">See all ${stats.categories} categories ${icon('arrow-right', 16)}</a>
-      </article>
-      <article class="how-card">
-        <span class="how-icon">${icon('book', 24)}</span>
-        <h3>Read an entry</h3>
-        <p>Each word page shows the meaning, usage, grammar, history, an example and sources. When a detail is missing, the page says so.</p>
-        <a class="text-link" href="#featured">See sample entries ${icon('arrow-right', 16)}</a>
-      </article>
-    </div>
-  </section>
-
   <section class="wrap home-featured" id="featured" aria-labelledby="featured-title">
     <div class="section-title-row">
       <div class="section-title"><p class="kicker">Sample entries</p><h2 id="featured-title">A few entries to start with</h2></div>
       <a class="btn btn-secondary" href="browse.html">${icon('list', 18)} See all ${stats.entries} entries</a>
     </div>
     ${entryGrid(featured, '', { compact: true })}
-  </section>
-
-  <section class="wrap home-closing">
-    <div class="closing-card">
-      <div>
-        <p class="kicker">Keep browsing</p>
-        <h2>Narrow the list your way.</h2>
-        <p>${stats.categories} categories and ${DIMENSIONS.length} filters, all built from the same data file.</p>
-      </div>
-      <div class="closing-actions">
-        <a class="btn btn-primary" href="browse.html">${icon('filter', 18)} Open Browse</a>
-        <a class="btn btn-secondary" href="method.html">${icon('info', 18)} Read the method</a>
-      </div>
-    </div>
   </section>`;
 
   return layout({
     title: 'THE CUSSWORD ENCYCLOPEDIA',
-    description: `A searchable list of ${stats.entries} swear words, insults, oaths and slurs in ${stats.languages} languages and ${stats.families} language families. Every entry lists its sources.`,
+    description: `A searchable list of ${stats.entries} swear words, insults, oaths and slurs in ${stats.languages} languages and ${stats.families} language families, with sources for every entry.`,
     base: '', active: 'home', body, bodyClass: 'page-home'
   });
 }
@@ -184,7 +135,7 @@ function firstSentenceText(text) {
 
 function searchTagsFor(e) {
   return [].concat(
-    e.types, e.pos, e.origins, [e.script], [e.strength == null ? 'not rated' : String(e.strength)],
+    e.types, e.pos, e.origins, [e.script], [String(e.strength)],
     e.archaic ? ['archaic'] : [], e.slur ? ['slur'] : [], [e.family], e.regions, [e.era]
   ).join(' ');
 }
@@ -348,7 +299,7 @@ function renderBrowse(model) {
   <header class="page-header page-header-tight"><div class="wrap">
     <p class="kicker">${icon('search', 16)} Search and filter</p>
     <h1>Browse and search</h1>
-    <p class="lead">Search the text of every entry. Then use the filters to narrow the list. Counts update as you go.</p>
+    <p class="lead">Search the text of every entry, and use the filters to narrow the list. Counts update as you go.</p>
   </div></header>
 
   <section class="wrap browse-shell" aria-label="Search and filter entries">
@@ -356,7 +307,7 @@ function renderBrowse(model) {
       <label class="search-box" for="q">
         ${icon('search', 21)}
         <span class="sr-only">Search all entries</span>
-        <input id="q" name="q" type="search" placeholder="Search words, meanings, languages, sources" autocomplete="off" spellcheck="false">
+        <input id="q" name="q" type="search" placeholder="Search words, meanings, languages or sources" autocomplete="off" spellcheck="false">
         <button class="icon-button" id="clear-q" type="button" aria-label="Clear search" hidden>${icon('x', 18)}</button>
       </label>
       <button class="btn btn-secondary filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filters">
@@ -384,7 +335,7 @@ function renderBrowse(model) {
     <div class="browse-layout">
       <aside class="filters" id="filters" aria-label="Filters">
         <div class="filters-head">
-          <div><p class="panel-label">Filters</p><p class="filters-hint">Pick as many values as you like. Inside one group, a word needs to match at least one value. Across groups, it must match every group.</p></div>
+          <div><p class="panel-label">Filters</p><p class="filters-hint">Pick as many values as you like. Inside a group, one match is enough, and between groups a word has to match every active group.</p></div>
           <button class="btn btn-quiet" id="reset-filters" type="button">${icon('reset', 16)} Reset</button>
         </div>
         <div id="filter-groups" class="filter-groups"></div>
@@ -398,13 +349,13 @@ function renderBrowse(model) {
     </div>
   </section>
   <noscript>
-    <div class="wrap"><div class="callout callout-info"><div class="callout-icon">${icon('info', 22)}</div><div><h2>Search and filters need JavaScript</h2><p>You can still read every entry from <a href="categories.html">the category index</a> or open a category such as <a href="categories/type-slur.html">Slur</a>.</p></div></div></div>
+    <div class="wrap"><div class="callout callout-info"><div class="callout-icon">${icon('info', 22)}</div><div><h2>Search and filters need JavaScript</h2><p>You can still open the <a href="categories.html">filter index</a> or go straight to the <a href="sources.html">source list</a>.</p></div></div></div>
   </noscript>`;
 
   const extraScript = `<script src="assets/browse-index.js" defer></script>\n  <script src="assets/browse.js" defer></script>`;
   return layout({
     title: 'Browse and search',
-    description: `Search and filter all ${stats.entries} entries by language, family, region, era, type, strength, part of speech, origin, script, slur status, archaic status and length.`,
+    description: `Search and filter all ${stats.entries} entries by language, family, region, era, type, strength, part of speech, origin, script, slur status, archaic status, length and evidence.`,
     base: '', active: 'browse', body, bodyClass: 'page-browse', extraScript
   });
 }
@@ -417,14 +368,14 @@ function renderCategories(model) {
   const { stats, dimensions } = model;
   const jump = dimensions.map(d => `<a class="jump-link" href="#dim-${d.key}">${icon(d.icon, 16)}<span>${esc(d.label)}</span><span class="count">${d.categories.length}</span></a>`).join('');
   const sections = dimensions.map(d => {
-    const tiles = d.categories.map(c => `<a class="category-tile" href="categories/${c.id}.html">
+    const tiles = d.categories.map(c => `<a class="category-tile" href="${catHref('', c.dimKey, c.value)}">
         <span class="tile-name">${esc(c.display)}</span>
         <span class="count" aria-label="${c.count} entries">${c.count}</span>
       </a>`).join('');
     return `<section class="dimension-section" id="dim-${d.key}" aria-labelledby="dim-${d.key}-title">
       <div class="dimension-head">
         <div class="dimension-title"><span class="dimension-icon">${icon(d.icon, 23)}</span><div><h2 id="dim-${d.key}-title">${esc(d.label)}</h2><p>${esc(DIM_INTROS[d.key] || '')}</p></div></div>
-        <span class="dimension-meta">${d.categories.length} categories</span>
+        <span class="dimension-meta">${d.categories.length} values</span>
       </div>
       <div class="cat-grid">${tiles}</div>
     </section>`;
@@ -434,92 +385,47 @@ function renderCategories(model) {
   ${pageHeader({
     kicker: 'Categories',
     title: 'All categories',
-    lead: `Every filter value has its own page. Right now there are <strong>${stats.categories} categories</strong> across <strong>${dimensions.length} fields</strong>. Open a category to see its entries and related categories.`,
+    lead: `The list uses <strong>${stats.categories} filter values</strong> across <strong>${dimensions.length} fields</strong>. Pick one and Browse opens with that filter ready, so you can add another filter or search from there.`,
     meta: `<a class="btn btn-primary" href="browse.html">${icon('search', 18)} Browse and search</a>`
   })}
   <div class="wrap">
     <nav class="jump-nav" aria-label="Jump to a filter field">${jump}</nav>
     ${sections}
-    <div class="closing-card"><div><p class="kicker">Need two filters?</p><h2>Combine them in Browse.</h2><p>A category page shows one value at a time. Browse lets you combine filters and search the text at the same time.</p></div><div class="closing-actions"><a class="btn btn-primary" href="browse.html">${icon('filter', 18)} Open Browse</a></div></div>
+    <div class="closing-card"><div><p class="kicker">Need two filters?</p><h2>Add them in Browse.</h2><p>Each value above opens Browse with one filter set. Add another filter there, or search inside the results.</p></div><div class="closing-actions"><a class="btn btn-primary" href="browse.html">${icon('filter', 18)} Open Browse</a></div></div>
   </div>`;
   return layout({
     title: 'All categories',
-    description: `All ${stats.categories} categories across languages, families, regions, eras, types, strength, grammar, origin, script, slur status, archaic status and length.`,
+    description: `All ${stats.categories} filter values across languages, families, regions, eras, types, strength, grammar, origin, script, slur status, archaic status, length and evidence.`,
     base: '', active: 'categories', body, bodyClass: 'page-categories'
   });
 }
 
 // ---------------------------------------------------------------------------
-// Single category page (with optional paging for large categories)
+// Old category URLs become small redirect shells that open the matching
+// Browse filter. The full lists are rendered in the browser from the index.
 // ---------------------------------------------------------------------------
 
-function renderCategory(model, cat, { page = 1, pageSize = CATEGORY_PAGE_SIZE } = {}) {
-  const base = '../';
-  const dim = dimensionByKey(cat.dimKey);
+function renderCategoryShell(cat, { page = 1 } = {}) {
   const params = new URLSearchParams();
   params.set(cat.dimKey, String(cat.value));
-  const browseHref = `${base}browse.html?${params.toString()}`;
-  const totalPages = Math.max(1, Math.ceil(cat.entries.length / pageSize));
-  const cur = Math.min(Math.max(1, page), totalPages);
-  const shown = cat.entries.slice((cur - 1) * pageSize, cur * pageSize);
-  const pageHref = n => `${cat.id}${n === 1 ? '' : `-p${n}`}.html`;
-  const pager = pagerHtml(cur, totalPages, pageHref, `Pages in ${cat.dimLabel}: ${cat.display}`);
-  const pagerTop = totalPages > 1 ? pager : '';
-  const crumbs = breadcrumbs([
-    { label: 'Home', href: `${base}index.html` },
-    { label: 'Categories', href: `${base}categories.html` },
-    { label: cat.dimLabel, href: `${base}categories.html#dim-${cat.dimKey}` },
-    { label: cat.display }
-  ]);
-  const related = cat.related.length
-    ? `<div class="related-cats">${cat.related.map(x => catLink(x.cat, base)).join('')}</div>`
-    : `<p class="muted">No other category shares entries with this one yet.</p>`;
-  const pageNote = totalPages > 1 ? ` Page ${cur} of ${totalPages}.` : '';
-
-  const body = `
-  <header class="page-header category-header"><div class="wrap">
-    ${crumbs}
-    <p class="kicker">${icon(cat.dimIcon, 16)} ${esc(cat.dimLabel)} category</p>
-    <h1>${esc(cat.display)}</h1>
-    <p class="lead">${esc(cat.blurb)}</p>
-    <div class="page-meta">
-      <span class="meta-pill">${icon('book', 16)} ${cat.count} ${cat.count === 1 ? 'entry' : 'entries'}</span>
-      <a class="btn btn-primary" href="${browseHref}">${icon('filter', 18)} Open in Browse</a>
-      <a class="btn btn-secondary" href="${base}categories.html">${icon('grid', 18)} All categories</a>
-    </div>
-  </div></header>
-
-  <section class="wrap category-body">
-    <section class="related-panel" aria-labelledby="related-cats-title">
-      <div class="section-title"><p class="kicker">Related</p><h2 id="related-cats-title">Related categories</h2></div>
-      <p class="muted">These categories share entries with <strong>${esc(cat.display)}</strong>. The number on each link is the size of that category.</p>
-      ${related}
-    </section>
-
-    <section aria-labelledby="cat-entries-title">
-      <div class="section-title-row">
-        <div class="section-title"><p class="kicker">${cat.count} ${cat.count === 1 ? 'entry' : 'entries'}${totalPages > 1 ? ` · page ${cur} of ${totalPages}` : ''}</p><h2 id="cat-entries-title">Entries in this category</h2></div>
-        <a class="text-link" href="${base}browse.html?${params.toString()}">${icon('search', 17)} Search within these entries</a>
-      </div>
-      ${pagerTop}
-      ${entryRowList(shown, base)}
-      ${pager}
-    </section>
-
-    <nav class="prev-next category-nav" aria-label="More categories">
-      <a class="prev-next-link" href="${base}categories.html"><span class="pn-label">${icon('arrow-left', 16)} Back to</span><span class="pn-title">All categories</span></a>
-      <a class="prev-next-link pn-right" href="${base}browse.html?${params.toString()}"><span class="pn-label">Add more filters ${icon('arrow-right', 16)}</span><span class="pn-title">Open in Browse</span></a>
-    </nav>
-  </section>`;
-
-  return layout({
-    title: `${cat.dimLabel}: ${cat.display}${cur > 1 ? ` (page ${cur})` : ''}`,
-    description: `${cat.count} entries in the category ${cat.dimLabel}: ${cat.display}. ${cat.blurb}${pageNote}`,
-    base, active: 'categories', body, bodyClass: 'page-category'
-  });
+  const target = `../browse.html?${params.toString()}`;
+  const title = `${cat.dimLabel}: ${cat.display}${page > 1 ? ` (page ${page})` : ''}`;
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)} · The Cussword Encyclopedia</title>
+  <meta http-equiv="refresh" content="0; url=${esc(target)}">
+  <link rel="canonical" href="${esc(target)}">
+</head>
+<body>
+  <p><a href="${esc(target)}">Open ${esc(cat.dimLabel)}: ${esc(cat.display)} in Browse</a></p>
+</body>
+</html>`;
 }
 
 module.exports = {
-  renderHome, renderBrowse, buildBrowseFiles, renderCategories, renderCategory,
+  renderHome, renderBrowse, buildBrowseFiles, renderCategories, renderCategoryShell,
   pagerHtml, pageNumbers, CATEGORY_PAGE_SIZE
 };

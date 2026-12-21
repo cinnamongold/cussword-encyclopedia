@@ -6,7 +6,7 @@
   var INDEX = window.__CUSS_INDEX__;
   var dataEl = document.getElementById('results');
   if (!INDEX || !dataEl) {
-    if (dataEl) dataEl.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Reload the page. If the problem stays, open the category index instead.</p></div>';
+    if (dataEl) dataEl.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Reload the page, or open the <a href="categories.html">filter index</a> instead.</p></div>';
     return;
   }
 
@@ -23,7 +23,6 @@
     return (arr || []).map(function (i) { return optionValue(dimKey, i); });
   }
   function strengthLabel(n) {
-    if (n == null) return 'Some information unavailable';
     var labels = INDEX.strengthLabels || {};
     return labels[n] || labels[String(n)] || String(n);
   }
@@ -34,7 +33,7 @@
     var family = optionValue('family', r[3]);
     var regions = optionValues('region', r[4]);
     var era = optionValue('era', r[5]);
-    var strength = r[6] == null ? null : r[6];
+    var strength = r[6];
     var types = optionValues('type', r[7]);
     var pos = optionValues('pos', r[8]);
     var origins = optionValues('origin', r[9]);
@@ -43,7 +42,7 @@
     var archaic = !!r[12];
     var slur = !!r[13];
     var lengthBucket = optionValue('length', r[14]);
-    var tagParts = [].concat(types, pos, origins, [script], [strength == null ? 'not rated' : String(strength)], archaic ? ['archaic'] : [], slur ? ['slur'] : [], [family], regions, [era]).join(' ');
+    var tagParts = [].concat(types, pos, origins, [script], [String(strength)], archaic ? ['archaic'] : [], slur ? ['slur'] : [], [family], regions, [era]).join(' ');
     return {
       id: r[0], headword: r[1], romanization: '', language: language, family: family, regions: regions,
       era: era, eraIndex: INDEX.eraOrder ? INDEX.eraOrder.indexOf(era) : -1, strength: strength,
@@ -176,7 +175,7 @@
       case 'region': return e.regions;
       case 'era': return [e.era];
       case 'type': return e.types;
-      case 'strength': return [e.strength == null ? 'unknown' : String(e.strength)];
+      case 'strength': return [String(e.strength)];
       case 'pos': return e.pos;
       case 'origin': return e.origins;
       case 'script': return [e.script];
@@ -231,18 +230,11 @@
   function sortList(list, sort, tokens) {
     var arr = list.slice();
     function alpha(a, b) { return byAlpha(a.headword, b.headword) || byAlpha(a.language, b.language); }
-    function strengthValue(e) { return e.strength == null ? -1 : e.strength; }
     switch (sort) {
       case 'headword-asc': arr.sort(alpha); break;
       case 'headword-desc': arr.sort(function (a, b) { return alpha(b, a); }); break;
-      case 'strength-desc': arr.sort(function (a, b) { return (strengthValue(b) - strengthValue(a)) || alpha(a, b); }); break;
-      case 'strength-asc':
-        arr.sort(function (a, b) {
-          var av = a.strength == null ? 99 : a.strength;
-          var bv = b.strength == null ? 99 : b.strength;
-          return (av - bv) || alpha(a, b);
-        });
-        break;
+      case 'strength-desc': arr.sort(function (a, b) { return (b.strength - a.strength) || alpha(a, b); }); break;
+      case 'strength-asc': arr.sort(function (a, b) { return (a.strength - b.strength) || alpha(a, b); }); break;
       case 'era-asc': arr.sort(function (a, b) { return (eraSortValue(a) - eraSortValue(b)) || alpha(a, b); }); break;
       case 'era-desc':
         arr.sort(function (a, b) {
@@ -372,9 +364,6 @@
   }
 
   function strengthHTML(n, label) {
-    if (n == null) {
-      return '<span class="strength strength-compact strength-unrated" title="No strength rating yet"><span class="strength-text">Not rated</span></span>';
-    }
     var bars = '';
     for (var i = 1; i <= 5; i++) bars += '<span class="bar' + (i <= n ? ' on' : '') + '"></span>';
     return '<span class="strength strength-' + n + ' strength-compact" title="Strength ' + n + ' of 5: ' + esc(label) + '">' +
@@ -409,7 +398,7 @@
 
   function renderResults(list, tokens) {
     if (!list.length) {
-      el.results.innerHTML = '<div class="empty-state"><div class="empty-icon">' + icon('empty', 26) + '</div><h2>No matches</h2><p>Try a shorter search, a different spelling, or fewer filters. Search looks for every word you type.</p><button type="button" class="btn btn-primary" data-clear-all>Clear search and filters</button></div>';
+      el.results.innerHTML = '<div class="empty-state"><div class="empty-icon">' + icon('empty', 26) + '</div><h2>No matches</h2><p>Try fewer filters or a shorter search, and check the spelling. Every word you type has to match.</p><button type="button" class="btn btn-primary" data-clear-all>Clear search and filters</button></div>';
       return;
     }
     var start = (state.page - 1) * PAGE_SIZE;
@@ -630,7 +619,7 @@
     if (el.pager) { el.pager.innerHTML = ''; el.pager.hidden = true; }
     if (el.results.getAttribute('data-loading') !== 'search') {
       el.results.setAttribute('data-loading', 'search');
-      el.results.innerHTML = '<div class="empty-state"><h2>Loading search data</h2><p>Search loads only the index and language chunks for this query.</p></div>';
+      el.results.innerHTML = '<div class="empty-state"><h2>Loading results</h2><p>Hold on a moment.</p></div>';
     }
     prepareSearch(tokens).then(function (chunks) {
       if (seq !== updateSeq) return;
@@ -640,7 +629,7 @@
     }).catch(function () {
       if (seq !== updateSeq) return;
       el.results.removeAttribute('data-loading');
-      el.results.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Check your connection and type again.</p></div>';
+      el.results.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Check your connection and try again.</p></div>';
     });
   }
 

@@ -14,9 +14,10 @@
 const fs = require('fs');
 const path = require('path');
 const { ROOT, OUT_DIR, ASSETS_DIR, loadEntries, buildModel, byAlpha } = require('./lib/common');
-const { renderHome, renderBrowse, buildBrowseFiles, renderCategories, renderCategory, CATEGORY_PAGE_SIZE } = require('./lib/pages');
+const { renderHome, renderBrowse, buildBrowseFiles, renderCategories, renderCategoryShell, CATEGORY_PAGE_SIZE } = require('./lib/pages');
 const { renderWordPage } = require('./lib/word-page');
 const { renderMethod, renderSources, SOURCE_PAGE_SIZE } = require('./lib/info-pages');
+const { runCopyCheck } = require('./check-copy');
 
 // GitHub Pages serves sites up to 1 GiB. Keep the published build below
 // 900 MiB so the next data pass has headroom and cannot cross the limit.
@@ -49,13 +50,13 @@ function syncReadmeStats(model) {
   const block = [
     start,
     `- **${stats.entries} entries** in **${stats.languages} languages** and **${stats.families} language families**`,
-    `- **${stats.categories} categories** across **${stats.dimensions} filter fields**`,
+    `- **${stats.categories} filter values** across **${stats.dimensions} filter fields**`,
     `- **${stats.sources} sources**`,
     `- **${stats.documented} documented**, **${stats.limited} limited**, **${stats.folklore} folklore**`,
     `- **${stats.slurs} slur entries**, each with a target and harm note`,
     `- **${stats.archaic} archaic entries**`,
     `- **${stats.withMissing} entries** with at least one "Some information unavailable" field`,
-    `- **${stats.unrated} entries** with no strength rating yet`,
+    `- **${stats.rated} entries rated**: **${stats.estimated} estimated** and **${stats.rated - stats.estimated} from cited sources**`,
     end
   ].join('\n');
   const next = text.slice(0, a) + block + text.slice(b + end.length);
@@ -78,10 +79,20 @@ function main() {
 
   const { stats, entries, categories } = model;
 
+  let copyResult;
+  try {
+    copyResult = runCopyCheck({ root: ROOT, entries });
+  } catch (err) {
+    console.error('\nBuild stopped: copy check failed.\n');
+    console.error(err.message);
+    process.exit(1);
+  }
+
   if (checkOnly) {
     console.log(`Data is valid: ${stats.entries} entries, ${stats.languages} languages, ${stats.families} language families.`);
     console.log(`Evidence: ${stats.documented} documented, ${stats.limited} limited, ${stats.folklore} folklore. ${stats.slurs} slur entries.`);
-    console.log(`Categories: ${stats.categories}. Unique sources: ${stats.sources}. Entries with missing-info notice: ${stats.withMissing}. Unrated: ${stats.unrated}.`);
+    console.log(`Categories: ${stats.categories}. Unique sources: ${stats.sources}. Entries with missing-info notice: ${stats.withMissing}. Rated: ${stats.rated} (${stats.estimated} estimated).`);
+    console.log(copyResult.summary);
     return;
   }
 
@@ -120,15 +131,17 @@ function main() {
     write(path.join(OUT_DIR, 'words', `${e.id}.html`), renderWordPage(model, e, i));
   });
 
-  // One page per category value, split into shorter pages when a category is large.
+  // Old category URLs become thin redirect shells that open the matching
+  // Browse filter. This keeps bookmarks working without the megabytes of
+  // pre-rendered entry lists.
   const orderedCats = [...categories].sort((a, b) => byAlpha(a.dimKey, b.dimKey) || byAlpha(a.display, b.display));
-  let categoryPageFiles = 0;
+  let categoryShellFiles = 0;
   for (const cat of orderedCats) {
     const totalPages = Math.max(1, Math.ceil(cat.entries.length / CATEGORY_PAGE_SIZE));
     for (let page = 1; page <= totalPages; page += 1) {
       const name = `${cat.id}${page === 1 ? '' : `-p${page}`}.html`;
-      write(path.join(OUT_DIR, 'categories', name), renderCategory(model, cat, { page }));
-      categoryPageFiles += 1;
+      write(path.join(OUT_DIR, 'categories', name), renderCategoryShell(cat, { page }));
+      categoryShellFiles += 1;
     }
   }
 
@@ -152,7 +165,8 @@ function main() {
     entries: stats.entries,
     wordPages: entries.length,
     categories: stats.categories,
-    categoryPageFiles,
+    categoryPageFiles: 0,
+    categoryShellFiles,
     categoryPageSize: CATEGORY_PAGE_SIZE,
     browseIndexBytes: browse.stats.indexBytes,
     browseDisplayChunkFiles: browse.stats.displayChunkFiles,
@@ -171,6 +185,10 @@ function main() {
     archaic: stats.archaic,
     withMissingInfo: stats.withMissing,
     unrated: stats.unrated,
+    rated: stats.rated,
+    estimatedRatings: stats.estimated,
+    ratingScales: Object.fromEntries(stats.ratingSystems),
+    copyCheck: copyResult.summary,
     sizeLimitBytes: SIZE_LIMIT_BYTES
   };
   const infoJson = JSON.stringify(buildInfo, null, 2) + '\n';
@@ -185,11 +203,12 @@ function main() {
   syncReadmeStats(model);
 
   const ms = Date.now() - started;
-  console.log(`Built ${entries.length} word pages, ${categoryPageFiles} category pages (${categories.length} categories) and ${sourcePages} source pages in ${ms} ms.`);
+  console.log(`Built ${entries.length} word pages, ${categoryShellFiles} category redirect shells (${categories.length} categories) and ${sourcePages} source pages in ${ms} ms.`);
   console.log(`${stats.languages} languages, ${stats.families} language families, ${stats.sources} unique sources.`);
-  console.log(`Entries with missing-info notice: ${stats.withMissing}. Unrated: ${stats.unrated}.`);
+  console.log(`Entries with missing-info notice: ${stats.withMissing}. Rated: ${stats.rated} (${stats.estimated} estimated, ${stats.rated - stats.estimated} from cited sources).`);
+  console.log(copyResult.summary);
   console.log(`Site size: ${(buildInfo.totalBytes / 1048576).toFixed(1)} MiB (${buildInfo.totalBytes} bytes). Limit: ${(SIZE_LIMIT_BYTES / 1048576).toFixed(0)} MiB.`);
-  if (buildInfo.totalBytes > SIZE_WARN_BYTES) console.log(`Warning: site size is over the ${(SIZE_WARN_BYTES / 1048576).toFixed(0)} MiB warning line. Plan the category-page change before the next bulk pass.`);
+  if (buildInfo.totalBytes > SIZE_WARN_BYTES) console.log(`Warning: site size is over the ${(SIZE_WARN_BYTES / 1048576).toFixed(0)} MiB warning line. Trim data or pages before adding more entries.`);
   console.log(`Output: ${path.relative(ROOT, OUT_DIR)}/index.html (open directly, or serve the dist/ folder).`);
 }
 

@@ -17,10 +17,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -30,7 +32,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -42,7 +44,7 @@
    {
     "title": "Wiktionary: ағызу (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B0%D2%93%D1%8B%D0%B7%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -65,10 +67,12 @@
    "Slur",
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as a slur and derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 4,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word a slur and derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory and a slur.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -78,9 +82,9 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": true,
-  "slur_target": "Some information unavailable. The cited dictionary tags this word as a slur. Its definition there: Russki, Russian. It attacks people for who they are and can cause real harm.",
+  "slur_target": "Some information unavailable. Wiktionary tags this word as a slur, and its first definition there is: Russki, Russian. The word attacks people for who they are, so it can cause real harm.",
   "archaic": false,
   "related": [],
   "example": "Some information unavailable",
@@ -90,7 +94,7 @@
    {
     "title": "Wiktionary: аққұлақ (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B0%D2%9B%D2%9B%D2%B1%D0%BB%D0%B0%D2%9B#Kazakh",
-    "note": "Dictionary entry. Tagged \"slur\", \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"slur\", \"derogatory\"."
    }
   ]
  },
@@ -112,10 +116,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -125,7 +131,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -137,7 +143,7 @@
    {
     "title": "Wiktionary: ам (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B0%D0%BC#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -159,10 +165,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -172,7 +180,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -184,7 +192,7 @@
    {
     "title": "Wiktionary: амбас (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B0%D0%BC%D0%B1%D0%B0%D1%81#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -206,10 +214,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -219,7 +229,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -231,7 +241,7 @@
    {
     "title": "Wiktionary: амын шығару (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B0%D0%BC%D1%8B%D0%BD_%D1%88%D1%8B%D2%93%D0%B0%D1%80%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -253,10 +263,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -266,7 +278,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -278,7 +290,7 @@
    {
     "title": "Wiktionary: дрәшкілеу (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B4%D1%80%D3%99%D1%88%D0%BA%D1%96%D0%BB%D0%B5%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -300,10 +312,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -313,7 +327,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -325,7 +339,7 @@
    {
     "title": "Wiktionary: жәләп (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B6%D3%99%D0%BB%D3%99%D0%BF#Kazakh",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -347,10 +361,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -360,7 +376,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -372,7 +388,7 @@
    {
     "title": "Wiktionary: жәлеп (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B6%D3%99%D0%BB%D0%B5%D0%BF#Kazakh",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -394,10 +410,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -407,7 +425,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -419,7 +437,7 @@
    {
     "title": "Wiktionary: заебалы шығу (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%B7%D0%B0%D0%B5%D0%B1%D0%B0%D0%BB%D1%8B_%D1%88%D1%8B%D2%93%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -441,10 +459,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -454,7 +474,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -466,7 +486,7 @@
    {
     "title": "Wiktionary: көт (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%BA%D3%A9%D1%82#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -488,10 +508,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this expression vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "expression",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -501,7 +523,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -513,7 +535,7 @@
    {
     "title": "Wiktionary: көтіне кіру (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%BA%D3%A9%D1%82%D1%96%D0%BD%D0%B5_%D0%BA%D1%96%D1%80%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -535,10 +557,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -548,7 +572,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -560,7 +584,7 @@
    {
     "title": "Wiktionary: көтләк (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%BA%D3%A9%D1%82%D0%BB%D3%99%D0%BA#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -582,10 +606,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -595,7 +621,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -607,7 +633,7 @@
    {
     "title": "Wiktionary: қатын (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D2%9B%D0%B0%D1%82%D1%8B%D0%BD#Kazakh",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -629,10 +655,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an adverb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an adverb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -642,7 +670,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -654,7 +682,7 @@
    {
     "title": "Wiktionary: қотағыма (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D2%9B%D0%BE%D1%82%D0%B0%D2%93%D1%8B%D0%BC%D0%B0#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -676,10 +704,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -689,7 +719,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -701,7 +731,7 @@
    {
     "title": "Wiktionary: қотақ (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D2%9B%D0%BE%D1%82%D0%B0%D2%9B#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -723,10 +753,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -736,7 +768,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -748,7 +780,7 @@
    {
     "title": "Wiktionary: қотақбас (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D2%9B%D0%BE%D1%82%D0%B0%D2%9B%D0%B1%D0%B0%D1%81#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -770,10 +802,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -783,7 +817,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -795,7 +829,7 @@
    {
     "title": "Wiktionary: орекең (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%BE%D1%80%D0%B5%D0%BA%D0%B5%D2%A3#Kazakh",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -817,10 +851,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -830,7 +866,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -842,7 +878,7 @@
    {
     "title": "Wiktionary: перісу (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D1%96%D1%81%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -864,10 +900,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -877,7 +915,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -889,7 +927,7 @@
    {
     "title": "Wiktionary: перу (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D0%BF%D0%B5%D1%80%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -911,10 +949,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a noun or adjective.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a noun and an adjective.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -925,7 +965,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -937,7 +977,7 @@
    {
     "title": "Wiktionary: сігімді (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D1%81%D1%96%D0%B3%D1%96%D0%BC%D0%B4%D1%96#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -959,10 +999,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -972,7 +1014,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -984,7 +1026,7 @@
    {
     "title": "Wiktionary: сігу (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D1%81%D1%96%D0%B3%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1006,10 +1048,12 @@
   "types": [
    "Derogatory"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as derogatory.",
-  "grammar": "Used as a noun or verb.",
+  "strength": 2,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word derogatory, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word derogatory.",
+  "grammar": "Works as a noun and a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1020,7 +1064,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1032,7 +1076,7 @@
    {
     "title": "Wiktionary: соғу (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D1%81%D0%BE%D2%93%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"derogatory\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"derogatory\"."
    }
   ]
  },
@@ -1054,10 +1098,12 @@
   "types": [
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as a verb.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as a verb.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1067,7 +1113,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1079,7 +1125,7 @@
    {
     "title": "Wiktionary: сорысу (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D1%81%D0%BE%D1%80%D1%8B%D1%81%D1%83#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  },
@@ -1102,10 +1148,12 @@
    "Interjection",
    "Vulgar"
   ],
-  "strength": null,
-  "strength_note": "Some information unavailable",
-  "usage": "The cited dictionary lists this word as vulgar.",
-  "grammar": "Used as an interjection.",
+  "strength": 3,
+  "strength_note": "Estimated from the dictionary tags. Wiktionary calls this word vulgar, but doesn't give a 1 to 5 rating.",
+  "strength_system": "standard",
+  "strength_estimated": true,
+  "usage": "Wiktionary tags this word vulgar.",
+  "grammar": "Works as an interjection.",
   "etymology": "Some information unavailable",
   "first_attested": "Some information unavailable",
   "pos": [
@@ -1115,7 +1163,7 @@
    "Unknown / disputed"
   ],
   "evidence": "limited",
-  "evidence_note": "Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.",
+  "evidence_note": "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
   "slur": false,
   "slur_target": "",
   "archaic": false,
@@ -1127,7 +1175,7 @@
    {
     "title": "Wiktionary: шшс (Kazakh)",
     "url": "https://en.wiktionary.org/wiki/%D1%88%D1%88%D1%81#Kazakh",
-    "note": "Dictionary entry. Tagged \"vulgar\" on Wiktionary."
+    "note": "Wiktionary entry. Tagged \"vulgar\"."
    }
   ]
  }

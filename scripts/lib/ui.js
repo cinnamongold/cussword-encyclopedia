@@ -57,32 +57,8 @@ function layout({ title, description, base = '', active = '', body = '', bodyCla
     ${body}
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div class="footer-about">
-        <a class="brand brand-footer" href="${base}index.html"><span>${esc(SITE_NAME)}</span></a>
-        <p>Swear words, insults, oaths and slurs from many languages and eras. We record offensive words for study and do not endorse them.</p>
-      </div>
-      <div>
-        <h2 class="footer-heading">Pages</h2>
-        <ul class="footer-links">
-          <li><a href="${base}browse.html">Browse and search</a></li>
-          <li><a href="${base}categories.html">All categories</a></li>
-          <li><a href="${base}method.html">Method and limits</a></li>
-          <li><a href="${base}sources.html">Sources</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 class="footer-heading">How we work</h2>
-        <ul class="footer-links">
-          <li>We explain slurs and do not promote them.</li>
-          <li>Every entry lists its sources.</li>
-          <li>When a fact is missing, we say so.</li>
-        </ul>
-      </div>
-    </div>
     <div class="wrap footer-bottom">
-      <p>Static site. No tracking, no accounts, no server needed to read it.</p>
-      <p><a href="${base}method.html#add">How to add a word</a></p>
+      <p><a href="${base}method.html#add">Add a word</a> <span aria-hidden="true">·</span> <a href="${base}sources.html">Sources</a></p>
     </div>
   </footer>
   ${extraScript}
@@ -116,7 +92,7 @@ function flagBadges(e, { includeStrength = false } = {}) {
 }
 
 function catHref(base, dimKey, value) {
-  return `${base}categories/${categoryId(dimKey, value)}.html`;
+  return `${base}browse.html?${encodeURIComponent(dimKey)}=${encodeURIComponent(String(value))}`;
 }
 
 function typePills(e, { base = null, max = 0 } = {}) {
@@ -129,7 +105,7 @@ function typePills(e, { base = null, max = 0 } = {}) {
 }
 
 function catLink(cat, base, { label = '' } = {}) {
-  return `<a class="cat-link" href="${base}categories/${cat.id}.html"><span class="cat-link-label">${esc(label || `${cat.dimShort}: ${cat.display}`)}</span><span class="count" aria-label="${cat.count} entries">${cat.count}</span></a>`;
+  return `<a class="cat-link" href="${catHref(base, cat.dimKey, cat.value)}"><span class="cat-link-label">${esc(label || `${cat.dimShort}: ${cat.display}`)}</span><span class="count" aria-label="${cat.count} entries">${cat.count}</span></a>`;
 }
 
 function entryCard(e, base, { headingLevel = 3, compact = false } = {}) {

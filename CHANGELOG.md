@@ -1,52 +1,24 @@
 # Changelog
 
-## 2026-12-21: Smaller pages, chunked search and a 30,100-entry corpus
+## 2026-12-21: Ratings for every entry, Browse filter links and plainer copy
 
-- Cut the built site from 840,649,024 bytes (801.7 MiB) to 631,655,179 bytes (602.4 MiB), a drop of 208,993,845 bytes (199.3 MiB, 24.9%). The corpus grew at the same time from 30,067 to 30,100 entries.
-- Merged `assets/retro.css` into `assets/style.css`, so every page loads one shared stylesheet. Removed the inline SVG icon helper (icons are CSS shapes or plain text now), which trims repeated markup from every word and category page. Compacted entry rows and the shared header, footer and head.
-- Deleted unused branding files: `banner-480.png`, `banner-1200.png`, `logo-96.png`, `logo-192.png`, `logo-192.webp`, `favicon-32.png` and `favicon-192.png`. Pages now use one WebP logo, one PNG banner fallback, `favicon.ico` and `apple-touch-icon.png`. The banner keeps four WebP sizes. `scripts/make-branding.py` and `assets/branding/README.md` match the kept files.
-- Replaced the 28 per-family search chunks with 235 search chunks split by language (180 entries or fewer per chunk) and 64 sharded trigram index buckets under `assets/browse-search-index/`. A query of 3 or more letters per token loads only the trigram buckets for its grams and then only the search chunks that can contain every token. Short tokens fall back to all chunks. Search rows carry the literal, first usage sentence and romanization, so search results skip extra display-chunk requests. Added a 500 ms input delay (800 ms while a token is shorter than 3 letters); Enter runs at once.
-- Search timing on the throttled phone profile (390x844, 4x CPU slowdown, 1.6 Mbps download, 150 ms latency, cache disabled): first search for `cocksucker` took 7,810 ms on the old per-family chunks. The chunked search measured 5,378 ms in the retest and 6,325 ms on a repeat of the final build, where synthetic typing took 3,332 ms under the CPU limit and the query finished 2,993 ms after the last keystroke, including the 500 ms debounce. Both runs loaded 37 of 235 search chunks and 8 of 64 trigram buckets, returned 45 results and made 0 extra display-chunk requests. Transfer added by the search fell from 1,306,853 bytes to 359,441 bytes (1,200,055 bytes total after search, against 2,162,530 bytes before). First load transferred 840,614 bytes, against 855,677 bytes before.
-- Added 45 reviewed entries: 27 for small families (Aymaran 3, Mayan 3, Nilo-Saharan 3, Quechuan 2, Uto-Aztecan 2, Na-Dene 2, Tupian 2, Siouan 2, Algonquian 2, Iroquoian 2, Eskimo-Aleut 2, Pama-Nyungan 2) and 18 dialect forms (British, American, Australian and Indian English; European and Brazilian Portuguese; Egyptian Arabic; Mandarin, Cantonese and Taiwanese Hokkien). Promoted 12 matching bulk entries to reviewed entries with the same IDs and URLs. `data/entries.json` now has 264 entries. Every small family now has at least three reviewed entries.
-- Corpus totals: 30,100 entries in 98 languages and 28 language families, 225 categories, 30,371 sources, 202 documented, 29,898 limited, 1,593 slur entries with targets and harm notes, 21 archaic entries, 29,909 entries with a missing-info notice, 29,898 unrated entries. Kept "Some information unavailable" wherever sources are silent, including dates and strength ratings.
-- Added a size guard to `scripts/build.js`: the build warns above 850 MiB and stops with exit code 1 above 900 MiB. `dist/build-info.json` records `totalBytes` and `sizeLimitBytes`. README now lists the built-size breakdown and a limit-safe plan: replace pre-rendered category HTML (198.5 MiB today) first, use the room for about 30,000 more entries, then trim word-page cost from about 12.9 KB to about 8 KB before passing 60,000 entries.
-- Updated README, `data/verification.md`, `assets/branding/README.md` and the branding helper for the new search layout, single stylesheet, removed files, new entries and checks.
+- Every one of the 30,100 entries now has a strength rating from 1 to 5. Of those, 202 come from cited sources and 29,898 are marked Estimated. Bulk entries take their number from Wiktionary tags, and each strength note says so.
+- Added `scripts/lib/ratings.js` with the standard scale and six smaller scales: word-part, expression, character, name, gesture and Japanese. Each word page shows the scale name beside its rating, and the Method page explains the scales in plain sentences.
+- Replaced the pre-rendered category pages with Browse filter links. The 224 category tiles, word page chips and facts all open `browse.html?<field>=<value>`. Old `categories/<id>.html` and paginated `-pN.html` URLs stay as tiny redirect shells that forward to the matching Browse filter.
+- Rewrote the home intro, Browse notes, word-page notes, Method and Sources pages, README, schema, fact-check doc, branding README and all 264 reviewed entry notes. The home intro is two sentences. The footer is one line. The mission cards, "How we work" footer block, static-site line, long Method tables and other filler are gone.
+- Added `scripts/check-copy.js`. Both `npm run check` and `npm run build` now reject an em dash and flag any sentence opening with a dummy "It is" or "This is". The kept flagged list is empty.
+- Built site size is now 384.0 MiB (402,603,593 bytes). The build still warns above 850 MiB and stops above 900 MiB.
 
-## 2026-12-21: Lazy Browse chunks, a 30,067-entry corpus and reviewed dialect entries
+## 2026-12-21: 30,100 entries, smaller pages and faster search
 
-- Split Browse data into lazy files. `assets/browse-index.js` holds the slim index of every entry (2.27 MB raw, 404 KB gzip). `assets/browse-chunks/<language>.js` holds the display fields for one language (97 files, 3.3 MB raw). `assets/browse-search/<family>.js` holds the search text for one language family (28 files, 16.9 MB raw, 1.16 MB gzip in total). Browse loads the index first, then only the display chunks for the languages on the visible page. Focus on the search box starts loading the search chunks, and search waits for all of them so it covers every entry.
-- Old `assets/browse-data.js` is no longer written. README layout, file table and page-weight notes now describe the chunk files.
-- Measured on the throttled phone profile: 390x844, 4x CPU slowdown, 1.6 Mbps download, 150 ms latency, cache disabled. Before chunking (15,069 entries): load event about 7.4 s, cards about 8.2 s, 1,231,994 bytes transferred on first load, first search 842 ms. After chunking (30,067 entries): load event 5,755 ms, cards 6,573 ms, 855,677 bytes on first load, index chunk 403,937 bytes, 15 display chunks, 0 search chunks. First search for `cocksucker` took 7,810 ms while 28 search chunks loaded and found 45 results. Total transfer after that search was 2,162,530 bytes.
-- Re-ran expansion with the `derogatory` tag and four more configured languages (Serbo-Croatian, Slovene, Sanskrit, Bashkir). The corpus is now 30,067 entries in 97 languages and 28 language families, with 30,335 sources. Bulk entries: 29,848 in 71 language files. Missing-info entries: 29,876. Slur entries: 1,593. Unrated entries: 29,865.
-- Added nine language families to the controlled list and the corpus: Mayan, Tupian, Aymaran, Siouan, Algonquian, Iroquoian, Eskimo-Aleut, Nilo-Saharan and Pama-Nyungan. Populated Quechuan, Uto-Aztecan and Na-Dene. All 28 families now have at least one entry.
-- Added or promoted 39 reviewed entries, bringing `data/entries.json` to 219. Sixteen promoted bulk entries keep their original IDs and URLs. Twenty-three new entries cover regional and dialect forms: feck and eejit (Irish English), galah (Australian English), güey (Mexican Spanish), 屌你老母 (Cantonese), あほ (Kansai Japanese), ابن الشرموطة (Egyptian Arabic), ابن القحبة (Levantine Arabic), raka and ullu (Quechua), cuitlatl and tzopīlōcuitlatl (Nahuatl), chąąʼ (Navajo), tembo (Guaraní), jamarara (Aymara), joykep and box-it (Yucatec Maya), šą (Lakota), takay (Plains Cree), ᎠᏍᎦᏏᏘ (Cherokee), qanerluni (Alutiiq), kuna (Warlpiri) and ther meru (Dholuo).
-- Filled cited details such as region, strength, era, etymology and examples where sources state them. Kept "Some information unavailable" where a source is silent, and added the checked URLs to `data/verification.md`.
-- Removed inline SVG icons from the fact list on word pages to save about 4.5 KB per page. The built site is 801.7 MiB (840,649,024 bytes), under the GitHub Pages 1 GB limit.
+- Cut the built site from 840,649,024 bytes (801.7 MiB) to 631,655,179 bytes (602.4 MiB) while the corpus grew from 30,067 to 30,100 entries.
+- Merged the retro stylesheet into `assets/style.css`, trimmed repeated markup and removed unused branding files. Pages use one logo, one banner fallback, a favicon and an apple-touch icon.
+- Split search into 235 language chunks of 180 entries or fewer, with 64 trigram index buckets. A query loads only the buckets and chunks it needs, and a search result already carries the definition, first usage sentence and romanization.
+- Added 45 reviewed entries for smaller language families and dialect forms, and promoted 12 matching bulk entries. The corpus reached 30,100 entries in 98 languages and 28 language families, with 30,371 sources, 1,593 slur entries and 21 archaic entries.
+- Added the built-size guard and the plan to move category lists into Browse before adding more entries.
 
-## 2026-12-21: Plain copy and a much larger corpus
+## Earlier passes
 
-- Rewrote every page, card, button, filter label, sort label, Method page, footer, README and doc in plain active English. Removed em dashes from the site, scripts, data and docs.
-- Rewrote the home card called "What this is, and what it is not" into "What is in this list", with copy that no longer uses "sourced selection" or other stock phrasing.
-- Added `data/lexicon/` with one JSON file per language and a new `scripts/expand.js` pipeline. It reads `data/languages.json`, fetches Wiktionary tag lists from Kaikki.org, caches pages in `.cache/kaikki/`, and writes entries with a real citation for each word.
-- Added 67 bulk language files with 14,889 entries, which brings the site to 15,069 entries in 79 languages and 16 language families. Reviewed entries stay in `data/entries.json` and are not overwritten.
-- Bulk entries use the exact notice "Some information unavailable" for missing history, date, region, strength and example fields. Their strength is unrated (`null`). Slur entries get a neutral harm note and a missing-target notice.
-- New controlled values: language families Mongolic, Kartvelian and Constructed; region Not recorded; era Not dated; types Vulgar, Offensive and Taboo; more parts of speech and scripts.
-- New paging: Browse shows 48 results at a time from a separate `assets/browse-data.js` file, category pages hold 80 entries per file, and Sources holds 150 per file. Category pages use lighter row markup and word pages use a compact See also list so the larger site stays smaller.
-- README counts now update from the build between `stats` markers.
-
-## 2026-12-21: Published on GitHub Pages
-
-- Published the source on `main` and the built site on `gh-pages` at <https://github.com/cinnamongold/cussword-encyclopedia>.
-- GitHub Pages serves the site from the `gh-pages` branch at <https://cinnamongold.github.io/cussword-encyclopedia/>. All links and assets are relative, so the site works under the `/cussword-encyclopedia/` path.
-- Added `dist/.nojekyll` to the build so Pages serves the generated files as-is, and added live-site notes to `README.md`.
-
-## 2026-12-21: Retro 90s / vaporwave rebrand
-
-- Saved Nico's logo (`logo-source.png`, 1024×1024) and banner (`banner-source.png`, 1600×520) under `assets/branding/source/`. Both stay in the repo and the site loads only local copies.
-- Added WebP banner sizes (480, 800, 1200 and 1600 px wide) with PNG fallbacks (480, 800 and 1200 px). Small screens get a 480 px WebP option; high-density phones get 800 or 1200 px. The largest WebP is about 65 KB.
-- Added WebP and PNG logo sizes for the header and footer, and made `favicon.ico`, `favicon-32.png`, `favicon-192.png` and `apple-touch-icon.png` from the logo.
-- Added `assets/retro.css`: black space background with a tiling pixel-star pattern, neon cyan-to-magenta palette, extruded display lettering, beveled gradient buttons, neon badges and category chips, and dark high-contrast reading panels.
-- Rebuilt the front-page hero around the banner. The banner is the page `h1` image with descriptive alternative text; the short explanation, buttons and site stats sit below it.
-- Added a small local `starfield.svg` tile and an optional `scripts/make-branding.py` helper that makes the image sizes again. The normal site build still needs only Node.js and no dependencies.
-- Updated the build to copy nested asset folders and leave the large source PNGs out of `dist/`.
-- Re-checked the site at desktop width and at 375 px width, then re-ran the search, filter, sort, internal-link and data checks. The site had 180 entries, 50 languages, 13 filter groups, 10 sort modes and 135 category pages at that point.
+- Built the bulk corpus of 29,836 entries in 71 language files from Kaikki.org extracts of Wiktionary, keeping reviewed entries in `data/entries.json` on top.
+- Added the retro 90s / vaporwave look with Nico's logo and banner, one shared stylesheet and system fonts.
+- Published the source on `main` and the built site on `gh-pages` at <https://cinnamongold.github.io/cussword-encyclopedia/>. The build writes `dist/.nojekyll` so Pages serves the files as they are.

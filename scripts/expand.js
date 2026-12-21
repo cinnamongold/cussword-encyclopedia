@@ -23,6 +23,7 @@ const crypto = require('crypto');
 const {
   ROOT, MISSING, ERA_NOT_DATED, REGION_NOT_RECORDED, TYPES, SCRIPTS, POS, slugify
 } = require('./lib/common');
+const { rateBulkEntry } = require('./lib/ratings');
 
 const CONFIG_PATH = path.join(ROOT, 'data', 'languages.json');
 const CORE_PATH = path.join(ROOT, 'data', 'entries.json');
@@ -392,12 +393,11 @@ async function main() {
       const romanization = script === 'Latin' ? '' : MISSING;
       const literal = joinGlosses(item.glosses);
       const tagWords = tagList.map(t => TAG_LABELS[t]).filter(Boolean);
-      const usage = `The cited dictionary lists this word as ${joinHuman(tagWords)}.`;
+      const usage = `Wiktionary tags this word ${joinHuman(tagWords)}.`;
       const lowerPos = pos.map(p => p.toLowerCase());
-      const grammar = 'Used as ' + withArticle(lowerPos[0]) +
-        (lowerPos.length === 2 ? ' or ' + lowerPos[1] : lowerPos.length > 2 ? ', ' + lowerPos.slice(1, -1).join(', ') + ' or ' + lowerPos[lowerPos.length - 1] : '') + '.';
+      const grammar = `Works as ${joinHuman(lowerPos.map(withArticle))}.`;
       const slurTarget = slur
-        ? `${MISSING}. The cited dictionary tags this word as a slur. Its definition there: ${plainFirstGloss(item.glosses[0])} It attacks people for who they are and can cause real harm.`
+        ? `${MISSING}. Wiktionary tags this word as a slur, and its first definition there is: ${plainFirstGloss(item.glosses[0])} The word attacks people for who they are, so it can cause real harm.`
         : '';
       let id = idBase(cfg, shown, script);
       if (allIds.has(id)) {
@@ -411,6 +411,7 @@ async function main() {
       const wiktSection = encodeURIComponent(String(cfg.wikt || cfg.name).replace(/ /g, '_'));
       const sourceUrl = `https://en.wiktionary.org/wiki/${wiktWord}#${wiktSection}`;
       const tagNote = tagList.map(t => `"${t}"`).join(', ');
+      const rating = rateBulkEntry({ language: cfg.name, headword: shown, pos, types, origins: ['Unknown / disputed'], literal });
       const entry = {
         id,
         headword: shown,
@@ -425,8 +426,10 @@ async function main() {
         period: MISSING,
         literal,
         types,
-        strength: null,
-        strength_note: MISSING,
+        strength: rating.strength,
+        strength_note: rating.strength_note,
+        strength_system: rating.strength_system,
+        strength_estimated: rating.strength_estimated,
         usage,
         grammar,
         etymology: MISSING,
@@ -434,7 +437,7 @@ async function main() {
         pos,
         origins: ['Unknown / disputed'],
         evidence: 'limited',
-        evidence_note: 'Listed in a dictionary tag index. The cited source records the word and its meaning. Details such as history, region, strength and examples are not recorded yet.',
+        evidence_note: "Wiktionary records the word and its meaning, but history, region, examples and a numeric strength rating aren't recorded yet.",
         slur,
         slur_target: slurTarget,
         archaic: false,
@@ -445,7 +448,7 @@ async function main() {
         sources: [{
           title: `Wiktionary: ${shown} (${cfg.name})`,
           url: sourceUrl,
-          note: `Dictionary entry. Tagged ${tagNote} on Wiktionary.`
+          note: `Wiktionary entry. Tagged ${tagNote}.`
         }]
       };
       entries.push(entry);

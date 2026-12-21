@@ -1,11 +1,11 @@
 'use strict';
 
 const {
-  esc, icon, ERAS, EVIDENCE_LABELS, EVIDENCE_DESCRIPTIONS, STRENGTH_LABELS, STRENGTH_DESCRIPTIONS,
-  TYPES, TYPE_DESCRIPTIONS, ORIGIN_DESCRIPTIONS, LENGTH_BUCKETS, LENGTH_DESCRIPTION, FAMILIES,
-  REGION_ORDER, DIMENSIONS, EVIDENCE_ORDER, MISSING, ERA_NOT_DATED
+  esc, icon, EVIDENCE_LABELS, EVIDENCE_DESCRIPTIONS,
+  STRENGTH_DESCRIPTIONS, TYPES, TYPE_DESCRIPTIONS
 } = require('./common');
-const { layout, pageHeader, statCard, strengthMeter, catHref } = require('./ui');
+const { RATING_SYSTEMS } = require('./ratings');
+const { layout, pageHeader, statCard, strengthMeter } = require('./ui');
 const { pagerHtml } = require('./pages');
 
 const SOURCE_PAGE_SIZE = 150;
@@ -15,42 +15,34 @@ const SOURCE_PAGE_SIZE = 150;
 // ---------------------------------------------------------------------------
 
 function renderMethod(model) {
-  const { stats, dimensions } = model;
+  const { stats } = model;
 
-  const evidenceCards = EVIDENCE_ORDER.map(key => {
+  const evidenceOrder = ['documented', 'limited', 'folklore'];
+  const evidenceCards = evidenceOrder.map(key => {
     const n = stats.evidenceMap.get(key) || 0;
     const cls = key === 'documented' ? 'ev-documented' : key === 'limited' ? 'ev-limited' : 'ev-folklore';
     return `<article class="info-card ${cls}">
       <div class="info-card-top"><span class="info-icon">${icon(key === 'documented' ? 'check' : key === 'limited' ? 'info' : 'alert', 22)}</span><span class="count">${n} ${n === 1 ? 'entry' : 'entries'}</span></div>
       <h3>${esc(EVIDENCE_LABELS[key])}</h3>
       <p>${esc(EVIDENCE_DESCRIPTIONS[key])}</p>
-      ${key === 'folklore' && n === 0 ? '<p class="fine-print">No entry currently rests only on folklore. Where a popular folk story surrounds a real word, the entry says so in its etymology or evidence note.</p>' : ''}
+      ${key === 'folklore' && n === 0 ? '<p class="fine-print">No entry rests on folklore alone. Where a popular story surrounds a real word, the entry mentions it in the etymology or evidence note.</p>' : ''}
     </article>`;
   }).join('');
 
   const strengthRows = [1, 2, 3, 4, 5].map(n => `<tr><th scope="row">${strengthMeter(n)}</th><td>${esc(STRENGTH_DESCRIPTIONS[n])}</td></tr>`).join('');
 
+  const systemRows = Object.entries(RATING_SYSTEMS).map(([key, sys]) => `<tr><th scope="row">${esc(sys.label)}</th><td class="num">${stats.ratingSystems.get(key) || 0}</td><td>${esc(sys.shortRule)}</td></tr>`).join('');
+
   const typeCards = TYPES.map(t => `<div class="mini-card"><h3>${esc(t)} <span class="count">${stats.types.get(t) || 0}</span></h3><p>${esc(TYPE_DESCRIPTIONS[t])}</p></div>`).join('');
 
-  const eraRows = ERAS.map(era => `<tr><th scope="row">${esc(era === ERA_NOT_DATED ? 'Date not recorded' : era)}</th><td class="num">${stats.eras.get(era) || 0}</td></tr>`).join('');
-
-  const langsByFamily = new Map();
-  for (const e of model.entries) {
-    if (!langsByFamily.has(e.family)) langsByFamily.set(e.family, new Set());
-    langsByFamily.get(e.family).add(e.language);
-  }
-  const familyRows = FAMILIES.filter(f => stats.familiesMap.get(f)).map(f => `<tr><th scope="row">${esc(f)}</th><td class="num">${stats.familiesMap.get(f)}</td><td>${[...langsByFamily.get(f)].sort((a, b) => a.localeCompare(b)).map(esc).join(', ')}</td></tr>`).join('');
-  const missingFamilies = FAMILIES.filter(f => !stats.familiesMap.get(f));
-
-  const dimRows = dimensions.map(d => `<tr><th scope="row">${esc(d.label)}</th><td class="num">${d.categories.length}</td><td>${d.categories.map(c => `${esc(c.display)} (${c.count})`).join(', ')}</td></tr>`).join('');
-
-  const originCards = Object.entries(ORIGIN_DESCRIPTIONS).map(([k, v]) => `<div class="mini-card"><h3>${esc(k)}</h3><p>${esc(v)}</p></div>`).join('');
+  const estimated = stats.estimated || 0;
+  const sourced = stats.rated - estimated;
 
   const body = `
   ${pageHeader({
     kicker: 'About',
     title: 'Method and limits',
-    lead: `How we choose words, what the labels mean and where the list stops. Right now the site has <strong>${stats.entries} entries in ${stats.languages} languages and ${stats.families} language families</strong>, with ${stats.categories} categories.`,
+    lead: `What the labels mean, how the ratings are set and how to add a word. The list has <strong>${stats.entries} entries in ${stats.languages} languages</strong>, grouped into ${stats.families} language families.`,
     meta: `<a class="btn btn-secondary" href="browse.html">${icon('search', 18)} Browse the entries</a> <a class="btn btn-secondary" href="sources.html">${icon('link', 18)} Sources</a>`
   })}
   <div class="wrap narrow method-body">
@@ -63,123 +55,80 @@ function renderMethod(model) {
         ${statCard(stats.families, 'language families', 'branch')}
         ${statCard(stats.sources, 'sources', 'link')}
       </div>
-      <p>The list covers insults, slurs, sexual and scatological words, blasphemy, oaths, intensifiers, interjections and body words. It includes old words and new ones. Every entry cites at least one source.</p>
-      <p>Of the ${stats.entries} entries, ${stats.documented} are documented and ${stats.limited} are limited${stats.folklore ? `, and ${stats.folklore} rest on folklore` : ''}. ${stats.slurs} entries are marked as slurs, ${stats.archaic} are marked as archaic, and ${stats.withMissing} show &ldquo;Some information unavailable&rdquo; for at least one field.</p>
-      <p>Some languages have large historical dictionaries and slang studies. Others have only a few dictionary entries. The table shows how the list is spread across language families.</p>
-      <div class="table-scroll">
-        <table class="data-table">
-          <caption>Entries by language family</caption>
-          <thead><tr><th scope="col">Family</th><th scope="col" class="num">Entries</th><th scope="col">Languages represented</th></tr></thead>
-          <tbody>${familyRows}</tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="not-complete" class="method-section">
-      <h2>Why the list cannot be complete</h2>
-      <div class="callout callout-info"><div class="callout-icon">${icon('info', 22)}</div><div><p><strong>No one can list every swear word ever spoken.</strong> This site keeps adding words as we find reliable sources. It is not a final count.</p></div></div>
-      <ul class="method-list">
-        <li><strong>Language changes.</strong> People make up new insults and forget old ones, and most swearing is never written down.</li>
-        <li><strong>The written record is uneven.</strong> Some languages have many dictionaries and slang studies. Others have few.</li>
-        <li><strong>Strength depends on context.</strong> A word can be mild in one place and severe in another.</li>
-        <li><strong>Categories overlap.</strong> A slur can also be an insult or a body word, so an entry can have more than one type.</li>
-        <li><strong>Some families are still thin or missing here.</strong> ${missingFamilies.length ? `Controlled families with no entries yet: ${missingFamilies.map(esc).join(', ')}. Other families are not on our list at all.` : 'Every family on our list has at least one entry, but many families of the world are still missing.'}</li>
-      </ul>
+      <p>Entries cover insults, slurs, sexual and scatological words, blasphemy, oaths, intensifiers, interjections and body words, from old texts to current speech. Each entry cites at least one source. When a fact is missing, the entry says &ldquo;Some information unavailable&rdquo; instead of guessing.</p>
+      <p>Of the ${stats.entries} entries, ${stats.documented} are documented and ${stats.limited} are limited${stats.folklore ? `, while ${stats.folklore} rest on folklore` : ''}. ${stats.slurs} entries are marked as slurs, ${stats.archaic} as archaic, and ${stats.withMissing} carry the missing-info notice in at least one field.</p>
+      <p>Some languages have large historical dictionaries and slang studies, while others have only a handful of records. The list keeps growing as sources turn up, so the total is a snapshot rather than a final count.</p>
     </section>
 
     <section id="evidence" class="method-section">
       <h2>Evidence labels</h2>
-      <p>Every entry has an evidence label. The label says how much documentation exists for the word. Every entry is a recorded word.</p>
+      <p>Each entry carries one evidence label for how much documentation sits behind it. Every entry is a recorded word.</p>
       <div class="info-grid">${evidenceCards}</div>
-      <p class="fine-print">&ldquo;Limited&rdquo; does not mean a word is fake. It means the record is thin, recent or strongly regional. &ldquo;Folklore&rdquo; is for a real word whose status or origin rests on a popular claim that reliable sources do not support. If a word is well documented but a false story circulates about it, the entry is still marked Documented, and the etymology names the false story.</p>
+      <p class="fine-print">&ldquo;Limited&rdquo; means the record is thin, recent or strongly regional, not that the word is fake. &ldquo;Folklore&rdquo; means a real word whose status or origin rests on a popular claim that reliable sources don't support. When a word is well documented but a false story circulates about it, the entry stays Documented and the etymology names the false story.</p>
     </section>
 
     <section id="strength" class="method-section">
-      <h2>Strength scale</h2>
-      <p>Strength runs from 1 to 5 for the usual modern use in the main speech community. Tone, setting, relationship and region can change it. Each entry explains exceptions where we know them.</p>
+      <h2>Strength and rating scales</h2>
+      <p>Every entry has a strength rating from 1 to 5 for how strong the word feels in its main speech community. Tone, setting and region can shift that number, and entries note exceptions where sources mention them. All ${stats.entries} entries are rated: ${sourced} come from the cited sources and ${estimated} are marked Estimated.</p>
       <div class="table-scroll">
         <table class="data-table strength-table">
-          <caption>What each rating means</caption>
+          <caption>What each rating means on the standard scale</caption>
           <thead><tr><th scope="col">Rating</th><th scope="col">What it means</th></tr></thead>
           <tbody>${strengthRows}</tbody>
         </table>
       </div>
-      <p>${stats.unrated
-        ? `${stats.unrated} entries do not have a strength rating yet. They sit under Not rated in the Strength filter, and their pages show &ldquo;Some information unavailable&rdquo; instead of a guess.`
-        : 'Every entry currently has a strength rating.'}</p>
+      <h3>Other scales</h3>
+      <p>Some entries don't behave like an ordinary word, so they use a small scale of their own. Roots, prefixes and suffixes are rated by the force they add when attached to another word. Compounds, phrases and proverbs are rated as a whole, gestures by how offensive the gesture is, and characters or names by how they read when used as an insult. Japanese entries use a scale tied to Japanese speech and broadcast standards, where many insults are milder than their English glosses suggest. The scale name appears next to the rating on each entry.</p>
+      <p>A rating marked Estimated is inferred from Wiktionary's tags or from how the cited source describes the word, and the entry says which. The rest come from the cited sources. Browse lets you filter and sort by the number across every scale.</p>
+      <div class="table-scroll">
+        <table class="data-table">
+          <caption>Rating scales and how many entries use each one</caption>
+          <thead><tr><th scope="col">Scale</th><th scope="col" class="num">Entries</th><th scope="col">What it rates</th></tr></thead>
+          <tbody>${systemRows}</tbody>
+        </table>
+      </div>
     </section>
 
     <section id="types" class="method-section">
       <h2>Types of profanity</h2>
-      <p>An entry can have more than one type. The number beside each type is the count of entries with that label. Vulgar and Offensive are dictionary tags from the bulk expansion. They record how the cited dictionary labels the word.</p>
+      <p>A word can have more than one type. The number beside each type is how many entries carry that label. Vulgar, Offensive and similar tags come from the cited dictionary and record how that dictionary describes the word.</p>
       <div class="mini-grid">${typeCards}</div>
     </section>
 
     <section id="reading" class="method-section">
-      <h2>Dates, origins and word length</h2>
-      <p><strong>Era.</strong> The era is the earliest period with a secure date. If we have no date, the entry goes under Date not recorded and the page shows &ldquo;Some information unavailable&rdquo;. Where a living word has no checked early date, the modern period of the record is used. That is a record date, not a claim that the word was coined then.</p>
-      <div class="table-scroll">
-        <table class="data-table">
-          <caption>Entries by era</caption>
-          <thead><tr><th scope="col">Era</th><th scope="col" class="num">Entries</th></tr></thead>
-          <tbody>${eraRows}</tbody>
-        </table>
-      </div>
-      <p><strong>Archaic.</strong> An entry is marked archaic when it is out of ordinary use or belongs to an older stage of a language, such as Latin, Old English or Classical Sanskrit. These entries explain what replaced the word or where it survives. A word not marked archaic may still be dated or regional in some places.</p>
-      <p><strong>Origin type.</strong> Origin labels describe how the word entered the language, not its deepest prehistoric root. An entry can have more than one label. For example, it can be Inherited and Unknown / disputed at the same time when the descent is clear but the deeper origin is not. Entries with no recorded etymology show &ldquo;Some information unavailable&rdquo;.</p>
-      <div class="mini-grid">${originCards}</div>
-      <p><strong>Headword length.</strong> We count letters and digits in the headword only. Spaces, punctuation and marks do not count.</p>
-      <ul class="inline-buckets">
-        ${LENGTH_BUCKETS.map(b => `<li><strong>${b}</strong>: ${esc(LENGTH_DESCRIPTION[b])}</li>`).join('')}
-      </ul>
+      <h2>Dates, origin and length</h2>
+      <p><strong>Era</strong> is the earliest period with a secure date. When no date is known, the entry sits under Date not recorded and shows the missing-info notice. For a living word with no checked early date, the era reflects the modern record and doesn't claim the word was coined then.</p>
+      <p><strong>Archaic</strong> marks words out of ordinary use or from an older stage of a language such as Latin or Old English. <strong>Headword length</strong> counts letters and digits only, so spaces, punctuation and accent marks don't add to the total.</p>
     </section>
 
     <section id="slurs" class="method-section">
       <h2>Slurs</h2>
-      <p>${stats.slurs} entries are marked as slurs. A slur targets a group of people. Each slur page opens with a note on who the word targets and why it harms, and the entry carries the Slur type. Example sentences show abuse or a reported context. We record the word to document its history and harm. We do not endorse it.</p>
-      <p>Some insults are sexist or degrading without targeting a group. They are not marked as group slurs, but their usage notes explain the force where it applies.</p>
-      <p>Entries from the dictionary expansion often lack a target detail. Their slur note starts with &ldquo;Some information unavailable&rdquo; and repeats the definition from the cited dictionary.</p>
-    </section>
-
-    <section id="folklore" class="method-section">
-      <h2>Folklore and false etymologies</h2>
-      <p>Popular stories about swear words are often wrong. This site does not repeat them as fact. When a well-known story is false, the entry says so in its etymology or evidence note. Examples include the acronym stories for <em>fuck</em> and <em>shit</em>, the &ldquo;without papers&rdquo; story for <em>wop</em>, the &ldquo;by Our Lady&rdquo; story for <em>bloody</em> (one of several proposed explanations, not a secure one), and the false claim that <em>squaw</em> comes from a word for female genitalia. When an origin is uncertain, the entry says so.</p>
+      <p>${stats.slurs} entries are marked as group slurs. A slur attacks a group of people, and each slur page opens with a note on who the word targets and why it harms. Examples show abuse or a reported use. Some insults are sexist or degrading without targeting a group; those aren't marked as group slurs, though their usage notes explain the force where it applies.</p>
+      <p>Bulk entries from the dictionary expansion often lack a target detail. Their slur note says &ldquo;Some information unavailable&rdquo; and repeats the first definition from the cited dictionary.</p>
     </section>
 
     <section id="sources" class="method-section">
       <h2>Sources and corrections</h2>
-      <p>Every entry lists its own sources and says what each one supports. The <a href="sources.html">Sources page</a> gathers all ${stats.sources} sources and shows which entries cite each one. Sources disagree on some dates, strengths and origins. The entries show where they disagree. If a link has moved, if a claim is wrong, or if you have a better reference for a thinly documented word, the data file is the place to fix it.</p>
+      <p>Every entry lists its own sources and says what each one supports. The <a href="sources.html">Sources page</a> gathers all ${stats.sources} sources and shows which entries cite each one. Sources disagree on some dates, strengths and origins, and entries show where that happens. If a link has moved, a claim is wrong, or you have a better reference for a thin entry, fix it in the data file.</p>
     </section>
 
     <section id="add" class="method-section">
       <h2>How to add a word</h2>
-      <p>The reviewed entries live in <code>data/entries.json</code>. The bulk entries live in <code>data/lexicon/</code>, with one JSON file per language. The build reads both and checks every entry before it writes a page.</p>
+      <p>Reviewed entries live in <code>data/entries.json</code>. Bulk entries live in <code>data/lexicon/</code>, one JSON file per language. Read <code>data/SCHEMA.md</code> for the fields, controlled values and the exact notice wording.</p>
       <ol class="method-steps">
-        <li>Read <code>data/SCHEMA.md</code> for the fields, the controlled values and the notice wording.</li>
-        <li>To add one reviewed entry, append an object to <code>data/entries.json</code>. Give it a unique lowercase <code>id</code>. If the headword repeats in another language, add a language code such as <code>-fr</code> or <code>-ja</code>.</li>
-        <li>To grow the bulk list, edit <code>data/languages.json</code> and run <code>npm run expand</code>. The script reads Kaikki's Wiktionary extracts for the chosen tags, such as vulgar, offensive and slur, and writes one file per language into <code>data/lexicon/</code>. Cached source pages go in <code>.cache/</code>; pass <code>--refresh</code> to fetch them again.</li>
-        <li>Run <code>npm run build</code>. The build stops if a field is missing, an <code>id</code> repeats, a value is outside the controlled lists, or an em dash appears in the data.</li>
-        <li>Each entry needs at least one working source URL. Write <code>Some information unavailable</code> when a fact is missing, and <code>Not securely dated</code> when a date is unknown. Never invent a word, a meaning, an etymology or a count.</li>
+        <li>To add a reviewed word, append an object to <code>data/entries.json</code> with a unique lowercase <code>id</code>. If the headword repeats in another language, add a language code such as <code>-fr</code> or <code>-ja</code>.</li>
+        <li>Give the entry a <code>strength</code> from 1 to 5, a <code>strength_system</code>, a <code>strength_estimated</code> true or false value, and a <code>strength_note</code> that says how the rating was set. Mark it estimated when the source gives no numeric rating.</li>
+        <li>To grow the bulk list, edit <code>data/languages.json</code> and run <code>npm run expand</code>. It reads Kaikki's Wiktionary extracts for tags such as vulgar, offensive and slur, then writes one file per language into <code>data/lexicon/</code>. Pass <code>--refresh</code> to fetch the cached pages again.</li>
+        <li>Run <code>npm run check</code> to validate, and <code>npm run build</code> to write the site. The build stops on a missing field, a repeated <code>id</code>, a value outside the controlled lists, an em dash or a flagged copy line.</li>
+        <li>Use <code>Some information unavailable</code> for a missing fact and cite at least one working source URL. Don't invent a word, meaning, etymology, rating source or count.</li>
       </ol>
-      <p>The <a href="categories.html">category index</a> shows every category and count. The <a href="browse.html">Browse page</a> lets you combine filters and search the text. To check the build without writing pages, run <code>npm run check</code>.</p>
-    </section>
-
-    <section id="dimensions" class="method-section">
-      <h2>Filter fields and categories</h2>
-      <p>Browse has ${dimensions.length} filter groups, and the category index has one page for every value. Here is the full list with counts. Large category pages are split into shorter pages.</p>
-      <div class="table-scroll">
-        <table class="data-table dim-table">
-          <caption>Categories and values (entry counts in brackets)</caption>
-          <thead><tr><th scope="col">Field</th><th scope="col" class="num">Categories</th><th scope="col">Values</th></tr></thead>
-          <tbody>${dimRows}</tbody>
-        </table>
-      </div>
+      <p>The <a href="categories.html">filter index</a> shows every value and count, and <a href="browse.html">Browse</a> combines filters with search.</p>
     </section>
   </div>`;
 
   return layout({
     title: 'Method and limits',
-    description: 'How we build THE CUSSWORD ENCYCLOPEDIA: what the list covers, what the evidence labels mean, the strength scale, types, slurs, folklore, dates and how to add a word.',
+    description: 'What the evidence labels mean, how strength ratings and scales are set, how counts work and how to add a word.',
     base: '', active: 'method', body, bodyClass: 'page-method'
   });
 }
@@ -250,7 +199,7 @@ function renderSources(model, { page = 1, pageSize = SOURCE_PAGE_SIZE } = {}) {
   })}
   <div class="wrap sources-body">
     <nav class="jump-nav" aria-label="Jump to sources by title letter">${jump}</nav>
-    <p class="section-note">Every entry links to at least one source. Many entries from the dictionary expansion cite their own Wiktionary page. Each source links to its original site, and links open in a new tab.</p>
+    <p class="section-note">Links open in a new tab. Many entries from the dictionary expansion cite their own Wiktionary page.</p>
     ${pager}
     ${sections}
     ${pager}

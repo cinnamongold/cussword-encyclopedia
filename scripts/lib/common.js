@@ -2,6 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { RATING_SYSTEMS, RATING_SYSTEM_KEYS } = require('./ratings');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const DATA_PATH = path.join(ROOT, 'data', 'entries.json');
@@ -28,32 +29,32 @@ const EVIDENCE = ['documented', 'limited', 'folklore'];
 
 const STRENGTH_LABELS = { 1: 'Mild', 2: 'Moderate', 3: 'Strong', 4: 'Severe', 5: 'Extreme' };
 const STRENGTH_DESCRIPTIONS = {
-  1: 'Mild. Most people accept it in casual talk, though some settings still call for care.',
-  2: 'Rude in formal settings. Common in casual speech.',
-  3: 'Clearly offensive in polite company. Common in anger or very informal talk.',
-  4: 'Very offensive. Most people avoid it in public and at work.',
-  5: 'One of the strongest taboos in the language. It can cause anger, censorship or legal trouble.'
+  1: 'Mild. Most people accept the word in casual talk, though some settings still call for care.',
+  2: 'Rude in formal settings, but common in casual speech.',
+  3: 'Clearly offensive in polite company, and common in anger or very informal talk.',
+  4: 'Very offensive. Most people avoid the word in public and at work.',
+  5: 'One of the strongest taboos in the language. People avoid it in public and on broadcast, and it can cause anger or legal trouble.'
 };
 const EVIDENCE_LABELS = { documented: 'Documented', limited: 'Limited', folklore: 'Folklore' };
 const EVIDENCE_DESCRIPTIONS = {
-  documented: 'A dictionary or other reference work records the word, with enough detail and examples to support the entry.',
-  limited: 'A reference records the word, but its history, region, strength or grammar is thin or varies by place.',
-  folklore: 'A popular claim about a real word that reliable sources do not support.'
+  documented: 'A dictionary or other reference work records the word and gives enough detail to support the entry.',
+  limited: 'A reference records the word, but history, region, strength or grammar is thin or varies by place.',
+  folklore: 'A popular claim about a real word that reliable sources don\'t support.'
 };
 const TYPE_DESCRIPTIONS = {
-  Insult: 'A rude or derogatory word for a person or thing.',
+  Insult: 'A rude word for a person or thing.',
   Sexual: 'A vulgar word about sex, sexual acts or sexual body parts.',
-  Scatological: 'A vulgar word about excrement, excretion or the body.',
+  Scatological: 'A vulgar word about excrement or the body.',
   Blasphemy: 'A word that treats religious things with contempt or uses them as a swear.',
-  Slur: 'A word that targets a group of people. Each slur page names the target and explains the harm.',
+  Slur: 'A word that attacks a group of people. Slur pages name the target and explain the harm.',
   Oath: 'A curse that calls for harm or damnation, or a religious phrase used as a swear.',
   Intensifier: 'A word that adds force to another word, as in "fucking tired".',
-  Interjection: 'A stand-alone exclamation such as "Shit!" or "Fuck!"',
+  Interjection: 'A stand-alone exclamation such as "Shit!" or "Fuck!".',
   Anatomical: 'A vulgar word for a body part, outside neutral or medical use.',
-  Vulgar: 'A word that dictionaries mark as vulgar: crude or taboo in polite speech.',
-  Offensive: 'A word that dictionaries mark as offensive or insulting.',
-  Taboo: 'A word that dictionaries mark as taboo.',
-  Derogatory: 'A word that a dictionary marks as derogatory: insulting or belittling.'
+  Vulgar: 'A dictionary tag for crude or taboo words.',
+  Offensive: 'A dictionary tag for insulting words.',
+  Taboo: 'A dictionary tag for words avoided in polite or public speech.',
+  Derogatory: 'A dictionary tag for words that insult or belittle.'
 };
 const ORIGIN_DESCRIPTIONS = {
   Inherited: 'Comes from an older stage of the language or its parent language.',
@@ -70,9 +71,9 @@ const ORIGIN_ORDER = ORIGINS;
 const EVIDENCE_ORDER = ['documented', 'limited', 'folklore'];
 const LENGTH_BUCKETS = ['Short', 'Medium', 'Long'];
 const LENGTH_DESCRIPTION = {
-  Short: 'Headwords with 1 to 4 letters or digits.',
-  Medium: 'Headwords with 5 to 8 letters or digits.',
-  Long: 'Headwords with 9 or more letters or digits.'
+  Short: '1 to 4 letters or digits.',
+  Medium: '5 to 8 letters or digits.',
+  Long: '9 or more letters or digits.'
 };
 
 // ---------------------------------------------------------------------------
@@ -172,20 +173,20 @@ const DIMENSIONS = [
   {
     key: 'language', label: 'Language', icon: 'globe',
     get: e => [e.language], sort: (a, b) => byAlpha(a, b),
-    blurb: v => `Words recorded in ${v}. Historical stages such as Latin and Old English count as separate languages.`
+    blurb: v => `Words recorded in ${v}. Historical stages like Latin and Old English count as separate languages.`
   },
   {
     key: 'family', label: 'Language family', icon: 'branch',
     get: e => [e.family], sort: (a, b) => byAlpha(a, b),
-    blurb: v => `Words whose language belongs to the ${v} family.`
+    blurb: v => `Words from languages in the ${v} family.`
   },
   {
     key: 'region', label: 'Region', icon: 'map',
     get: e => e.regions.map(r => r), sort: (a, b) => REGION_ORDER.indexOf(a) - REGION_ORDER.indexOf(b),
     display: v => v === REGION_NOT_RECORDED ? 'Not recorded' : v,
     blurb: v => v === REGION_NOT_RECORDED
-      ? 'Words where the cited source does not name a region. The entry shows "Some information unavailable" instead of guessing.'
-      : `Words used in ${v}. Regions are broad labels. The entry names the countries, dialects or communities where we know them. An entry can have more than one region.`
+      ? 'Words where the source doesn\'t name a region, so the entry says "Some information unavailable".'
+      : `Words used in ${v}. An entry can have more than one region.`
   },
   {
     key: 'era', label: 'Era', icon: 'clock',
@@ -193,13 +194,13 @@ const DIMENSIONS = [
     display: v => v === ERA_NOT_DATED ? 'Date not recorded' : v,
     slug: v => v === ERA_NOT_DATED ? 'date-not-recorded' : slugify(v),
     blurb: v => v === ERA_NOT_DATED
-      ? 'Words without a first-use date in the cited source. The entry shows "Some information unavailable" instead of guessing.'
-      : `Words whose earliest recorded use is in this period: ${v}. Where the early date is unknown, the entry goes under Date not recorded.`
+      ? 'Words without a known first-use date, so the entry says "Some information unavailable".'
+      : `Words first recorded in the ${v} period.`
   },
   {
     key: 'type', label: 'Type', icon: 'tag',
     get: e => e.types, sort: (a, b) => TYPES.indexOf(a) - TYPES.indexOf(b),
-    blurb: v => `Words with the type "${v}". ${TYPE_DESCRIPTIONS[v] || ''} An entry can have more than one type.`
+    blurb: v => `Words marked ${v}. ${TYPE_DESCRIPTIONS[v] || ''} A word can have more than one type.`
   },
   {
     key: 'strength', label: 'Strength', icon: 'meter',
@@ -212,44 +213,44 @@ const DIMENSIONS = [
     display: v => v === STRENGTH_UNKNOWN ? 'Not rated' : strengthDisplay(v),
     slug: v => v === STRENGTH_UNKNOWN ? 'not-rated' : strengthSlug(v),
     blurb: v => v === STRENGTH_UNKNOWN
-      ? 'Words without a strength rating yet. The entry shows "Some information unavailable" instead of guessing how strong the word is.'
-      : `Words rated ${strengthDisplay(v)}. ${STRENGTH_DESCRIPTIONS[Number(v)]} Context can change how strong a word is. Each entry explains exceptions where we know them.`
+      ? 'Words without a rating.'
+      : `Words rated ${strengthDisplay(v)}. ${STRENGTH_DESCRIPTIONS[Number(v)]} Tone, setting and region can change how strong a word feels.`
   },
   {
     key: 'pos', label: 'Part of speech', icon: 'message',
     get: e => e.pos, sort: (a, b) => POS_ORDER.indexOf(a) - POS_ORDER.indexOf(b),
-    blurb: v => `Words with the part of speech ${v}. An entry can have more than one.`
+    blurb: v => `Words with the part of speech ${v}. A word can have more than one.`
   },
   {
     key: 'origin', label: 'Origin type', icon: 'root',
     get: e => e.origins, sort: (a, b) => ORIGIN_ORDER.indexOf(a) - ORIGIN_ORDER.indexOf(b),
-    blurb: v => `Words with the origin type "${v}". ${ORIGIN_DESCRIPTIONS[v] || ''} An entry can have more than one origin label when the history is mixed or disputed.`
+    blurb: v => `Words with the origin type ${v}. ${ORIGIN_DESCRIPTIONS[v] || ''}`
   },
   {
     key: 'script', label: 'Script', icon: 'pen',
     get: e => [e.script], sort: (a, b) => byAlpha(a, b),
-    blurb: v => `Words written in ${v}. The page shows the headword and example in that script, with a romanised reading when we have one.`
+    blurb: v => `Words written in ${v}.`
   },
   {
     key: 'slur', label: 'Slur', icon: 'alert',
     get: e => [e.slur ? 'Yes' : 'No'], sort: (a, b) => (a === 'No' ? 1 : 0) - (b === 'No' ? 1 : 0),
     display: booleanDisplay, slug: booleanSlug,
     blurb: v => v === 'Yes'
-      ? 'Words marked as slurs. A slur attacks a group of people. Each slur page names the target and explains the harm. The list records the word and does not endorse it.'
-      : 'Words not marked as group slurs. Many are still insults, oaths or sexual vulgarities.'
+      ? 'Words marked as slurs. A slur attacks a group of people, and each slur page names the target and explains the harm.'
+      : 'Words not marked as group slurs. Many are still insults, oaths or sexual vulgarity.'
   },
   {
     key: 'archaic', label: 'Archaic', icon: 'hourglass',
     get: e => [e.archaic ? 'Yes' : 'No'], sort: (a, b) => (a === 'No' ? 1 : 0) - (b === 'No' ? 1 : 0),
     display: booleanDisplay, slug: booleanSlug,
     blurb: v => v === 'Yes'
-      ? 'Archaic words. These are out of everyday use or belong to an older stage of the language. Each entry says what replaced the word or where it still survives.'
-      : 'Words still used in at least one speech community. They may be old-fashioned or regional in some places; the usage note explains this where we know it.'
+      ? 'Words out of everyday use or from an older stage of the language.'
+      : 'Words still used in at least one community, though some are old-fashioned or regional.'
   },
   {
     key: 'length', label: 'Headword length', icon: 'ruler', shortLabel: 'Length',
     get: e => [e._lengthBucket], sort: (a, b) => LENGTH_BUCKETS.indexOf(a) - LENGTH_BUCKETS.indexOf(b),
-    blurb: v => `${LENGTH_DESCRIPTION[v]} We count only letters and digits in the headword, so spaces, punctuation and marks do not add to it.`
+    blurb: v => `${LENGTH_DESCRIPTION[v]} Only letters and digits in the headword count.`
   },
   {
     key: 'evidence', label: 'Evidence', icon: 'check',
@@ -302,7 +303,10 @@ function validateEntries(entries) {
     if (!FAMILIES.includes(e.family)) errors.push(`${where}: family not controlled: ${JSON.stringify(e.family)}`);
     if (!ERAS.includes(e.era)) errors.push(`${where}: era not controlled: ${JSON.stringify(e.era)}`);
     if (!EVIDENCE.includes(e.evidence)) errors.push(`${where}: evidence not controlled: ${JSON.stringify(e.evidence)}`);
-    if (e.strength !== null && (!Number.isInteger(e.strength) || e.strength < 1 || e.strength > 5)) errors.push(`${where}: strength must be an integer from 1 to 5, or null if not rated`);
+    if (!Number.isInteger(e.strength) || e.strength < 1 || e.strength > 5) errors.push(`${where}: strength must be an integer from 1 to 5`);
+    if (typeof e.strength_system !== 'string' || !RATING_SYSTEM_KEYS.includes(e.strength_system)) errors.push(`${where}: strength_system must be one of ${RATING_SYSTEM_KEYS.join(', ')}`);
+    if (typeof e.strength_estimated !== 'boolean') errors.push(`${where}: strength_estimated must be true or false`);
+    if (e.strength_note === MISSING) errors.push(`${where}: strength_note must explain how the rating was set`);
     if (JSON.stringify(e).includes('\u2014')) errors.push(`${where}: contains an em dash (U+2014); use a comma, colon or full stop instead`);
     if (typeof e.slur !== 'boolean') errors.push(`${where}: slur must be true or false`);
     if (typeof e.archaic !== 'boolean') errors.push(`${where}: archaic must be true or false`);
@@ -355,6 +359,9 @@ function buildModel(rawEntries) {
     copy._length = letterCount(copy.headword);
     copy._lengthBucket = lengthBucket(copy._length);
     copy._strengthLabel = STRENGTH_LABELS[copy.strength];
+    copy._strengthSystemKey = copy.strength_system;
+    copy._strengthSystem = RATING_SYSTEMS[copy.strength_system];
+    copy._strengthEstimated = copy.strength_estimated === true;
     copy._evidenceLabel = EVIDENCE_LABELS[copy.evidence];
     return copy;
   });
@@ -528,8 +535,12 @@ function buildModel(rawEntries) {
     languagesMap: countBy(e => e.language),
     evidenceMap: countBy(e => e.evidence),
     regionsMap: countBy(e => e.regions),
-    withMissing: entries.filter(e => [e.etymology, e.first_attested, e.period, e.area, e.strength_note, e.example, e.example_translation].some(v => v === MISSING)).length,
-    unrated: entries.filter(e => e.strength == null).length
+    withMissing: entries.filter(e => [e.etymology, e.first_attested, e.period, e.area, e.example, e.example_translation].some(v => v === MISSING)).length,
+    unrated: entries.filter(e => e.strength == null).length,
+    rated: entries.filter(e => e.strength != null).length,
+    estimated: entries.filter(e => e.strength_estimated === true).length,
+    strengthMap: countBy(e => String(e.strength)),
+    ratingSystems: countBy(e => e.strength_system)
   };
 
   return { entries, byId, byHeadword, dimensions: dims, categories, catById, sources, stats };
