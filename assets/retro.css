@@ -1,4 +1,4 @@
-/* THE CUSSWORD ENCYCLOPEDIA — retro 90s / vaporwave brand layer
+/* THE CUSSWORD ENCYCLOPEDIA - retro 90s / vaporwave brand layer
    Loaded after style.css. No web fonts, no external images, no network calls.
    Palette and lettering match Nico's logo and banner: black space, pixel stars,
    neon cyan, electric blue, violet and magenta, with beveled arcade buttons. */
@@ -782,3 +782,39 @@ a.pill:hover { border-color: #ff8be8; background: #2a165b; color: #fff; }
   }
   .entry-head a, .result-head a, .pn-title, .stat-value { text-shadow: none; }
 }
+
+/* Pager, long lists and missing-info notice */
+.pager { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 22px 0; }
+.pager[hidden] { display: none; }
+.pager-pages { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pager-link, .pager-current { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 36px; padding: 6px 10px; border: 2px solid var(--line-strong); border-radius: 8px; background: var(--card); color: var(--ink); font: 700 14px/1.2 var(--sans); text-decoration: none; }
+button.pager-link { cursor: pointer; }
+.pager-link:hover { border-color: var(--teal); color: var(--teal); }
+.pager-current { background: linear-gradient(135deg, var(--teal), var(--accent)); color: #08030f; border-color: transparent; }
+.pager-link.is-disabled { opacity: .45; cursor: default; }
+.pager-link.is-disabled:hover { border-color: var(--line-strong); color: var(--ink); }
+.pager-gap { color: var(--muted); padding: 0 2px; }
+.pager-status { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 13px; }
+.pager a:focus-visible, button.pager-link:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.notice-missing { display: inline-block; padding: 1px 7px; border: 1px dashed var(--gold); border-radius: 6px; color: var(--gold); background: var(--gold-soft); font-style: normal; font-weight: 700; }
+.strength-unrated .strength-text, .strength-missing { color: var(--muted); font-style: italic; }
+.strength-box .notice-missing { font-size: 14px; line-height: 1.3; text-align: center; }
+
+/* Lean rows for long category lists and compact See also links */
+.entry-rows { display: grid; gap: 10px; }
+.entry-row { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius-sm); padding: 12px 14px; box-shadow: var(--shadow-sm); }
+.entry-row-head { margin: 0 0 4px; font: 700 19px/1.2 var(--serif); letter-spacing: .02em; }
+.entry-row-head a { color: var(--ink); text-decoration: none; }
+.entry-row-head a:hover { color: var(--teal); text-decoration: underline; }
+.entry-row-head .romanization { font: 500 13px/1.2 var(--sans); color: var(--muted); letter-spacing: 0; }
+.entry-row-meta { margin: 0 0 5px; color: var(--muted); font-size: 13px; }
+.entry-row-literal { margin: 0 0 8px; font-size: 15px; line-height: 1.45; }
+.entry-row .entry-tags { margin: 0; gap: 6px; align-items: center; }
+.entry-row .pill, .entry-row .badge { font-size: 11px; padding: 2px 7px; }
+.entry-row .strength { min-height: 0; }
+.see-also-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+.see-also-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 9px 12px; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius-sm); }
+.see-also-list a { font: 700 17px/1.25 var(--serif); letter-spacing: .02em; color: var(--ink); text-decoration: none; }
+.see-also-list a:hover { color: var(--teal); text-decoration: underline; }
+.see-also-lang { color: var(--muted); font-size: 13px; font-weight: 700; }
+.see-also-why { color: var(--muted); font-size: 12px; flex-basis: 100%; }

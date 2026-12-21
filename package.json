@@ -2,10 +2,11 @@
   "name": "cussword-encyclopedia",
   "version": "1.0.0",
   "private": true,
-  "description": "THE CUSSWORD ENCYCLOPEDIA — a plain static, sourced reference wiki of profanity, insults, oaths and slurs.",
+  "description": "THE CUSSWORD ENCYCLOPEDIA: a static, sourced reference wiki of profanity, insults, oaths and slurs.",
   "scripts": {
     "build": "node scripts/build.js",
-    "check": "node scripts/build.js --check"
+    "check": "node scripts/build.js --check",
+    "expand": "node scripts/expand.js"
   },
   "engines": {
     "node": ">=18"

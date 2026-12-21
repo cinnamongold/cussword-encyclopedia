@@ -1,170 +1,172 @@
 # THE CUSSWORD ENCYCLOPEDIA
 
-A plain static reference wiki for profanity, insults, oaths and slurs across languages, regions and eras. Every entry says what is known, how strong the word is, where it is used, how it is written in its own script, where it came from, what the evidence supports, and where to check it.
+A static reference wiki for profanity, insults, oaths, slurs and vulgar phrases across languages. Every entry has a source. Where a fact is missing, the page says **"Some information unavailable"** instead of guessing.
 
-The site is generated from one readable JSON file. There is no database, no login, no backend, no framework and no runtime network dependency.
+The site is plain HTML, CSS and JavaScript built from JSON files. There is no database, no login, no backend, no framework and no third-party request at runtime.
 
 ## Live site
 
 - Site: <https://cinnamongold.github.io/cussword-encyclopedia/>
 - Repository: <https://github.com/cinnamongold/cussword-encyclopedia>
 
-The `main` branch holds the source (data, scripts, assets and docs). The built site is published from the `gh-pages` branch, and GitHub Pages serves that branch from the repository root. Every link in the site is relative, so it works under the `/cussword-encyclopedia/` subpath.
+The `main` branch holds the source: data, scripts, assets and docs. The built site is published from the `gh-pages` branch, and GitHub Pages serves that branch from its root. Every link is relative, so the site works under the `/cussword-encyclopedia/` path.
 
-## Current edition
+## Current corpus
 
-- **180 entries** in **50 languages** and **13 language families**
-- **135 category pages** across **13 slice dimensions**
-- **390 unique cited sources**
-- **173 documented**, **7 limited**, **0 folklore-only** entries
-- **12 slur entries**, each with a plain target-and-harm note
-- **21 archaic** entries
-- All **10 era buckets** are populated, from Ancient to Contemporary
+<!-- stats:start -->
+- **15069 entries** in **79 languages** and **16 language families**
+- **192 categories** across **13 filter fields**
+- **15276 sources**
+- **173 documented**, **14896 limited**, **0 folklore**
+- **1572 slur entries**, each with a target and harm note
+- **21 archaic entries**
+- **14889 entries** with at least one "Some information unavailable" field
+- **14889 entries** with no strength rating yet
+<!-- stats:end -->
 
-These counts are generated from the data. Run `node scripts/build.js --check` to print the live figures after any edit.
+The counts come from the data. Run `npm run check` to print them without building.
 
-## What this edition is — and is not
+## What is on the site
 
-No work can list every profane word ever spoken. Speech is open-ended, most of it is never written down, and the historical record is very uneven across languages. This is a **sourced selection**, not a final census. A word is included only when a dictionary or other reference records it. Nothing is invented.
+- A **word page** for every entry, with meaning, usage, strength, date, region, grammar, sources and links to nearby entries.
+- **Browse** with full-text search, 13 filter groups, 10 sort modes and paging at 48 results per page.
+- **Categories** for every filter value. Large categories split into pages of 80 entries.
+- A **Method** page that explains the evidence labels, the strength scale, the limits and how to add words.
+- A **Sources** page that lists every cited reference and links to the entries that use it. It splits into pages of 150 sources when needed.
 
-- **Documented** means the word is recorded in standard dictionaries or scholarly reference works with enough examples to support the description.
-- **Limited** means the word is recorded but its history, range, strength or grammar is thinly documented or varies strongly by place.
-- **Folklore** is defined for completeness, but no current entry rests only on folklore. Where a popular folk claim surrounds a real word (for example, acronym stories for *fuck*, *shit* or *wop*, or the false etymology of *squaw*), the entry is still labelled Documented and the false story is named in the etymology or evidence note.
+### Evidence labels and missing facts
 
-The site includes slurs for educational documentation. They are described neutrally: who they target, why they harm, and in what kind of abusive or historical context they appear. The encyclopedia does not endorse them.
+- **Documented** means standard dictionaries or scholarly references record the word and give enough detail to describe it.
+- **Limited** means a dictionary records the word, but history, region, strength or examples are thin or not researched yet.
+- **Folklore** means a popular claim that reliable sources do not support.
+- **Some information unavailable** is the exact notice on any field we have not researched yet. It is not a guess and not a placeholder for a made-up fact.
 
-## Branding: retro 90s / vaporwave (2026-12-21)
+Reviewed entries live in `data/entries.json`. Bulk entries live in `data/lexicon/<language-code>.json`. The build reads both and treats every entry the same way.
 
-The site now uses the logo and banner made by Nico. Both original PNGs are kept in the repo at `assets/branding/source/logo-source.png` (1024×1024) and `assets/branding/source/banner-source.png` (1600×520). The site never loads them from an outside host.
+### Bulk entries
 
-- The header and footer show the logo. Web favicons (`favicon.ico`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png`) are generated from the same logo.
-- The front page uses the banner as its hero. The browser picks a WebP file at 480, 800, 1200 or 1600 px wide to suit the screen; a 480 px WebP is only about 15 KB. PNG fallbacks at 480, 800 and 1200 px are included for older browsers.
-- The retro look lives in `assets/retro.css`, loaded after the existing `style.css`. It adds the black starfield, neon cyan-to-magenta colours, extruded display lettering, beveled buttons, dark reading panels and neon category chips. No web fonts, trackers, or outside requests are added.
-- The data, page text, search, 13 filter groups, 10 sort modes, counts and relative links are unchanged.
+`npm run expand` builds the language files from [Kaikki.org](https://kaikki.org/dictionary/), which publishes structured extracts of English Wiktionary. It reads the sense tags listed in `data/languages.json` (currently `vulgar`, `offensive`, `slur` and `taboo`), merges senses for each headword, and cites the Wiktionary page for that word.
 
-See `CHANGELOG.md` for the short note and `assets/branding/README.md` for the image list and regeneration command.
+Bulk entries are marked `limited` because only the dictionary tag and definition are checked. They show **"Some information unavailable"** for etymology, first date, period, region, area, strength, strength notes and example sentences. Their strength is `null`, shown as unrated. Slur entries get a harm note and start with the notice above because the source does not state a specific target group.
+
+Reviewed entries that already cover a word are not overwritten. The expand script skips any bulk word whose language and headword match a reviewed entry.
+
+## Branding: retro 90s / vaporwave
+
+The site uses the logo and banner made by Nico. Both source PNGs stay in the repo at `assets/branding/source/logo-source.png` (1024×1024) and `assets/branding/source/banner-source.png` (1600×520). The site only loads local copies.
+
+- The header and footer show the logo. Favicons and the home-screen icon come from the same logo.
+- The home page hero uses the banner. Browsers pick a WebP image at 480, 800, 1200 or 1600 px wide; PNG fallbacks are included for older browsers.
+- `assets/retro.css` adds the black starfield, neon cyan-to-magenta palette, extruded display lettering, beveled buttons, chips and dark reading panels. It loads after `assets/style.css`.
+- No web fonts, trackers or outside requests are added.
+
+See `assets/branding/README.md` for the image list and the rebuild command.
 
 ## Run it
 
 You need Node.js 18 or newer. There are **no dependencies to install**.
 
 ```bash
-# 1. Validate the data, then generate the static site into dist/
+# Validate the data and build dist/
 npm run build
-#    or: node scripts/build.js
 
-# 2. Open it. Either open dist/index.html directly in a browser,
-#    or serve the folder with any static file server:
+# Validate only and print counts
+npm run check
+
+# Open the built site, either directly in a browser
+# or with any static file server:
 python3 -m http.server 8000 -d dist
-#    then visit http://localhost:8000/
+# then visit http://localhost:8000/
 ```
 
-Other commands:
+The build deletes `dist/` first, so removed entries cannot leave stale pages behind. It copies `assets/` into `dist/assets/`, writes `dist/assets/browse-data.js`, `dist/build-info.json` and an empty `.nojekyll` file, and updates the count block near the top of this README.
+
+The site works from the local filesystem too, because every link is relative.
+
+## Expansion commands
 
 ```bash
-npm run check                 # validate data/entries.json and print counts; writes nothing
-node scripts/build.js --check # same as npm run check
+npm run expand                         # rebuild every language from cached pages
+node scripts/expand.js --refresh       # download every source page again
+node scripts/expand.js --only=en,fr    # rebuild only chosen language codes
+node scripts/expand.js --list          # show configured languages and tags
 ```
 
-The build deletes `dist/` first, so pages for removed entries never linger. It copies `assets/` into `dist/assets/` (including the nested branding files, but not the large source PNGs), writes a small `dist/build-info.json` report, and writes an empty `.nojekyll` marker so GitHub Pages serves the files without Jekyll processing.
-
-You can upload the contents of `dist/` to any static host. No server-side code is needed. The site also works when opened from the local filesystem because every link is relative and the Browse index is embedded in `browse.html`.
+Source pages are cached in `.cache/kaikki/` (ignored by git). Writes one file per language into `data/lexicon/` plus `data/lexicon-summary.json`. To add a language, add an object to `data/languages.json` with its Kaikki dictionary name, display name, code, family, branch, script and Wiktionary section. To widen the scope later, add `"derogatory"` to the `tags` array. It is left out for now to keep the corpus and the build lighter.
 
 ## Project layout
 
 ```text
 .
 ├── data/
-│   ├── entries.json        ← the single source of truth (edit this)
-│   └── SCHEMA.md           ← field list, controlled values and writing rules
+│   ├── entries.json          reviewed entries (one JSON array)
+│   ├── languages.json        bulk expansion settings per language and tag list
+│   ├── lexicon/              generated per-language bulk files (e.g. en.json)
+│   ├── lexicon-summary.json  generated counts and source pages per language
+│   ├── verification.md       sample fact checks against cited pages
+│   └── SCHEMA.md             fields, controlled values and writing rules
 ├── scripts/
-│   ├── build.js            ← validate, then generate dist/
+│   ├── build.js              validate, render pages, sync README counts
+│   ├── expand.js             fetch Kaikki tag pages, write data/lexicon/
+│   ├── make-branding.py      optional: rebuild image sizes from source PNGs
 │   └── lib/
-│       ├── common.js       ← validation, categories, related entries, helpers
-│       ├── ui.js           ← layout and shared page components
-│       ├── pages.js        ← home, Browse, category index, category pages
-│       ├── word-page.js    ← one-entry pages
-│       └── info-pages.js   ← Method and Sources pages
+│       ├── common.js         validation, categories, related entries, helpers
+│       ├── ui.js             layout and shared components
+│       ├── pages.js          home, Browse, category index and pages
+│       ├── word-page.js      word pages
+│       └── info-pages.js     Method and Sources pages
 ├── assets/
-│   ├── style.css           ← base layout, components and breakpoints
-│   ├── retro.css           ← 90s / vaporwave brand layer (colours, type, buttons, hero)
-│   ├── browse.js           ← full-text search, faceted filters, sorting, URL sync
-│   └── branding/
-│       ├── README.md       ← image list and regeneration notes
-│       ├── banner-*.webp   ← 480 / 800 / 1200 / 1600 px hero versions
-│       ├── banner-*.png    ← 480 / 800 / 1200 px fallbacks
-│       ├── logo-*.webp/png ← header and footer logo at 96 / 192 px
-│       ├── favicon*        ← icons generated from Nico's logo
-│       ├── apple-touch-icon.png
-│       ├── starfield.svg   ← small tiling pixel-star pattern
-│       └── source/         ← original logo-source.png and banner-source.png
-├── scripts/make-branding.py ← optional: rebuild image sizes from the source PNGs
-├── dist/                   ← generated static site (open dist/index.html)
-├── CHANGELOG.md            ← short project history, including the rebrand
+│   ├── style.css             base layout, components, breakpoints
+│   ├── retro.css             starfield theme and brand layer
+│   ├── browse.js             search, filters, sorting, paging
+│   └── branding/             logos, banners, favicons, source PNGs
+├── dist/                     built site (not committed to main)
+├── CHANGELOG.md
 ├── package.json
 └── README.md
 ```
 
 ## What gets generated
 
-| Page | Count | What it does |
-| --- | ---: | --- |
-| `dist/index.html` | 1 | Short front page: what the site is, counts, how to browse, six sample entries |
-| `dist/browse.html` | 1 | Full-text search, all filters, all sort modes, active filter chips, URL parameters |
-| `dist/categories.html` | 1 | Every category value, grouped by dimension, with live counts |
-| `dist/categories/<dimension>-<value>.html` | 135 | One slice: description, count, related categories, all matching entries |
-| `dist/words/<id>.html` | 180 | One wiki page per word or phrase |
-| `dist/method.html` | 1 | Scope, evidence labels, strength scale, type definitions, slur policy, how to add a word |
-| `dist/sources.html` | 1 | Every unique source, grouped by title, with links to entries that cite it |
-| `dist/build-info.json` | 1 | Machine-readable build summary |
-| `dist/.nojekyll` | 1 | Empty marker that tells GitHub Pages to serve the files as-is |
+| File | What it holds |
+| --- | --- |
+| `dist/index.html` | Front page: short intro, live counts, sample entries, links |
+| `dist/browse.html` | Search, filters and sort controls. Entry data loads from `dist/assets/browse-data.js`; the page shows 48 results at a time |
+| `dist/categories.html` | Every category value grouped by filter field |
+| `dist/categories/<id>.html`, `<id>-p2.html`, ... | One category value, 80 entries per page |
+| `dist/words/<id>.html` | One page per word or phrase |
+| `dist/method.html` | Scope, labels, strength scale, type definitions, slur policy, expansion steps |
+| `dist/sources.html`, `dist/sources-p2.html`, ... | Every cited source, 150 per page |
+| `dist/assets/browse-data.js` | Compact entry records for Browse |
+| `dist/build-info.json` | Machine-readable build report |
+| `dist/.nojekyll` | Tells GitHub Pages to serve files without Jekyll |
 
-### Ways to slice the corpus
+### Filter groups and sort modes
 
-Browse and category pages support all of these dimensions:
+Browse uses 13 filter groups: language, language family, region, era, type, strength, part of speech, origin type, script, slur (yes/no), archaic (yes/no), headword length and evidence. Entries with no strength rating are grouped under **Not rated**. Entries with no recorded date use **Date not recorded** and sit in the era group's "Not dated" value.
 
-| Dimension | Values | Notes |
-| --- | --- | --- |
-| Language | 50 | Historical stages such as Latin and Old English are separate |
-| Language family | 13 | Indo-European, Afro-Asiatic, Sino-Tibetan, Niger-Congo, Austronesian, Austroasiatic, Kra-Dai, Japonic, Koreanic, Turkic, Uralic, Dravidian, Language isolate |
-| Region | 12 | Entries can have more than one region |
-| Era | 10 | Earliest securely documented period when known; otherwise the modern period of the record |
-| Type | 9 | Insult, Sexual, Scatological, Blasphemy, Slur, Oath, Intensifier, Interjection, Anatomical |
-| Strength | 5 | 1 Mild to 5 Extreme; context-dependent, explained on every entry |
-| Part of speech | 6 | An entry can have more than one |
-| Origin type | 7 | Inherited, Borrowed, Derived, Compound, Minced oath, Calque, Unknown / disputed |
-| Script | 14 | Headwords are shown in their own script, with romanisation where given |
-| Slur | Yes / No | Slurs carry a target-and-harm note |
-| Archaic | Yes / No | Historical words, or words no longer in ordinary use |
-| Headword length | Short / Medium / Long | 1–4, 5–8, 9+ letters or digits in the headword |
-| Evidence | Documented / Limited / Folklore | Shown on every entry and filterable in Browse |
+Ten sort modes: Best match, Headword A to Z, Headword Z to A, Strongest first, Mildest first, Oldest first, Newest first, Language A to Z, Shortest headword first and Longest headword first.
 
-**Browse details**
+Search covers headwords, romanization, meanings, usage, grammar, etymology, first attestation, examples, translations, evidence notes, related terms and source titles. Multiple words combine with AND. Filters within one group combine with OR; different groups combine with AND. The URL stores search, sort and filters, so a Browse view can be linked or bookmarked.
 
-- Search covers headwords, romanisation, meanings, usage, grammar, etymology, first attestation, examples, translations, evidence notes, related terms and source titles. Multiple words are combined with AND (every word must appear).
-- Filters are faceted: option counts show how many entries are available for that value given the other active filters and search. Values inside one group are OR; different groups are AND.
-- Sort options: Best match, Headword A–Z, Headword Z–A, Strongest first, Mildest first, Oldest first, Newest first, Language A–Z, Shortest headword first, Longest headword first.
-- Active filters are removable chips. "Reset" and "Clear all" clear search and filters.
-- The current search, sort and filters are written to the URL, so a Browse view can be bookmarked or linked. Every category page has an "Open in Browse" button that uses the same parameters.
-- The mobile filter panel opens with the Filters button; on desktop the panel is always visible.
-
-## How to add a word
+## How to add a reviewed word
 
 1. Open `data/entries.json`. It is a JSON array; each object is one word or phrase.
 2. Read `data/SCHEMA.md` for every field and the controlled values.
-3. Copy an existing entry as a template and append the new object to the array. Keep the field names exactly as they are.
-4. Choose a unique lowercase ASCII `id` (letters, digits and single hyphens). If the same headword already exists in another language, add a language code, for example `merde-fr`, `merda-pt`, `pizda-ru`. The id becomes `words/<id>.html`.
-5. Fill in every field. In particular:
-   - `sources` needs at least one real, working HTTP(S) URL and a note on what it supports.
-   - `first_attested` must be a sourced date or the exact phrase `Not securely dated` (or a plain statement that it is uncertain). Do not guess a date.
-   - `etymology` must state uncertainty when the origin is disputed. Do not invent an origin or repeat a folk etymology as fact.
-   - `types`, `pos`, `origins`, `regions`, `family`, `era`, `evidence` and `script` must use values from the controlled lists in `data/SCHEMA.md`.
-   - Set `slur: true` only for a term that targets a group. Then add `"Slur"` to `types`, fill in `slur_target`, and make the example show abuse or a reported context, never endorsement.
-   - Set `archaic: true` for historical-stage words or words no longer in ordinary productive use, and explain in `usage` what replaced it or where it survives.
-6. Run `npm run build`. Validation stops the build with a list of problems if a field is missing or a value is outside a controlled list.
-7. Open the new page at `dist/words/<id>.html`, or find it in Browse. No other file needs editing: home-page counts, the category index, category pages, related entries, sources, and the Browse index are all regenerated from the JSON.
+3. Copy a nearby entry as a template and append the new object. Keep the field names exact.
+4. Pick a unique lowercase ASCII `id` (letters, digits and single hyphens). If two languages share a headword, add the language code, for example `merde-fr`, `merda-pt`, `pizda-ru`. The id becomes `words/<id>.html`.
+5. Fill every field. Rules that matter most:
+   - `sources` needs at least one real HTTP(S) URL and a note on what it supports.
+   - `first_attested` takes a sourced date or a plain statement that the date is uncertain. Never guess.
+   - `etymology` states uncertainty when the origin is disputed. Never repeat a folk story as fact.
+   - Use only values from the controlled lists in `data/SCHEMA.md`.
+   - Set `slur: true` only for a term that targets a group. Add `"Slur"` to `types`, fill in `slur_target` with who it targets and why it harms, and show abuse or a reported context in the example, never endorsement.
+   - Set `archaic: true` for historical-stage words or words no longer in ordinary use, and explain in `usage` what replaced it or where it survives.
+   - If a fact is missing, write exactly `Some information unavailable` or `null` for strength. Do not invent it.
+6. Run `npm run check`, then `npm run build`.
+7. Open `dist/words/<id>.html` or find the entry in Browse. Counts, category pages, related entries, sources and Browse data are regenerated from the data.
 
-Copyable empty template:
+Copyable template:
 
 ```json
 {
@@ -204,55 +206,43 @@ Copyable empty template:
 }
 ```
 
-### How related words work
+### Related words and see-also
 
-- `related` is a list of terms. If a term matches another entry's headword (ignoring case and diacritics) or its id, the word page links to that entry and shows its language. Terms without an entry are still shown as plain related words. The word itself is never linked to itself. A shared spelling such as `merda` can point to the entries in other languages that use it. Validation rejects a related term that points only back to its own entry, and rejects duplicates.
-- Every word page also has an automatically calculated **See also in the encyclopedia** list. It ranks other entries by shared language, family, type, origin, region, era and part of speech. Two slur entries are not recommended to each other just for both being slurs.
-- Category pages show **Related categories** based on how many entries two categories share.
-
-### Controlled values at a glance
-
-- **Families:** Indo-European · Afro-Asiatic · Sino-Tibetan · Niger-Congo · Austronesian · Austroasiatic · Kra-Dai · Japonic · Koreanic · Turkic · Uralic · Dravidian · Quechuan · Uto-Aztecan · Na-Dene · Language isolate
-- **Regions:** Global · Europe · Middle East & North Africa · South Asia · East Asia · Southeast Asia · Central Asia · Sub-Saharan Africa · North America · South America · Caribbean · Oceania
-- **Eras:** Ancient (to 500 CE) · Early medieval (500–1100) · High medieval (1100–1400) · Late medieval (1400–1500) · Early modern (1500–1700) · 18th century (1700–1800) · 19th century (1800–1900) · Early 20th century (1900–1945) · Post-war 20th century (1945–2000) · Contemporary (2000–present)
-- **Types:** Insult · Sexual · Scatological · Blasphemy · Slur · Oath · Intensifier · Interjection · Anatomical
-- **Parts of speech:** Noun · Verb · Adjective · Adverb · Interjection · Pronoun · Determiner · Particle · Phrase
-- **Origin types:** Inherited · Borrowed · Derived · Compound · Minced oath · Calque · Unknown / disputed
-- **Evidence:** documented · limited · folklore
-
-Unused values in the controlled lists are allowed by the validator and simply produce no category until an entry uses them. The full script list is in `data/SCHEMA.md`.
+- `related` lists terms. If a term matches another entry's headword (ignoring case and accents) or its id, the word page links to that entry and shows its language. Terms with no entry still appear as plain text. Validation rejects duplicates and a term that only points back to the same entry.
+- Every word page has a **See also** list built at build time. It ranks a small pool of other entries by shared language, family, type, origin, region, era and part of speech. Two slur entries are not linked just because both are slurs.
+- Category pages show related categories based on how many entries two categories share.
 
 ## Data rules and limits
 
-- **Dates:** `first_attested` records what sources actually support. For living non-English words whose early history has not been checked, the entry says `Not securely dated`; the era label then uses the period of the record and is not a claim of invention.
-- **Strength:** ratings describe usual modern force in the main speech community. They are not universal. Every entry has a `strength_note` for regional, social or register exceptions.
-- **Eras:** when a word is inherited from an older stage but the modern form is recent, the era follows the earliest documented use the sources support. Where historical sources are silent, the limitation is stated in the entry.
-- **Slurs:** `slur` is reserved for terms that target a group of people. Gendered or sexual insults that do not target a group are described in their usage notes but are not tagged as group slurs. Some terms have contested or reclaimed uses; that does not erase their history or their force as abuse.
-- **Folklore:** no entry is currently folklore-only. The label exists so that a claimed word whose only support is a popular story can be included honestly later, or be rejected during review. Popular false etymologies on well-documented words are handled in the entry text.
-- **Coverage:** the 13 families here are not all the world's families. Quechuan, Uto-Aztecan, Na-Dene, Mongolic, Trans-New Guinea and many others have no entries yet. Some families and regions have only a handful of entries. The Method page lists the gaps.
-- **Sources:** 390 unique references are cited, including Wiktionary, Wikipedia, historical dictionaries, national language academies, corpora, and peer-reviewed articles. Some sites block automated link checkers with 403 or 429 responses; those URLs may still open in a browser. Several dead or looping source links were found and replaced or removed during the final check. Sources are starting points: for any disputed claim, follow the entry's notes and check the cited work.
-- **Language of the site:** all descriptions and translations are in English. Headwords and examples are in their original languages and scripts, with romanisation where supplied.
+- **Dates:** reviewed entries record a date only when sources support it. Otherwise the entry says the date is not secure or shows the missing notice. Bulk entries use the era value `Not dated`, shown as **Date not recorded**, and a missing notice for the period.
+- **Strength:** ratings describe usual modern force in the main speech community. Bulk entries have no rating (`null`) and show the missing notice.
+- **Slurs:** `slur` is reserved for terms that target a group of people. Slurs stay in the corpus with a neutral note on who they target and why they harm. Gendered or sexual insults that do not target a group stay in the corpus as ordinary insults or vulgar terms.
+- **Missing facts:** bulk entries are honest about what a dictionary tag index gives: a headword, part of speech, definition and tag. Etymology, first use, region, strength and examples are marked **Some information unavailable**. A later review pass can fill them in with better sources.
+- **Coverage:** the tags and languages in `data/languages.json` set the current reach. Many dictionary entries tagged `derogatory` are not pulled in yet. Several families and regions have few or no entries. The Method page lists gaps.
+- **Sources:** every entry cites at least one URL. Bulk entries cite the Wiktionary page for the word. The Sources page lists unique references and links back to entries that use them.
+- **Site language:** descriptions and translations are in English. Headwords and examples stay in their original language and script.
 
 ## Design and accessibility notes
 
-- Retro 90s / vaporwave brand layer matched to Nico's art: black space with a tiling pixel-star background, neon cyan, electric blue, violet and magenta accents, extruded block display lettering, beveled gradient buttons and retro category chips. Reading panels are solid dark cards with light text for contrast.
-- System fonts only (`Impact`/`Arial Black` display stack and `Trebuchet MS` body stack, with system fallbacks). No external images, web fonts, trackers or scripts.
-- Mobile-first responsive layout re-checked at desktop width and at a 375 px content width after the rebrand; no horizontal page overflow. The top navigation scrolls horizontally on small screens. The Browse filter panel collapses behind a Filters button on screens up to 940 px. The browser picks the banner size from the `srcset`: low-density phones can get the 480 px WebP, high-density phones get 800 or 1200 px, and the largest WebP is about 65 KB.
-- Clear button labels with inline SVG icons: Browse, Categories, Method, Sources, Filters, Reset, Read entry, Open in Browse, Clear all, previous/next entry.
-- Visible counts appear on the home stats, category tiles, category headers, related-category chips, word-page category chips, active filter chips, filter group headers and filter options.
-- Semantic landmarks, skip link, visible focus styles, labelled form controls, `aria-current` for navigation, `aria-expanded` for the mobile filter toggle, and live regions for result and active-filter counts.
-- Colour is not the only signal: strength has a number and label as well as bars; evidence has a text label and icon; slurs have the word "Slur" as well as the warning colour.
+- Retro 90s / vaporwave look: black space with a tiling pixel-star background, neon cyan, blue, violet and magenta accents, block display lettering, beveled buttons and dark high-contrast reading panels.
+- System fonts only. No external images, web fonts, trackers or scripts.
+- Responsive layout, checked at desktop width and at 375 px with no horizontal overflow. The top navigation scrolls sideways on small screens. The Browse filter panel collapses behind a Filters button on narrow screens.
+- Page weight: Browse loads entries from a separate `assets/browse-data.js` file and draws 48 results per page. Category pages split at 80 entries per file; Sources splits at 150 per file. Word pages stay static HTML.
+- Button labels include inline SVG icons. Counts appear on home stats, category tiles, category headers, related-category chips, word-page chips, active filter chips, filter groups and filter options.
+- Semantic landmarks, skip link, visible focus styles, labelled controls, `aria-current` for navigation, `aria-expanded` for the filter toggle and live regions for result counts.
+- Colour is not the only signal: strength has a number and label as well as bars, evidence has text and an icon, slurs carry the word "Slur" and a harm note.
 - Reduced-motion preference is respected.
 
 ## Known limitations
 
-- The corpus is curated, not exhaustive. There are 180 entries; a request for "every cuss word ever" cannot be met by any finite list.
-- Some strength ratings and era placements are best estimates within the stated limits; the notes say why.
-- Some examples are constructed to show grammar or register; they are marked "(constructed example)" on the page. Entries for languages with thinner online documentation, especially Zulu, Tamil, Telugu, Basque, and some Arabic and Swahili words, would benefit from review by native speakers or regional specialists.
-- The site's page UI is in English only.
-- The generated `dist/` folder is the ready-to-view static build. It is published to the `gh-pages` branch (not committed to `main`). Rebuild it after every data or template change.
-- No licence has been chosen for the original code or descriptions. The cited sources keep their own terms; check them before reusing substantial text.
+- The corpus is large but not a census. Spoken language changes faster than dictionaries record it, and many languages have little written source material. Missing facts stay marked, and nothing is guessed.
+- Bulk entries come from dictionary tags only. Their strength is unrated, their dates and regions are not recorded, and their examples are missing.
+- Some reviewed strength ratings and era placements are estimates within the stated limits; the notes say why. Some reviewed examples are constructed to show grammar or register and are marked "(constructed example)".
+- Entries for languages with thin online documentation would benefit from review by native speakers or regional specialists.
+- The site UI is in English only.
+- `dist/` is generated and published from the `gh-pages` branch. It is not committed to `main`. Rebuild after every data, template or script change.
+- No licence has been chosen for the original code or descriptions. Cited sources keep their own terms.
 
 ## Credits and corrections
 
-The entries are written from the sources cited on each page and listed together on the Sources page. The code, data structure and site text were created for this project. Logo and banner artwork: Nico. To correct a claim, fix the entry in `data/entries.json` and rebuild; if a source link has moved, replace it with a working reference and update the note.
+Entries are written from the cited sources listed on each page and on the Sources page. The code, data structure and site text were written for this project. Logo and banner artwork: Nico. To correct a claim, edit the entry in `data/entries.json` or the language config, rebuild and check the source note. If a link has moved, replace it with a working reference.

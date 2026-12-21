@@ -2,9 +2,10 @@
 
 const {
   esc, icon, normalize, STRENGTH_LABELS, STRENGTH_DESCRIPTIONS, EVIDENCE_LABELS, EVIDENCE_DESCRIPTIONS,
-  TYPE_DESCRIPTIONS, ORIGIN_DESCRIPTIONS, LENGTH_DESCRIPTION, letterCount, categoryId
+  TYPE_DESCRIPTIONS, ORIGIN_DESCRIPTIONS, LENGTH_DESCRIPTION, letterCount, categoryId,
+  MISSING, ERA_NOT_DATED, REGION_NOT_RECORDED
 } = require('./common');
-const { layout, strengthMeter, typePills, flagBadges, catHref, breadcrumbs, entryCard } = require('./ui');
+const { layout, strengthMeter, typePills, flagBadges, catHref, breadcrumbs } = require('./ui');
 
 function linkTo(base, dimKey, value, label) {
   return `<a href="${base}categories/${categoryId(dimKey, value)}.html">${esc(label)}</a>`;
@@ -14,19 +15,43 @@ function fact(label, valueHtml, iconName) {
   return `<div class="fact"><dt>${icon(iconName, 15)}${esc(label)}</dt><dd>${valueHtml}</dd></div>`;
 }
 
+// Fields that can hold the "Some information unavailable" notice get a small
+// visual marker, while the exact wording stays in the text.
+function prose(value) {
+  if (value === MISSING) return `<span class="notice-missing">${esc(MISSING)}</span>`;
+  return esc(value);
+}
+
+function missingSpan() {
+  return `<span class="notice-missing">${esc(MISSING)}</span>`;
+}
+
 function renderWordPage(model, e, index) {
   const base = '../';
-  const entryHref = `${base}words/${e.id}.html`;
   const langHref = catHref(base, 'language', e.language);
   const familyHref = catHref(base, 'family', e.family);
   const scriptHref = catHref(base, 'script', e.script);
-  const slurLabel = e.slur ? 'Yes — see the slur note' : 'No';
-  const romanized = e.romanization || (e.script === 'Latin' ? 'Not needed (Latin script)' : 'Not given');
-  const strengthHref = catHref(base, 'strength', String(e.strength));
+  const slurLabel = e.slur ? 'Yes (see the note below)' : 'No';
+  const rated = e.strength != null;
+  const strengthHref = catHref(base, 'strength', rated ? String(e.strength) : 'unknown');
   const evidenceHref = catHref(base, 'evidence', e.evidence);
   const lengthHref = catHref(base, 'length', e._lengthBucket);
+  const romanizedHtml = e.romanization
+    ? (e.romanization === MISSING ? missingSpan() : `<strong>${esc(e.romanization)}</strong>`)
+    : (e.script === 'Latin' ? 'Not needed (Latin script)' : missingSpan());
+  const romanPrefix = e.romanization ? 'Romanised reading: ' : '';
 
-  const regionsHtml = e.regions.map(r => linkTo(base, 'region', r, r)).join(', ');
+  const regionUnrecorded = e.regions.length === 1 && e.regions[0] === REGION_NOT_RECORDED;
+  const regionsHtml = regionUnrecorded
+    ? `<a href="${catHref(base, 'region', REGION_NOT_RECORDED)}">${missingSpan()}</a>`
+    : e.regions.map(r => linkTo(base, 'region', r, r)).join(', ');
+  const areaHtml = e.area === MISSING ? '' : `<span class="fact-sub">${esc(e.area)}</span>`;
+
+  const eraUnrecorded = e.era === ERA_NOT_DATED;
+  const eraHtml = eraUnrecorded
+    ? `<a href="${catHref(base, 'era', ERA_NOT_DATED)}">${missingSpan()}</a>`
+    : `${linkTo(base, 'era', e.era, e.era)}<span class="fact-sub">${prose(e.period)}</span>`;
+
   const typesHtml = e.types.map(t => linkTo(base, 'type', t, t)).join(', ');
   const posHtml = e.pos.map(p => linkTo(base, 'pos', p, p)).join(', ');
   const originsHtml = e.origins.map(o => linkTo(base, 'origin', o, o)).join(', ');
@@ -35,10 +60,10 @@ function renderWordPage(model, e, index) {
     <aside class="slur-note" id="slur-note" role="note" aria-labelledby="slur-note-title">
       <div class="slur-note-icon">${icon('alert', 24)}</div>
       <div>
-        <p class="slur-kicker">Slur · target and harm</p>
+        <p class="slur-kicker">Slur: target and harm</p>
         <h2 id="slur-note-title">This entry is a slur</h2>
         <p>${esc(e.slur_target)}</p>
-        <p class="slur-caveat">The encyclopedia records this term to document its history and harm. It does not endorse it, and it is not repeated in the example as a slogan or joke.</p>
+        <p class="slur-caveat">We record this term to document its history and harm. We do not endorse it. When we give an example, it shows abuse or a reported context, not a slogan or a joke.</p>
       </div>
     </aside>` : '';
 
@@ -49,12 +74,12 @@ function renderWordPage(model, e, index) {
         return `<li><span class="rel-term">${esc(item.term)}</span>${links ? `<span class="rel-arrow" aria-hidden="true">${icon('arrow-right', 15)}</span><span class="rel-links">${links}</span>` : ''}</li>`;
       }).join('')}
     </ul>
-    <p class="fine-print">Terms in this list may be cross-references to other entries in the encyclopedia or related words recorded outside it. Links appear where the encyclopedia has an entry.</p>` : `<p class="muted">No related words are listed for this entry.</p>`;
+    <p class="fine-print">Some terms here link to other entries in the list. Others are related words that do not have a page yet.</p>` : `<p class="muted">No related words are listed yet.</p>`;
 
   const seeAlsoHtml = e._seeAlso.length ? `
-    <div class="see-also-grid">
-      ${e._seeAlso.map(x => `<div class="see-also-item"><p class="see-also-reason">${x.reasons.map(r => `<span>${esc(r)}</span>`).join('')}</p>${entryCard(x.entry, base, { compact: true })}</div>`).join('')}
-    </div>` : '';
+    <ul class="see-also-list">
+      ${e._seeAlso.map(x => `<li><a href="${base}words/${x.entry.id}.html">${esc(x.entry.headword)}</a> <span class="see-also-lang">${esc(x.entry.language)}</span> <span class="see-also-why">${esc(x.reasons.join(' · '))}</span></li>`).join('')}
+    </ul>` : '';
 
   const categoryChips = e._categories.map(cid => {
     const cat = model.catById.get(cid);
@@ -83,13 +108,13 @@ function renderWordPage(model, e, index) {
       <div class="word-title-row">
         <div>
           <h1 class="word-title">${esc(e.headword)}</h1>
-          <p class="word-sub">${e.romanization ? `Romanised reading: <strong>${esc(e.romanization)}</strong> · ` : ''}${letterCount(e.headword)} letters/digits · ${esc(e._lengthBucket)} headword</p>
+          <p class="word-sub">${romanPrefix}${romanizedHtml} <span aria-hidden="true">·</span> ${letterCount(e.headword)} letters or digits <span aria-hidden="true">·</span> ${esc(e._lengthBucket)} headword</p>
           <div class="entry-tags word-tags">${typePills(e, { base })}${flagBadges(e)}</div>
         </div>
         <aside class="strength-box" aria-label="Strength rating">
           <p class="panel-label">Strength</p>
-          <a class="strength-box-link" href="${strengthHref}">${strengthMeter(e.strength)}</a>
-          <p class="strength-short">${esc(STRENGTH_DESCRIPTIONS[e.strength])}</p>
+          <a class="strength-box-link" href="${strengthHref}">${rated ? strengthMeter(e.strength) : missingSpan()}</a>
+          <p class="strength-short">${rated ? esc(STRENGTH_DESCRIPTIONS[e.strength]) : 'No strength rating yet.'}</p>
         </aside>
       </div>
     </div></header>
@@ -101,15 +126,15 @@ function renderWordPage(model, e, index) {
         <h2 id="glance-title" class="visually-plain">At a glance</h2>
         <dl class="fact-grid">
           ${fact('Language', `${linkTo(base, 'language', e.language, e.language)}<span class="fact-sub">${esc(e.family)} · ${esc(e.branch)}</span>`, 'globe')}
-          ${fact('Region and dialect', `${regionsHtml}<span class="fact-sub">${esc(e.area)}</span>`, 'map')}
-          ${fact('Era', `${linkTo(base, 'era', e.era, e.era)}<span class="fact-sub">${esc(e.period)}</span>`, 'clock')}
+          ${fact('Region and dialect', `${regionsHtml}${areaHtml}`, 'map')}
+          ${fact('Era', eraHtml, 'clock')}
           ${fact('Type of profanity', typesHtml, 'tag')}
-          ${fact('Strength', `<a href="${strengthHref}">${e.strength}/5 · ${esc(STRENGTH_LABELS[e.strength])}</a>`, 'meter')}
+          ${fact('Strength', rated ? `<a href="${strengthHref}">${e.strength}/5 · ${esc(STRENGTH_LABELS[e.strength])}</a>` : `<a href="${strengthHref}">${missingSpan()}</a><span class="fact-sub">No strength rating yet</span>`, 'meter')}
           ${fact('Part of speech', posHtml, 'message')}
           ${fact('Origin type', originsHtml, 'root')}
-          ${fact('Script and reading', `${linkTo(base, 'script', e.script, e.script)}<span class="fact-sub">${esc(romanized)}</span>`, 'pen')}
-          ${fact('Evidence', `${linkTo(base, 'evidence', e.evidence, EVIDENCE_LABELS[e.evidence])}<span class="fact-sub">${e.evidence === 'documented' ? 'Recorded in reference works' : e.evidence === 'limited' ? 'Thin or variable documentation' : 'Claimed in folklore, not established'}</span>`, 'check')}
-          ${fact('Archaic', `<a href="${catHref(base, 'archaic', e.archaic ? 'Yes' : 'No')}">${e.archaic ? 'Yes' : 'No'}</a><span class="fact-sub">${e.archaic ? 'No longer in ordinary productive use, or a historical language stage' : 'Still in current use in at least one community'}</span>`, 'hourglass')}
+          ${fact('Script and reading', `${linkTo(base, 'script', e.script, e.script)}<span class="fact-sub">${romanizedHtml}</span>`, 'pen')}
+          ${fact('Evidence', `${linkTo(base, 'evidence', e.evidence, EVIDENCE_LABELS[e.evidence])}<span class="fact-sub">${e.evidence === 'documented' ? 'Listed in a reference work' : e.evidence === 'limited' ? 'Recorded, with few details' : 'Popular claim, not supported by reliable sources'}</span>`, 'check')}
+          ${fact('Archaic', `<a href="${catHref(base, 'archaic', e.archaic ? 'Yes' : 'No')}">${e.archaic ? 'Yes' : 'No'}</a><span class="fact-sub">${e.archaic ? 'Out of everyday use, or an older stage of the language' : 'Still used in at least one community'}</span>`, 'hourglass')}
           ${fact('Slur', e.slur ? `<a href="#slur-note">${esc(slurLabel)}</a>` : `<a href="${catHref(base, 'slur', 'No')}">No</a>`, 'alert')}
           ${fact('Headword length', `${linkTo(base, 'length', e._lengthBucket, e._lengthBucket)}<span class="fact-sub">${e._length} letters or digits; ${esc(LENGTH_DESCRIPTION[e._lengthBucket])}</span>`, 'ruler')}
         </dl>
@@ -121,14 +146,14 @@ function renderWordPage(model, e, index) {
           <div>
             <h2 id="evidence-title">Evidence: ${esc(EVIDENCE_LABELS[e.evidence])}</h2>
             <p>${esc(e.evidence_note)}</p>
-            <p class="fine-print">${esc(EVIDENCE_DESCRIPTIONS[e.evidence])} <a href="${base}method.html#evidence">How evidence labels work</a>.</p>
+            <p class="fine-print">${esc(EVIDENCE_DESCRIPTIONS[e.evidence])} <a href="${base}method.html#evidence">What the labels mean</a>.</p>
           </div>
         </section>
         <section class="callout callout-info" aria-labelledby="first-title">
           <div class="callout-icon">${icon('clock', 22)}</div>
           <div>
             <h2 id="first-title">First documented use</h2>
-            <p>${esc(e.first_attested)}</p>
+            <p>${prose(e.first_attested)}</p>
           </div>
         </section>
       </div>
@@ -136,32 +161,31 @@ function renderWordPage(model, e, index) {
       <section class="prose-section" id="meaning" aria-labelledby="meaning-title">
         <h2 id="meaning-title">Meaning and use</h2>
         <p class="literal-line"><span class="label">Literal meaning</span> ${esc(e.literal)}</p>
-        <p>${esc(e.usage)}</p>
+        <p>${prose(e.usage)}</p>
       </section>
 
       <section class="prose-section" id="strength-use" aria-labelledby="strength-use-title">
-        <h2 id="strength-use-title">Strength in use</h2>
-        <p>${esc(e.strength_note)}</p>
+        <h2 id="strength-use-title">Strength</h2>
+        <p>${prose(e.strength_note)}</p>
       </section>
 
       <section class="prose-section" id="grammar" aria-labelledby="grammar-title">
-        <h2 id="grammar-title">Grammar and inflection</h2>
-        <p>${esc(e.grammar)}</p>
+        <h2 id="grammar-title">Grammar</h2>
+        <p>${prose(e.grammar)}</p>
       </section>
 
       <section class="prose-section" id="etymology" aria-labelledby="etymology-title">
-        <h2 id="etymology-title">Etymology and first attestation</h2>
-        <p>${esc(e.etymology)}</p>
-        <p class="fine-print">First documented use: ${esc(e.first_attested)}</p>
+        <h2 id="etymology-title">Etymology</h2>
+        <p>${prose(e.etymology)}</p>
       </section>
 
       <section class="prose-section" id="example" aria-labelledby="example-title">
-        <h2 id="example-title">Example usage</h2>
+        <h2 id="example-title">Example</h2>
         <figure class="example">
-          <blockquote><p class="example-text">${esc(e.example)}</p>${e.example_romanization ? `<p class="example-roman">${esc(e.example_romanization)}</p>` : ''}</blockquote>
-          <figcaption><span class="label">Translation</span> ${esc(e.example_translation)}</figcaption>
+          <blockquote><p class="example-text">${prose(e.example)}</p>${e.example_romanization ? `<p class="example-roman">${esc(e.example_romanization)}</p>` : ''}</blockquote>
+          <figcaption><span class="label">Translation</span> ${prose(e.example_translation)}</figcaption>
         </figure>
-        ${e.slur ? '<p class="fine-print">This example shows the slur as an act of abuse or in a reported context. It is not an endorsement.</p>' : ''}
+        ${e.slur ? '<p class="fine-print">This example shows abuse or a reported use. It is not an endorsement.</p>' : ''}
       </section>
 
       <section class="prose-section" id="related" aria-labelledby="related-title">
@@ -170,20 +194,20 @@ function renderWordPage(model, e, index) {
       </section>
 
       <section class="prose-section" id="see-also" aria-labelledby="see-also-title">
-        <h2 id="see-also-title">See also in the encyclopedia</h2>
-        <p class="section-note">Entries with the strongest overlap in language, family, type, origin, region or era. These links are calculated from the data, not hand-picked.</p>
+        <h2 id="see-also-title">See also</h2>
+        <p class="section-note">Other entries that share a language, family, type, origin, region or era with this one. The list comes from the data.</p>
         ${seeAlsoHtml}
       </section>
 
       <section class="prose-section" id="categories" aria-labelledby="categories-title">
-        <h2 id="categories-title">Categories for this entry</h2>
-        <p class="section-note">Every slice this entry belongs to. The number is the size of that category. Follow any chip to see the other entries.</p>
+        <h2 id="categories-title">Categories</h2>
+        <p class="section-note">Every category this entry belongs to. The number shows how many entries the category has.</p>
         <div class="related-cats">${categoryChips}</div>
       </section>
 
       <section class="prose-section" id="sources" aria-labelledby="sources-title">
         <h2 id="sources-title">Sources</h2>
-        <p class="section-note">Sources are listed so a reader can check the entry and see where details disagree. Links open in a new tab.</p>
+        <p class="section-note">Use these links to check the entry. They open in a new tab.</p>
         <ol class="source-list">${sourcesHtml}</ol>
       </section>
 

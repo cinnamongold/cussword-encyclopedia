@@ -1,0 +1,1632 @@
+{
+  "generatedAt": "2026-12-21T17:02:33.000Z",
+  "source": "Kaikki.org dictionary (extract of English Wiktionary)",
+  "tags": [
+    "vulgar",
+    "offensive",
+    "slur",
+    "taboo"
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "code": "en",
+      "kaikki": "English",
+      "family": "Indo-European",
+      "entries": 5241,
+      "rawSenses": 8031,
+      "slurs": 783,
+      "missingInfo": 5241,
+      "tagSenses": {
+        "vulgar": 4942,
+        "offensive": 2168,
+        "slur": 921,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/English/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/English/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/English/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "French",
+      "code": "fr",
+      "kaikki": "French",
+      "family": "Indo-European",
+      "entries": 499,
+      "rawSenses": 638,
+      "slurs": 28,
+      "missingInfo": 499,
+      "tagSenses": {
+        "vulgar": 519,
+        "offensive": 89,
+        "slur": 30,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/French/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/French/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/French/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Spanish",
+      "code": "es",
+      "kaikki": "Spanish",
+      "family": "Indo-European",
+      "entries": 773,
+      "rawSenses": 1146,
+      "slurs": 14,
+      "missingInfo": 773,
+      "tagSenses": {
+        "vulgar": 1010,
+        "offensive": 119,
+        "slur": 17,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Spanish/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Spanish/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Spanish/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "German",
+      "code": "de",
+      "kaikki": "German",
+      "family": "Indo-European",
+      "entries": 411,
+      "rawSenses": 568,
+      "slurs": 33,
+      "missingInfo": 411,
+      "tagSenses": {
+        "vulgar": 383,
+        "offensive": 150,
+        "slur": 34,
+        "taboo": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/German/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/German/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/German/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/German/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Russian",
+      "code": "ru",
+      "kaikki": "Russian",
+      "family": "Indo-European",
+      "entries": 658,
+      "rawSenses": 1088,
+      "slurs": 102,
+      "missingInfo": 658,
+      "tagSenses": {
+        "vulgar": 773,
+        "offensive": 173,
+        "slur": 122,
+        "taboo": 20
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Russian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Russian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Russian/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Russian/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Japanese",
+      "code": "ja",
+      "kaikki": "Japanese",
+      "family": "Japonic",
+      "entries": 173,
+      "rawSenses": 220,
+      "slurs": 30,
+      "missingInfo": 173,
+      "tagSenses": {
+        "vulgar": 118,
+        "offensive": 69,
+        "slur": 33,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Japanese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Japanese/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Japanese/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Italian",
+      "code": "it",
+      "kaikki": "Italian",
+      "family": "Indo-European",
+      "entries": 634,
+      "rawSenses": 836,
+      "slurs": 9,
+      "missingInfo": 634,
+      "tagSenses": {
+        "vulgar": 784,
+        "offensive": 35,
+        "slur": 11,
+        "taboo": 6
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Italian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Italian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Italian/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Italian/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Portuguese",
+      "code": "pt",
+      "kaikki": "Portuguese",
+      "family": "Indo-European",
+      "entries": 433,
+      "rawSenses": 652,
+      "slurs": 21,
+      "missingInfo": 433,
+      "tagSenses": {
+        "vulgar": 502,
+        "offensive": 118,
+        "slur": 32,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Portuguese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Portuguese/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Portuguese/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Mandarin Chinese",
+      "code": "zh",
+      "kaikki": "Chinese",
+      "family": "Sino-Tibetan",
+      "entries": 712,
+      "rawSenses": 955,
+      "slurs": 98,
+      "missingInfo": 712,
+      "tagSenses": {
+        "vulgar": 638,
+        "offensive": 206,
+        "slur": 110,
+        "taboo": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Chinese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Chinese/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Chinese/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Chinese/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Korean",
+      "code": "ko",
+      "kaikki": "Korean",
+      "family": "Koreanic",
+      "entries": 189,
+      "rawSenses": 246,
+      "slurs": 29,
+      "missingInfo": 189,
+      "tagSenses": {
+        "vulgar": 162,
+        "offensive": 54,
+        "slur": 30,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Korean/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Korean/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Korean/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {
+        "Counter": 1
+      }
+    },
+    {
+      "name": "Arabic",
+      "code": "ar",
+      "kaikki": "Arabic",
+      "family": "Afro-Asiatic",
+      "entries": 46,
+      "rawSenses": 65,
+      "slurs": 22,
+      "missingInfo": 46,
+      "tagSenses": {
+        "vulgar": 17,
+        "offensive": 20,
+        "slur": 28,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Arabic/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Arabic/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Arabic/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Turkish",
+      "code": "tr",
+      "kaikki": "Turkish",
+      "family": "Turkic",
+      "entries": 166,
+      "rawSenses": 223,
+      "slurs": 11,
+      "missingInfo": 166,
+      "tagSenses": {
+        "vulgar": 166,
+        "offensive": 46,
+        "slur": 11,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Turkish/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Turkish/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Turkish/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Hindi",
+      "code": "hi",
+      "kaikki": "Hindi",
+      "family": "Indo-European",
+      "entries": 64,
+      "rawSenses": 94,
+      "slurs": 5,
+      "missingInfo": 64,
+      "tagSenses": {
+        "vulgar": 73,
+        "offensive": 16,
+        "slur": 5,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Hindi/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Hindi/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Hindi/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Dutch",
+      "code": "nl",
+      "kaikki": "Dutch",
+      "family": "Indo-European",
+      "entries": 325,
+      "rawSenses": 411,
+      "slurs": 21,
+      "missingInfo": 325,
+      "tagSenses": {
+        "vulgar": 280,
+        "offensive": 107,
+        "slur": 24,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Dutch/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Dutch/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Dutch/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Polish",
+      "code": "pl",
+      "kaikki": "Polish",
+      "family": "Indo-European",
+      "entries": 685,
+      "rawSenses": 1263,
+      "slurs": 68,
+      "missingInfo": 685,
+      "tagSenses": {
+        "vulgar": 1048,
+        "offensive": 140,
+        "slur": 75,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Polish/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Polish/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Polish/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Swedish",
+      "code": "sv",
+      "kaikki": "Swedish",
+      "family": "Indo-European",
+      "entries": 216,
+      "rawSenses": 316,
+      "slurs": 20,
+      "missingInfo": 216,
+      "tagSenses": {
+        "vulgar": 242,
+        "offensive": 54,
+        "slur": 20,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Swedish/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Swedish/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Swedish/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Finnish",
+      "code": "fi",
+      "kaikki": "Finnish",
+      "family": "Uralic",
+      "entries": 375,
+      "rawSenses": 486,
+      "slurs": 26,
+      "missingInfo": 375,
+      "tagSenses": {
+        "vulgar": 421,
+        "offensive": 34,
+        "slur": 31,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Finnish/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Finnish/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Finnish/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Vietnamese",
+      "code": "vi",
+      "kaikki": "Vietnamese",
+      "family": "Austroasiatic",
+      "entries": 116,
+      "rawSenses": 149,
+      "slurs": 13,
+      "missingInfo": 116,
+      "tagSenses": {
+        "vulgar": 92,
+        "offensive": 43,
+        "slur": 14,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Vietnamese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Vietnamese/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Vietnamese/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 1,
+      "unknownPos": {
+        "Classifier": 1
+      }
+    },
+    {
+      "name": "Thai",
+      "code": "th",
+      "kaikki": "Thai",
+      "family": "Kra-Dai",
+      "entries": 212,
+      "rawSenses": 372,
+      "slurs": 11,
+      "missingInfo": 212,
+      "tagSenses": {
+        "vulgar": 161,
+        "offensive": 196,
+        "slur": 15,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Thai/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Thai/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Thai/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 1,
+      "unknownPos": {
+        "Classifier": 1
+      }
+    },
+    {
+      "name": "Indonesian",
+      "code": "id",
+      "kaikki": "Indonesian",
+      "family": "Austronesian",
+      "entries": 119,
+      "rawSenses": 206,
+      "slurs": 18,
+      "missingInfo": 119,
+      "tagSenses": {
+        "vulgar": 122,
+        "offensive": 61,
+        "slur": 23,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Indonesian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Indonesian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Indonesian/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Hebrew",
+      "code": "he",
+      "kaikki": "Hebrew",
+      "family": "Afro-Asiatic",
+      "entries": 39,
+      "rawSenses": 49,
+      "slurs": 6,
+      "missingInfo": 39,
+      "tagSenses": {
+        "vulgar": 38,
+        "offensive": 4,
+        "slur": 7,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Hebrew/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Hebrew/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Hebrew/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Modern Greek",
+      "code": "el",
+      "kaikki": "Greek",
+      "family": "Indo-European",
+      "entries": 206,
+      "rawSenses": 277,
+      "slurs": 2,
+      "missingInfo": 206,
+      "tagSenses": {
+        "vulgar": 178,
+        "offensive": 95,
+        "slur": 4,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Greek/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Greek/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Greek/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Czech",
+      "code": "cs",
+      "kaikki": "Czech",
+      "family": "Indo-European",
+      "entries": 214,
+      "rawSenses": 281,
+      "slurs": 15,
+      "missingInfo": 214,
+      "tagSenses": {
+        "vulgar": 235,
+        "offensive": 29,
+        "slur": 16,
+        "taboo": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Czech/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Czech/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Czech/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Czech/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Ukrainian",
+      "code": "uk",
+      "kaikki": "Ukrainian",
+      "family": "Indo-European",
+      "entries": 184,
+      "rawSenses": 271,
+      "slurs": 19,
+      "missingInfo": 184,
+      "tagSenses": {
+        "vulgar": 197,
+        "offensive": 47,
+        "slur": 24,
+        "taboo": 3
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Ukrainian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Ukrainian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Ukrainian/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Ukrainian/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Persian",
+      "code": "fa",
+      "kaikki": "Persian",
+      "family": "Indo-European",
+      "entries": 91,
+      "rawSenses": 134,
+      "slurs": 13,
+      "missingInfo": 91,
+      "tagSenses": {
+        "vulgar": 80,
+        "offensive": 35,
+        "slur": 19,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Persian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Persian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Persian/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Swahili",
+      "code": "sw",
+      "kaikki": "Swahili",
+      "family": "Niger-Congo",
+      "entries": 11,
+      "rawSenses": 18,
+      "slurs": 0,
+      "missingInfo": 11,
+      "tagSenses": {
+        "vulgar": 13,
+        "offensive": 5,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Swahili/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Swahili/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tagalog",
+      "code": "tl",
+      "kaikki": "Tagalog",
+      "family": "Austronesian",
+      "entries": 157,
+      "rawSenses": 297,
+      "slurs": 7,
+      "missingInfo": 157,
+      "tagSenses": {
+        "vulgar": 192,
+        "offensive": 96,
+        "slur": 9,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tagalog/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Tagalog/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Tagalog/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Bengali",
+      "code": "bn",
+      "kaikki": "Bengali",
+      "family": "Indo-European",
+      "entries": 36,
+      "rawSenses": 54,
+      "slurs": 4,
+      "missingInfo": 36,
+      "tagSenses": {
+        "vulgar": 42,
+        "offensive": 7,
+        "slur": 5,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Bengali/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Bengali/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Bengali/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Urdu",
+      "code": "ur",
+      "kaikki": "Urdu",
+      "family": "Indo-European",
+      "entries": 36,
+      "rawSenses": 59,
+      "slurs": 5,
+      "missingInfo": 36,
+      "tagSenses": {
+        "vulgar": 41,
+        "offensive": 13,
+        "slur": 5,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Urdu/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Urdu/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Urdu/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Tamil",
+      "code": "ta",
+      "kaikki": "Tamil",
+      "family": "Dravidian",
+      "entries": 31,
+      "rawSenses": 36,
+      "slurs": 0,
+      "missingInfo": 31,
+      "tagSenses": {
+        "vulgar": 28,
+        "offensive": 8,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Tamil/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Tamil/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Romanian",
+      "code": "ro",
+      "kaikki": "Romanian",
+      "family": "Indo-European",
+      "entries": 214,
+      "rawSenses": 316,
+      "slurs": 39,
+      "missingInfo": 214,
+      "tagSenses": {
+        "vulgar": 243,
+        "offensive": 34,
+        "slur": 39,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Romanian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Romanian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Romanian/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Hungarian",
+      "code": "hu",
+      "kaikki": "Hungarian",
+      "family": "Uralic",
+      "entries": 73,
+      "rawSenses": 116,
+      "slurs": 0,
+      "missingInfo": 73,
+      "tagSenses": {
+        "vulgar": 95,
+        "offensive": 21,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Hungarian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Hungarian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Bulgarian",
+      "code": "bg",
+      "kaikki": "Bulgarian",
+      "family": "Indo-European",
+      "entries": 63,
+      "rawSenses": 76,
+      "slurs": 4,
+      "missingInfo": 63,
+      "tagSenses": {
+        "vulgar": 56,
+        "offensive": 13,
+        "slur": 5,
+        "taboo": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Bulgarian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Bulgarian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Bulgarian/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Bulgarian/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Slovak",
+      "code": "sk",
+      "kaikki": "Slovak",
+      "family": "Indo-European",
+      "entries": 43,
+      "rawSenses": 60,
+      "slurs": 0,
+      "missingInfo": 43,
+      "tagSenses": {
+        "vulgar": 56,
+        "offensive": 4,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Slovak/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Slovak/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Lithuanian",
+      "code": "lt",
+      "kaikki": "Lithuanian",
+      "family": "Indo-European",
+      "entries": 50,
+      "rawSenses": 86,
+      "slurs": 1,
+      "missingInfo": 50,
+      "tagSenses": {
+        "vulgar": 73,
+        "offensive": 12,
+        "slur": 1,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Lithuanian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Lithuanian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Lithuanian/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Latvian",
+      "code": "lv",
+      "kaikki": "Latvian",
+      "family": "Indo-European",
+      "entries": 17,
+      "rawSenses": 22,
+      "slurs": 0,
+      "missingInfo": 17,
+      "tagSenses": {
+        "vulgar": 19,
+        "offensive": 3,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Latvian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Latvian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Estonian",
+      "code": "et",
+      "kaikki": "Estonian",
+      "family": "Uralic",
+      "entries": 39,
+      "rawSenses": 49,
+      "slurs": 7,
+      "missingInfo": 39,
+      "tagSenses": {
+        "vulgar": 37,
+        "offensive": 5,
+        "slur": 7,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Estonian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Estonian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Estonian/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Icelandic",
+      "code": "is",
+      "kaikki": "Icelandic",
+      "family": "Indo-European",
+      "entries": 54,
+      "rawSenses": 72,
+      "slurs": 3,
+      "missingInfo": 54,
+      "tagSenses": {
+        "vulgar": 55,
+        "offensive": 14,
+        "slur": 3,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Icelandic/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Icelandic/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Icelandic/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Danish",
+      "code": "da",
+      "kaikki": "Danish",
+      "family": "Indo-European",
+      "entries": 93,
+      "rawSenses": 117,
+      "slurs": 6,
+      "missingInfo": 93,
+      "tagSenses": {
+        "vulgar": 89,
+        "offensive": 22,
+        "slur": 6,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Danish/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Danish/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Danish/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Catalan",
+      "code": "ca",
+      "kaikki": "Catalan",
+      "family": "Indo-European",
+      "entries": 72,
+      "rawSenses": 107,
+      "slurs": 0,
+      "missingInfo": 72,
+      "tagSenses": {
+        "vulgar": 105,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Catalan/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Catalan/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Galician",
+      "code": "gl",
+      "kaikki": "Galician",
+      "family": "Indo-European",
+      "entries": 73,
+      "rawSenses": 112,
+      "slurs": 2,
+      "missingInfo": 73,
+      "tagSenses": {
+        "vulgar": 104,
+        "offensive": 6,
+        "slur": 2,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Galician/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Galician/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Galician/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Basque",
+      "code": "eu",
+      "kaikki": "Basque",
+      "family": "Language isolate",
+      "entries": 8,
+      "rawSenses": 10,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 8,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Basque/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Basque/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Welsh",
+      "code": "cy",
+      "kaikki": "Welsh",
+      "family": "Indo-European",
+      "entries": 35,
+      "rawSenses": 57,
+      "slurs": 2,
+      "missingInfo": 35,
+      "tagSenses": {
+        "vulgar": 33,
+        "offensive": 22,
+        "slur": 2,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Welsh/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Welsh/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Welsh/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Irish",
+      "code": "ga",
+      "kaikki": "Irish",
+      "family": "Indo-European",
+      "entries": 16,
+      "rawSenses": 23,
+      "slurs": 0,
+      "missingInfo": 16,
+      "tagSenses": {
+        "vulgar": 15,
+        "offensive": 8,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Irish/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Irish/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Afrikaans",
+      "code": "af",
+      "kaikki": "Afrikaans",
+      "family": "Indo-European",
+      "entries": 36,
+      "rawSenses": 53,
+      "slurs": 3,
+      "missingInfo": 36,
+      "tagSenses": {
+        "vulgar": 33,
+        "offensive": 17,
+        "slur": 3,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Afrikaans/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Afrikaans/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Afrikaans/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Yiddish",
+      "code": "yi",
+      "kaikki": "Yiddish",
+      "family": "Indo-European",
+      "entries": 41,
+      "rawSenses": 58,
+      "slurs": 3,
+      "missingInfo": 41,
+      "tagSenses": {
+        "vulgar": 41,
+        "offensive": 14,
+        "slur": 3,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Yiddish/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Yiddish/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Yiddish/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Maltese",
+      "code": "mt",
+      "kaikki": "Maltese",
+      "family": "Afro-Asiatic",
+      "entries": 28,
+      "rawSenses": 45,
+      "slurs": 0,
+      "missingInfo": 28,
+      "tagSenses": {
+        "vulgar": 43,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Maltese/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Maltese/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Albanian",
+      "code": "sq",
+      "kaikki": "Albanian",
+      "family": "Indo-European",
+      "entries": 33,
+      "rawSenses": 39,
+      "slurs": 0,
+      "missingInfo": 33,
+      "tagSenses": {
+        "vulgar": 37,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Albanian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Albanian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Armenian",
+      "code": "hy",
+      "kaikki": "Armenian",
+      "family": "Indo-European",
+      "entries": 77,
+      "rawSenses": 120,
+      "slurs": 8,
+      "missingInfo": 77,
+      "tagSenses": {
+        "vulgar": 71,
+        "offensive": 38,
+        "slur": 9,
+        "taboo": 2
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Armenian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Armenian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Armenian/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Armenian/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Georgian",
+      "code": "ka",
+      "kaikki": "Georgian",
+      "family": "Kartvelian",
+      "entries": 36,
+      "rawSenses": 45,
+      "slurs": 1,
+      "missingInfo": 36,
+      "tagSenses": {
+        "vulgar": 36,
+        "offensive": 8,
+        "slur": 1,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Georgian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Georgian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Georgian/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Azerbaijani",
+      "code": "az",
+      "kaikki": "Azerbaijani",
+      "family": "Turkic",
+      "entries": 97,
+      "rawSenses": 141,
+      "slurs": 3,
+      "missingInfo": 97,
+      "tagSenses": {
+        "vulgar": 115,
+        "offensive": 22,
+        "slur": 4,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Azerbaijani/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Azerbaijani/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Azerbaijani/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Kazakh",
+      "code": "kk",
+      "kaikki": "Kazakh",
+      "family": "Turkic",
+      "entries": 19,
+      "rawSenses": 22,
+      "slurs": 1,
+      "missingInfo": 19,
+      "tagSenses": {
+        "vulgar": 21,
+        "offensive": 0,
+        "slur": 1,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Kazakh/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": "https://kaikki.org/dictionary/Kazakh/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Mongolian",
+      "code": "mn",
+      "kaikki": "Mongolian",
+      "family": "Mongolic",
+      "entries": 6,
+      "rawSenses": 13,
+      "slurs": 2,
+      "missingInfo": 6,
+      "tagSenses": {
+        "vulgar": 8,
+        "offensive": 2,
+        "slur": 2,
+        "taboo": 1
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Mongolian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Mongolian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Mongolian/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Mongolian/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Malay",
+      "code": "ms",
+      "kaikki": "Malay",
+      "family": "Austronesian",
+      "entries": 66,
+      "rawSenses": 108,
+      "slurs": 10,
+      "missingInfo": 66,
+      "tagSenses": {
+        "vulgar": 66,
+        "offensive": 30,
+        "slur": 12,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Malay/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Malay/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Malay/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Cebuano",
+      "code": "ceb",
+      "kaikki": "Cebuano",
+      "family": "Austronesian",
+      "entries": 136,
+      "rawSenses": 231,
+      "slurs": 16,
+      "missingInfo": 136,
+      "tagSenses": {
+        "vulgar": 120,
+        "offensive": 87,
+        "slur": 24,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Cebuano/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Cebuano/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Cebuano/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Punjabi",
+      "code": "pa",
+      "kaikki": "Punjabi",
+      "family": "Indo-European",
+      "entries": 26,
+      "rawSenses": 50,
+      "slurs": 1,
+      "missingInfo": 26,
+      "tagSenses": {
+        "vulgar": 30,
+        "offensive": 15,
+        "slur": 5,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Punjabi/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Punjabi/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Punjabi/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Gujarati",
+      "code": "gu",
+      "kaikki": "Gujarati",
+      "family": "Indo-European",
+      "entries": 17,
+      "rawSenses": 23,
+      "slurs": 8,
+      "missingInfo": 17,
+      "tagSenses": {
+        "vulgar": 7,
+        "offensive": 7,
+        "slur": 9,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Gujarati/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Gujarati/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Gujarati/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Telugu",
+      "code": "te",
+      "kaikki": "Telugu",
+      "family": "Dravidian",
+      "entries": 28,
+      "rawSenses": 34,
+      "slurs": 0,
+      "missingInfo": 28,
+      "tagSenses": {
+        "vulgar": 29,
+        "offensive": 5,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Telugu/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Telugu/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Malayalam",
+      "code": "ml",
+      "kaikki": "Malayalam",
+      "family": "Dravidian",
+      "entries": 34,
+      "rawSenses": 39,
+      "slurs": 2,
+      "missingInfo": 34,
+      "tagSenses": {
+        "vulgar": 22,
+        "offensive": 15,
+        "slur": 2,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Malayalam/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Malayalam/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Malayalam/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Esperanto",
+      "code": "eo",
+      "kaikki": "Esperanto",
+      "family": "Constructed",
+      "entries": 33,
+      "rawSenses": 38,
+      "slurs": 1,
+      "missingInfo": 33,
+      "tagSenses": {
+        "vulgar": 29,
+        "offensive": 8,
+        "slur": 1,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Esperanto/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Esperanto/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Esperanto/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Latin",
+      "code": "la",
+      "kaikki": "Latin",
+      "family": "Indo-European",
+      "entries": 66,
+      "rawSenses": 89,
+      "slurs": 0,
+      "missingInfo": 66,
+      "tagSenses": {
+        "vulgar": 89,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Latin/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Asturian",
+      "code": "ast",
+      "kaikki": "Asturian",
+      "family": "Indo-European",
+      "entries": 8,
+      "rawSenses": 12,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 11,
+        "offensive": 1,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Asturian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Asturian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Bavarian",
+      "code": "bar",
+      "kaikki": "Bavarian",
+      "family": "Indo-European",
+      "entries": 18,
+      "rawSenses": 27,
+      "slurs": 0,
+      "missingInfo": 18,
+      "tagSenses": {
+        "vulgar": 25,
+        "offensive": 2,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Bavarian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Bavarian/tags/lS/offensive/index.html",
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Scots",
+      "code": "sco",
+      "kaikki": "Scots",
+      "family": "Indo-European",
+      "entries": 11,
+      "rawSenses": 18,
+      "slurs": 0,
+      "missingInfo": 11,
+      "tagSenses": {
+        "vulgar": 18,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Scots/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Faroese",
+      "code": "fo",
+      "kaikki": "Faroese",
+      "family": "Indo-European",
+      "entries": 8,
+      "rawSenses": 9,
+      "slurs": 0,
+      "missingInfo": 8,
+      "tagSenses": {
+        "vulgar": 9,
+        "offensive": 0,
+        "slur": 0,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Faroese/tags/hR/vulgar/index.html",
+        "offensive": false,
+        "slur": false,
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Belarusian",
+      "code": "be",
+      "kaikki": "Belarusian",
+      "family": "Indo-European",
+      "entries": 29,
+      "rawSenses": 38,
+      "slurs": 2,
+      "missingInfo": 29,
+      "tagSenses": {
+        "vulgar": 28,
+        "offensive": 5,
+        "slur": 2,
+        "taboo": 3
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Belarusian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Belarusian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Belarusian/tags/Pw/slur/index.html",
+        "taboo": "https://kaikki.org/dictionary/Belarusian/tags/62/taboo/index.html"
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    },
+    {
+      "name": "Macedonian",
+      "code": "mk",
+      "kaikki": "Macedonian",
+      "family": "Indo-European",
+      "entries": 134,
+      "rawSenses": 167,
+      "slurs": 2,
+      "missingInfo": 134,
+      "tagSenses": {
+        "vulgar": 151,
+        "offensive": 14,
+        "slur": 2,
+        "taboo": 0
+      },
+      "sourcePages": {
+        "vulgar": "https://kaikki.org/dictionary/Macedonian/tags/hR/vulgar/index.html",
+        "offensive": "https://kaikki.org/dictionary/Macedonian/tags/lS/offensive/index.html",
+        "slur": "https://kaikki.org/dictionary/Macedonian/tags/Pw/slur/index.html",
+        "taboo": false
+      },
+      "skippedNoPos": 0,
+      "unknownPos": {}
+    }
+  ],
+  "totals": {
+    "entries": 14889,
+    "languages": 67,
+    "slurs": 1560,
+    "missingInfo": 14889
+  }
+}

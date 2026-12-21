@@ -1,18 +1,20 @@
-/* THE CUSSWORD ENCYCLOPEDIA — Browse and search
-   Plain browser JavaScript. No dependencies, no network calls. */
+/* THE CUSSWORD ENCYCLOPEDIA - Browse and search
+   Plain browser JavaScript. No dependencies, no outside network calls. */
 (function () {
   'use strict';
 
-  var dataEl = document.getElementById('encyclopedia-data');
-  if (!dataEl) return;
-  var DATA;
-  try { DATA = JSON.parse(dataEl.textContent); }
-  catch (err) { console.error('Could not read the encyclopedia data.', err); return; }
+  var DATA = window.__CUSS_DATA__;
+  var dataEl = document.getElementById('results');
+  if (!DATA || !dataEl) {
+    if (dataEl) dataEl.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Reload the page. If the problem stays, open the category index instead.</p></div>';
+    return;
+  }
 
   var entries = DATA.entries || [];
   var dims = DATA.dims || [];
   var dimMap = {};
   dims.forEach(function (d) { dimMap[d.key] = d; });
+  var PAGE_SIZE = 48;
 
   var el = {
     q: document.getElementById('q'),
@@ -25,7 +27,8 @@
     reset: document.getElementById('reset-filters'),
     active: document.getElementById('active-filters'),
     summary: document.getElementById('results-summary'),
-    results: document.getElementById('results')
+    results: document.getElementById('results'),
+    pager: document.getElementById('pager')
   };
   if (!el.q || !el.results) return;
 
@@ -33,7 +36,7 @@
   var SORTS = ['relevance', 'headword-asc', 'headword-desc', 'strength-desc', 'strength-asc', 'era-asc', 'era-desc', 'language-asc', 'length-asc', 'length-desc'];
   var OPEN_BY_DEFAULT = { language: true, family: true, type: true, strength: true };
 
-  var state = { q: '', sort: 'relevance', filters: {}, tokens: [] };
+  var state = { q: '', sort: 'relevance', filters: {}, tokens: [], page: 1 };
   dims.forEach(function (d) { state.filters[d.key] = new Set(); });
 
   // ---------------------------------------------------------------------
@@ -46,18 +49,8 @@
     arrowRight: '<path d="M5 12h14M13 6l6 6-6 6"/>',
     sort: '<path d="M8 4v16M4 8l4-4 4 4M16 20V4M12 16l4 4 4-4"/>',
     reset: '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>',
-    globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
-    branch: '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 7v10M18 10c0 4-12 2-12 7"/>',
-    map: '<path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
-    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-    tag: '<path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.5"/>',
-    meter: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
-    message: '<path d="M21 12a8 8 0 0 1-8 8H5l-3 2V12a8 8 0 0 1 8-8h3a8 8 0 0 1 8 8z"/><path d="M8 11h8M8 15h5"/>',
-    root: '<circle cx="12" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M12 7v5M6 17v-3a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/>',
-    pen: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
     alert: '<path d="M12 3l10 18H2z"/><path d="M12 9v5M12 17.5v.5"/>',
     hourglass: '<path d="M6 3h12M6 21h12M7 3c0 6 5 6 5 9s-5 3-5 9M17 3c0 6-5 6-5 9s5 3 5 9"/>',
-    ruler: '<path d="M3 17L17 3l4 4L7 21z"/><path d="M8 12l2 2M11 9l2 2M14 6l2 2"/>',
     check: '<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
     empty: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M8 11h6"/>'
@@ -121,7 +114,7 @@
       case 'region': return e.regions;
       case 'era': return [e.era];
       case 'type': return e.types;
-      case 'strength': return [String(e.strength)];
+      case 'strength': return [e.strength == null ? 'unknown' : String(e.strength)];
       case 'pos': return e.pos;
       case 'origin': return e.origins;
       case 'script': return [e.script];
@@ -166,16 +159,30 @@
     return true;
   }
 
+  function eraSortValue(e) { return e.eraIndex < 0 ? 99 : e.eraIndex; }
   function sortList(list, sort, tokens) {
     var arr = list.slice();
     function alpha(a, b) { return byAlpha(a.headword, b.headword) || byAlpha(a.language, b.language); }
+    function strengthValue(e) { return e.strength == null ? -1 : e.strength; }
     switch (sort) {
       case 'headword-asc': arr.sort(alpha); break;
       case 'headword-desc': arr.sort(function (a, b) { return alpha(b, a); }); break;
-      case 'strength-desc': arr.sort(function (a, b) { return (b.strength - a.strength) || alpha(a, b); }); break;
-      case 'strength-asc': arr.sort(function (a, b) { return (a.strength - b.strength) || alpha(a, b); }); break;
-      case 'era-asc': arr.sort(function (a, b) { return (a.eraIndex - b.eraIndex) || alpha(a, b); }); break;
-      case 'era-desc': arr.sort(function (a, b) { return (b.eraIndex - a.eraIndex) || alpha(a, b); }); break;
+      case 'strength-desc': arr.sort(function (a, b) { return (strengthValue(b) - strengthValue(a)) || alpha(a, b); }); break;
+      case 'strength-asc':
+        arr.sort(function (a, b) {
+          var av = a.strength == null ? 99 : a.strength;
+          var bv = b.strength == null ? 99 : b.strength;
+          return (av - bv) || alpha(a, b);
+        });
+        break;
+      case 'era-asc': arr.sort(function (a, b) { return (eraSortValue(a) - eraSortValue(b)) || alpha(a, b); }); break;
+      case 'era-desc':
+        arr.sort(function (a, b) {
+          var av = a.eraIndex < 0 ? -1 : (a.era === 'Not dated' ? -1 : a.eraIndex);
+          var bv = b.eraIndex < 0 ? -1 : (b.era === 'Not dated' ? -1 : b.eraIndex);
+          return (bv - av) || alpha(a, b);
+        });
+        break;
       case 'language-asc': arr.sort(function (a, b) { return byAlpha(a.language, b.language) || alpha(a, b); }); break;
       case 'length-asc': arr.sort(function (a, b) { return (a.length - b.length) || alpha(a, b); }); break;
       case 'length-desc': arr.sort(function (a, b) { return (b.length - a.length) || alpha(a, b); }); break;
@@ -207,7 +214,7 @@
       html += '<details class="filter-group" data-dim="' + esc(d.key) + '"' + (open ? ' open' : '') + '>' +
         '<summary class="filter-summary"><span class="filter-group-name">' + icon(d.icon, 17) + '<span>' + esc(d.label) + '</span></span>' +
         '<span class="filter-group-meta"><span class="count" data-group-count="' + esc(d.key) + '">0</span><span class="chev">' + icon('chevron', 16) + '</span></span></summary>' +
-        (d.key === 'language' ? '<div class="filter-search-wrap"><input class="filter-search" type="search" placeholder="Find a language…" aria-label="Find a language" autocomplete="off"></div>' : '') +
+        (d.key === 'language' ? '<div class="filter-search-wrap"><input class="filter-search" type="search" placeholder="Find a language" aria-label="Find a language" autocomplete="off"></div>' : '') +
         '<div class="filter-options" role="group" aria-label="' + esc(d.label) + ' options">' + options + '</div>' +
         '</details>';
     });
@@ -276,7 +283,7 @@
     var count = 0;
     if (state.q) {
       count += 1;
-      html += '<button type="button" class="filter-chip" data-clear-search aria-label="Clear search">' + icon('search', 14) + '<span>Search: “' + esc(state.q) + '”</span>' + icon('x', 14) + '</button>';
+      html += '<button type="button" class="filter-chip" data-clear-search aria-label="Clear search">' + icon('search', 14) + '<span>Search: \u201c' + esc(state.q) + '\u201d</span>' + icon('x', 14) + '</button>';
     }
     dims.forEach(function (d) {
       var set = state.filters[d.key];
@@ -297,6 +304,9 @@
   }
 
   function strengthHTML(n, label) {
+    if (n == null) {
+      return '<span class="strength strength-compact strength-unrated" title="No strength rating yet"><span class="strength-text">Not rated</span></span>';
+    }
     var bars = '';
     for (var i = 1; i <= 5; i++) bars += '<span class="bar' + (i <= n ? ' on' : '') + '"></span>';
     return '<span class="strength strength-' + n + ' strength-compact" title="Strength ' + n + ' of 5: ' + esc(label) + '">' +
@@ -308,7 +318,7 @@
     var evName = e.evidence === 'documented' ? 'Documented' : e.evidence === 'limited' ? 'Limited' : 'Folklore';
     var evClass = e.evidence === 'documented' ? 'badge-evidence' : e.evidence === 'limited' ? 'badge-limited' : 'badge-folklore';
     var evIcon = e.evidence === 'documented' ? 'check' : e.evidence === 'limited' ? 'info' : 'alert';
-    var html = '<span class="badge ' + evClass + '" title="' + esc(evName) + ': see Method">' + icon(evIcon, 14) + esc(evName) + '</span>';
+    var html = '<span class="badge ' + evClass + '" title="' + esc(evName) + ': see the Method page">' + icon(evIcon, 14) + esc(evName) + '</span>';
     if (e.archaic) html += '<span class="badge badge-archaic">' + icon('hourglass', 14) + 'Archaic</span>';
     if (e.slur) html += '<span class="badge badge-slur">' + icon('alert', 14) + 'Slur</span>';
     return html;
@@ -317,10 +327,11 @@
   function resultCard(e) {
     var snippet = firstSentence(e.usage);
     var types = e.types.map(function (t) { return '<span class="pill pill-type">' + esc(t) + '</span>'; }).join('');
+    var eraText = e.era === 'Not dated' ? 'Date not recorded' : e.era;
     return '<article class="result-card">' +
       '<div class="result-top"><div><h2 class="result-head"><a href="words/' + esc(e.id) + '.html">' + esc(e.headword) + '</a></h2>' +
       (e.romanization ? '<p class="romanization">' + esc(e.romanization) + '</p>' : '') + '</div>' + strengthHTML(e.strength, e.strengthLabel) + '</div>' +
-      '<p class="result-meta">' + esc(e.language) + ' <span>·</span> ' + esc(e.family) + ' <span>·</span> ' + esc(e.script) + ' <span>·</span> ' + esc(e.era) + '</p>' +
+      '<p class="result-meta">' + esc(e.language) + ' <span>·</span> ' + esc(e.family) + ' <span>·</span> ' + esc(e.script) + ' <span>·</span> ' + esc(eraText) + '</p>' +
       '<p class="result-literal">' + esc(e.literal) + '</p>' +
       '<p class="result-snippet">' + esc(snippet) + '</p>' +
       '<div class="entry-tags">' + types + badgesHTML(e) + '</div>' +
@@ -330,17 +341,54 @@
 
   function renderResults(list, tokens) {
     if (!list.length) {
-      el.results.innerHTML = '<div class="empty-state"><div class="empty-icon">' + icon('empty', 26) + '</div><h2>No entries match</h2><p>Try a shorter search, a different spelling, or remove one or more filters. Search uses all the words you type, so every word must appear somewhere in the entry.</p><button type="button" class="btn btn-primary" data-clear-all>Clear all filters and search</button></div>';
+      el.results.innerHTML = '<div class="empty-state"><div class="empty-icon">' + icon('empty', 26) + '</div><h2>No matches</h2><p>Try a shorter search, a different spelling, or fewer filters. Search looks for every word you type.</p><button type="button" class="btn btn-primary" data-clear-all>Clear search and filters</button></div>';
       return;
     }
-    el.results.innerHTML = '<div class="result-list">' + list.map(resultCard).join('') + '</div>';
+    var start = (state.page - 1) * PAGE_SIZE;
+    var pageList = list.slice(start, start + PAGE_SIZE);
+    el.results.innerHTML = '<div class="result-list">' + pageList.map(resultCard).join('') + '</div>';
   }
 
-  function renderSummary(list, tokens) {
+  function renderSummary(list, tokens, totalPages) {
     var sortSelect = el.sort;
     var sortLabel = sortSelect.options[sortSelect.selectedIndex] ? sortSelect.options[sortSelect.selectedIndex].text : 'Best match';
-    var qNote = state.q ? ' for “' + esc(state.q) + '”' : '';
-    el.summary.innerHTML = '<p><strong>' + list.length + '</strong> of ' + entries.length + ' entries' + qNote + '</p><p>Sorted by <strong>' + esc(sortLabel) + '</strong></p>';
+    var qNote = state.q ? ' for \u201c' + esc(state.q) + '\u201d' : '';
+    var pageNote = totalPages > 1 ? ' · Page ' + state.page + ' of ' + totalPages : '';
+    el.summary.innerHTML = '<p><strong>' + list.length + '</strong> of ' + entries.length + ' entries' + qNote + '</p><p>Sorted by <strong>' + esc(sortLabel) + '</strong>' + pageNote + '</p>';
+  }
+
+  function pageNumbers(current, total) {
+    var wanted = [1, total, current - 2, current - 1, current, current + 1, current + 2];
+    var seen = {}, nums = [];
+    wanted.forEach(function (n) {
+      if (n >= 1 && n <= total && !seen[n]) { seen[n] = true; nums.push(n); }
+    });
+    nums.sort(function (a, b) { return a - b; });
+    var out = [], prev = 0;
+    nums.forEach(function (n) {
+      if (prev && n - prev > 1) out.push('gap');
+      out.push(n);
+      prev = n;
+    });
+    return out;
+  }
+
+  function renderPager(total, totalPages) {
+    if (!el.pager) return;
+    if (totalPages <= 1) { el.pager.innerHTML = ''; el.pager.hidden = true; return; }
+    el.pager.hidden = false;
+    var items = pageNumbers(state.page, totalPages).map(function (n) {
+      if (n === 'gap') return '<span class="pager-gap" aria-hidden="true">...</span>';
+      if (n === state.page) return '<span class="pager-current" aria-current="page">' + n + '</span>';
+      return '<button type="button" class="pager-link" data-page="' + n + '" aria-label="Page ' + n + '">' + n + '</button>';
+    }).join('');
+    var prev = state.page > 1
+      ? '<button type="button" class="pager-link pager-prev" data-page="' + (state.page - 1) + '">Previous</button>'
+      : '<span class="pager-link pager-prev is-disabled" aria-disabled="true">Previous</span>';
+    var next = state.page < totalPages
+      ? '<button type="button" class="pager-link pager-next" data-page="' + (state.page + 1) + '">Next</button>'
+      : '<span class="pager-link pager-next is-disabled" aria-disabled="true">Next</span>';
+    el.pager.innerHTML = prev + '<span class="pager-pages">' + items + '</span>' + next + '<p class="pager-status">Page ' + state.page + ' of ' + totalPages + '</p>';
   }
 
   // ---------------------------------------------------------------------
@@ -360,18 +408,23 @@
     if (tokens.length) {
       sorted = sorted.filter(function (e) { return tokens.every(function (t) { return scoreEntry(e, [t]) > 0; }); });
     }
+    var totalPages = Math.max(1, Math.ceil(sorted.length / PAGE_SIZE));
+    if (state.page > totalPages) state.page = totalPages;
+    if (state.page < 1) state.page = 1;
     // The base count for chips and group headers is the real, fully filtered result count.
     updateFilterCounts(tokens);
     syncFilterControls();
     activeChips();
-    renderSummary(sorted, tokens);
+    renderSummary(sorted, tokens, totalPages);
     renderResults(sorted, tokens);
+    renderPager(sorted.length, totalPages);
     syncURL();
   }
 
   function clearAll() {
     state.q = '';
     state.sort = 'relevance';
+    state.page = 1;
     dims.forEach(function (d) { state.filters[d.key].clear(); });
     el.q.value = '';
     el.sort.value = 'relevance';
@@ -388,6 +441,7 @@
   function setFilter(dimKey, value, on) {
     if (!state.filters[dimKey]) return;
     if (on) state.filters[dimKey].add(value); else state.filters[dimKey].delete(value);
+    state.page = 1;
     updateUI();
   }
 
@@ -397,13 +451,14 @@
   var qTimer = null;
   el.q.addEventListener('input', function () {
     window.clearTimeout(qTimer);
-    qTimer = window.setTimeout(function () { state.q = el.q.value; updateUI(); }, 90);
+    qTimer = window.setTimeout(function () { state.q = el.q.value; state.page = 1; updateUI(); }, 90);
   });
   el.clearQ.addEventListener('click', function () {
-    el.q.value = ''; state.q = ''; updateUI(); el.q.focus();
+    el.q.value = ''; state.q = ''; state.page = 1; updateUI(); el.q.focus();
   });
   el.sort.addEventListener('change', function () {
     state.sort = SORTS.indexOf(el.sort.value) >= 0 ? el.sort.value : 'relevance';
+    state.page = 1;
     updateUI();
   });
   el.toggle.addEventListener('click', function () {
@@ -435,7 +490,7 @@
     var btn = ev.target.closest ? ev.target.closest('button') : null;
     if (!btn) return;
     if (btn.hasAttribute('data-clear-all')) { clearAll(); return; }
-    if (btn.hasAttribute('data-clear-search')) { el.q.value = ''; state.q = ''; updateUI(); el.q.focus(); return; }
+    if (btn.hasAttribute('data-clear-search')) { el.q.value = ''; state.q = ''; state.page = 1; updateUI(); el.q.focus(); return; }
     var dim = btn.getAttribute('data-remove-dim'), val = btn.getAttribute('data-remove-value');
     if (dim && val != null) setFilter(dim, val, false);
   });
@@ -445,9 +500,22 @@
     if (btn) clearAll();
   });
 
-  // Collapse the mobile filter panel after an entry is clicked? Not needed; keep state.
+  if (el.pager) {
+    el.pager.addEventListener('click', function (ev) {
+      var btn = ev.target.closest ? ev.target.closest('button[data-page]') : null;
+      if (!btn) return;
+      var page = Number(btn.getAttribute('data-page'));
+      if (!page || page === state.page) return;
+      state.page = page;
+      updateUI();
+      var top = el.summary || el.results;
+      if (top && top.scrollIntoView) top.scrollIntoView({ block: 'start' });
+    });
+  }
+
   window.addEventListener('popstate', function () {
     dims.forEach(function (d) { state.filters[d.key].clear(); });
+    state.page = 1;
     readURL();
     buildFilterGroups();
     updateUI();

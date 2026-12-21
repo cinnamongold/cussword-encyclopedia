@@ -44,7 +44,7 @@ function layout({ title, description, base = '', active = '', body = '', bodyCla
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="${base}index.html" aria-label="${esc(SITE_NAME)} — home">
+      <a class="brand" href="${base}index.html" aria-label="${esc(SITE_NAME)} home">
         <span class="brand-mark" aria-hidden="true">${brandLogo(base)}</span>
         <span class="brand-text"><span class="brand-top">The Cussword</span><span class="brand-bottom">Encyclopedia</span></span>
       </a>
@@ -63,10 +63,10 @@ function layout({ title, description, base = '', active = '', body = '', bodyCla
     <div class="wrap footer-grid">
       <div class="footer-about">
         <a class="brand brand-footer" href="${base}index.html">${brandLogo(base)}<span>${esc(SITE_NAME)}</span></a>
-        <p>A sourced reference to profanity, insults, oaths and slurs across languages and eras. Offensive words are documented for study, not endorsed.</p>
+        <p>Swear words, insults, oaths and slurs from many languages and eras. We record offensive words for study and do not endorse them.</p>
       </div>
       <div>
-        <h2 class="footer-heading">Explore</h2>
+        <h2 class="footer-heading">Pages</h2>
         <ul class="footer-links">
           <li><a href="${base}browse.html">Browse and search</a></li>
           <li><a href="${base}categories.html">All categories</a></li>
@@ -75,16 +75,16 @@ function layout({ title, description, base = '', active = '', body = '', bodyCla
         </ul>
       </div>
       <div>
-        <h2 class="footer-heading">On this site</h2>
+        <h2 class="footer-heading">How we work</h2>
         <ul class="footer-links">
-          <li>${icon('eye', 16)} Slurs are described, not promoted.</li>
-          <li>${icon('check', 16)} Every entry names its evidence.</li>
-          <li>${icon('pen', 16)} Uncertain means uncertain.</li>
+          <li>${icon('eye', 16)} We explain slurs and do not promote them.</li>
+          <li>${icon('check', 16)} Every entry lists its sources.</li>
+          <li>${icon('pen', 16)} When a fact is missing, we say so.</li>
         </ul>
       </div>
     </div>
     <div class="wrap footer-bottom">
-      <p>Static reference edition. No tracking, no accounts, no server needed to read it.</p>
+      <p>Static site. No tracking, no accounts, no server needed to read it.</p>
       <p><a href="${base}method.html#add">How to add a word</a></p>
     </div>
   </footer>
@@ -107,7 +107,7 @@ function strengthMeter(n, { compact = false, showText = true } = {}) {
 
 function evidenceBadge(e) {
   const cls = e.evidence === 'documented' ? 'badge-evidence' : e.evidence === 'limited' ? 'badge-limited' : 'badge-folklore';
-  return `<span class="badge ${cls}" title="${esc(EVIDENCE_LABELS[e.evidence])}: see Method">${icon(e.evidence === 'documented' ? 'check' : e.evidence === 'limited' ? 'info' : 'alert', 14)}${esc(EVIDENCE_LABELS[e.evidence])}</span>`;
+  return `<span class="badge ${cls}" title="${esc(EVIDENCE_LABELS[e.evidence])}: see the Method page">${icon(e.evidence === 'documented' ? 'check' : e.evidence === 'limited' ? 'info' : 'alert', 14)}${esc(EVIDENCE_LABELS[e.evidence])}</span>`;
 }
 
 function flagBadges(e, { includeStrength = false } = {}) {
@@ -143,7 +143,7 @@ function entryCard(e, base, { headingLevel = 3, compact = false } = {}) {
         <${h} class="entry-head"><a href="${base}words/${e.id}.html">${esc(e.headword)}</a></${h}>
         ${e.romanization ? `<p class="romanization">${esc(e.romanization)}</p>` : ''}
       </div>
-      ${strengthMeter(e.strength, { compact: true })}
+      ${e.strength == null ? '' : strengthMeter(e.strength, { compact: true })}
     </div>
     <p class="entry-meta">${esc(e.language)} <span aria-hidden="true">·</span> ${esc(e.family)}</p>
     <p class="entry-literal">${esc(e.literal)}</p>
@@ -157,6 +157,30 @@ function entryCard(e, base, { headingLevel = 3, compact = false } = {}) {
 
 function entryGrid(entries, base, { headingLevel = 3, compact = false } = {}) {
   return `<div class="entry-grid">${entries.map(e => entryCard(e, base, { headingLevel, compact })).join('')}</div>`;
+}
+
+function shortText(value, max = 170) {
+  const text = String(value == null ? '' : value).replace(/\s+/g, ' ').trim();
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > max * 0.6 ? cut.slice(0, sp) : cut).replace(/[,;.\s]+$/, '') + '...';
+}
+
+// A lighter row for long category lists. It keeps the marks and cuts long
+// definitions so a page with many entries stays small.
+function entryRow(e, base) {
+  const evLabel = EVIDENCE_LABELS[e.evidence] || e.evidence;
+  return `<article class="entry-row">
+    <h3 class="entry-row-head"><a href="${base}words/${e.id}.html">${esc(e.headword)}</a>${e.romanization ? ` <span class="romanization">${esc(e.romanization)}</span>` : ''}</h3>
+    <p class="entry-row-meta">${esc(e.language)} <span aria-hidden="true">·</span> ${esc(e.family)} <span aria-hidden="true">·</span> ${esc(e.era)}</p>
+    <p class="entry-row-literal">${esc(shortText(e.literal))}</p>
+    <div class="entry-tags">${typePills(e, { max: 3 })}${e.strength == null ? '' : strengthMeter(e.strength, { compact: true })}${e.archaic ? '<span class="badge badge-archaic">Archaic</span>' : ''}${e.slur ? '<span class="badge badge-slur">Slur</span>' : ''}<span class="badge badge-evidence">${esc(evLabel)}</span></div>
+  </article>`;
+}
+
+function entryRowList(entries, base) {
+  return `<div class="entry-rows">${entries.map(e => entryRow(e, base)).join('')}</div>`;
 }
 
 function breadcrumbs(items) {
@@ -189,5 +213,5 @@ function familyLabel(family) {
 
 module.exports = {
   SITE_NAME, layout, strengthMeter, evidenceBadge, flagBadges, catHref, typePills,
-  catLink, entryCard, entryGrid, breadcrumbs, sectionTitle, pageHeader, statCard, familyLabel
+  catLink, entryCard, entryGrid, entryRow, entryRowList, shortText, breadcrumbs, sectionTitle, pageHeader, statCard, familyLabel
 };

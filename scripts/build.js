@@ -14,13 +14,47 @@
 const fs = require('fs');
 const path = require('path');
 const { ROOT, OUT_DIR, ASSETS_DIR, loadEntries, buildModel, byAlpha } = require('./lib/common');
-const { renderHome, renderBrowse, renderCategories, renderCategory } = require('./lib/pages');
+const { renderHome, renderBrowse, buildBrowseData, renderCategories, renderCategory, CATEGORY_PAGE_SIZE } = require('./lib/pages');
 const { renderWordPage } = require('./lib/word-page');
-const { renderMethod, renderSources } = require('./lib/info-pages');
+const { renderMethod, renderSources, SOURCE_PAGE_SIZE } = require('./lib/info-pages');
+
+function squeeze(html) {
+  return html
+    .replace(/\n[ \t]+/g, '\n')
+    .replace(/\n{2,}/g, '\n')
+    .replace(/>\n</g, '><')
+    .trim() + '\n';
+}
 
 function write(file, html) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html, 'utf8');
+  fs.writeFileSync(file, squeeze(html), 'utf8');
+}
+
+function syncReadmeStats(model) {
+  const file = path.join(ROOT, 'README.md');
+  if (!fs.existsSync(file)) return;
+  const text = fs.readFileSync(file, 'utf8');
+  const start = '<!-- stats:start -->';
+  const end = '<!-- stats:end -->';
+  const a = text.indexOf(start);
+  const b = text.indexOf(end);
+  if (a < 0 || b < 0 || b < a) return;
+  const { stats } = model;
+  const block = [
+    start,
+    `- **${stats.entries} entries** in **${stats.languages} languages** and **${stats.families} language families**`,
+    `- **${stats.categories} categories** across **${stats.dimensions} filter fields**`,
+    `- **${stats.sources} sources**`,
+    `- **${stats.documented} documented**, **${stats.limited} limited**, **${stats.folklore} folklore**`,
+    `- **${stats.slurs} slur entries**, each with a target and harm note`,
+    `- **${stats.archaic} archaic entries**`,
+    `- **${stats.withMissing} entries** with at least one "Some information unavailable" field`,
+    `- **${stats.unrated} entries** with no strength rating yet`,
+    end
+  ].join('\n');
+  const next = text.slice(0, a) + block + text.slice(b + end.length);
+  if (next !== text) fs.writeFileSync(file, next, 'utf8');
 }
 
 function main() {
@@ -33,7 +67,7 @@ function main() {
   } catch (err) {
     console.error('\nBuild stopped: data validation failed.\n');
     console.error(err.message);
-    console.error('\nFix data/entries.json and run the build again.\n');
+    console.error('\nFix the data and run the build again.\n');
     process.exit(1);
   }
 
@@ -42,7 +76,7 @@ function main() {
   if (checkOnly) {
     console.log(`Data is valid: ${stats.entries} entries, ${stats.languages} languages, ${stats.families} language families.`);
     console.log(`Evidence: ${stats.documented} documented, ${stats.limited} limited, ${stats.folklore} folklore. ${stats.slurs} slur entries.`);
-    console.log(`Categories: ${stats.categories}. Unique sources: ${stats.sources}.`);
+    console.log(`Categories: ${stats.categories}. Unique sources: ${stats.sources}. Entries with missing-info notice: ${stats.withMissing}. Unrated: ${stats.unrated}.`);
     return;
   }
 
@@ -61,39 +95,62 @@ function main() {
   write(path.join(OUT_DIR, 'browse.html'), renderBrowse(model));
   write(path.join(OUT_DIR, 'categories.html'), renderCategories(model));
   write(path.join(OUT_DIR, 'method.html'), renderMethod(model));
-  write(path.join(OUT_DIR, 'sources.html'), renderSources(model));
+
+  // Browse data loads as its own file so browse.html stays small.
+  write(path.join(OUT_DIR, 'assets', 'browse-data.js'), 'window.__CUSS_DATA__ = ' + JSON.stringify(buildBrowseData(model)).replace(/</g, '\\u003c') + ';\n');
 
   // One page per word or phrase.
   entries.forEach((e, i) => {
     write(path.join(OUT_DIR, 'words', `${e.id}.html`), renderWordPage(model, e, i));
   });
 
-  // One page per category value.
+  // One page per category value, split into shorter pages when a category is large.
   const orderedCats = [...categories].sort((a, b) => byAlpha(a.dimKey, b.dimKey) || byAlpha(a.display, b.display));
+  let categoryPageFiles = 0;
   for (const cat of orderedCats) {
-    write(path.join(OUT_DIR, 'categories', `${cat.id}.html`), renderCategory(model, cat));
+    const totalPages = Math.max(1, Math.ceil(cat.entries.length / CATEGORY_PAGE_SIZE));
+    for (let page = 1; page <= totalPages; page += 1) {
+      const name = `${cat.id}${page === 1 ? '' : `-p${page}`}.html`;
+      write(path.join(OUT_DIR, 'categories', name), renderCategory(model, cat, { page }));
+      categoryPageFiles += 1;
+    }
+  }
+
+  // Sources, split into shorter pages when there are many references.
+  const sourcePages = Math.max(1, Math.ceil(model.sources.length / SOURCE_PAGE_SIZE));
+  for (let page = 1; page <= sourcePages; page += 1) {
+    write(path.join(OUT_DIR, `sources${page === 1 ? '' : `-p${page}`}.html`), renderSources(model, { page }));
   }
 
   // Tell GitHub Pages to serve the files as-is (no Jekyll processing).
   write(path.join(OUT_DIR, '.nojekyll'), '');
 
-  // A tiny machine-readable build report, useful for checks and for the README.
+  // A tiny machine-readable build report, useful for checks and docs.
   write(path.join(OUT_DIR, 'build-info.json'), JSON.stringify({
     generatedAt: new Date().toISOString(),
     entries: stats.entries,
     wordPages: entries.length,
-    categoryPages: categories.length,
+    categories: stats.categories,
+    categoryPageFiles,
+    categoryPageSize: CATEGORY_PAGE_SIZE,
+    sourcePages,
+    sourcePageSize: SOURCE_PAGE_SIZE,
     languages: stats.languages,
     families: stats.families,
     uniqueSources: stats.sources,
     evidence: { documented: stats.documented, limited: stats.limited, folklore: stats.folklore },
     slurs: stats.slurs,
-    archaic: stats.archaic
+    archaic: stats.archaic,
+    withMissingInfo: stats.withMissing,
+    unrated: stats.unrated
   }, null, 2) + '\n');
 
+  syncReadmeStats(model);
+
   const ms = Date.now() - started;
-  console.log(`Built ${stats.entries} word pages and ${stats.categories} category pages in ${ms} ms.`);
+  console.log(`Built ${entries.length} word pages, ${categoryPageFiles} category pages (${categories.length} categories) and ${sourcePages} source pages in ${ms} ms.`);
   console.log(`${stats.languages} languages, ${stats.families} language families, ${stats.sources} unique sources.`);
+  console.log(`Entries with missing-info notice: ${stats.withMissing}. Unrated: ${stats.unrated}.`);
   console.log(`Output: ${path.relative(ROOT, OUT_DIR)}/index.html (open directly, or serve the dist/ folder).`);
 }
 

@@ -5,64 +5,72 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const DATA_PATH = path.join(ROOT, 'data', 'entries.json');
+const LEXICON_DIR = path.join(ROOT, 'data', 'lexicon');
 const OUT_DIR = path.join(ROOT, 'dist');
 const ASSETS_DIR = path.join(ROOT, 'assets');
+const MISSING = 'Some information unavailable';
+const ERA_NOT_DATED = 'Not dated';
+const REGION_NOT_RECORDED = 'Not recorded';
+const STRENGTH_UNKNOWN = 'unknown';
 
 // ---------------------------------------------------------------------------
 // Controlled vocabulary (must match data/SCHEMA.md)
 // ---------------------------------------------------------------------------
 
-const FAMILIES = ['Indo-European', 'Afro-Asiatic', 'Sino-Tibetan', 'Niger-Congo', 'Austronesian', 'Austroasiatic', 'Kra-Dai', 'Japonic', 'Koreanic', 'Turkic', 'Uralic', 'Dravidian', 'Quechuan', 'Uto-Aztecan', 'Na-Dene', 'Language isolate'];
-const REGIONS = ['Global', 'Europe', 'Middle East & North Africa', 'South Asia', 'East Asia', 'Southeast Asia', 'Central Asia', 'Sub-Saharan Africa', 'North America', 'South America', 'Caribbean', 'Oceania'];
-const ERAS = ['Ancient (to 500 CE)', 'Early medieval (500–1100)', 'High medieval (1100–1400)', 'Late medieval (1400–1500)', 'Early modern (1500–1700)', '18th century (1700–1800)', '19th century (1800–1900)', 'Early 20th century (1900–1945)', 'Post-war 20th century (1945–2000)', 'Contemporary (2000–present)'];
-const TYPES = ['Insult', 'Sexual', 'Scatological', 'Blasphemy', 'Slur', 'Oath', 'Intensifier', 'Interjection', 'Anatomical'];
-const POS = ['Noun', 'Verb', 'Adjective', 'Adverb', 'Interjection', 'Pronoun', 'Determiner', 'Particle', 'Phrase'];
+const FAMILIES = ['Indo-European', 'Afro-Asiatic', 'Sino-Tibetan', 'Niger-Congo', 'Austronesian', 'Austroasiatic', 'Kra-Dai', 'Japonic', 'Koreanic', 'Turkic', 'Uralic', 'Dravidian', 'Mongolic', 'Kartvelian', 'Constructed', 'Quechuan', 'Uto-Aztecan', 'Na-Dene', 'Language isolate'];
+const REGIONS = ['Global', 'Europe', 'Middle East & North Africa', 'South Asia', 'East Asia', 'Southeast Asia', 'Central Asia', 'Sub-Saharan Africa', 'North America', 'South America', 'Caribbean', 'Oceania', 'Not recorded'];
+const ERAS = ['Ancient (to 500 CE)', 'Early medieval (500–1100)', 'High medieval (1100–1400)', 'Late medieval (1400–1500)', 'Early modern (1500–1700)', '18th century (1700–1800)', '19th century (1800–1900)', 'Early 20th century (1900–1945)', 'Post-war 20th century (1945–2000)', 'Contemporary (2000–present)', 'Not dated'];
+const TYPES = ['Insult', 'Sexual', 'Scatological', 'Blasphemy', 'Slur', 'Oath', 'Intensifier', 'Interjection', 'Anatomical', 'Vulgar', 'Offensive', 'Taboo'];
+const POS = ['Noun', 'Verb', 'Adjective', 'Adverb', 'Interjection', 'Pronoun', 'Determiner', 'Particle', 'Phrase', 'Preposition', 'Postposition', 'Conjunction', 'Numeral', 'Article', 'Suffix', 'Prefix', 'Infix', 'Interfix', 'Circumfix', 'Contraction', 'Proverb', 'Proper noun', 'Prepositional phrase', 'Letter', 'Symbol', 'Character'];
 const ORIGINS = ['Inherited', 'Borrowed', 'Derived', 'Compound', 'Minced oath', 'Calque', 'Unknown / disputed'];
-const SCRIPTS = ['Latin', 'Cyrillic', 'Greek', 'Arabic', 'Hebrew', 'Devanagari', 'Bengali', 'Gurmukhi', 'Tamil', 'Telugu', 'Kannada', 'Hangul', 'Han characters (Simplified)', 'Han characters (Traditional)', 'Japanese (Kanji and Kana)', 'Thai', 'Ethiopic', 'Georgian', 'Armenian', 'Cuneiform', 'Egyptian hieroglyphs'];
+const SCRIPTS = ['Latin', 'Cyrillic', 'Greek', 'Arabic', 'Hebrew', 'Devanagari', 'Bengali', 'Gurmukhi', 'Gujarati', 'Tamil', 'Telugu', 'Kannada', 'Malayalam', 'Sinhala', 'Hangul', 'Han characters', 'Han characters (Simplified)', 'Han characters (Traditional)', 'Japanese (Kanji and Kana)', 'Thai', 'Lao', 'Khmer', 'Burmese', 'Tibetan', 'Mongolian', 'Ethiopic', 'Georgian', 'Armenian', 'Cherokee', 'Syriac', 'Cuneiform', 'Egyptian hieroglyphs'];
 const EVIDENCE = ['documented', 'limited', 'folklore'];
 
 const STRENGTH_LABELS = { 1: 'Mild', 2: 'Moderate', 3: 'Strong', 4: 'Severe', 5: 'Extreme' };
 const STRENGTH_DESCRIPTIONS = {
-  1: 'Acceptable in many polite settings; expresses mild annoyance or emphasis.',
-  2: 'Impolite; tolerated in casual speech but avoided in formal settings.',
-  3: 'Clearly offensive in polite company; common in angry or very informal speech.',
-  4: 'Highly offensive; avoided in most public and formal contexts.',
-  5: 'The strongest recognised taboo; can provoke hostility, censorship or legal consequences.'
+  1: 'Mild. Most people accept it in casual talk, though some settings still call for care.',
+  2: 'Rude in formal settings. Common in casual speech.',
+  3: 'Clearly offensive in polite company. Common in anger or very informal talk.',
+  4: 'Very offensive. Most people avoid it in public and at work.',
+  5: 'One of the strongest taboos in the language. It can cause anger, censorship or legal trouble.'
 };
 const EVIDENCE_LABELS = { documented: 'Documented', limited: 'Limited', folklore: 'Folklore' };
 const EVIDENCE_DESCRIPTIONS = {
-  documented: 'Recorded in standard dictionaries or scholarly reference works, with enough examples to support the description.',
-  limited: 'The word is recorded, but its history, range, strength or grammar is thinly documented or varies strongly by place.',
-  folklore: 'A widely repeated claim that reliable sources do not support. Used only where a real word\'s status or origin rests on folklore.'
+  documented: 'A dictionary or other reference work records the word, with enough detail and examples to support the entry.',
+  limited: 'A reference records the word, but its history, region, strength or grammar is thin or varies by place.',
+  folklore: 'A popular claim about a real word that reliable sources do not support.'
 };
 const TYPE_DESCRIPTIONS = {
-  Insult: 'A derogatory word or phrase for a person or thing.',
-  Sexual: 'Refers to sex, sexual acts or sexual body parts in a vulgar way.',
-  Scatological: 'Refers to excrement, excretion or the body in a bodily-function sense.',
-  Blasphemy: 'Uses religious material irreverently, or treats the sacred as something to invoke in anger.',
-  Slur: 'Targets a group of people. Slurs are described neutrally here, with a note on who is targeted and why it harms.',
-  Oath: 'A curse formula that calls for harm or damnation, or an invocation used as a swear.',
-  Intensifier: 'Adds emphasis to another word, as in "fucking tired".',
-  Interjection: 'A standalone exclamation such as "Shit!" or "Fuck!"',
-  Anatomical: 'A vulgar body-part word used outside neutral or clinical description.'
+  Insult: 'A rude or derogatory word for a person or thing.',
+  Sexual: 'A vulgar word about sex, sexual acts or sexual body parts.',
+  Scatological: 'A vulgar word about excrement, excretion or the body.',
+  Blasphemy: 'A word that treats religious things with contempt or uses them as a swear.',
+  Slur: 'A word that targets a group of people. Each slur page names the target and explains the harm.',
+  Oath: 'A curse that calls for harm or damnation, or a religious phrase used as a swear.',
+  Intensifier: 'A word that adds force to another word, as in "fucking tired".',
+  Interjection: 'A stand-alone exclamation such as "Shit!" or "Fuck!"',
+  Anatomical: 'A vulgar word for a body part, outside neutral or medical use.',
+  Vulgar: 'A word that dictionaries mark as vulgar: crude or taboo in polite speech.',
+  Offensive: 'A word that dictionaries mark as offensive or insulting.',
+  Taboo: 'A word that dictionaries mark as taboo.'
 };
 const ORIGIN_DESCRIPTIONS = {
-  Inherited: 'Descends from an older stage of the language or its parent language.',
+  Inherited: 'Comes from an older stage of the language or its parent language.',
   Borrowed: 'Taken from another language.',
-  Derived: 'Formed within the language from an existing word by affixation or semantic development.',
+  Derived: 'Formed inside the language from an existing word or root.',
   Compound: 'Made by joining two or more existing words or stems.',
-  'Minced oath': 'A softened alteration of a stronger oath or taboo word.',
-  Calque: 'A word or phrase translated piece by piece from another language.',
-  'Unknown / disputed': 'No origin is securely established, or scholars disagree.'
+  'Minced oath': 'A softened form of a stronger swear or taboo word.',
+  Calque: 'A word or phrase translated part by part from another language.',
+  'Unknown / disputed': 'No one has shown where it comes from, or sources disagree.'
 };
-const REGION_ORDER = ['Global', 'Europe', 'Middle East & North Africa', 'Central Asia', 'South Asia', 'East Asia', 'Southeast Asia', 'Sub-Saharan Africa', 'North America', 'Caribbean', 'South America', 'Oceania'];
-const POS_ORDER = ['Noun', 'Verb', 'Adjective', 'Adverb', 'Interjection', 'Pronoun', 'Determiner', 'Particle', 'Phrase'];
-const ORIGIN_ORDER = ['Inherited', 'Borrowed', 'Derived', 'Compound', 'Minced oath', 'Calque', 'Unknown / disputed'];
+const REGION_ORDER = ['Global', 'Europe', 'Middle East & North Africa', 'Central Asia', 'South Asia', 'East Asia', 'Southeast Asia', 'Sub-Saharan Africa', 'North America', 'Caribbean', 'South America', 'Oceania', 'Not recorded'];
+const POS_ORDER = POS;
+const ORIGIN_ORDER = ORIGINS;
 const EVIDENCE_ORDER = ['documented', 'limited', 'folklore'];
 const LENGTH_BUCKETS = ['Short', 'Medium', 'Long'];
 const LENGTH_DESCRIPTION = {
-  Short: 'Headwords with 1–4 letters or digits.',
-  Medium: 'Headwords with 5–8 letters or digits.',
+  Short: 'Headwords with 1 to 4 letters or digits.',
+  Medium: 'Headwords with 5 to 8 letters or digits.',
   Long: 'Headwords with 9 or more letters or digits.'
 };
 
@@ -105,7 +113,7 @@ function splitList(value) {
 }
 
 // ---------------------------------------------------------------------------
-// Icons — small inline SVGs, stroke inherits the text colour
+// Icons: small inline SVGs, stroke inherits the text colour
 // ---------------------------------------------------------------------------
 
 const ICONS = {
@@ -162,75 +170,90 @@ const DIMENSIONS = [
   {
     key: 'language', label: 'Language', icon: 'globe',
     get: e => [e.language], sort: (a, b) => byAlpha(a, b),
-    blurb: v => `Entries recorded in ${v}. Language names follow the entry data; historical stages such as Old English and Latin are kept separate from modern languages.`
+    blurb: v => `Words recorded in ${v}. Historical stages such as Latin and Old English count as separate languages.`
   },
   {
     key: 'family', label: 'Language family', icon: 'branch',
     get: e => [e.family], sort: (a, b) => byAlpha(a, b),
-    blurb: v => `Entries whose language belongs to the ${v} family. A family groups languages that descend from a common ancestor.`
+    blurb: v => `Words whose language belongs to the ${v} family.`
   },
   {
     key: 'region', label: 'Region', icon: 'map',
     get: e => e.regions.map(r => r), sort: (a, b) => REGION_ORDER.indexOf(a) - REGION_ORDER.indexOf(b),
-    blurb: v => `Entries used in ${v}. Regions are broad labels; the exact countries, dialects and communities are given on each entry. An entry can have more than one region.`
+    display: v => v === REGION_NOT_RECORDED ? 'Not recorded' : v,
+    blurb: v => v === REGION_NOT_RECORDED
+      ? 'Words where the cited source does not name a region. The entry shows "Some information unavailable" instead of guessing.'
+      : `Words used in ${v}. Regions are broad labels. The entry names the countries, dialects or communities where we know them. An entry can have more than one region.`
   },
   {
     key: 'era', label: 'Era', icon: 'clock',
     get: e => [e.era], sort: (a, b) => ERAS.indexOf(a) - ERAS.indexOf(b),
-    blurb: v => `Entries assigned to ${v}. Era is the earliest securely documented period when known. For living words without a securely checked early date, it is the modern period of the record; that is not a claim that the word was invented then.`
+    display: v => v === ERA_NOT_DATED ? 'Date not recorded' : v,
+    slug: v => v === ERA_NOT_DATED ? 'date-not-recorded' : slugify(v),
+    blurb: v => v === ERA_NOT_DATED
+      ? 'Words without a first-use date in the cited source. The entry shows "Some information unavailable" instead of guessing.'
+      : `Words whose earliest recorded use is in this period: ${v}. Where the early date is unknown, the entry goes under Date not recorded.`
   },
   {
     key: 'type', label: 'Type', icon: 'tag',
     get: e => e.types, sort: (a, b) => TYPES.indexOf(a) - TYPES.indexOf(b),
-    blurb: v => `Entries that include the type "${v}". ${TYPE_DESCRIPTIONS[v] || ''} An entry can have several types.`
+    blurb: v => `Words with the type "${v}". ${TYPE_DESCRIPTIONS[v] || ''} An entry can have more than one type.`
   },
   {
     key: 'strength', label: 'Strength', icon: 'meter',
-    get: e => [String(e.strength)], sort: (a, b) => Number(b) - Number(a),
-    display: strengthDisplay, slug: strengthSlug,
-    blurb: v => `Entries rated ${strengthDisplay(v)}. ${STRENGTH_DESCRIPTIONS[Number(v)]} Strength is context-dependent; each entry explains exceptions.`
+    get: e => [e.strength == null ? STRENGTH_UNKNOWN : String(e.strength)],
+    sort: (a, b) => {
+      const av = a === STRENGTH_UNKNOWN ? -1 : Number(a);
+      const bv = b === STRENGTH_UNKNOWN ? -1 : Number(b);
+      return bv - av;
+    },
+    display: v => v === STRENGTH_UNKNOWN ? 'Not rated' : strengthDisplay(v),
+    slug: v => v === STRENGTH_UNKNOWN ? 'not-rated' : strengthSlug(v),
+    blurb: v => v === STRENGTH_UNKNOWN
+      ? 'Words without a strength rating yet. The entry shows "Some information unavailable" instead of guessing how strong the word is.'
+      : `Words rated ${strengthDisplay(v)}. ${STRENGTH_DESCRIPTIONS[Number(v)]} Context can change how strong a word is. Each entry explains exceptions where we know them.`
   },
   {
     key: 'pos', label: 'Part of speech', icon: 'message',
     get: e => e.pos, sort: (a, b) => POS_ORDER.indexOf(a) - POS_ORDER.indexOf(b),
-    blurb: v => `Entries that are used as ${v.toLowerCase() === 'phrase' ? 'a phrase' : 'a ' + v.toLowerCase()}. An entry can have more than one part of speech.`
+    blurb: v => `Words with the part of speech ${v}. An entry can have more than one.`
   },
   {
     key: 'origin', label: 'Origin type', icon: 'root',
     get: e => e.origins, sort: (a, b) => ORIGIN_ORDER.indexOf(a) - ORIGIN_ORDER.indexOf(b),
-    blurb: v => `Entries with the origin type "${v}". ${ORIGIN_DESCRIPTIONS[v] || ''} Some entries have more than one origin label to show that the history is mixed or disputed.`
+    blurb: v => `Words with the origin type "${v}". ${ORIGIN_DESCRIPTIONS[v] || ''} An entry can have more than one origin label when the history is mixed or disputed.`
   },
   {
     key: 'script', label: 'Script', icon: 'pen',
     get: e => [e.script], sort: (a, b) => byAlpha(a, b),
-    blurb: v => `Entries written in ${v}. The headword and example are shown in the original script, with a romanised reading where one is given.`
+    blurb: v => `Words written in ${v}. The page shows the headword and example in that script, with a romanised reading when we have one.`
   },
   {
     key: 'slur', label: 'Slur', icon: 'alert',
     get: e => [e.slur ? 'Yes' : 'No'], sort: (a, b) => (a === 'No' ? 1 : 0) - (b === 'No' ? 1 : 0),
     display: booleanDisplay, slug: booleanSlug,
     blurb: v => v === 'Yes'
-      ? 'Entries marked as slurs. A slur targets a group of people. Each slur page gives a plain description of its target and why it is harmful; the encyclopedia does not endorse the term.'
-      : 'Entries that are not marked as group-targeting slurs. Many are still insults, oaths or sexual vulgarities.'
+      ? 'Words marked as slurs. A slur attacks a group of people. Each slur page names the target and explains the harm. The list records the word and does not endorse it.'
+      : 'Words not marked as group slurs. Many are still insults, oaths or sexual vulgarities.'
   },
   {
     key: 'archaic', label: 'Archaic', icon: 'hourglass',
     get: e => [e.archaic ? 'Yes' : 'No'], sort: (a, b) => (a === 'No' ? 1 : 0) - (b === 'No' ? 1 : 0),
     display: booleanDisplay, slug: booleanSlug,
     blurb: v => v === 'Yes'
-      ? 'Archaic entries: words that are no longer in ordinary productive use, or that belong to a historical stage of a language. Each explains what replaced it or where it survives.'
-      : 'Entries that are still in current use in at least one speech community. They may still be archaic in some settings or regions; the usage note explains this.'
+      ? 'Archaic words. These are out of everyday use or belong to an older stage of the language. Each entry says what replaced the word or where it still survives.'
+      : 'Words still used in at least one speech community. They may be old-fashioned or regional in some places; the usage note explains this where we know it.'
   },
   {
     key: 'length', label: 'Headword length', icon: 'ruler', shortLabel: 'Length',
     get: e => [e._lengthBucket], sort: (a, b) => LENGTH_BUCKETS.indexOf(a) - LENGTH_BUCKETS.indexOf(b),
-    blurb: v => `${LENGTH_DESCRIPTION[v]} Length is counted from the headword, using letters and digits only, so spaces, punctuation and diacritics do not add to the count.`
+    blurb: v => `${LENGTH_DESCRIPTION[v]} We count only letters and digits in the headword, so spaces, punctuation and marks do not add to it.`
   },
   {
-    key: 'evidence', label: 'Evidence', icon: 'check', extra: true,
+    key: 'evidence', label: 'Evidence', icon: 'check',
     get: e => [e.evidence], sort: (a, b) => EVIDENCE_ORDER.indexOf(a) - EVIDENCE_ORDER.indexOf(b),
     display: evidenceDisplay,
-    blurb: v => `Entries labelled ${EVIDENCE_LABELS[v]}. ${EVIDENCE_DESCRIPTIONS[v]}`
+    blurb: v => `Words labelled ${EVIDENCE_LABELS[v]}. ${EVIDENCE_DESCRIPTIONS[v]}`
   }
 ];
 
@@ -277,7 +300,8 @@ function validateEntries(entries) {
     if (!FAMILIES.includes(e.family)) errors.push(`${where}: family not controlled: ${JSON.stringify(e.family)}`);
     if (!ERAS.includes(e.era)) errors.push(`${where}: era not controlled: ${JSON.stringify(e.era)}`);
     if (!EVIDENCE.includes(e.evidence)) errors.push(`${where}: evidence not controlled: ${JSON.stringify(e.evidence)}`);
-    if (!Number.isInteger(e.strength) || e.strength < 1 || e.strength > 5) errors.push(`${where}: strength must be an integer from 1 to 5`);
+    if (e.strength !== null && (!Number.isInteger(e.strength) || e.strength < 1 || e.strength > 5)) errors.push(`${where}: strength must be an integer from 1 to 5, or null if not rated`);
+    if (JSON.stringify(e).includes('\u2014')) errors.push(`${where}: contains an em dash (U+2014); use a comma, colon or full stop instead`);
     if (typeof e.slur !== 'boolean') errors.push(`${where}: slur must be true or false`);
     if (typeof e.archaic !== 'boolean') errors.push(`${where}: archaic must be true or false`);
     if (e.slur === true && (!e.slur_target || !e.slur_target.trim())) errors.push(`${where}: slur is true but slur_target is empty`);
@@ -410,17 +434,50 @@ function buildModel(rawEntries) {
   }
 
   // Automatic "see also" ------------------------------------------------------
+  // Only score a small pool per entry (neighbours, shared types, close family)
+  // so the build stays fast with thousands of entries.
+  const langGroups = new Map();
+  const langTypeGroups = new Map();
+  const famGroups = new Map();
   for (const e of entries) {
+    if (!langGroups.has(e.language)) langGroups.set(e.language, []);
+    langGroups.get(e.language).push(e);
+    for (const t of e.types) {
+      const k = e.language + '|' + t;
+      if (!langTypeGroups.has(k)) langTypeGroups.set(k, []);
+      langTypeGroups.get(k).push(e);
+    }
+    if (!famGroups.has(e.family)) famGroups.set(e.family, []);
+    famGroups.get(e.family).push(e);
+  }
+  for (const group of langGroups.values()) group.forEach((e, i) => { e._langPos = i; });
+  for (const e of entries) {
+    const pool = new Set();
+    const langList = langGroups.get(e.language) || [];
+    const pos = e._langPos || 0;
+    for (let k = Math.max(0, pos - 12); k <= Math.min(langList.length - 1, pos + 12); k++) pool.add(langList[k]);
+    for (const t of e.types) {
+      const list = langTypeGroups.get(e.language + '|' + t) || [];
+      for (const o of list.slice(0, 30)) pool.add(o);
+    }
+    if (pool.size < 12) {
+      const famList = famGroups.get(e.family) || [];
+      let added = 0;
+      for (const o of famList) {
+        if (o.language === e.language) continue;
+        pool.add(o);
+        if (++added >= 40) break;
+      }
+    }
     const scored = [];
-    for (const o of entries) {
+    for (const o of pool) {
       if (o.id === e.id) continue;
       // Do not recommend one slur from another slur page just because both are slurs.
       if (e.slur && o.slur) continue;
       let score = 0;
       const reasons = [];
       if (o.language === e.language) { score += 5; reasons.push('Same language'); }
-      else if (o.family === e.family) { score += 2; reasons.push('Same family'); }
-      else reasons.push('Related family?'); // replaced below only if another reason exists
+      else if (o.family === e.family) { score += 1; reasons.push('Same family'); }
       const sharedTypes = o.types.filter(t => e.types.includes(t));
       if (sharedTypes.length) { score += sharedTypes.length * 2; reasons.push('Type: ' + sharedTypes.join(', ')); }
       const sharedOrigins = o.origins.filter(t => e.origins.includes(t));
@@ -430,11 +487,8 @@ function buildModel(rawEntries) {
       if (o.era === e.era) { score += 1; reasons.push('Same era'); }
       const sharedPos = o.pos.filter(t => e.pos.includes(t));
       if (sharedPos.length) score += 0.5;
-      if (score <= 0) continue;
-      // "Related family?" is a placeholder; only show reasons that are real matches
-      const realReasons = reasons.filter(r => r !== 'Related family?');
-      if (!realReasons.length) continue;
-      scored.push({ entry: o, score, reasons: realReasons.slice(0, 2) });
+      if (score <= 0 || !reasons.length) continue;
+      scored.push({ entry: o, score, reasons: reasons.slice(0, 2) });
     }
     scored.sort((a, b) => b.score - a.score || byAlpha(a.entry.headword, b.entry.headword) || byAlpha(a.entry.language, b.entry.language));
     e._seeAlso = scored.slice(0, 6);
@@ -471,18 +525,31 @@ function buildModel(rawEntries) {
     familiesMap: countBy(e => e.family),
     languagesMap: countBy(e => e.language),
     evidenceMap: countBy(e => e.evidence),
-    regionsMap: countBy(e => e.regions)
+    regionsMap: countBy(e => e.regions),
+    withMissing: entries.filter(e => [e.etymology, e.first_attested, e.period, e.area, e.strength_note, e.example, e.example_translation].some(v => v === MISSING)).length,
+    unrated: entries.filter(e => e.strength == null).length
   };
 
   return { entries, byId, byHeadword, dimensions: dims, categories, catById, sources, stats };
 }
 
 function loadEntries() {
-  return JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
+  const core = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
+  const all = Array.isArray(core) ? core.slice() : core;
+  if (fs.existsSync(LEXICON_DIR)) {
+    const files = fs.readdirSync(LEXICON_DIR).filter(f => f.endsWith('.json')).sort();
+    for (const file of files) {
+      const data = JSON.parse(fs.readFileSync(path.join(LEXICON_DIR, file), 'utf8'));
+      if (!Array.isArray(data)) throw new Error(`data/lexicon/${file} must contain a JSON array of entries`);
+      all.push(...data);
+    }
+  }
+  return all;
 }
 
 module.exports = {
-  ROOT, DATA_PATH, OUT_DIR, ASSETS_DIR,
+  ROOT, DATA_PATH, LEXICON_DIR, OUT_DIR, ASSETS_DIR,
+  MISSING, ERA_NOT_DATED, REGION_NOT_RECORDED, STRENGTH_UNKNOWN,
   FAMILIES, REGIONS, ERAS, TYPES, POS, ORIGINS, SCRIPTS, EVIDENCE,
   STRENGTH_LABELS, STRENGTH_DESCRIPTIONS, EVIDENCE_LABELS, EVIDENCE_DESCRIPTIONS, TYPE_DESCRIPTIONS, ORIGIN_DESCRIPTIONS,
   REGION_ORDER, POS_ORDER, ORIGIN_ORDER, EVIDENCE_ORDER, LENGTH_BUCKETS, LENGTH_DESCRIPTION,
