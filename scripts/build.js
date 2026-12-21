@@ -18,6 +18,11 @@ const { renderHome, renderBrowse, buildBrowseFiles, renderCategories, renderCate
 const { renderWordPage } = require('./lib/word-page');
 const { renderMethod, renderSources, SOURCE_PAGE_SIZE } = require('./lib/info-pages');
 
+// GitHub Pages serves sites up to 1 GiB. Keep the published build below
+// 900 MiB so the next data pass has headroom and cannot cross the limit.
+const SIZE_WARN_BYTES = 850 * 1024 * 1024;
+const SIZE_LIMIT_BYTES = 900 * 1024 * 1024;
+
 function squeeze(html) {
   return html
     .replace(/\n[ \t]+/g, '\n')
@@ -104,7 +109,10 @@ function main() {
     write(path.join(OUT_DIR, 'assets', 'browse-chunks', `${chunk.slug}.js`), chunk.js);
   }
   for (const chunk of browse.searchChunks) {
-    write(path.join(OUT_DIR, 'assets', 'browse-search', `${chunk.slug}.js`), chunk.js);
+    write(path.join(OUT_DIR, 'assets', 'browse-search', `${chunk.cid}.js`), chunk.js);
+  }
+  for (const bucket of browse.searchIndexFiles) {
+    write(path.join(OUT_DIR, 'assets', 'browse-search-index', `${bucket.bucket}.js`), bucket.js);
   }
 
   // One page per word or phrase.
@@ -133,8 +141,13 @@ function main() {
   // Tell GitHub Pages to serve the files as-is (no Jekyll processing).
   write(path.join(OUT_DIR, '.nojekyll'), '');
 
+  const dirBytes = dir => fs.readdirSync(dir, { withFileTypes: true }).reduce((sum, item) => {
+    const full = path.join(dir, item.name);
+    return sum + (item.isDirectory() ? dirBytes(full) : fs.statSync(full).size);
+  }, 0);
+
   // A tiny machine-readable build report, useful for checks and docs.
-  write(path.join(OUT_DIR, 'build-info.json'), JSON.stringify({
+  const buildInfo = {
     generatedAt: new Date().toISOString(),
     entries: stats.entries,
     wordPages: entries.length,
@@ -146,6 +159,8 @@ function main() {
     browseSearchChunkFiles: browse.stats.searchChunkFiles,
     browseDisplayChunkBytes: browse.stats.displayChunkBytes,
     browseSearchChunkBytes: browse.stats.searchChunkBytes,
+    browseSearchIndexFiles: browse.stats.searchIndexFiles,
+    browseSearchIndexBytes: browse.stats.searchIndexBytes,
     sourcePages,
     sourcePageSize: SOURCE_PAGE_SIZE,
     languages: stats.languages,
@@ -155,8 +170,17 @@ function main() {
     slurs: stats.slurs,
     archaic: stats.archaic,
     withMissingInfo: stats.withMissing,
-    unrated: stats.unrated
-  }, null, 2) + '\n');
+    unrated: stats.unrated,
+    sizeLimitBytes: SIZE_LIMIT_BYTES
+  };
+  const infoJson = JSON.stringify(buildInfo, null, 2) + '\n';
+  buildInfo.totalBytes = dirBytes(OUT_DIR) + Buffer.byteLength(infoJson) + 1;
+  write(path.join(OUT_DIR, 'build-info.json'), JSON.stringify(buildInfo, null, 2) + '\n');
+
+  if (buildInfo.totalBytes > SIZE_LIMIT_BYTES) {
+    console.error(`Build stopped: site size ${(buildInfo.totalBytes / 1048576).toFixed(1)} MiB (${buildInfo.totalBytes} bytes) is over the ${(SIZE_LIMIT_BYTES / 1048576).toFixed(0)} MiB limit. Do not publish this build.`);
+    process.exit(1);
+  }
 
   syncReadmeStats(model);
 
@@ -164,6 +188,8 @@ function main() {
   console.log(`Built ${entries.length} word pages, ${categoryPageFiles} category pages (${categories.length} categories) and ${sourcePages} source pages in ${ms} ms.`);
   console.log(`${stats.languages} languages, ${stats.families} language families, ${stats.sources} unique sources.`);
   console.log(`Entries with missing-info notice: ${stats.withMissing}. Unrated: ${stats.unrated}.`);
+  console.log(`Site size: ${(buildInfo.totalBytes / 1048576).toFixed(1)} MiB (${buildInfo.totalBytes} bytes). Limit: ${(SIZE_LIMIT_BYTES / 1048576).toFixed(0)} MiB.`);
+  if (buildInfo.totalBytes > SIZE_WARN_BYTES) console.log(`Warning: site size is over the ${(SIZE_WARN_BYTES / 1048576).toFixed(0)} MiB warning line. Plan the category-page change before the next bulk pass.`);
   console.log(`Output: ${path.relative(ROOT, OUT_DIR)}/index.html (open directly, or serve the dist/ folder).`);
 }
 

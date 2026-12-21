@@ -77,7 +77,7 @@ function renderHome(model) {
         <h1 class="hero-banner">
           <picture>
             <source type="image/webp" srcset="assets/branding/banner-480.webp 480w, assets/branding/banner-800.webp 800w, assets/branding/banner-1200.webp 1200w, assets/branding/banner-1600.webp 1600w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1228px) calc(100vw - 48px), 1132px">
-            <img src="assets/branding/banner-1200.png" srcset="assets/branding/banner-480.png 480w, assets/branding/banner-800.png 800w, assets/branding/banner-1200.png 1200w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1228px) calc(100vw - 48px), 1132px" width="1600" height="520" alt="THE CUSSWORD ENCYCLOPEDIA in blue-to-magenta block letters around Earth. The words shit, damn and fuck appear on white labels." fetchpriority="high" decoding="async">
+            <img src="assets/branding/banner-800.png" width="1600" height="520" alt="THE CUSSWORD ENCYCLOPEDIA in blue-to-magenta block letters around Earth. The words shit, damn and fuck appear on white labels." fetchpriority="high" decoding="async">
           </picture>
         </h1>
       </div>
@@ -182,12 +182,40 @@ function firstSentenceText(text) {
   return m ? m[1] : String(text == null ? '' : text);
 }
 
+function searchTagsFor(e) {
+  return [].concat(
+    e.types, e.pos, e.origins, [e.script], [e.strength == null ? 'not rated' : String(e.strength)],
+    e.archaic ? ['archaic'] : [], e.slur ? ['slur'] : [], [e.family], e.regions, [e.era]
+  ).join(' ');
+}
+
+// Only recorded content goes into the search body. Missing-info notices, empty
+// placeholders and fields already present in the index are left out so the
+// search chunks stay small. Family, regions and era are searched through tags.
 function searchBodyFor(e) {
   return normalize([
-    e.family, e.branch, e.regions, e.era, e.period, e.area, e.usage, e.grammar, e.etymology, e.first_attested,
+    e.branch, e.period, e.area, e.usage, e.grammar, e.etymology, e.first_attested,
     e.evidence_note, e.slur_target, e.related, e.example, e.example_romanization, e.example_translation,
     e.sources.map(s => s.title)
-  ].flat().join(' '));
+  ].flat().filter(v => v && v !== MISSING && v !== 'Not recorded' && v !== 'Not dated').join(' '));
+}
+
+const SEARCH_CHUNK_SIZE = 180;
+const TRI_BUCKETS = 64;
+
+function triBucket(g) {
+  let h = 0;
+  for (let i = 0; i < g.length; i += 1) h = ((h * 31) + g.charCodeAt(i)) >>> 0;
+  return h % TRI_BUCKETS;
+}
+
+function addTrigrams(text, cid, map) {
+  for (let i = 0; i <= text.length - 3; i += 1) {
+    const g = text.slice(i, i + 3);
+    let set = map.get(g);
+    if (!set) { set = new Set(); map.set(g, set); }
+    set.add(cid);
+  }
 }
 
 function browseDims(model) {
@@ -197,12 +225,14 @@ function browseDims(model) {
   }));
 }
 
-// Browse data is split into three parts:
+// Browse data is split into four parts:
 //   1. a small global index with facet codes, sort keys and ids for every entry
 //   2. one display chunk per language (definition and first usage sentence)
-//   3. one search chunk per language family (normalised literal and full text)
+//   3. search chunks split by language, 180 entries per chunk
+//   4. 64 small trigram index buckets that map query text to search chunks
 // The page loads the index first. Display chunks load for the languages on the
-// current page. Search chunks load once, on the first search.
+// current page. A search loads only the trigram buckets for its letters and the
+// search chunks that can contain every query token.
 function buildBrowseFiles(model) {
   const dims = browseDims(model);
   const optIndex = {};
@@ -230,19 +260,17 @@ function buildBrowseFiles(model) {
   ]);
 
   const displaySlugs = {};
-  const searchSlugs = {};
   const displayChunks = [];
   const searchChunks = [];
+  const trigrams = new Map();
 
   const byLanguage = new Map();
-  const byFamily = new Map();
   model.entries.forEach(e => {
     if (!byLanguage.has(e.language)) byLanguage.set(e.language, []);
     byLanguage.get(e.language).push(e);
-    if (!byFamily.has(e.family)) byFamily.set(e.family, []);
-    byFamily.get(e.family).push(e);
   });
 
+  let nextCid = 0;
   for (const [language, list] of byLanguage) {
     const slug = slugify(language);
     displaySlugs[language] = slug;
@@ -254,23 +282,45 @@ function buildBrowseFiles(model) {
     });
     const js = `window.__CUSS_DISPLAY__=window.__CUSS_DISPLAY__||{};window.__CUSS_DISPLAY__[${JSON.stringify(slug)}]=${JSON.stringify(rows).replace(/</g, '\\u003c')};\n`;
     displayChunks.push({ slug, language, count: rows.length, js, bytes: Buffer.byteLength(js) });
+
+    for (let start = 0; start < list.length; start += SEARCH_CHUNK_SIZE) {
+      const slice = list.slice(start, start + SEARCH_CHUNK_SIZE);
+      const cid = nextCid;
+      nextCid += 1;
+      const searchRows = slice.map(e => {
+        const body = searchBodyFor(e);
+        const rom = e.romanization === MISSING ? '' : e.romanization || '';
+        const row = [normalize(e.literal), body, e.literal, firstSentenceText(e.usage), rom];
+        const full = normalize([
+          e.headword, rom, e.language, searchTagsFor(e), e.literal, body
+        ].join(' '));
+        addTrigrams(full, cid, trigrams);
+        return row;
+      });
+      const js = `window.__CUSS_SEARCH__=window.__CUSS_SEARCH__||{};window.__CUSS_SEARCH__[${cid}]=${JSON.stringify(searchRows).replace(/</g, '\\u003c')};\n`;
+      searchChunks.push({ cid, language, start, count: slice.length, js, bytes: Buffer.byteLength(js) });
+    }
   }
 
-  for (const [family, list] of byFamily) {
-    const slug = slugify(family);
-    searchSlugs[family] = slug;
-    const rows = list.map(e => [normalize(e.literal), searchBodyFor(e)]);
-    const js = `window.__CUSS_SEARCH__=window.__CUSS_SEARCH__||{};window.__CUSS_SEARCH__[${JSON.stringify(slug)}]=${JSON.stringify(rows).replace(/</g, '\\u003c')};\n`;
-    searchChunks.push({ slug, family, count: rows.length, js, bytes: Buffer.byteLength(js) });
+  const bucketMaps = Array.from({ length: TRI_BUCKETS }, () => new Map());
+  for (const [g, set] of trigrams) {
+    bucketMaps[triBucket(g)].set(g, [...set].sort((a, b) => a - b).join(','));
   }
+  const searchIndexFiles = bucketMaps.map((map, bucket) => {
+    const obj = Object.fromEntries(map);
+    const js = `window.__CUSS_TRI__=window.__CUSS_TRI__||{};window.__CUSS_TRI__[${bucket}]=${JSON.stringify(obj).replace(/</g, '\\u003c')};\n`;
+    return { bucket, js, bytes: Buffer.byteLength(js) };
+  });
 
   const index = {
-    v: 1,
+    v: 2,
     total: records.length,
     baseDisplay: 'assets/browse-chunks/',
     baseSearch: 'assets/browse-search/',
+    baseSearchIndex: 'assets/browse-search-index/',
+    searchChunkSize: SEARCH_CHUNK_SIZE,
+    searchBuckets: TRI_BUCKETS,
     display: displaySlugs,
-    search: searchSlugs,
     eraOrder: ERAS,
     strengthLabels: STRENGTH_LABELS,
     evidenceLabels: EVIDENCE_LABELS,
@@ -279,13 +329,15 @@ function buildBrowseFiles(model) {
   };
   const indexJs = `window.__CUSS_INDEX__=${JSON.stringify(index).replace(/</g, '\\u003c')};\n`;
   return {
-    indexJs, displayChunks, searchChunks,
+    indexJs, displayChunks, searchChunks, searchIndexFiles,
     stats: {
       indexBytes: Buffer.byteLength(indexJs),
       displayChunkFiles: displayChunks.length,
       searchChunkFiles: searchChunks.length,
       displayChunkBytes: displayChunks.reduce((s, c) => s + c.bytes, 0),
-      searchChunkBytes: searchChunks.reduce((s, c) => s + c.bytes, 0)
+      searchChunkBytes: searchChunks.reduce((s, c) => s + c.bytes, 0),
+      searchIndexFiles: searchIndexFiles.length,
+      searchIndexBytes: searchIndexFiles.reduce((s, c) => s + c.bytes, 0)
     }
   };
 }

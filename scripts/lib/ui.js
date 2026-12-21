@@ -10,17 +10,17 @@ const SITE_NAME = 'The Cussword Encyclopedia';
 // The header and footer show Nico's logo. WebP is served first; the PNG is the
 // fallback. The picture is decorative here because the link already has a label.
 function brandLogo(base) {
-  return `<picture class="brand-picture"><source type="image/webp" srcset="${base}assets/branding/logo-96.webp 1x, ${base}assets/branding/logo-192.webp 2x"><img src="${base}assets/branding/logo-96.png" srcset="${base}assets/branding/logo-96.png 1x, ${base}assets/branding/logo-192.png 2x" width="48" height="48" alt="" decoding="async"></picture>`;
+  return `<img src="${base}assets/branding/logo-96.webp" width="48" height="48" alt="" decoding="async">`;
 }
 
 // ---------------------------------------------------------------------------
 // Layout
 // ---------------------------------------------------------------------------
 
-function navItem(base, active, key, href, label, iconName) {
+function navItem(base, active, key, href, label) {
   const current = active === key ? ' aria-current="page"' : '';
   const cls = active === key ? 'nav-link is-active' : 'nav-link';
-  return `<a class="${cls}" href="${base}${href}"${current}>${icon(iconName, 18)}<span>${label}</span></a>`;
+  return `<a class="${cls}" href="${base}${href}"${current}>${label}</a>`;
 }
 
 function layout({ title, description, base = '', active = '', body = '', bodyClass = '', extraScript = '' }) {
@@ -33,12 +33,9 @@ function layout({ title, description, base = '', active = '', body = '', bodyCla
   <title>${esc(fullTitle)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="theme-color" content="#05030d">
-  <link rel="icon" href="${base}assets/branding/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="${base}assets/branding/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="${base}assets/branding/favicon-192.png">
+  <link rel="icon" href="${base}assets/branding/favicon.ico">
   <link rel="apple-touch-icon" href="${base}assets/branding/apple-touch-icon.png">
   <link rel="stylesheet" href="${base}assets/style.css">
-  <link rel="stylesheet" href="${base}assets/retro.css">
 </head>
 <body class="${esc(bodyClass)}">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -49,10 +46,10 @@ function layout({ title, description, base = '', active = '', body = '', bodyCla
         <span class="brand-text"><span class="brand-top">The Cussword</span><span class="brand-bottom">Encyclopedia</span></span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
-        ${navItem(base, active, 'browse', 'browse.html', 'Browse', 'search')}
-        ${navItem(base, active, 'categories', 'categories.html', 'Categories', 'grid')}
-        ${navItem(base, active, 'method', 'method.html', 'Method', 'info')}
-        ${navItem(base, active, 'sources', 'sources.html', 'Sources', 'link')}
+        ${navItem(base, active, 'browse', 'browse.html', 'Browse')}
+        ${navItem(base, active, 'categories', 'categories.html', 'Categories')}
+        ${navItem(base, active, 'method', 'method.html', 'Method')}
+        ${navItem(base, active, 'sources', 'sources.html', 'Sources')}
       </nav>
     </div>
   </header>
@@ -62,7 +59,7 @@ function layout({ title, description, base = '', active = '', body = '', bodyCla
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-about">
-        <a class="brand brand-footer" href="${base}index.html">${brandLogo(base)}<span>${esc(SITE_NAME)}</span></a>
+        <a class="brand brand-footer" href="${base}index.html"><span>${esc(SITE_NAME)}</span></a>
         <p>Swear words, insults, oaths and slurs from many languages and eras. We record offensive words for study and do not endorse them.</p>
       </div>
       <div>
@@ -77,9 +74,9 @@ function layout({ title, description, base = '', active = '', body = '', bodyCla
       <div>
         <h2 class="footer-heading">How we work</h2>
         <ul class="footer-links">
-          <li>${icon('eye', 16)} We explain slurs and do not promote them.</li>
-          <li>${icon('check', 16)} Every entry lists its sources.</li>
-          <li>${icon('pen', 16)} When a fact is missing, we say so.</li>
+          <li>We explain slurs and do not promote them.</li>
+          <li>Every entry lists its sources.</li>
+          <li>When a fact is missing, we say so.</li>
         </ul>
       </div>
     </div>
@@ -171,12 +168,7 @@ function shortText(value, max = 170) {
 // definitions so a page with many entries stays small.
 function entryRow(e, base) {
   const evLabel = EVIDENCE_LABELS[e.evidence] || e.evidence;
-  return `<article class="entry-row">
-    <h3 class="entry-row-head"><a href="${base}words/${e.id}.html">${esc(e.headword)}</a>${e.romanization ? ` <span class="romanization">${esc(e.romanization)}</span>` : ''}</h3>
-    <p class="entry-row-meta">${esc(e.language)} <span aria-hidden="true">·</span> ${esc(e.family)} <span aria-hidden="true">·</span> ${esc(e.era)}</p>
-    <p class="entry-row-literal">${esc(shortText(e.literal))}</p>
-    <div class="entry-tags">${typePills(e, { max: 3 })}${e.strength == null ? '' : strengthMeter(e.strength, { compact: true })}${e.archaic ? '<span class="badge badge-archaic">Archaic</span>' : ''}${e.slur ? '<span class="badge badge-slur">Slur</span>' : ''}<span class="badge badge-evidence">${esc(evLabel)}</span></div>
-  </article>`;
+  return `<article class="entry-row"><h3 class="entry-row-head"><a href="${base}words/${e.id}.html">${esc(e.headword)}</a>${e.romanization ? ` <span class="romanization">${esc(e.romanization)}</span>` : ''}</h3><p class="entry-row-meta">${esc(e.language)} · ${esc(e.family)} · ${esc(e.era)}</p><p class="entry-row-literal">${esc(shortText(e.literal))}</p><div class="entry-tags">${typePills(e, { max: 3 })}${e.strength == null ? '' : strengthMeter(e.strength, { compact: true })}${e.archaic ? '<span class="badge badge-archaic">Archaic</span>' : ''}${e.slur ? '<span class="badge badge-slur">Slur</span>' : ''}<span class="badge badge-evidence">${esc(evLabel)}</span></div></article>`;
 }
 
 function entryRowList(entries, base) {

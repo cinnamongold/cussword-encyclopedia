@@ -14,14 +14,14 @@ The `main` branch holds the source: data, scripts, assets and docs. The built si
 ## Current corpus
 
 <!-- stats:start -->
-- **30067 entries** in **97 languages** and **28 language families**
-- **224 categories** across **13 filter fields**
-- **30335 sources**
-- **200 documented**, **29867 limited**, **0 folklore**
+- **30100 entries** in **98 languages** and **28 language families**
+- **225 categories** across **13 filter fields**
+- **30371 sources**
+- **202 documented**, **29898 limited**, **0 folklore**
 - **1593 slur entries**, each with a target and harm note
 - **21 archaic entries**
-- **29876 entries** with at least one "Some information unavailable" field
-- **29865 entries** with no strength rating yet
+- **29909 entries** with at least one "Some information unavailable" field
+- **29898 entries** with no strength rating yet
 <!-- stats:end -->
 
 The counts come from the data. Run `npm run check` to print them without building.
@@ -55,9 +55,10 @@ Reviewed entries that already cover a word are not overwritten. The expand scrip
 
 The site uses the logo and banner made by Nico. Both source PNGs stay in the repo at `assets/branding/source/logo-source.png` (1024×1024) and `assets/branding/source/banner-source.png` (1600×520). The site only loads local copies.
 
-- The header and footer show the logo. Favicons and the home-screen icon come from the same logo.
-- The home page hero uses the banner. Browsers pick a WebP image at 480, 800, 1200 or 1600 px wide; PNG fallbacks are included for older browsers.
-- `assets/retro.css` adds the black starfield, neon cyan-to-magenta palette, extruded display lettering, beveled buttons, chips and dark reading panels. It loads after `assets/style.css`.
+- The header and footer show the logo from `logo-96.webp`. `favicon.ico` and `apple-touch-icon.png` come from the same logo.
+- The home page hero uses the banner. Browsers pick a WebP image at 480, 800, 1200 or 1600 px wide. Browsers without WebP get the single `banner-800.png` fallback.
+- Every page shares one CSS file, `assets/style.css`. It holds the layout, components and the retro theme: black starfield, neon cyan-to-magenta palette, extruded display lettering, beveled buttons, chips and dark reading panels. The old `assets/retro.css` file is gone, so there is no second stylesheet request.
+- Unused image derivatives were removed: `banner-480.png`, `banner-1200.png`, `logo-96.png`, `logo-192.png`, `logo-192.webp`, `favicon-32.png` and `favicon-192.png`.
 - No web fonts, trackers or outside requests are added.
 
 See `assets/branding/README.md` for the image list and the rebuild command.
@@ -116,8 +117,7 @@ Source pages are cached in `.cache/kaikki/` (ignored by git). Writes one file pe
 │       ├── word-page.js      word pages
 │       └── info-pages.js     Method and Sources pages
 ├── assets/
-│   ├── style.css             base layout, components, breakpoints
-│   ├── retro.css             starfield theme and brand layer
+│   ├── style.css             shared layout, components, retro theme and breakpoints
 │   ├── browse.js             search, filters, sorting, paging
 │   └── branding/             logos, banners, favicons, source PNGs
 ├── dist/                     built site (not committed to main)
@@ -131,7 +131,7 @@ Source pages are cached in `.cache/kaikki/` (ignored by git). Writes one file pe
 | File | What it holds |
 | --- | --- |
 | `dist/index.html` | Front page: short intro, live counts, sample entries, links |
-| `dist/browse.html` | Search, filters and sort controls. Entry metadata loads from `dist/assets/browse-index.js`; word cards load per language from `dist/assets/browse-chunks/` and search bodies per family from `dist/assets/browse-search/`. The page shows 48 results at a time |
+| `dist/browse.html` | Search, filters and sort controls. Entry metadata loads from `dist/assets/browse-index.js`. Word cards load per language from `dist/assets/browse-chunks/`. Search matches a small trigram index first, then loads only the search chunks for the query. The page shows 48 results at a time |
 | `dist/categories.html` | Every category value grouped by filter field |
 | `dist/categories/<id>.html`, `<id>-p2.html`, ... | One category value, 80 entries per page |
 | `dist/words/<id>.html` | One page per word or phrase |
@@ -139,7 +139,8 @@ Source pages are cached in `.cache/kaikki/` (ignored by git). Writes one file pe
 | `dist/sources.html`, `dist/sources-p2.html`, ... | Every cited source, 150 per page |
 | `dist/assets/browse-index.js` | Slim index of every entry for filtering, sorting and counts |
 | `dist/assets/browse-chunks/<language>.js` | Display fields for entries in one language, loaded when that language appears on the visible page |
-| `dist/assets/browse-search/<family>.js` | Search text for entries in one language family, loaded when the search box is focused or used |
+| `dist/assets/browse-search/<chunk-id>.js` | Search text split by language into 235 chunks of 180 entries or fewer. Loaded only when the trigram index says a chunk can match every query token |
+| `dist/assets/browse-search-index/<bucket>.js` | 64 sharded trigram index buckets. Each maps 3-letter grams to search chunk ids. Loaded only for the grams in the query |
 | `dist/build-info.json` | Machine-readable build report |
 | `dist/.nojekyll` | Tells GitHub Pages to serve files without Jekyll |
 
@@ -150,6 +151,33 @@ Browse uses 13 filter groups: language, language family, region, era, type, stre
 Ten sort modes: Best match, Headword A to Z, Headword Z to A, Strongest first, Mildest first, Oldest first, Newest first, Language A to Z, Shortest headword first and Longest headword first.
 
 Search covers headwords, romanization, meanings, usage, grammar, etymology, first attestation, examples, translations, evidence notes, related terms and source titles. Multiple words combine with AND. Filters within one group combine with OR; different groups combine with AND. The URL stores search, sort and filters, so a Browse view can be linked or bookmarked.
+
+### How search loads data
+
+Search does not load every search chunk on a normal query. The build writes 64 trigram index buckets that map every 3-letter gram to the search chunks that contain it. For a query with tokens of 3 letters or more, Browse loads only the buckets for the query's grams, intersects the candidate chunk ids for every token, and then fetches only those chunks. A query with a token shorter than 3 letters falls back to loading all search chunks because a 1 or 2 letter gram cannot be narrowed. Search rows carry the literal, the first usage sentence and the romanization, so search results do not need a second display-chunk request. The search box waits 500 ms after typing (800 ms while a token is shorter than 3 letters), and Enter runs the search at once. Focus or tap on a box that already holds a query re-primes that query. On the test query `cocksucker`, Browse loaded 8 of the 64 trigram buckets and 37 of the 235 search chunks, and made 0 extra display-chunk requests.
+
+## Size budget and scaling plan
+
+Built size before this pass: **840,649,024 bytes (801.7 MiB)** for 30,067 entries. Built size after this pass: **631,655,179 bytes (602.4 MiB)** for 30,100 entries. The pass cut 208,993,845 bytes (199.3 MiB, 24.9%) while adding 33 net entries.
+
+Where the 602.4 MiB goes:
+
+| Part | Size | Notes |
+| --- | --- | --- |
+| Word pages | 370.2 MiB | 30,100 files, about 12.9 KB each |
+| Category pages | 198.5 MiB | 5,122 files, about 6.6 KB per entry across the 13 filter fields |
+| Assets | 21.4 MiB | Share of the build: 2.2 MiB index, 3.2 MiB display chunks, 13.3 MiB search chunks, 2.3 MiB trigram buckets, 78 KB CSS, 36 KB Browse script |
+| Root pages and sources | 12.2 MiB | Home, Browse, categories index, Method, 203 source pages and `build-info.json` |
+
+The build now enforces a size guard. `scripts/build.js` reads the total size of `dist/` and warns above 850 MiB. Above 900 MiB it stops with exit code 1 after writing `dist/build-info.json`, so an over-limit build fails and must not be published. `build-info.json` records both `totalBytes` and `sizeLimitBytes` (943,718,400 bytes, 900 MiB).
+
+Plan for the next tens of thousands of entries, in order:
+
+1. **Replace pre-rendered category HTML before the next bulk growth.** Category pages are 198.5 MiB today because every entry is rendered into every filter value it belongs to. That adds about 6.6 KB per entry. Before adding more than about 5,000 entries, generate one small page per category that loads only the visible page of compact shared rows, or link category values to Browse filter URLs. This removes up to 198.5 MiB at the current count and removes the fastest-growing cost. A category shell should carry only the category name, counts and links, not the full row list.
+2. **Use the room that opens.** After the category change the 30,100-entry build would be about 404 MiB. Word pages cost 12.9 KB each, and assets plus root pages cost about 34 MiB and grow slowly. At the current word-page cost, 60,000 entries fit at about 805 MiB, so the next 30,000 entries are safe without touching word pages.
+3. **Trim word pages before going past 60,000 entries.** Move the repeated See also cards, category chips and source rows to shared compact data loaded on demand, or use shorter shared markup, and bring word pages from about 12.9 KB to about 8 KB each. At that cost, about 90,000 entries fit near 800 MiB, still under the 900 MiB guard.
+4. **Add data in small batches.** Expand or review about 2,000 entries at a time, run `npm run build`, check `totalBytes` in `dist/build-info.json`, and stop at the 850 MiB warning. Keep the 180-entry search chunks and 64 trigram buckets so first-search bytes depend on the query, not on total corpus size. Keep Sources split at 150 per page. Do not add new per-entry category HTML.
+5. **If more room is needed after 90,000 entries,** load word-page source lists and See also links from shared per-language chunks instead of repeating them in every HTML file, and raise `CATEGORY_PAGE_SIZE` if any category HTML remains. Check the guard after every batch.
 
 ## How to add a reviewed word
 
@@ -229,8 +257,8 @@ Copyable template:
 - Retro 90s / vaporwave look: black space with a tiling pixel-star background, neon cyan, blue, violet and magenta accents, block display lettering, beveled buttons and dark high-contrast reading panels.
 - System fonts only. No external images, web fonts, trackers or scripts.
 - Responsive layout, checked at desktop width and at 375 px with no horizontal overflow. The top navigation scrolls sideways on small screens. The Browse filter panel collapses behind a Filters button on narrow screens.
-- Page weight: Browse loads a slim index of every entry first, then per-language display chunks for the visible page and per-family search chunks on demand (or when the search box gets focus). Filters, all 10 sorts, search and the pager cover every entry. Category pages split at 80 entries per file; Sources splits at 150 per file. Word pages stay static HTML.
-- Button labels include inline SVG icons. Counts appear on home stats, category tiles, category headers, related-category chips, word-page chips, active filter chips, filter groups and filter options.
+- Page weight: every page uses one shared CSS file and no inline SVG icons. Browse loads a slim index of every entry first, then per-language display chunks for the visible page and only the search chunks a query needs. Filters, all 10 sorts, search and the pager cover every entry. Category pages split at 80 entries per file; Sources splits at 150 per file. Word pages stay static HTML. There are no duplicate per-page style blocks and no unused branding files in `dist/`.
+- Buttons use plain text labels and CSS shapes instead of inline SVG icons, which removes repeated markup from every page. Counts appear on home stats, category tiles, category headers, related-category chips, word-page chips, active filter chips, filter groups and filter options.
 - Semantic landmarks, skip link, visible focus styles, labelled controls, `aria-current` for navigation, `aria-expanded` for the filter toggle and live regions for result counts.
 - Colour is not the only signal: strength has a number and label as well as bars, evidence has text and an icon, slurs carry the word "Slur" and a harm note.
 - Reduced-motion preference is respected.

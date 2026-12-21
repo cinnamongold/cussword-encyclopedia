@@ -43,7 +43,7 @@
     var archaic = !!r[12];
     var slur = !!r[13];
     var lengthBucket = optionValue('length', r[14]);
-    var tagParts = [].concat(types, pos, origins, [script], [strength == null ? 'not rated' : String(strength)], archaic ? ['archaic'] : [], slur ? ['slur'] : []).join(' ');
+    var tagParts = [].concat(types, pos, origins, [script], [strength == null ? 'not rated' : String(strength)], archaic ? ['archaic'] : [], slur ? ['slur'] : [], [family], regions, [era]).join(' ');
     return {
       id: r[0], headword: r[1], romanization: '', language: language, family: family, regions: regions,
       era: era, eraIndex: INDEX.eraOrder ? INDEX.eraOrder.indexOf(era) : -1, strength: strength,
@@ -56,18 +56,27 @@
 
   // Entries grouped in the same order the build used for its chunks.
   var entriesByLanguage = Object.create(null);
-  var entriesByFamily = Object.create(null);
   entries.forEach(function (e) {
     (entriesByLanguage[e.language] || (entriesByLanguage[e.language] = [])).push(e);
-    (entriesByFamily[e.family] || (entriesByFamily[e.family] = [])).push(e);
+  });
+  var SEARCH_CHUNK_SIZE = INDEX.searchChunkSize || 180;
+  var SEARCH_BUCKETS = INDEX.searchBuckets || 64;
+  var searchChunks = [];
+  var nextCid = 0;
+  Object.keys(entriesByLanguage).forEach(function (lang) {
+    var list = entriesByLanguage[lang];
+    for (var start = 0; start < list.length; start += SEARCH_CHUNK_SIZE) {
+      var cid = nextCid++;
+      searchChunks.push({ cid: cid, lang: lang, start: start, list: list });
+      for (var i = start; i < list.length && i < start + SEARCH_CHUNK_SIZE; i++) list[i]._cid = cid;
+    }
   });
 
   var displaySlug = INDEX.display || {};
-  var searchSlug = INDEX.search || {};
   var displayPromises = Object.create(null);
-  var searchPromises = Object.create(null);
-  var searchReady = false;
-  var searchAllPromise = null;
+  var searchChunkPromises = Object.create(null);
+  var triPromises = Object.create(null);
+  var triData = Object.create(null);
 
   var el = {
     q: document.getElementById('q'),
@@ -89,7 +98,7 @@
   var SORTS = ['relevance', 'headword-asc', 'headword-desc', 'strength-desc', 'strength-asc', 'era-asc', 'era-desc', 'language-asc', 'length-asc', 'length-desc'];
   var OPEN_BY_DEFAULT = { language: true, family: true, type: true, strength: true };
 
-  var state = { q: '', sort: 'relevance', filters: {}, tokens: [], page: 1 };
+  var state = { q: '', sort: 'relevance', filters: {}, tokens: [], page: 1, activeChunks: null };
   dims.forEach(function (d) { state.filters[d.key] = new Set(); });
 
   // ---------------------------------------------------------------------
@@ -196,8 +205,14 @@
     return s;
   }
 
+  function inSearchScope(e, tokens) {
+    if (!tokens.length) return true;
+    return !state.activeChunks || state.activeChunks.has(e._cid);
+  }
+
   function matchesFilters(e, filters, tokens) {
     var i, j;
+    if (!inSearchScope(e, tokens)) return false;
     for (i = 0; i < tokens.length; i++) {
       var t = tokens[i];
       if (e.search.head.indexOf(t) < 0 && e.search.rom.indexOf(t) < 0 && e.search.lang.indexOf(t) < 0 && e.search.lit.indexOf(t) < 0 && e.search.tags.indexOf(t) < 0 && e.search.body.indexOf(t) < 0) return false;
@@ -290,7 +305,7 @@
   function optionCountsFor(dimKey, tokens) {
     var pool = entries.filter(function (e) {
       // All other groups, plus search; skip only this dimension.
-      if (tokens.length && scoreEntry(e, tokens) === 0) return false;
+      if (tokens.length && (!inSearchScope(e, tokens) || scoreEntry(e, tokens) === 0)) return false;
       for (var i = 0; i < dims.length; i++) {
         var d = dims[i];
         if (d.key === dimKey) continue;
@@ -466,6 +481,7 @@
       e.literal = row[0] || '';
       e.usage = row[1] || '';
       e.romanization = row[2] || '';
+      e._display = true;
       e.search.lit = normalize(e.literal);
       e.search.rom = normalize(e.romanization);
     }
@@ -492,47 +508,106 @@
     return displayPromises[language];
   }
 
-  function hydrateSearch(family, rows) {
-    var list = entriesByFamily[family] || [];
-    for (var i = 0; i < list.length && i < rows.length; i++) {
-      var row = rows[i];
-      if (!row) continue;
-      list[i].search.lit = row[0] || '';
-      list[i].search.body = row[1] || '';
+  function hydrateSearchChunk(cid, rows) {
+    var meta = searchChunks[cid];
+    if (!meta) return;
+    for (var i = 0; i < rows.length && meta.start + i < meta.list.length; i++) {
+      var e = meta.list[meta.start + i], row = rows[i];
+      if (!e || !row) continue;
+      e.search.lit = row[0] || '';
+      e.search.body = row[1] || '';
+      if (!e._display) {
+        e.literal = row[2] || '';
+        e.usage = row[3] || '';
+        e.romanization = row[4] || '';
+        e._display = true;
+      }
+      if (row[4]) e.search.rom = normalize(row[4]);
     }
   }
 
-  function ensureSearch(family) {
-    if (!searchSlug[family]) return Promise.resolve();
-    if (searchPromises[family]) return searchPromises[family];
-    var slug = searchSlug[family];
-    var cached = window.__CUSS_SEARCH__ && window.__CUSS_SEARCH__[slug];
+  function ensureSearchChunk(cid) {
+    if (searchChunkPromises[cid]) return searchChunkPromises[cid];
+    var cached = window.__CUSS_SEARCH__ && window.__CUSS_SEARCH__[cid];
     if (cached) {
-      hydrateSearch(family, cached);
-      searchPromises[family] = Promise.resolve();
-      return searchPromises[family];
+      hydrateSearchChunk(cid, cached);
+      searchChunkPromises[cid] = Promise.resolve();
+      return searchChunkPromises[cid];
     }
-    searchPromises[family] = loadScript(INDEX.baseSearch + slug + '.js').then(function () {
-      var rows = window.__CUSS_SEARCH__ && window.__CUSS_SEARCH__[slug];
-      if (!rows) throw new Error('Missing search chunk ' + slug);
-      hydrateSearch(family, rows);
+    searchChunkPromises[cid] = loadScript(INDEX.baseSearch + cid + '.js').then(function () {
+      var rows = window.__CUSS_SEARCH__ && window.__CUSS_SEARCH__[cid];
+      if (!rows) throw new Error('Missing search chunk ' + cid);
+      hydrateSearchChunk(cid, rows);
     }).catch(function (err) {
-      delete searchPromises[family];
+      delete searchChunkPromises[cid];
       throw err;
     });
-    return searchPromises[family];
+    return searchChunkPromises[cid];
   }
 
-  function ensureAllSearch() {
-    if (searchReady) return Promise.resolve();
-    if (searchAllPromise) return searchAllPromise;
-    searchAllPromise = Promise.all(Object.keys(searchSlug).map(ensureSearch)).then(function () {
-      searchReady = true;
+  function triBucketFor(g) {
+    var h = 0;
+    for (var i = 0; i < g.length; i++) h = ((h * 31) + g.charCodeAt(i)) >>> 0;
+    return h % SEARCH_BUCKETS;
+  }
+
+  function ensureTriBucket(bucket) {
+    if (triPromises[bucket]) return triPromises[bucket];
+    triPromises[bucket] = loadScript(INDEX.baseSearchIndex + bucket + '.js').then(function () {
+      var data = window.__CUSS_TRI__ && window.__CUSS_TRI__[bucket];
+      if (!data) throw new Error('Missing search index bucket ' + bucket);
+      Object.keys(data).forEach(function (g) {
+        triData[g] = data[g].split(',').map(Number);
+      });
     }).catch(function (err) {
-      searchAllPromise = null;
+      delete triPromises[bucket];
       throw err;
     });
-    return searchAllPromise;
+    return triPromises[bucket];
+  }
+
+  function prepareSearch(tokens) {
+    var allIds = [];
+    var needAll = tokens.some(function (t) { return t.length < 3; });
+    for (var c = 0; c < searchChunks.length; c++) allIds.push(c);
+    if (needAll) {
+      return Promise.all(allIds.map(ensureSearchChunk)).then(function () {
+        return new Set(allIds);
+      });
+    }
+    var buckets = {};
+    tokens.forEach(function (t) {
+      for (var i = 0; i <= t.length - 3; i++) buckets[triBucketFor(t.slice(i, i + 3))] = true;
+    });
+    return Promise.all(Object.keys(buckets).map(ensureTriBucket)).then(function () {
+      var candidates = null;
+      for (var ti = 0; ti < tokens.length; ti++) {
+        var t = tokens[ti], tokenSet = null;
+        for (var i = 0; i <= t.length - 3; i++) {
+          var arr = triData[t.slice(i, i + 3)];
+          if (!arr) return new Set();
+          var set = new Set(arr);
+          if (tokenSet === null) tokenSet = set;
+          else {
+            var narrowed = new Set();
+            tokenSet.forEach(function (x) { if (set.has(x)) narrowed.add(x); });
+            tokenSet = narrowed;
+          }
+          if (!tokenSet.size) return new Set();
+        }
+        if (candidates === null) candidates = tokenSet;
+        else {
+          var next = new Set();
+          candidates.forEach(function (x) { if (tokenSet.has(x)) next.add(x); });
+          candidates = next;
+        }
+        if (!candidates.size) return new Set();
+      }
+      var list = Array.from(candidates || []);
+      return Promise.all(list.map(ensureSearchChunk)).then(function () {
+        return new Set(list);
+      });
+    });
   }
 
   // ---------------------------------------------------------------------
@@ -545,25 +620,28 @@
     state.tokens = tokenize(state.q);
     var tokens = state.tokens;
     el.clearQ.hidden = !state.q;
-    if (tokens.length && !searchReady) {
-      if (el.summary) el.summary.innerHTML = '<p>Loading search data for all entries...</p>';
-      if (el.pager) { el.pager.innerHTML = ''; el.pager.hidden = true; }
-      if (el.results.getAttribute('data-loading') !== 'search') {
-        el.results.setAttribute('data-loading', 'search');
-        el.results.innerHTML = '<div class="empty-state"><h2>Loading search data</h2><p>Search looks through every entry. The data loads once, then search runs on this device.</p></div>';
-      }
-      ensureAllSearch().then(function () {
-        if (seq !== updateSeq) return;
-        el.results.removeAttribute('data-loading');
-        runUpdate(seq, tokens);
-      }).catch(function () {
-        if (seq !== updateSeq) return;
-        el.results.removeAttribute('data-loading');
-        el.results.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Check your connection and type again.</p></div>';
-      });
+    if (!tokens.length) {
+      state.activeChunks = null;
+      el.results.removeAttribute('data-loading');
+      runUpdate(seq, tokens);
       return;
     }
-    runUpdate(seq, tokens);
+    if (el.summary) el.summary.innerHTML = '<p>Loading search data...</p>';
+    if (el.pager) { el.pager.innerHTML = ''; el.pager.hidden = true; }
+    if (el.results.getAttribute('data-loading') !== 'search') {
+      el.results.setAttribute('data-loading', 'search');
+      el.results.innerHTML = '<div class="empty-state"><h2>Loading search data</h2><p>Search loads only the index and language chunks for this query.</p></div>';
+    }
+    prepareSearch(tokens).then(function (chunks) {
+      if (seq !== updateSeq) return;
+      state.activeChunks = chunks;
+      el.results.removeAttribute('data-loading');
+      runUpdate(seq, tokens);
+    }).catch(function () {
+      if (seq !== updateSeq) return;
+      el.results.removeAttribute('data-loading');
+      el.results.innerHTML = '<div class="empty-state"><h2>Search data did not load</h2><p>Check your connection and type again.</p></div>';
+    });
   }
 
   function runUpdate(seq, tokens) {
@@ -590,7 +668,12 @@
     var pageList = sorted.slice(start, start + PAGE_SIZE);
     var langs = Object.create(null);
     pageList.forEach(function (e) { langs[e.language] = true; });
-    var needed = Object.keys(langs);
+    var needed = Object.keys(langs).filter(function (lang) {
+      for (var i = 0; i < pageList.length; i++) {
+        if (pageList[i].language === lang && !pageList[i]._display) return true;
+      }
+      return false;
+    });
     if (!needed.length) {
       renderResults(sorted, tokens);
       return;
@@ -633,15 +716,31 @@
   // ---------------------------------------------------------------------
   var qTimer = null;
   function primeSearch() {
-    if (searchReady || searchAllPromise) return;
-    ensureAllSearch().catch(function () {});
+    if (!state.q) return;
+    var tokens = tokenize(state.q);
+    if (!tokens.length) return;
+    prepareSearch(tokens).then(function (chunks) {
+      if (!state.activeChunks && state.q) state.activeChunks = chunks;
+    }).catch(function () {});
   }
   el.q.addEventListener('focus', primeSearch);
   el.q.addEventListener('pointerdown', primeSearch, { passive: true });
 
+  function runQuery() {
+    window.clearTimeout(qTimer);
+    state.q = el.q.value;
+    state.page = 1;
+    updateUI();
+  }
   el.q.addEventListener('input', function () {
     window.clearTimeout(qTimer);
-    qTimer = window.setTimeout(function () { state.q = el.q.value; state.page = 1; updateUI(); }, 90);
+    var delay = 500;
+    var typed = tokenize(el.q.value);
+    if (el.q.value.trim() && typed.some(function (t) { return t.length < 3; })) delay = 800;
+    qTimer = window.setTimeout(runQuery, delay);
+  });
+  el.q.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter') { ev.preventDefault(); runQuery(); }
   });
   el.clearQ.addEventListener('click', function () {
     el.q.value = ''; state.q = ''; state.page = 1; updateUI(); el.q.focus();

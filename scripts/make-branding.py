@@ -86,21 +86,16 @@ def main():
     logo.filename_stem = "logo"
 
     # The banner is the largest thing on the front page. Serve WebP first and
-    # keep PNG fallbacks for browsers that cannot read WebP.
+    # keep one compact PNG fallback for browsers that cannot read WebP.
     for width, quality in ((480, 84), (800, 84), (1200, 84), (1600, 82)):
         save_webp(brand, width, quality)
-    for width in (480, 800, 1200):
-        save_png(brand, width)
+    save_png(brand, 800)
 
-    # Header and footer logo at 1x/2x sizes.
-    for width in (96, 192):
-        save_webp(logo, width, 86)
-        save_png(logo, width)
+    # One small WebP logo for the header and footer.
+    save_webp(logo, 96, 86)
 
     # Favicons come from the logo, as Nico asked.
-    resized(logo, 32).save(BRAND / "favicon-32.png", "PNG", optimize=True)
     resized(logo, 180).save(BRAND / "apple-touch-icon.png", "PNG", optimize=True)
-    resized(logo, 192).save(BRAND / "favicon-192.png", "PNG", optimize=True)
     resized(logo, 256).save(
         BRAND / "favicon.ico", format="ICO", sizes=[(16, 16), (32, 32), (48, 48)]
     )

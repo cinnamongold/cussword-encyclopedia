@@ -152,9 +152,10 @@ const ICONS = {
   flag: '<path d="M5 21V4M5 5c4-3 9 3 14 0v9c-5 3-10-3-14 0"/>'
 };
 
-function icon(name, size = 20, extraClass = '') {
-  const body = ICONS[name] || ICONS.info;
-  return `<svg class="icon ${extraClass}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${body}</svg>`;
+// Decorative inline SVG icons were removed from generated pages to cut page
+// size. The labels carry the meaning, and Browse draws its own small icons.
+function icon() {
+  return '';
 }
 
 // ---------------------------------------------------------------------------
